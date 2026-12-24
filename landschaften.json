@@ -1,0 +1,182 @@
+{
+  "hinweis": "Neue Jahreszeit fertigstellen: acht Bilder mit denselben Dateinamen in den Ordner legen, himmel nach dem Muster von winter ergaenzen und bereit auf true setzen. Solange bereit false ist, werden die Bilder des Standards gezeigt. stunden: ab wann die Tageszeit beginnt. rauch: Schornstein als Anteil von Breite und Hoehe des Bildes. flaechen: Stellen zum Antippen als Anteile des Bildes (links, oben, Breite, Hoehe). Fehlen sie, gibt es dort nichts zum Antippen. weit: Ordner mit den breiten Bildern fuer grosse Fenster (das Handybild liegt darin ab 0.8 von 2.55 Breiten). himmelmaske: deckt Berge und Baeume vor Polarlicht und Voegeln ab. dorf: Rauch im Dorf. dorflichter: gehen beim ersten Start zuerst an.",
+  "standard": "winter",
+  "jahreszeiten": {
+    "winter": {
+      "monate": [
+        12,
+        1,
+        2
+      ],
+      "stunden": {
+        "morgen": 6,
+        "mittag": 10,
+        "abend": 16,
+        "nacht": 20
+      },
+      "schnee": true,
+      "bereit": true,
+      "ordner": "bilder/winter",
+      "rauch": [
+        0.6085,
+        0.46
+      ],
+      "himmel": {
+        "morgen-ruhig": {
+          "farbe": "#427cbe",
+          "schatten": "#1c5499",
+          "staerke": 0.4
+        },
+        "morgen-bewegt": {
+          "farbe": "#54637a",
+          "schatten": "#3a475c",
+          "staerke": 0
+        },
+        "mittag-ruhig": {
+          "farbe": "#2369bf",
+          "schatten": "#144f9f",
+          "staerke": 0.06
+        },
+        "mittag-bewegt": {
+          "farbe": "#556984",
+          "schatten": "#36495f",
+          "staerke": 0.02
+        },
+        "abend-ruhig": {
+          "farbe": "#4a4c84",
+          "schatten": "#35336f",
+          "staerke": 0.06
+        },
+        "abend-bewegt": {
+          "farbe": "#3f3a5c",
+          "schatten": "#2d2947",
+          "staerke": 0
+        },
+        "nacht-ruhig": {
+          "farbe": "#0a112d",
+          "schatten": "#0a112d",
+          "staerke": 0
+        },
+        "nacht-bewegt": {
+          "farbe": "#0f1525",
+          "schatten": "#0f1525",
+          "staerke": 0
+        }
+      },
+      "flaechen": {
+        "haus": [
+          0.25,
+          0.5,
+          0.63,
+          0.26
+        ],
+        "schneemann": [
+          0.772,
+          0.705,
+          0.125,
+          0.13
+        ],
+        "briefkasten": [
+          0.36,
+          0.745,
+          0.16,
+          0.155
+        ]
+      },
+      "dunkel": "nacht-aus.jpg",
+      "dach": "bilder/winter/dach",
+      "weit": "bilder/winter/weit",
+      "himmelmaske": "himmel.webp",
+      "dorf": [
+        [
+          -0.33,
+          0.44,
+          0.5
+        ],
+        [
+          -0.12,
+          0.45,
+          0.45
+        ]
+      ],
+      "dorflichter": [
+        [
+          0.15,
+          [
+            [
+              -23.5,
+              52,
+              7,
+              9
+            ]
+          ]
+        ],
+        [
+          0.25,
+          [
+            [
+              -37,
+              69,
+              16,
+              6
+            ],
+            [
+              -14,
+              69,
+              10,
+              6
+            ]
+          ]
+        ]
+      ]
+    },
+    "fruehling": {
+      "monate": [
+        3,
+        4,
+        5
+      ],
+      "stunden": {
+        "morgen": 6,
+        "mittag": 10,
+        "abend": 18,
+        "nacht": 21
+      },
+      "schnee": false,
+      "bereit": false,
+      "ordner": "bilder/fruehling"
+    },
+    "sommer": {
+      "monate": [
+        6,
+        7,
+        8
+      ],
+      "stunden": {
+        "morgen": 5,
+        "mittag": 10,
+        "abend": 19,
+        "nacht": 22
+      },
+      "schnee": false,
+      "bereit": false,
+      "ordner": "bilder/sommer"
+    },
+    "herbst": {
+      "monate": [
+        9,
+        10,
+        11
+      ],
+      "stunden": {
+        "morgen": 6,
+        "mittag": 10,
+        "abend": 17,
+        "nacht": 20
+      },
+      "schnee": false,
+      "bereit": false,
+      "ordner": "bilder/herbst"
+    }
+  }
+}

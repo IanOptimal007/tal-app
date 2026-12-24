@@ -1,0 +1,63 @@
+#!/usr/bin/env python3
+"""Spricht alle Texte der App ein und legt sie als stimme/<pruefsumme>.mp3 ab. Schon vorhandene Texte werden nicht neu gesprochen.
+Aufruf im Hauptordner:  pip install --break-system-packages supertonic num2words   und dann   python3 werkzeug/stimme.py
+Braucht ffmpeg. Beim ersten Mal laedt es die Stimme (rund 390 MB) von HuggingFace. Klappt das nicht, 5 Minuten warten und wiederholen."""
+import json, os, re, subprocess, sys, tempfile
+W = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); Z = os.path.join(W, 'stimme')
+# F1 bis F5 weiblich, M1 bis M5 maennlich. Bei einer anderen Stimme vorher alle mp3 loeschen
+STIMME, TEMPO = 'M4', 1.0
+TAGE = ['Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag', 'Sonntag']
+MON = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember']
+glatt = lambda t: re.sub(r'[\s\u00ad]+', ' ', t).strip()
+def summe(t):
+    h, g = 0x811c9dc5, 0x01000193
+    for x in glatt(t).encode(): h = ((h ^ x) * 0x01000193) & 0xffffffff; g = ((g ^ x) * 0x85ebca6b) & 0xffffffff
+    return f'{h:08x}{g:08x}'
+def datum(s): j, m, d = map(int, s.split('-')); return f'{d}. {MON[m - 1]} {j}'
+def sprich(t):
+    """Zahlen und Abkuerzungen so ausschreiben, wie man sie sagt"""
+    from num2words import num2words
+    z = lambda n, **k: num2words(n, lang='de', **k)
+    jahr = lambda n: z(n) if n >= 2000 else z(n, to='year')
+    t = glatt(t).replace('S&P 500', 'S und P fünfhundert').replace('S&P', 'S und P').replace('&', ' und ')
+    for a, b in (('MSCI', 'M S C I'), ('FTSE', 'Futsi'), ('All-World', 'Oll Wörld'), ('€STR', 'Ester'), ('NBC', 'N B C'), ('AA-', 'Doppel A minus'), ('AAA', 'Dreifach A'), ('AA', 'Doppel A'), ('ETFs', 'E T Effs'), ('ETF', 'E T F'), ('EZB', 'E Zett Be'), ('US-', 'U S '), ('USA', 'U S A'), ('World', 'Wörld'), ('DAX', 'Dax'), ('Nvidia', 'Enwidia'), ('z. B.', 'zum Beispiel'), ('%', ' Prozent')): t = re.sub(r'(?<![A-Za-z])' + re.escape(a) + r'(?![a-z])' if a[-1].isalpha() else re.escape(a), b, t)
+    def dat(m):
+        v = (m.group(1) or '').strip().lower(); n = z(int(m.group(2)), to='ordinal'); return f'{m.group(1) or ""}{n}{"" if v in ("der", "das", "die") else ("r" if not v else "n")} {m.group(3)}'
+    t = re.sub(r'((?:\b\w+ )?)(\d{1,2})\. (' + '|'.join(MON) + ')', lambda m: dat(m) if m.group(1).strip().lower() in ('der', 'am', 'zum', 'vom', 'dem', 'den', '', 'bis') else f'{m.group(1)}{z(int(m.group(2)), to="ordinal")}n {m.group(3)}', t)
+    t = re.sub(r'(\d{1,2}):(\d{2}) Uhr', lambda m: f'{z(int(m.group(1)))} Uhr' + (f' {z(int(m.group(2)))}' if int(m.group(2)) else ''), t)
+    t = re.sub(r'\b(1[89]\d\d|20\d\d)\b(?!,\d)', lambda m: jahr(int(m.group(1))), t)
+    t = re.sub(r'\b\d{1,3}(?:\.\d{3})+\b', lambda m: z(int(m.group(0).replace('.', ''))), t)
+    t = re.sub(r'(\d+),(\d+)', lambda m: f'{z(int(m.group(1)))} Komma ' + ' '.join(z(int(c)) for c in m.group(2)), t)
+    t = re.sub(r'\b1(?= (Prozent|Komma))', 'ein', t); t = re.sub(r'(?<!\w)[-−](?=\d)', 'minus ', t)
+    t = re.sub(r'\d+', lambda m: z(int(m.group(0))), t)
+    return t if re.search(r'[.!?:]$', t) else t + '.'
+def texte():
+    d = json.load(open(os.path.join(W, 'inhalt.json'), encoding='utf-8')); T = json.load(open(os.path.join(W, 'werkzeug', 'fest.json'), encoding='utf-8'))
+    for n in d['nachrichten']: T += [n[k] for k in ('titel', 'passiert', 'fuerDich', 'fest', 'einschaetzung')]
+    for t in d['termine']:
+        import datetime as dt
+        T += [t[k] for k in ('titel', 'worum', 'gut', 'wenigerGut')]
+        T.append(f"{TAGE[dt.date.fromisoformat(t['datum']).weekday()]}, {datum(t['datum'])}" + (f", {t['uhrzeit']}" if t.get('uhrzeit') else '') + (' (nicht bestätigt)' if t.get('unbestaetigt') else ''))
+    for g in d.get('geaendert') or []: T += [g['vorher'], g['jetzt'], g['warum']]
+    for a in d['anlagen']: T += [a[k] for k in ('titel', 'zeile', 'was', 'achten')]
+    s, o = d['wissen']['sturm'], d['wissen']['ausblick']; T += [s['titel'], s['einleitung'], s['schluss'], o['titel'], o['einleitung'], o['fuerDich']] + o['dafuer'] + o['dagegen']
+    for r in s['regeln']: T += [r['titel'], r['text']]
+    for f in json.load(open(os.path.join(W, 'fakten.json'), encoding='utf-8'))['fakten']: T += [f['titel'], f['text'], f['mitnehmen']]
+    return {summe(t): glatt(t) for t in T if t and glatt(t)}
+def main():
+    T = texte(); os.makedirs(Z, exist_ok=True); da = {f[:-4] for f in os.listdir(Z) if f.endswith('.mp3')}
+    fehlt = [h for h in T if h not in da]; print(f'{len(T)} Texte, {len(fehlt)} neu')
+    if fehlt:
+        from supertonic import TTS
+        tts = TTS(auto_download=True); st = tts.get_voice_style(STIMME)
+        for i, h in enumerate(fehlt):
+            w, _ = tts.synthesize(sprich(T[h]), voice_style=st, lang='de', total_steps=10, speed=TEMPO, silence_duration=.28)
+            with tempfile.TemporaryDirectory() as o:
+                p = os.path.join(o, 'a.wav'); tts.save_audio(w, p)
+                subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-i', p, '-af', 'silenceremove=start_periods=1:start_threshold=-46dB,loudnorm=I=-18:TP=-2', '-ar', '32000', '-ac', '1', '-b:a', '56k', os.path.join(Z, h + '.mp3')])
+            if i % 20 == 0: print(i, flush=True)
+    for h in da - set(T): os.remove(os.path.join(Z, h + '.mp3'))
+    json.dump({'stimme': STIMME, 'dateien': sorted(T)}, open(os.path.join(Z, 'liste.json'), 'w'), indent=0); print('fertig')
+if __name__ == '__main__':
+    if len(sys.argv) > 1: [print(sprich(x)) for x in sys.argv[1:]]
+    else: main()

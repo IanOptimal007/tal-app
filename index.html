@@ -2,27 +2,73 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<title>Klarsee (Testversion)</title>
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tal-App</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
-<meta name="description" content="Klarsee erklärt morgens kurz, was mit deinen Anlagen passiert ist. Testversion.">
-<meta name="theme-color" content="#1f4454">
-<link rel="icon" href="symbol.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="symbol-180.png">
+<meta name="theme-color" content="#4a4c84">
+<meta name="apple-mobile-web-app-title" content="Tal-App">
+<meta name="application-name" content="Tal-App">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.json">
-<link rel="preload" href="schrift/newsreader.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="app.css?v=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="app.css?v=2412240">
 </head>
 <body>
-<div id="see" aria-hidden="true"></div>
-<header id="leiste">
-  <a id="marke" href="#morgen">Klarsee</a>
-  <span id="test">Testversion</span>
-</header>
-<main id="main"></main>
-<noscript><p class="ohne">Klarsee braucht JavaScript, damit deine Auswahl auf diesem Gerät bleiben kann.</p></noscript>
-<script src="app.js?v=1"></script>
+<div id="app">
+  <main id="main">
+    <section class="view" id="v-heute" aria-label="Heute">
+      <header class="hero" id="hero">
+        <div id="tief"><div id="zoom">
+          <div class="scene" id="scene"></div>
+          <canvas id="luft" aria-hidden="true"></canvas>
+          <canvas id="feuer" aria-hidden="true"></canvas>
+          <div id="nachtbild" aria-hidden="true"></div>
+          <canvas id="leben" aria-hidden="true"></canvas>
+          <canvas id="dach" aria-hidden="true"></canvas>
+          <canvas id="snow" aria-hidden="true"></canvas>
+          <div id="haus" hidden>
+            <button type="button" id="h-haus" aria-label="Haus"></button>
+            <button type="button" id="h-schneemann" aria-label="Schneemann"></button>
+            <p id="blase" role="status"></p>
+          </div>
+        </div></div>
+        <div class="sky" id="sky">
+          <a id="lampe" href="#fakt" aria-label="Fakt des Tages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17.5h6M10 20.5h4M8.6 14.6a6 6 0 1 1 6.8 0c-.6.5-.9 1.1-.9 1.9v1h-5v-1c0-.8-.3-1.4-.9-1.9Z"/></svg></a>
+          <small id="test">Testversion</small>
+          <p id="gruss"></p>
+          <h1 id="lage"></h1>
+          <div id="gleich"></div>
+        </div>
+      </header>
+      <div id="nachtboden" aria-hidden="true"></div>
+      <div class="boden" id="boden">
+        <div class="sheet" id="heute-karte"></div>
+        <canvas id="kante" aria-hidden="true"></canvas>
+      </div>
+    </section>
+    <section class="view page" id="v-termine" aria-label="Termine" hidden></section>
+    <section class="view page" id="v-anlagen" aria-label="Anlagen" hidden></section>
+    <section class="view page" id="v-wissen" aria-label="Wissen" hidden></section>
+  </main>
+  <div id="quer" role="status"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7.5" y="3" width="9" height="18" rx="2"/><path d="M11 18.400h2"/></svg><b>Dreh dein Handy aufrecht</b><span>Dann siehst du dein ganzes Tal.</span></div>
+  <div id="detail" role="dialog" aria-modal="false" aria-labelledby="d-titel" hidden></div>
+  <nav id="nav" aria-label="Bereiche">
+    <i id="pill" aria-hidden="true"></i>
+    <a href="#heute">Heute</a>
+    <a href="#termine">Termine</a>
+    <a href="#anlagen">Anlagen</a>
+    <a href="#wissen">Wissen</a>
+  </nav>
+  <div id="blatt" role="dialog" aria-modal="true" aria-labelledby="bl-titel" hidden></div>
+</div>
+<script src="winter.js?v=2412240"></script>
+<script src="leben.js?v=2412240"></script>
+<script src="schneehaus.js?v=2412240"></script>
+<script src="feuerwerk.js?v=2412240"></script>
+<script src="himmel.js?v=2412240"></script>
+<script src="extra.js?v=2412240"></script>
+<script src="app.js?v=2412240"></script>
 </body>
 </html>

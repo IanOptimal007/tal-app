@@ -1,0 +1,315 @@
+{
+ "hinweis": "Was in den Anlagen steckt. teile ergibt zusammen 100. Wird am ersten Sonntag im Monat geprüft. Quellen immer mit Stand.",
+ "anlagen": {
+  "a-world": {
+   "satz": "Stell dir den MSCI World als Wald mit 100 Bäumen vor. Jeder Baum ist ein Prozent. {n} davon stehen in den USA.",
+   "teile": [
+    [
+     "USA",
+     72.85
+    ],
+    [
+     "Japan",
+     5.67
+    ],
+    [
+     "Großbritannien",
+     3.52
+    ],
+    [
+     "Kanada",
+     3.42
+    ],
+    [
+     "Schweiz",
+     2.37
+    ],
+    [
+     "Andere Länder",
+     12.17
+    ]
+   ],
+   "firmen": [
+    [
+     "Apple",
+     "iPhones und Computer",
+     5.99
+    ],
+    [
+     "Nvidia",
+     "Computerchips",
+     4.04
+    ],
+    [
+     "Microsoft",
+     "Windows und Word",
+     3.96
+    ],
+    [
+     "Alphabet",
+     "die Firma hinter Google",
+     3.57
+    ],
+    [
+     "Amazon",
+     "Onlinehandel",
+     2.89
+    ]
+   ],
+   "stand": "30. November 2026",
+   "quelle": {
+    "name": "MSCI (Englisch, PDF)",
+    "url": "https://www.msci.com/documents/10199/255599/msci-world-index.pdf"
+   }
+  },
+  "a-sp500": {
+   "satz": "Ein Wald mit 100 Bäumen, alle in den USA. {n} davon sind Technikfirmen.",
+   "teile": [
+    [
+     "Technik",
+     35.59
+    ],
+    [
+     "Banken und Versicherungen",
+     12.27
+    ],
+    [
+     "Gesundheit",
+     10.32
+    ],
+    [
+     "Handel, Autos, Freizeit",
+     9.66
+    ],
+    [
+     "Internet, Medien, Telefon",
+     9.36
+    ],
+    [
+     "Alles andere",
+     22.8
+    ]
+   ],
+   "firmen": [
+    [
+     "Apple",
+     "iPhones und Computer",
+     7.7
+    ],
+    [
+     "Nvidia",
+     "Computerchips",
+     5.35
+    ],
+    [
+     "Microsoft",
+     "Windows und Word",
+     5.24
+    ],
+    [
+     "Alphabet",
+     "die Firma hinter Google",
+     4.74
+    ],
+    [
+     "Amazon",
+     "Onlinehandel",
+     4.09
+    ]
+   ],
+   "stand": "17. Dezember 2026",
+   "quelle": {
+    "name": "PennyCalc (Englisch)",
+    "url": "https://pennycalc.com/sp500-concentration/"
+   }
+  },
+  "a-dax": {
+   "satz": "Ein Wald mit 100 Bäumen für 40 deutsche Firmen. {n} gehören allein zu SAP.",
+   "teile": [
+    [
+     "SAP",
+     11.42,
+     "Programme für Firmen"
+    ],
+    [
+     "Siemens",
+     10.79,
+     "Züge und Fabriktechnik"
+    ],
+    [
+     "Allianz",
+     9.96,
+     "Versicherungen"
+    ],
+    [
+     "Airbus",
+     6.75,
+     "Flugzeuge"
+    ],
+    [
+     "Omterra",
+     6.08,
+     "hieß früher Siemens Energy"
+    ],
+    [
+     "Die anderen 35",
+     55.0
+    ]
+   ],
+   "stand": "18. Dezember 2026",
+   "quelle": {
+    "name": "aktiencheck",
+    "url": "https://aktiencheck.de/artikel/dax-berechnung-gewichtung-varianten"
+   }
+  },
+  "a-dividende": {
+   "satz": "Dieser Wald steht vor allem in Europa. Nur {n1} von 100 Bäumen wachsen in den USA.",
+   "teile": [
+    [
+     "Großbritannien",
+     16.7
+    ],
+    [
+     "USA",
+     16.55
+    ],
+    [
+     "Frankreich",
+     13.15
+    ],
+    [
+     "Italien",
+     8.18
+    ],
+    [
+     "Deutschland",
+     7.23
+    ],
+    [
+     "Andere Länder",
+     38.19
+    ]
+   ],
+   "firmen": [
+    [
+     "Verizon",
+     "Telefon und Internet in den USA",
+     4.98
+    ],
+    [
+     "Pfizer",
+     "Medikamente",
+     4.4
+    ],
+    [
+     "Nestlé",
+     "Lebensmittel",
+     4.27
+    ],
+    [
+     "HSBC",
+     "Bank",
+     3.85
+    ],
+    [
+     "Shell",
+     "Öl und Gas",
+     3.75
+    ]
+   ],
+   "stand": "Anfang Dezember 2026",
+   "quelle": {
+    "name": "Dividendenknecht",
+    "url": "https://dividendenknecht.de/etf-analysen/vaneck-morningstar-developed-markets-dividend-leaders-etf/"
+   }
+  },
+  "a-multi": {
+   "satz": "Ein Mischwald. 60 von 100 Bäumen sind Aktien, dazu kommen Anleihen und Rohstoffe. So ist die Mischung geplant, dazwischen verschiebt sie sich etwas.",
+   "teile": [
+    [
+     "Aktien",
+     60
+    ],
+    [
+     "Anleihen",
+     30
+    ],
+    [
+     "Rohstoffe",
+     10
+    ]
+   ],
+   "stand": "September 2026",
+   "quelle": {
+    "name": "Amundi (PDF)",
+    "url": "https://www.amundietf.de/pdfDocuments/Amundi_Verm%C3%B6gensaufbau_Multi-Asset_Portfolio_UCITS_ETF_September_2026.pdf"
+   }
+  },
+  "a-allworld": {
+   "satz": "Ein Wald mit 100 Bäumen für die ganze Welt, auch für Schwellenländer. {n} davon stehen in den USA.",
+   "teile": [
+    [
+     "USA",
+     62.86
+    ],
+    [
+     "Japan",
+     5.92
+    ],
+    [
+     "Großbritannien",
+     3.25
+    ],
+    [
+     "Taiwan",
+     3.11
+    ],
+    [
+     "Kanada",
+     3.05
+    ],
+    [
+     "Andere Länder",
+     21.81
+    ]
+   ],
+   "firmen": [
+    [
+     "Apple",
+     "iPhones und Computer",
+     5.04
+    ],
+    [
+     "Microsoft",
+     "Windows und Word",
+     3.57
+    ],
+    [
+     "Nvidia",
+     "Computerchips",
+     3.51
+    ],
+    [
+     "Alphabet",
+     "die Firma hinter Google",
+     3.06
+    ],
+    [
+     "Amazon",
+     "Onlinehandel",
+     2.47
+    ]
+   ],
+   "stand": "30. November 2026, ETF von Vanguard",
+   "quelle": {
+    "name": "Vanguard",
+    "url": "https://global.vanguard.com/de-de/investment-products/etf/equities/9679/ftse-all-world-ucits-etf-usd-accumulating"
+   }
+  }
+ },
+ "doppelt": {
+  "id": "a-nvidia",
+  "firma": "Nvidia",
+  "text": "Nvidia gehört auch zu großen ETFs. Bewegt sich die Aktie stark, wirkt sich das dort ein kleines Stück mit aus."
+ }
+}

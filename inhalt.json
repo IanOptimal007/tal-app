@@ -1,0 +1,807 @@
+{
+  "stand": "2026-12-24",
+  "standText": "24. Dezember 2026, abends",
+  "tageslage": "ruhig",
+  "heute": {
+    "ueberschrift": "Ruhig in die Feiertage.",
+    "titel": "Das gibt es Neues."
+  },
+  "nachrichten": [
+    {
+      "id": "n-china",
+      "fuer": [
+        "a-nvidia",
+        "a-world",
+        "a-allworld",
+        "a-sp500",
+        "a-dax",
+        "a-multi",
+        "a-dividende"
+      ],
+      "titel": "Handelsfrieden verlängert",
+      "zeile": "Die Pause zwischen den USA und China gilt bis Juli.",
+      "passiert": "Die USA und China verzichten weiter auf sehr hohe Zölle gegeneinander. Zölle sind Abgaben auf Waren aus anderen Ländern. Das gab die US-Regierung am 23. Dezember bekannt. Die Pause sollte am 10. Januar enden. Jetzt gilt sie bis zum 10. Juli 2027.",
+      "fuerDich": "Viele große Firmen verkaufen in die ganze Welt. Für sie bleiben die Abgaben zwischen den beiden Ländern vorerst, wie sie sind.",
+      "fest": "Das neue Enddatum ist der 10. Juli 2027. Auch China lockert weiter seine Ausfuhrregeln für seltene Erden. Das sind Rohstoffe, die viele Fabriken brauchen.",
+      "einschaetzung": "Der Streit ist aufgeschoben und nicht gelöst. Ein neues Chip-Gesetz der USA könnte das Verhältnis wieder belasten.",
+      "quellen": [
+        {
+          "name": "Joyn Newstime",
+          "url": "https://newstime.joyn.de/themen/politik/trump-verlaengert-pause-im-handelsstreit-mit-china-um-sechs-monate-236965"
+        },
+        {
+          "name": "Spectrum News (Englisch)",
+          "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/23/us-china-trade-truce-july-2027"
+        }
+      ]
+    },
+    {
+      "id": "n-chips",
+      "fuer": [
+        "a-nvidia",
+        "a-world",
+        "a-allworld",
+        "a-sp500",
+        "a-dax"
+      ],
+      "titel": "Trump will Chip-Gesetz unterschreiben",
+      "zeile": "Am 24. Dezember war es noch nicht in Kraft.",
+      "passiert": "Der US-Kongress, also das Parlament der USA, will leistungsstarke KI-Chips von China fernhalten. Trump sagte am 24. Dezember dem Sender NBC, dass er das Gesetz unterschreiben will. Nach einem Bericht vom 23. Dezember überlegt China, den Verkauf seltener Erden ins Ausland stark zu begrenzen. Das sind Rohstoffe, die viele Fabriken brauchen.",
+      "fuerDich": "Nvidia könnte dann weniger Chips nach China verkaufen. Die Firma steckt auch in vielen großen ETFs. Fehlen seltene Erden, kann das auch Fabriken in Deutschland treffen.",
+      "fest": "Der Kongress hat das Gesetz beschlossen. Unterschrieben war es am 24. Dezember noch nicht. Die Verlängerung des Handelsfriedens gilt nicht für solche Exportregeln.",
+      "einschaetzung": "Ob China wirklich antwortet, ist nicht bekannt. Der Bericht dazu stützt sich auf Personen, die nicht genannt werden.",
+      "quellen": [
+        {
+          "name": "Yahoo mit Reuters (Englisch)",
+          "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/handel-china-erwaegt-offenbar-exportverbot-fuer-seltene-erden/100279966.html"
+        },
+        {
+          "name": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/bericht-china-erwaegt-schaerfere-exportbeschraenkungen-fuer-seltene-erden-wegen-us-chipgesetzen-10730891"
+        }
+      ]
+    },
+    {
+      "id": "n-note",
+      "fuer": [
+        "a-nvidia"
+      ],
+      "titel": "Nvidia schwankt stark",
+      "zeile": "Erst 4,6 Prozent runter, dann 4,4 Prozent rauf.",
+      "passiert": "Am 22. Dezember fiel Nvidia um 4,6 Prozent. Am 23. Dezember stieg die Aktie um 4,4 Prozent und am 24. Dezember um 0,7 Prozent. Am 22. Dezember hatte die Prüffirma S&P die Kreditnote von Nvidia gesenkt, von AA auf AA-. Die Kreditnote sagt, wie sicher eine Firma ihre Schulden zurückzahlen kann.",
+      "fuerDich": "Der Kurs einer einzelnen Aktie kann sich in wenigen Tagen stark bewegen. Auf der Notenskala von S&P liegt AA- drei Stufen unter der besten Note AAA.",
+      "fest": "Die Prüfer bemängeln die Führung und die internen Kontrollen. Behörden untersuchen, ob Nvidia die Exportregeln eingehalten hat. Bisher wurde laut Bericht kein Verstoß festgestellt.",
+      "einschaetzung": "Der Ausblick der Prüfer ist negativ. Eine weitere Senkung ist also möglich, aber nicht sicher. Ein Zeitungsbericht nennt auch einen großen Auftrag von SpaceX. Bestätigt ist er nicht.",
+      "quellen": [
+        {
+          "name": "onvista",
+          "url": "https://www.onvista.de/news/2026/12-23-roundup-aktien-new-york-schluss-weiter-aufwaerts-dow-ueber-50-000-punkten-0-10-26596575"
+        },
+        {
+          "name": "onvista",
+          "url": "https://www.onvista.de/news/2026/12-23-s-p-senkt-bonitaetsnote-fuer-nvidia-sorgen-ueber-unternehmensfuehrung-0-20-26596247"
+        },
+        {
+          "name": "The Company Chronicle (Englisch)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+        },
+        {
+          "name": "Kalkine (Englisch)",
+          "url": "https://kalkine.com/news/general-news/ai-stocks-rise-on-christmas-eve-anthropic-nasdaqant-and-nvidia-nasdaqnvda-close-higher"
+        },
+        {
+          "name": "The Next Web (Englisch)",
+          "url": "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt"
+        }
+      ]
+    },
+    {
+      "id": "n-usboerse",
+      "fuer": [
+        "a-sp500",
+        "a-world",
+        "a-allworld"
+      ],
+      "titel": "US-Börsen vor Weihnachten im Plus",
+      "zeile": "Der S&P 500 stieg an Heiligabend um 0,7 Prozent.",
+      "passiert": "Am 24. Dezember wurde in den USA kürzer gehandelt. Der S&P 500 stieg um 0,7 Prozent, nach 0,8 Prozent am Tag davor. Zugelegt haben vor allem große Technikfirmen.",
+      "fuerDich": "US-Firmen machen auch in weltweiten ETFs den größten Teil aus. Ein paar gute Tage sagen aber wenig darüber, wie das nächste Jahr wird.",
+      "fest": "Am 25. Dezember bleibt die Börse in den USA geschlossen. Am 28. Dezember geht es weiter.",
+      "einschaetzung": "Rund um die Feiertage wird weniger gehandelt. Dann können Kurse schneller ausschlagen, in beide Richtungen.",
+      "quellen": [
+        {
+          "name": "MarketScreener (Englisch)",
+          "url": "https://www.marketscreener.com/news/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains-ce7959dbdb8df321"
+        },
+        {
+          "name": "MLQ (Englisch)",
+          "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"
+        },
+        {
+          "name": "ABC News (Englisch)",
+          "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
+        },
+        {
+          "name": "CapTrader, Handelstage",
+          "url": "https://www.captrader.com/mediathek/boerse-weihnachten-silvester-2026-handelstage/"
+        }
+      ]
+    },
+    {
+      "id": "n-dax",
+      "fuer": [
+        "a-dax"
+      ],
+      "titel": "DAX steigt fünf Tage in Folge",
+      "zeile": "Am 23. Dezember waren es 1,4 Prozent.",
+      "passiert": "Der DAX stieg am 23. Dezember um 1,4 Prozent. Es war der fünfte Gewinntag in Folge. Bis zu seinem Rekord von Mitte November fehlten weniger als 700 Punkte, also knapp 3 Prozent. Öl wurde billiger, und vor allem Banken und Autofirmen legten zu.",
+      "fuerDich": "Der DAX zeigt, wie sich 40 große deutsche Firmen zusammen entwickeln. Fünf Tage sind ein kurzer Zeitraum.",
+      "fest": "Die Frankfurter Börse macht am 24. und 25. Dezember Pause. Am 28. Dezember geht es weiter. Der 30. Dezember ist der letzte Handelstag des Jahres.",
+      "einschaetzung": "Ob der DAX seinen Rekord noch in diesem Jahr erreicht, weiß niemand.",
+      "quellen": [
+        {
+          "name": "ARIVA",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-12250792"
+        },
+        {
+          "name": "finanzen.ch",
+          "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-richtung-rekordhoch-1036852037"
+        },
+        {
+          "name": "Börse Frankfurt, Handelszeiten",
+          "url": "https://live.deutsche-boerse.com/handeln/handelszeiten-und-kalender"
+        }
+      ]
+    },
+    {
+      "id": "n-ezb",
+      "fuer": [
+        "a-overnight",
+        "a-multi",
+        "a-dax"
+      ],
+      "titel": "Höherer Zins in Europa",
+      "zeile": "Seit dem 23. Dezember gelten 2,75 Prozent.",
+      "passiert": "Die Europäische Zentralbank, kurz EZB, hat am 17. Dezember ihren Einlagenzins erhöht, von 2,5 auf 2,75 Prozent. Das gilt seit dem 23. Dezember. Auch der Zins, zu dem sich Banken über Nacht Geld leihen, stieg an diesem Tag auf rund 2,7 Prozent.",
+      "fuerDich": "Der Overnight Return folgt diesem Zins über Nacht. Bei Anleihen ist es oft anders: Steigen die Zinsen, fallen meist die Kurse von Anleihen, die es schon gibt. Für Firmen werden Kredite teurer.",
+      "fest": "Am 4. Februar 2027 entscheidet die EZB wieder.",
+      "einschaetzung": "Wie es mit den Zinsen weitergeht, ist nicht entschieden. Fachleute sind sich nicht einig.",
+      "quellen": [
+        {
+          "name": "EZB, Leitzinsen (Englisch)",
+          "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+        },
+        {
+          "name": "US-Notenbank St. Louis, €STR (Englisch)",
+          "url": "https://fred.stlouisfed.org/series/ECBESTRVOLWGTTRMDMNRT"
+        },
+        {
+          "name": "LBBW",
+          "url": "https://www.lbbw.de/artikel/maerkte-verstehen/ezb-zinsentscheid-leitzins-prognosen_ait4bfmrfe_d.html"
+        }
+      ]
+    },
+    {
+      "id": "n-usa",
+      "fuer": [
+        "a-sp500",
+        "a-world",
+        "a-allworld",
+        "a-nvidia",
+        "a-multi"
+      ],
+      "titel": "Preise in den USA",
+      "zeile": "Sie steigen schneller, als die Notenbank will.",
+      "passiert": "In den USA waren die Preise im November 3,7 Prozent höher als ein Jahr davor. Ein zweites Maß, auf das die US-Notenbank besonders schaut, kam am 23. Dezember heraus: 3,8 Prozent. Ihr Ziel sind 2 Prozent. Deshalb hat sie am 9. Dezember die Zinsen erhöht, auf 4 bis 4,25 Prozent.",
+      "fuerDich": "Höhere Zinsen bremsen oft die Kurse von Aktien und Anleihen. Wie stark, lässt sich vorher nicht sagen.",
+      "fest": "Am 13. Januar kommen neue Zahlen zu den Preisen. Am 27. Januar entscheidet die Notenbank wieder.",
+      "einschaetzung": "Viele an der Börse rechnen im Januar mit einer weiteren Erhöhung. Die Notenbanker selbst halten 2027 im Mittel zwei weitere Schritte für passend.",
+      "quellen": [
+        {
+          "name": "US-Statistikamt (Englisch)",
+          "url": "https://www.bls.gov/news.release/cpi.htm"
+        },
+        {
+          "name": "FinanzNachrichten",
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70459423-usa-konsumausgaben-legen-etwas-staerker-zu-als-erwartet-016.htm"
+        },
+        {
+          "name": "finanzwissen.de",
+          "url": "https://finanzwissen.de/news/fed-zinsentscheid-dezember-2026-zinserhoehung/"
+        },
+        {
+          "name": "Yahoo Finance (Englisch)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "id": "t-chips",
+      "fuer": [
+        "a-nvidia",
+        "a-sp500",
+        "a-world",
+        "a-allworld"
+      ],
+      "datum": "2027-01-01",
+      "unbestaetigt": true,
+      "titel": "Frist für das Chip-Gesetz",
+      "zeile": "Trump kann auch früher unterschreiben.",
+      "heute": "Heute endet wohl die Frist für das Chip-Gesetz.",
+      "worum": "Der US-Kongress will leistungsstarke KI-Chips von China fernhalten. Trump sagte am 24. Dezember, dass er das Gesetz unterschreiben will. Unterschrieben war es da noch nicht. Mehrere Medien berechnen den 1. Januar als letzten Tag, eines nennt den 2. Januar. Am 1. Januar haben die Börsen geschlossen.",
+      "gut": "Die Regeln sind klar, und China antwortet nicht mit neuen Beschränkungen. Dann bleibt es an der Börse eher ruhig.",
+      "wenigerGut": "China antwortet mit Gegenmaßnahmen, zum Beispiel bei wichtigen Rohstoffen. Dann können Chip-Aktien wie Nvidia stark schwanken.",
+      "quellen": [
+        {
+          "name": "Yahoo mit Reuters (Englisch)",
+          "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
+        },
+        {
+          "name": "Stock Analysis (Englisch)",
+          "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
+        },
+        {
+          "name": "Washington Examiner (Englisch)",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4843536/trump-export-control-bill-veto-constitutional-quirk/"
+        },
+        {
+          "name": "24/7 Wall St. (Englisch)",
+          "url": "https://247wallst.com/investing/2026/12/23/trump-says-the-china-chip-bill-could-send-chip-stocks-down-very-substantially/"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/handel-china-erwaegt-offenbar-exportverbot-fuer-seltene-erden/100279966.html"
+        }
+      ]
+    },
+    {
+      "id": "t-steuer",
+      "fuer": [
+        "a-world",
+        "a-allworld",
+        "a-sp500",
+        "a-dax",
+        "a-multi",
+        "a-dividende",
+        "a-overnight"
+      ],
+      "datum": "2027-01-04",
+      "titel": "Steuer auf ETFs",
+      "zeile": "Die Vorabpauschale. Sie kommt jedes Jahr.",
+      "heute": "Heute wird die Vorabpauschale auf ETFs fällig.",
+      "worum": "Die Vorabpauschale ist eine Steuer-Vorauszahlung auf ETFs und andere Fonds. Sie gilt am 4. Januar als fällig. Die Bank bucht sie in den Tagen danach ab, wenn etwas zu zahlen ist. Beim späteren Verkauf wird sie angerechnet. Für jeden vollen Monat vor dem Kauf fällt ein Zwölftel weg.",
+      "gut": "Bei der Bank liegt ein Freistellungsauftrag vor und er reicht aus. Dann wird nichts abgebucht.",
+      "wenigerGut": "Es gibt keinen Auftrag oder er ist schon verbraucht. Dann kann die Bank einen Betrag abbuchen. Zu viel gezahlte Steuer lässt sich über die Steuererklärung zurückholen.",
+      "quellen": [
+        {
+          "name": "Investiere dich frei",
+          "url": "https://www.investieredichfrei.de/blog/vorabpauschale-etf-januar-2027"
+        },
+        {
+          "name": "Renditerezept",
+          "url": "https://renditerezept.de/steuern/vorabpauschale-abbuchung/"
+        }
+      ]
+    },
+    {
+      "id": "t-jobs",
+      "fuer": [
+        "a-sp500",
+        "a-world",
+        "a-allworld",
+        "a-nvidia"
+      ],
+      "datum": "2027-01-08",
+      "uhrzeit": "14:30 Uhr",
+      "titel": "Arbeitsmarkt in den USA",
+      "zeile": "Wie viele Menschen haben Arbeit?",
+      "heute": "Heute kommen neue Zahlen zum US-Arbeitsmarkt.",
+      "worum": "Die USA melden, wie viele Stellen im Dezember dazukamen. Im November gab es kaum Veränderung. Die Arbeitslosenquote lag bei 4,0 Prozent.",
+      "gut": "Zahlen im erwarteten Rahmen. Dann bleibt es an der Börse meist ruhig.",
+      "wenigerGut": "Eine große Überraschung. Sehr starke Zahlen sprechen für höhere Zinsen, sehr schwache für eine schwächere Wirtschaft.",
+      "quellen": [
+        {
+          "name": "US-Statistikamt, Kalender (Englisch)",
+          "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+        },
+        {
+          "name": "US-Statistikamt, November (Englisch)",
+          "url": "https://www.bls.gov/news.release/empsit.htm"
+        }
+      ]
+    },
+    {
+      "id": "t-inflation",
+      "fuer": [
+        "a-sp500",
+        "a-world",
+        "a-allworld",
+        "a-nvidia",
+        "a-multi"
+      ],
+      "datum": "2027-01-13",
+      "uhrzeit": "14:30 Uhr",
+      "titel": "Neue Preise aus den USA",
+      "zeile": "Die Inflation im Dezember.",
+      "heute": "Heute kommen neue Inflationszahlen aus den USA.",
+      "worum": "Die USA melden, wie stark die Preise gestiegen sind. Im November waren es 3,7 Prozent in einem Jahr. Danach richtet sich auch, was die Notenbank am 27. Januar macht.",
+      "gut": "Die Preise steigen langsamer. Dann sinkt der Druck auf die Notenbank, die Zinsen zu erhöhen.",
+      "wenigerGut": "Die Preise steigen schneller als erwartet. Dann werden höhere Zinsen wahrscheinlicher, und Kurse geben oft nach.",
+      "quellen": [
+        {
+          "name": "US-Statistikamt (Englisch)",
+          "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+        }
+      ]
+    },
+    {
+      "id": "t-fed",
+      "fuer": [
+        "a-sp500",
+        "a-world",
+        "a-allworld",
+        "a-nvidia",
+        "a-multi"
+      ],
+      "datum": "2027-01-27",
+      "uhrzeit": "abends",
+      "wichtig": true,
+      "titel": "US-Notenbank entscheidet",
+      "zeile": "Es geht um die Zinsen in den USA.",
+      "heute": "Heute Abend entscheidet die US-Notenbank über die Zinsen.",
+      "worum": "Die US-Notenbank, kurz Fed, trifft sich am 26. und 27. Januar. Ihr Zins liegt bei 4 bis 4,25 Prozent. Viele an der Börse erwarten eine Erhöhung. Entschieden ist nichts.",
+      "gut": "Die Fed macht, was die meisten erwarten, und erklärt es ruhig.",
+      "wenigerGut": "Sie erhöht stärker oder kündigt mehr Schritte an als gedacht. Dann können Aktien und Anleihen fallen.",
+      "quellen": [
+        {
+          "name": "US-Notenbank, Kalender (Englisch)",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        },
+        {
+          "name": "finanzwissen.de",
+          "url": "https://finanzwissen.de/news/fed-zinsentscheid-dezember-2026-zinserhoehung/"
+        }
+      ]
+    },
+    {
+      "id": "t-ezb",
+      "fuer": [
+        "a-dax",
+        "a-multi",
+        "a-overnight",
+        "a-dividende"
+      ],
+      "datum": "2027-02-04",
+      "uhrzeit": "14:15 Uhr",
+      "titel": "Europas Notenbank entscheidet",
+      "zeile": "Es geht um die Zinsen im Euroraum.",
+      "heute": "Heute entscheidet die EZB über die Zinsen.",
+      "worum": "Die EZB entscheidet, ob ihr Zins bei 2,75 Prozent bleibt. Fachleute sind sich über den nächsten Schritt nicht einig.",
+      "gut": "Die Preise beruhigen sich und die EZB lässt ihren Zins, wie er ist.",
+      "wenigerGut": "Die Zinsen steigen überraschend weiter. Das drückt eher auf Anleihen und kann auch Aktien bremsen.",
+      "quellen": [
+        {
+          "name": "EZB, Kalender (Englisch)",
+          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+        },
+        {
+          "name": "LBBW",
+          "url": "https://www.lbbw.de/artikel/maerkte-verstehen/ezb-zinsentscheid-leitzins-prognosen_ait4bfmrfe_d.html"
+        }
+      ]
+    },
+    {
+      "id": "t-nvidia",
+      "fuer": [
+        "a-nvidia",
+        "a-sp500",
+        "a-world",
+        "a-allworld"
+      ],
+      "datum": "2027-02-24",
+      "unbestaetigt": true,
+      "titel": "Nvidia zeigt seine Zahlen",
+      "zeile": "Erwartet, aber noch nicht bestätigt.",
+      "heute": "Heute werden die Zahlen von Nvidia erwartet.",
+      "worum": "Nvidia berichtet, wie viel es verdient hat. Der 24. Februar ist eine Schätzung. Die Firma hat den Tag noch nicht bestätigt.",
+      "gut": "Die Geschäfte laufen gut und Nvidia blickt zuversichtlich nach vorn.",
+      "wenigerGut": "Weniger Verkäufe oder neue Probleme mit den Exportregeln. Die Aktie kann an so einem Tag stark ausschlagen.",
+      "quellen": [
+        {
+          "name": "Wall Street Horizon (Englisch)",
+          "url": "https://www.wallstreethorizon.com/nvidia-earnings-calendar"
+        }
+      ]
+    },
+    {
+      "id": "t-china",
+      "fuer": [
+        "a-nvidia",
+        "a-dax",
+        "a-world",
+        "a-allworld",
+        "a-sp500",
+        "a-dividende",
+        "a-multi"
+      ],
+      "datum": "2027-07-10",
+      "wichtig": true,
+      "titel": "Handelsfrieden USA und China",
+      "zeile": "Verlängert. Er gilt jetzt bis zum 10. Juli.",
+      "heute": "Heute läuft der Handelsfrieden zwischen den USA und China aus.",
+      "worum": "Die USA und China verzichten gerade auf sehr hohe Zölle gegeneinander. Diese Pause sollte am 10. Januar enden. Am 23. Dezember gab die US-Regierung bekannt: Sie gilt jetzt bis zum 10. Juli 2027. Bis dahin wollen beide weiter verhandeln.",
+      "gut": "Beide einigen sich dauerhaft oder verlängern noch einmal. Dann bleibt der Handel berechenbar.",
+      "wenigerGut": "Es gibt keine Einigung und neue Zölle. Dann können Aktien weltweit fallen, vielleicht auch deutlich.",
+      "quellen": [
+        {
+          "name": "Joyn Newstime",
+          "url": "https://newstime.joyn.de/themen/politik/trump-verlaengert-pause-im-handelsstreit-mit-china-um-sechs-monate-236965"
+        },
+        {
+          "name": "Spectrum News (Englisch)",
+          "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/23/us-china-trade-truce-july-2027"
+        }
+      ]
+    }
+  ],
+  "geaendert": [
+    {
+      "datum": "2026-12-24",
+      "ziel": "t-chips",
+      "titel": "Chip-Gesetz in den USA",
+      "vorher": "Trump ließ es offen",
+      "jetzt": "Trump will unterschreiben",
+      "warum": "Trump hat sich am 24. Dezember in einem Gespräch mit dem Sender NBC festgelegt. In Kraft war das Gesetz da noch nicht."
+    },
+    {
+      "datum": "2026-12-23",
+      "ziel": "t-china",
+      "titel": "Handelsfrieden zwischen USA und China",
+      "vorher": "Ende am 10. Januar",
+      "jetzt": "Ende am 10. Juli",
+      "warum": "Der Termin im Januar ist weg, weil die USA den Handelsfrieden schon am 23. Dezember verlängert haben."
+    }
+  ],
+  "anlagen": [
+    {
+      "id": "a-dax",
+      "titel": "DAX",
+      "kurz": "ETF mit 40 großen deutschen Firmen",
+      "zeile": "Fünf Gewinntage in Folge vor Weihnachten.",
+      "was": "Der DAX ist eine Liste mit den 40 größten deutschen Börsenfirmen. So eine Liste heißt Index. Ein ETF auf den DAX bildet sie nach.",
+      "achten": "Viele dieser Firmen verkaufen in die ganze Welt. Der Handelsfrieden zwischen den USA und China gilt jetzt bis zum 10. Juli 2027. Liefert China weniger seltene Erden, könnte das auch deutsche Fabriken treffen.",
+      "quellen": [
+        {
+          "name": "finanzen.ch",
+          "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-richtung-rekordhoch-1036852037"
+        },
+        {
+          "name": "Joyn Newstime",
+          "url": "https://newstime.joyn.de/themen/politik/trump-verlaengert-pause-im-handelsstreit-mit-china-um-sechs-monate-236965"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/handel-china-erwaegt-offenbar-exportverbot-fuer-seltene-erden/100279966.html"
+        }
+      ]
+    },
+    {
+      "id": "a-dividende",
+      "titel": "Dividenden-ETF",
+      "kurz": "ETF von VanEck, Developed Markets Dividend Leaders",
+      "zeile": "Nichts Neues. Zuletzt zahlte er Anfang Dezember aus.",
+      "was": "Ein ETF von VanEck mit 100 Firmen aus Industrieländern, die viel Dividende zahlen. Dividende ist der Teil vom Gewinn, den eine Firma an ihre Besitzer auszahlt. Der ETF zahlt vier Mal im Jahr aus, zuletzt Anfang Dezember.",
+      "achten": "Banken, Energie und Versicherungen haben hier viel Gewicht. Was dort passiert, wirkt sich auf diesen ETF besonders aus.",
+      "quellen": [
+        {
+          "name": "Finanzfluss",
+          "url": "https://www.finanzfluss.de/informer/etf/nl0011683594/"
+        },
+        {
+          "name": "Stock-World",
+          "url": "https://www.stock-world.de/vaneck-dividend-leaders-etf-ex-tag-heute-zahlung-am-9-dezember/"
+        }
+      ]
+    },
+    {
+      "id": "a-allworld",
+      "titel": "FTSE All-World",
+      "kurz": "ETF mit Firmen aus Industrie- und Schwellenländern",
+      "zeile": "Nichts Eigenes. Die US-Börsen legten am 24. Dezember zu.",
+      "was": "Der FTSE All-World ist eine Liste mit großen und mittleren Firmen aus der ganzen Welt. Auch Schwellenländer wie China und Indien gehören dazu. Der ETF von Vanguard darauf enthielt Ende November rund 3.570 Aktien.",
+      "achten": "Rund 63 Prozent steckten Ende November in US-Firmen. Was dort passiert, wirkt sich hier stark aus.",
+      "quellen": [
+        {
+          "name": "Vanguard",
+          "url": "https://global.vanguard.com/de-de/investment-products/etf/equities/9679/ftse-all-world-ucits-etf-usd-accumulating"
+        },
+        {
+          "name": "aktiencheck",
+          "url": "https://aktiencheck.de/artikel/vanguard-ftse-all-world-zufluesse-november-klumpenrisiko"
+        },
+        {
+          "name": "MLQ (Englisch)",
+          "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"
+        }
+      ]
+    },
+    {
+      "id": "a-world",
+      "titel": "MSCI World",
+      "kurz": "ETF mit Firmen aus 23 Industrieländern",
+      "zeile": "Nichts Eigenes. Die US-Börsen legten am 24. Dezember zu.",
+      "was": "Der MSCI World ist eine Liste mit rund 1.250 großen und mittleren Firmen aus 23 Industrieländern. So eine Liste heißt Index. Ein ETF darauf bildet sie nach.",
+      "achten": "Rund 73 Prozent steckten Ende November in US-Firmen. Was dort passiert, wirkt sich hier stark aus.",
+      "quellen": [
+        {
+          "name": "MSCI (Englisch, PDF)",
+          "url": "https://www.msci.com/documents/10199/255599/msci-world-index.pdf"
+        },
+        {
+          "name": "MLQ (Englisch)",
+          "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"
+        }
+      ]
+    },
+    {
+      "id": "a-multi",
+      "titel": "Multi-Asset",
+      "kurz": "ETF von Amundi mit Aktien, Anleihen und Rohstoffen",
+      "zeile": "Nichts Eigenes gefunden. Die Zinsen sind in Europa gestiegen.",
+      "was": "Eine fertige Mischung: vor allem Aktien aus aller Welt, dazu Anleihen und einige Rohstoffe. Eine Anleihe ist Geld, das man einem Staat oder einer Firma leiht. Einmal im Jahr wird die Mischung wieder geradegerückt.",
+      "achten": "Steigen die Zinsen, fallen meist die Kurse der Anleihen. Dafür bringen neue Anleihen später mehr Zinsen.",
+      "quellen": [
+        {
+          "name": "Amundi (PDF)",
+          "url": "https://www.amundietf.de/pdfDocuments/Amundi_Verm%C3%B6gensaufbau_Multi-Asset_Portfolio_UCITS_ETF_September_2026.pdf"
+        },
+        {
+          "name": "EZB, Leitzinsen (Englisch)",
+          "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+        }
+      ]
+    },
+    {
+      "id": "a-nvidia",
+      "titel": "Nvidia",
+      "kurz": "Einzelne Aktie, Computerchips",
+      "zeile": "Drei bewegte Tage vor Weihnachten.",
+      "was": "Nvidia baut Computerchips, vor allem für künstliche Intelligenz. Es ist eine einzelne Aktie. Läuft es bei dieser einen Firma schlecht, gleicht das keine andere aus. Deshalb schwankt sie oft stärker als ein ETF mit vielen Firmen.",
+      "achten": "Trump will das Chip-Gesetz unterschreiben. Offen ist, wie China antwortet. Behörden untersuchen, ob Nvidia die Exportregeln eingehalten hat. Der Chef Jensen Huang steht in der Kritik. Für den Fall, dass er ausfällt, gibt es jetzt ein Notfallteam.",
+      "vielLos": true,
+      "quellen": [
+        {
+          "name": "onvista",
+          "url": "https://www.onvista.de/news/2026/12-23-roundup-aktien-new-york-schluss-weiter-aufwaerts-dow-ueber-50-000-punkten-0-10-26596575"
+        },
+        {
+          "name": "onvista",
+          "url": "https://www.onvista.de/news/2026/12-23-s-p-senkt-bonitaetsnote-fuer-nvidia-sorgen-ueber-unternehmensfuehrung-0-20-26596247"
+        },
+        {
+          "name": "Kalkine (Englisch)",
+          "url": "https://kalkine.com/news/general-news/ai-stocks-rise-on-christmas-eve-anthropic-nasdaqant-and-nvidia-nasdaqnvda-close-higher"
+        },
+        {
+          "name": "Yahoo mit Reuters (Englisch)",
+          "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
+        },
+        {
+          "name": "infranken.de",
+          "url": "https://www.infranken.de/ueberregional/newsticker-national/netzwelt/bei-nvidia-notfallteam-statt-fixer-nachfolgeregelung-geplant-art-6420626"
+        }
+      ]
+    },
+    {
+      "id": "a-overnight",
+      "titel": "Overnight Return",
+      "kurz": "ETF von Amundi, folgt dem Zins über Nacht",
+      "zeile": "Der höhere Zins in Europa gilt seit dem 23. Dezember.",
+      "was": "Dieser ETF folgt dem €STR. Das ist der Zins, zu dem sich Banken im Euroraum über Nacht Geld leihen. Er schwankt kaum.",
+      "achten": "Sein Ertrag hängt an diesem Zins. Steigt er, bringt der ETF mehr, fällt er, bringt er weniger. Am 4. Februar entscheidet die EZB wieder. Der ETF ist kein Bankkonto und hat keine Einlagensicherung.",
+      "quellen": [
+        {
+          "name": "extraETF",
+          "url": "https://extraetf.com/de/etf-profile/LU1190417599"
+        },
+        {
+          "name": "Finanztip",
+          "url": "https://www.finanztip.de/investmentfonds/geldmarktfonds/"
+        },
+        {
+          "name": "EZB, €STR (Englisch)",
+          "url": "https://www.ecb.europa.eu/stats/euro-short-term-rates/html/index.en.html"
+        },
+        {
+          "name": "US-Notenbank St. Louis, €STR (Englisch)",
+          "url": "https://fred.stlouisfed.org/series/ECBESTRVOLWGTTRMDMNRT"
+        }
+      ]
+    },
+    {
+      "id": "a-sp500",
+      "titel": "S&P 500",
+      "kurz": "ETF mit 500 großen US-Firmen",
+      "zeile": "Am 24. Dezember 0,7 Prozent im Plus.",
+      "was": "Der S&P 500 ist eine Liste mit 500 führenden Firmen aus den USA. So eine Liste heißt Index. Ein ETF darauf bildet sie nach.",
+      "achten": "Große Technikfirmen wie Nvidia haben hier viel Gewicht. Im Januar geht es um neue Zahlen zu den Preisen und um die Zinsen in den USA.",
+      "quellen": [
+        {
+          "name": "MarketScreener (Englisch)",
+          "url": "https://www.marketscreener.com/news/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains-ce7959dbdb8df321"
+        },
+        {
+          "name": "MLQ (Englisch)",
+          "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"
+        },
+        {
+          "name": "S&P Dow Jones Indices (Englisch)",
+          "url": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/"
+        }
+      ]
+    }
+  ],
+  "wissen": {
+    "sturm": {
+      "id": "w-sturm",
+      "titel": "Wenn es mal stürmt",
+      "zeile": "Was bei fallenden Kursen passiert.",
+      "einleitung": "Kurse fallen immer wieder, manchmal stark und manchmal für Jahre. Hier steht in Ruhe, was dann eigentlich passiert.",
+      "regeln": [
+        {
+          "titel": "Ein Kurs ist ein Preis von heute",
+          "text": "Er zeigt, was andere gerade für eine Anlage zahlen. Morgen kann er höher oder niedriger sein."
+        },
+        {
+          "titel": "Viele Firmen oder nur eine",
+          "text": "In einem ETF stecken oft Hunderte Firmen. Hat eine davon Probleme, zählt sie nur zu einem kleinen Teil. Bei einer einzelnen Aktie hängt alles an dieser einen Firma."
+        },
+        {
+          "titel": "Nachrichten wirken schnell",
+          "text": "Kurse reagieren oft in Sekunden. Wenn du eine Nachricht liest, steckt sie meist schon im Kurs."
+        },
+        {
+          "titel": "Niemand kennt den tiefsten Punkt",
+          "text": "Wie lange ein Rückgang dauert, weiß man erst hinterher."
+        }
+      ],
+      "schluss": "Eine Garantie gibt es nicht. Der breite Weltmarkt hat seine großen Rückgänge bisher wieder aufgeholt. Das hat manchmal viele Jahre gedauert. Einzelne Firmen haben sich manchmal gar nicht erholt."
+    },
+    "ausblick": {
+      "id": "w-ausblick",
+      "titel": "Ausblick 2027",
+      "zeile": "Banken sind vorsichtig zuversichtlich.",
+      "einleitung": "Viele Banken erwarten für 2027 ein eher gutes Aktienjahr mit Schwankungen. Das sind Einschätzungen und keine Fakten.",
+      "dafuer": [
+        "Banken rechnen damit, dass die Firmen mehr verdienen, in Deutschland und in den USA.",
+        "Der deutsche Staat gibt viel Geld für Investitionen aus. Das stützt die Wirtschaft.",
+        "Die Notenbanken erwarten, dass die Preise auf lange Sicht wieder langsamer steigen."
+      ],
+      "dagegen": [
+        "Die Zinsen könnten weiter steigen. Das bremst Aktien und Anleihen.",
+        "Wenige große Technikfirmen haben sehr viel Gewicht. Enttäuschen sie, trifft es viele ETFs.",
+        "Streit um Zölle, Kriege und teure Energie können die Lage schnell ändern."
+      ],
+      "fuerDich": "Vorhersagen liegen oft daneben. Wie 2027 wirklich wird, weiß heute niemand.",
+      "quellen": [
+        {
+          "name": "Börsen-Zeitung",
+          "url": "https://www.boersen-zeitung.de/kapitalmaerkte/strategen-trauen-dem-dax-bis-zu-12-prozent-plus-zu"
+        },
+        {
+          "name": "finanzen.net",
+          "url": "https://www.finanzen.net/ratgeber/news/dax-prognose-2027-was-hinter-den-banken-zielen-steckt-18-12-2026-01/"
+        },
+        {
+          "name": "Deutsche Bank (Englisch)",
+          "url": "https://www.db.com/news/detail/20261126-capital-market-outlook-2027?language_id=3"
+        }
+      ]
+    },
+    "begriffe": [
+      {
+        "frage": "Was ist ein ETF?",
+        "antwort": "Ein Korb mit vielen Aktien oder Anleihen. Wer einen Anteil hat, ist an allem im Korb ein kleines Stück beteiligt."
+      },
+      {
+        "frage": "Was ist ein Index?",
+        "antwort": "Eine Liste von Firmen mit festen Regeln, zum Beispiel der DAX. Sie zeigt, wie sich diese Firmen zusammen entwickeln."
+      },
+      {
+        "frage": "Was ist eine Aktie?",
+        "antwort": "Ein kleiner Anteil an einer Firma. Geht es der Firma gut, kann er mehr wert werden. Geht es ihr schlecht, verliert er an Wert."
+      },
+      {
+        "frage": "Was ist eine Anleihe?",
+        "antwort": "Geld, das man einem Staat oder einer Firma leiht. Dafür gibt es Zinsen. Am Ende soll das Geld zurückkommen."
+      },
+      {
+        "frage": "Warum sind Zinsen wichtig?",
+        "antwort": "Hohe Zinsen machen Kredite teurer und Sparen attraktiver. Das bremst oft die Wirtschaft und die Kurse. Niedrige Zinsen wirken eher umgekehrt."
+      },
+      {
+        "frage": "Was macht eine Notenbank?",
+        "antwort": "Sie achtet darauf, dass die Preise stabil bleiben. Dafür erhöht oder senkt sie die Zinsen. In den USA heißt sie Fed, im Euroraum EZB."
+      },
+      {
+        "frage": "Was ist Inflation?",
+        "antwort": "Alles wird nach und nach teurer. Für dasselbe Geld bekommst du dann weniger."
+      },
+      {
+        "frage": "Was sind Zölle?",
+        "antwort": "Eine Abgabe auf Waren aus anderen Ländern. Zölle machen diese Waren teurer und können dem Handel schaden."
+      },
+      {
+        "frage": "Was ist eine Kreditnote?",
+        "antwort": "Eine Note dafür, wie sicher jemand seine Schulden zurückzahlt. AAA ist die beste. Danach kommen AA, A und BBB."
+      },
+      {
+        "frage": "Was ist die Vorabpauschale?",
+        "antwort": "Eine Steuer-Vorauszahlung auf ETFs und andere Fonds, immer Anfang Januar. Beim späteren Verkauf wird sie angerechnet."
+      },
+      {
+        "frage": "Was ist ein Freistellungsauftrag?",
+        "antwort": "Damit sagst du deiner Bank, dass ein Teil deiner Gewinne im Jahr steuerfrei bleiben soll. Ohne ihn zieht sie die Steuer sofort ab."
+      },
+      {
+        "frage": "Was heißt „Viel los“?",
+        "antwort": "Bei dieser Anlage gibt es gerade wichtige Nachrichten oder starke Schwankungen. Es ist kein Urteil über die Anlage."
+      }
+    ],
+    "handy": {
+      "titel": "So speicherst du die Tal-App auf deinen Geräten",
+      "anleitungen": [
+        {
+          "frage": "Auf dem iPhone",
+          "schritte": [
+            "Öffne die Tal-App in Safari.",
+            "Tippe auf Teilen. Das ist das Quadrat mit dem Pfeil nach oben. Siehst du es nicht, tippe erst auf die drei Punkte.",
+            "Wähle „Zum Home-Bildschirm“.",
+            "Schreib als Namen „Tal-App“ und tippe auf „Hinzufügen“."
+          ]
+        },
+        {
+          "frage": "Auf dem MacBook",
+          "schritte": [
+            "Öffne die Tal-App in Safari.",
+            "Klicke oben in der Menüleiste auf „Ablage“.",
+            "Wähle „Zum Dock hinzufügen“ und klicke auf „Hinzufügen“.",
+            "Fehlt der Punkt, ist dein Mac dafür zu alt. Dann speichere die Seite als Lesezeichen."
+          ]
+        },
+        {
+          "frage": "Auf einem Android-Handy",
+          "schritte": [
+            "Öffne die Tal-App in Chrome.",
+            "Tippe oben rechts auf die drei Punkte.",
+            "Wähle „Zum Startbildschirm hinzufügen“.",
+            "Schreib als Namen „Tal-App“ und bestätige."
+          ]
+        }
+      ]
+    }
+  },
+  "tagebuch": [
+    {
+      "datum": "2026-12-24",
+      "lage": "ruhig",
+      "satz": "Kurzer Handelstag in den USA. Der S&P 500 stieg um 0,7 Prozent. Frankfurt hatte geschlossen."
+    },
+    {
+      "datum": "2026-12-23",
+      "lage": "ruhig",
+      "satz": "Der DAX stieg um 1,4 Prozent, der S&P 500 um 0,8 Prozent."
+    },
+    {
+      "datum": "2026-12-22",
+      "lage": "ruhig",
+      "satz": "Nvidia fiel um 4,6 Prozent. Der DAX stieg ein Stück."
+    }
+  ]
+}

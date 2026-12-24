@@ -1,122 +1,326 @@
-@font-face{font-family:Newsreader;src:url(schrift/newsreader.woff2) format("woff2");font-weight:200 800;font-display:swap}
-@font-face{font-family:Inter;src:url(schrift/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{color-scheme:light;--tinte:#12282f;--grau:#4d636a;--see:#1d4c5c;--papier:#f7f9f9;--flaeche:#fff;--linie:#dbe4e5;--nacht:#1f4454;--weich:cubic-bezier(.22,.8,.24,1)}
+:root{color-scheme:light;--petrol:#17323d;--ink:#1c1c1e;--grau:#5d5d63;--flaeche:#f4f4f6;--linie:#e4e4e8;--himmel:#4a4c84;--weich:cubic-bezier(.22,.8,.24,1)}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
-html{background:var(--nacht);-webkit-text-size-adjust:100%}
-body{margin:0;color:var(--tinte);font:400 1.0625rem/1.55 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
-h1,h2,h3,p,ul{margin:0;padding:0}
-ul{list-style:none}
-button,input{font:inherit;color:inherit}
-button{border:0;background:none;padding:0;text-align:left;cursor:pointer}
-a{color:inherit}
+html{background:var(--himmel);overscroll-behavior:none;-webkit-text-size-adjust:100%}
+body{margin:0;overscroll-behavior:none;color:var(--ink);font:400 1.125rem/1.5 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}
 [hidden]{display:none!important}
-:focus{outline:none}
-:focus-visible{outline:3px solid #e9a978;outline-offset:3px}
-h1:focus-visible{outline:none}
+#app{position:relative;max-width:480px;min-height:100vh;min-height:100dvh;margin:0 auto;background:#fff;overflow-x:clip}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:left;cursor:pointer}
+/* Rahmen nur bei Bedienung mit der Tastatur, nie beim Tippen und nie um die Überschrift */
+:focus,:focus-visible{outline:none}
+.tastatur a:focus-visible,.tastatur button:focus-visible{outline:3px solid #5b9bb0;outline-offset:3px}
 
-/* Der See liegt fest hinter allem, die Blätter gleiten darüber */
-#see{position:fixed;inset:0;background:var(--nacht) url(bilder/see-hoch.webp) 50% 0/cover no-repeat;transform:scale(1.03);transform-origin:50% 56%;animation:ankommen 2.6s var(--weich)}
-#see::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(19,54,67,.62),rgba(19,54,67,.5) 24%,rgba(19,54,67,0) 46%)}
-@keyframes ankommen{from{transform:scale(1.09)}}
-#leiste{position:absolute;z-index:3;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:calc(14px + env(safe-area-inset-top)) 22px 0;color:#fff}
-#marke{display:inline-flex;align-items:center;min-height:44px;font:500 1.375rem/1 Newsreader,Georgia,serif;text-decoration:none}
-#test{padding:5px 12px;border:1px solid rgba(255,255,255,.5);border-radius:99px;font-size:.8125rem;font-weight:500}
-main{position:relative;z-index:2}
-.kopf{display:flex;flex-direction:column;justify-content:flex-end;padding:calc(84px + env(safe-area-inset-top)) 24px 30px;color:#fff;animation:auf .7s var(--weich) both}
-.kopf h1{font:400 clamp(2.125rem,9.4vw,2.875rem)/1.08 Newsreader,Georgia,serif;letter-spacing:-.018em;text-wrap:balance}
-.kopf p{margin-top:10px;max-width:34ch}
-@keyframes auf{from{opacity:0;transform:translateY(12px)}}
+/* Landschaft */
+.hero{position:relative;aspect-ratio:1000/1450;overflow:hidden;background:var(--himmel);color:#fff}
+/* Bild, Schnee und Rauch liegen in einer Ebene und bewegen sich immer gemeinsam */
+#tief,#zoom,.scene,.scene div,#snow{position:absolute;inset:0;width:100%;height:100%}
+#tief{will-change:transform}
+#zoom.heran{animation:heran 1.8s var(--weich)}
+@keyframes heran{from{transform:scale(1.045)}}
+.scene div{opacity:0;transition:opacity 1.2s ease}
+.scene div.an{opacity:1}
+.scene img{display:block;width:100%;height:100%;object-fit:cover}
+.scene div::after{content:"";position:absolute;inset:0 0 58%;background:linear-gradient(var(--h),var(--h) 55.7%,transparent);opacity:var(--a)}
+#snow{pointer-events:none}
+.sky{position:absolute;inset:0 0 auto;padding:clamp(18px,7%,34px) 26px 0;will-change:transform}
+.sky p{font-size:1.125rem;font-weight:600;line-height:1.3}
+.sky h1{margin-top:5px;font-size:clamp(1.9rem,8.9vw,2.35rem);line-height:1.1;letter-spacing:-.03em;font-weight:700;max-width:11.5em;text-wrap:balance}
+@media(min-width:480px){.sky h1{font-size:2.5rem}}
 
-/* Ankommen */
-.start{display:flex;flex-direction:column;justify-content:space-between;min-height:100vh;min-height:100svh}
-.start .kopf{padding-top:calc(104px + env(safe-area-inset-top))}
-.start h1{max-width:9.5em;font-size:clamp(2.125rem,min(11.4vw,6.4svh),3.25rem)}
-.start .fuss{padding:0 24px calc(30px + env(safe-area-inset-bottom));color:#fff;animation:auf .9s .15s var(--weich) both}
-.start .fuss p{margin-bottom:18px;font-size:1.125rem;text-wrap:balance}
-.knopf{display:flex;justify-content:center;align-items:center;width:100%;min-height:58px;padding:0 28px;border-radius:18px;background:var(--see);color:#fff;font-weight:600;text-decoration:none;transition:transform .3s var(--weich),background .3s}
-.knopf:active{transform:scale(.98)}
-.knopf[aria-disabled=true]{background:#dde6e7;color:#4d636a;cursor:default}
-.start .knopf{background:#fff;color:var(--tinte);box-shadow:0 18px 40px -18px rgba(3,18,24,.7)}
+/* Inhalte */
+.boden{position:relative;z-index:2;margin-top:-34px}
+#kante{position:absolute;top:-40px;left:0;width:100%;height:74px;pointer-events:none}
+.sheet{position:relative;padding:30px 24px 150px;border-radius:32px 32px 0 0;background:#fff}
+.page{position:relative;padding:206px 24px 150px}
+/* Band mit Bergen und Bäumen aus dem aktuellen Bild */
+.band{position:absolute;inset:0 0 auto;height:230px;overflow:hidden;background:var(--leiste,var(--himmel))}
+.band img{display:block;width:100%;aspect-ratio:1000/1450;margin-top:-23%;will-change:transform}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,0) 32%,rgba(255,255,255,.2) 50%,rgba(255,255,255,.6) 71%,rgba(255,255,255,.93) 88%,#fff 98%)}
+.page>:not(.band),#detail>:not(.band){position:relative}
+.page>h1,#d-titel{font-size:2.25rem;line-height:1.1;letter-spacing:-.03em;font-weight:700;text-wrap:balance}
+.page>h1{margin-bottom:26px}
+.sheet h2{font-size:1.4rem;line-height:1.25;letter-spacing:-.015em;font-weight:700}
+.sheet>p{margin-top:6px;color:var(--grau)}
+.zurueck::before{content:"";flex:none;width:9px;height:9px;border:solid currentColor;border-width:2.5px 2.5px 0 0;transform:rotate(45deg)}
+.liste{display:grid;gap:14px;margin-top:24px}
+.page .liste{margin-top:0}
+.karte{display:block;width:100%;padding:22px;border-radius:26px;background:var(--flaeche);color:inherit;text-decoration:none;transition:transform .35s var(--weich),background .35s}
+.karte:active{transform:scale(.972);background:#ededf0}
+.karte .kopf{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px}
+.karte h3{font-size:1.25rem;line-height:1.3;letter-spacing:-.012em;font-weight:600}
+.karte p{margin-top:4px;color:var(--grau);line-height:1.42}
+.marke{color:var(--petrol);font-size:1rem;font-weight:700;white-space:nowrap}
+.dunkel{background:var(--petrol);color:#fff}
+.dunkel:active{background:#1d3d4a}
+.dunkel p{color:#d3dee2}
+.dunkel .gross{font-size:2.6rem;line-height:1.1;letter-spacing:-.03em;font-weight:700;color:#fff;margin:0 0 12px}
+.dunkel .marke{color:#fff}
+.dunkel .count{margin-top:18px;color:#fff;font-weight:600}
+.naehe{display:block;height:4px;margin-top:12px;border-radius:9px;background:rgba(255,255,255,.2);overflow:hidden}
+.naehe i{display:block;height:100%;border-radius:9px;background:#fff;transform-origin:left;transform:scaleX(var(--n));animation:laufen 1.1s .25s var(--weich) backwards}
+@keyframes laufen{from{transform:scaleX(0)}}
+.stand{margin-top:28px!important;font-size:.9375rem;color:var(--grau)}
 
-/* Blatt */
-.blatt{padding:28px 20px calc(48px + env(safe-area-inset-bottom));border-radius:30px 30px 0 0;background:var(--papier);box-shadow:0 -20px 60px -20px rgba(6,28,36,.45);min-height:58vh;animation:auf .7s .06s var(--weich) both}
-.blatt h2{font-size:1.0625rem;font-weight:600;letter-spacing:-.005em}
-.klein{color:var(--grau);font-size:.9375rem;line-height:1.5}
+/* Aufklappen */
+.begriffe{margin-top:36px}
+.begriffe h2{margin-bottom:8px;font-size:1.4rem;letter-spacing:-.015em}
+.begriff{border-bottom:1px solid var(--linie)}
+.begriff button{display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;min-height:64px;padding:14px 0;font-weight:500;line-height:1.35}
+.begriff button::after{content:"+";flex:none;font-size:1.6rem;font-weight:400;line-height:1;color:var(--petrol);transition:transform .35s var(--weich)}
+.begriff button[aria-expanded=true]::after{transform:rotate(45deg)}
+.falte{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .4s var(--weich),visibility .4s}
+.falte>p,.falte>ol{overflow:hidden;color:var(--grau)}
+.falte ol{margin:0;padding:0 0 0 1.4em}.falte li+li{margin-top:8px}.falte li:last-child{margin-bottom:18px}
+.auf .falte{grid-template-rows:1fr;visibility:visible}
+.falte>p::after{content:"";display:block;height:18px}
+.mitbild{display:flex;align-items:center;gap:16px}.mitbild img{flex:none;border-radius:16px;box-shadow:0 0 0 1px var(--linie)}.mitbild h2{margin:0}
 
-/* Auswählen */
-.suche{display:flex;align-items:center;gap:10px;min-height:52px;padding:0 16px;border:1px solid #c3d0d3;border-radius:16px;background:var(--flaeche)}
-.suche svg{flex:none;width:20px;fill:none;stroke:var(--grau);stroke-width:1.8;stroke-linecap:round}
-.suche input{flex:1;height:50px;border:0;background:none;outline:none}
-.suche input::placeholder{color:var(--grau);opacity:1}
-.suche:focus-within{border-color:var(--see);box-shadow:0 0 0 1px var(--see)}
-.gruppe{margin-top:26px}
-.gruppe h2{padding:0 4px 8px}
-.wahl{overflow:hidden;border-radius:22px;background:var(--flaeche);box-shadow:0 1px 2px rgba(18,40,47,.06),0 14px 34px -22px rgba(18,40,47,.35)}
-.wahl li+li{border-top:1px solid var(--linie)}
-.wahl button{display:flex;align-items:center;gap:14px;width:100%;min-height:68px;padding:11px 18px;transition:background .25s}
-.wahl button:focus-visible{outline-offset:-4px;border-radius:22px}
-.wahl b{display:block;font-weight:600;line-height:1.35}
-.wahl span{flex:1}
-.wahl small{display:block;color:var(--grau);font-size:.9375rem;line-height:1.4}
-.wahl i{flex:none;display:grid;place-items:center;width:28px;height:28px;border:1.5px solid #8fa4aa;border-radius:50%;transition:background .25s,border-color .25s}
-.wahl i::after{content:"";width:12px;height:6px;margin-top:-4px;border:solid #fff;border-width:0 0 2.2px 2.2px;transform:rotate(-45deg) scale(.4);opacity:0;transition:.3s var(--weich)}
-.wahl [aria-checked=true]{background:#edf4f5}
-.wahl [aria-checked=true] i{background:var(--see);border-color:var(--see)}
-.wahl [aria-checked=true] i::after{opacity:1;transform:rotate(-45deg)}
-.blatt>.klein{margin-top:22px;padding:0 4px}
-.weiter{position:sticky;z-index:2;bottom:0;margin:22px -20px calc(-48px - env(safe-area-inset-bottom));padding:22px 20px calc(18px + env(safe-area-inset-bottom));background:linear-gradient(rgba(247,249,249,0),var(--papier) 26%)}
+/* Einzelseite */
+#detail{position:absolute;z-index:5;top:0;left:0;width:100%;height:100vh;height:100dvh;padding:18px 24px 150px;background:#fff;overflow-y:auto;overscroll-behavior:none;-webkit-overflow-scrolling:touch}
+.zurueck{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px 0 18px;margin-bottom:138px;border-radius:99px;background:rgba(255,255,255,.8);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 2px 14px rgba(20,35,45,.1);color:var(--petrol);font-weight:600}
+#detail>.zurueck{position:sticky;z-index:2;top:0}
+.zurueck::before{transform:rotate(-135deg);margin-right:2px}
+.wann{margin-top:10px;color:var(--petrol);font-weight:600}
+.block{margin-top:26px}
+.block h2{margin-bottom:6px;font-size:1.25rem;line-height:1.3;letter-spacing:-.012em;font-weight:600}
+.block.box{margin-top:14px;padding:22px;border-radius:26px;background:var(--flaeche)}
+.block+.box{margin-top:26px}.box+.box{margin-top:14px!important}
+.art{display:block;margin:14px 0 2px;font-size:1rem;font-weight:700;color:var(--petrol)}
+.box h2+.art{margin-top:8px}
+.box ul{margin:0;padding:0;list-style:none}
+.box li+li{margin-top:12px;padding-top:12px;border-top:1px solid var(--linie)}
+.box li b{display:block;font-weight:600}
+.box li span{color:var(--grau)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{padding:7px 15px;border-radius:99px;background:#fff;font-size:1rem;font-weight:500}
+.quellen{margin-top:26px;color:var(--grau);font-size:1rem}
+.quellen a{display:flex;align-items:center;min-height:44px;color:var(--petrol);font-weight:500;text-underline-offset:4px}
 
-/* Dein Morgen */
-.karten{display:grid;gap:14px}
-.karte{display:block;padding:22px;border-radius:24px;background:var(--flaeche);box-shadow:0 1px 2px rgba(18,40,47,.06),0 18px 40px -24px rgba(18,40,47,.4);text-decoration:none;transition:transform .35s var(--weich),box-shadow .35s}
-.karte:active{transform:scale(.985)}
-.karte h2{font:500 1.5rem/1.2 Newsreader,Georgia,serif;letter-spacing:-.01em}
-.karte p{margin-top:8px}
-.karte .mehr{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:16px;color:var(--grau);font-size:.9375rem}
-.karte .mehr b{flex:none;display:inline-flex;align-items:center;gap:8px;color:var(--see);font-weight:600}
-.karte .mehr b::after,.zurueck::before{content:"";flex:none;width:8px;height:8px;border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg)}
-.bald{margin-top:30px}
-.bald h2{padding:0 4px}
-.bald ul{margin-top:8px;border-top:1px solid var(--linie)}
-.bald li{display:flex;justify-content:space-between;gap:16px;padding:14px 4px;border-bottom:1px solid var(--linie)}
-.bald li span{color:var(--grau);font-size:.9375rem;white-space:nowrap}
-.hinweis{margin-bottom:18px;padding:16px 18px;border-radius:18px;background:#e6eeef;font-size:.9375rem;line-height:1.5}
-.ende{margin-top:32px}
-.ende a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;margin-bottom:18px;border:1px solid #a9bcc0;border-radius:16px;color:var(--see);font-weight:600;text-decoration:none}
-.ende .klein{padding:0 4px}
+/* Leiste */
+#nav{position:fixed;z-index:10;left:50%;bottom:max(18px,env(safe-area-inset-bottom));width:min(calc(100% - 28px),440px);transform:translateX(-50%);display:grid;grid-template-columns:repeat(4,1fr);padding:5px;border-radius:99px;background:rgba(255,255,255,.8);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);box-shadow:0 8px 30px rgba(20,35,45,.16),0 0 0 .5px rgba(20,35,45,.08)}
+#nav a{position:relative;display:grid;place-items:center;height:50px;border-radius:99px;color:#3a3a3e;font-size:1rem;font-weight:600;text-decoration:none;transition:color .3s}
+#nav a[aria-current]{color:#fff}
+#pill{position:absolute;inset:5px auto 5px 5px;width:calc((100% - 10px)/4);border-radius:99px;background:var(--petrol);transition:transform .45s var(--weich)}
+.fehler{padding:80px 24px;text-align:center}
 
-/* Detailseite */
-.zurueck{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-bottom:26px;padding-right:10px;font-weight:500;text-decoration:none}
-.zurueck::before{transform:rotate(-135deg);margin-left:3px}
-.lesen{padding:32px 24px calc(48px + env(safe-area-inset-bottom))}
-.lesen section+section{margin-top:34px}
-.lesen h2{margin-bottom:10px;font:500 1.5rem/1.2 Newsreader,Georgia,serif;letter-spacing:-.01em}
-.lesen section p{max-width:62ch}
-.lesen section p+p{margin-top:12px}
-.quellen li{border-top:1px solid var(--linie)}
-.quellen li:last-child{border-bottom:1px solid var(--linie)}
-.quellen a{display:flex;align-items:center;min-height:52px;padding:10px 0;color:var(--see);line-height:1.4;text-underline-offset:3px;text-decoration-color:#6f8f98}
-.lesen>.klein{margin-top:28px}
-.ohne{position:relative;padding:120px 24px;color:#fff}
 
-@media(hover:hover){.karte:hover{transform:translateY(-2px);box-shadow:0 1px 2px rgba(18,40,47,.06),0 26px 46px -24px rgba(18,40,47,.5)}.wahl button:hover{background:#f1f6f6}.knopf:not([aria-disabled=true]):hover{background:#163e4c}.start .knopf:hover{background:#eef4f4}}
+/* Das Haus lebt: Flächen sitzen in Anteilen auf dem Bild */
+#feuer,#dach,#haus,#nachtbild{position:absolute;inset:0;width:100%;height:100%}
+#feuer,#dach,#haus,#nachtbild{pointer-events:none}
+#leben{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#haus>button{position:absolute;display:block;pointer-events:auto;border-radius:12px;touch-action:manipulation}
+@keyframes atmen{50%{opacity:.45}}
+#blase{position:absolute;right:5%;max-width:min(74%,280px);padding:11px 16px;border-radius:20px;background:#fff;color:var(--ink);font-size:1rem;font-weight:500;line-height:1.35;box-shadow:0 6px 22px rgba(20,35,45,.22);opacity:0;visibility:hidden;transform:translateY(8px) scale(.96);transform-origin:80% 100%;transition:opacity .3s,transform .4s var(--weich),visibility .3s}
+#blase::after{content:"";position:absolute;right:42px;bottom:-6px;width:14px;height:14px;border-radius:3px;background:#fff;transform:rotate(45deg)}
+#blase.an{opacity:1;visibility:visible;transform:none}
 
-/* MacBook: der See füllt das Fenster, das Blatt liegt rechts */
-@media(min-width:900px){
-  #see{background-image:url(bilder/see-breit.webp);background-position:50% 50%;transform-origin:36% 69%}
-  #see::after{background:linear-gradient(100deg,rgba(17,50,62,.66),rgba(17,50,62,.42) 34%,rgba(17,50,62,0) 60%)}
-  #leiste{position:fixed;right:auto;gap:18px;padding:34px 0 0 clamp(40px,5vw,80px)}
-  #marke{font-size:1.625rem}
-  .start{padding:0 clamp(40px,5vw,80px) clamp(40px,8vh,80px)}
-  .start .kopf{padding:clamp(120px,17vh,180px) 0 0}
-  .start h1{font-size:clamp(3.25rem,5.2vw,4.75rem)}
-  .start .fuss{padding:0;max-width:340px}
-  .geteilt{display:grid;grid-template-columns:minmax(0,1fr) clamp(460px,44vw,640px);min-height:100vh}
-  .geteilt .kopf{position:sticky;top:0;height:100vh;justify-content:flex-start;padding:clamp(120px,17vh,180px) 40px 40px clamp(40px,5vw,80px)}
-  .geteilt .kopf h1{font-size:clamp(2.75rem,4.3vw,4rem)}
-  .geteilt .kopf p{font-size:1.125rem}
-  .blatt{min-height:calc(100vh - 40px);margin:20px 20px 20px 0;padding:32px 32px 44px;border-radius:30px;box-shadow:0 40px 90px -30px rgba(3,18,24,.65)}
-  .lesen{padding:44px 48px}
-  .weiter{bottom:0;margin:22px -32px -44px;padding:26px 32px 32px;border-radius:0 0 30px 30px}
+/* Fakt des Tages */
+#lampe{position:relative;float:right;display:grid;place-items:center;width:48px;height:48px;margin:-6px -8px 4px 12px;border-radius:50%;background:rgba(255,255,255,.2);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.28);color:#fff}
+#lampe svg{width:25px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#lampe::before{content:"";position:absolute;inset:0;border-radius:50%;background:rgba(255,226,160,.3);box-shadow:0 0 20px 5px rgba(255,220,150,.6);opacity:0;transition:opacity .8s}
+#lampe.an{color:#fff3d6}
+#lampe.an::before{opacity:1;animation:atmen 4s ease-in-out infinite}
+#blatt{position:fixed;z-index:20;inset:0;display:grid;padding:24px 18px;overflow-y:auto;overscroll-behavior:contain;background:rgba(12,24,34,.5);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.tafel{width:100%;max-width:440px;margin:auto;padding:28px 26px 22px;border-radius:32px;background:#fff;box-shadow:0 20px 60px rgba(10,20,30,.3)}
+.tafel .art{margin:0 0 6px}
+.tafel h2{font-size:1.75rem;line-height:1.15;letter-spacing:-.025em;font-weight:700;text-wrap:balance}
+.tafel h2+p{margin-top:12px}
+.mit{margin-top:20px;padding:18px 20px;border-radius:22px;background:var(--flaeche)}
+.mit h3{margin-bottom:3px;font-size:1rem;font-weight:700;color:var(--petrol)}
+.mit p{font-weight:500}
+.tafel .quellen{margin-top:18px}
+.tafel h2+.leise{margin-top:4px}
+.nennung{margin-top:28px;font-size:.8125rem;line-height:1.45;color:var(--grau)}.nennung a{color:inherit;white-space:nowrap}
+.fertig{display:block;width:100%;min-height:52px;margin-top:12px;border-radius:99px;background:var(--petrol);color:#fff;font-weight:600;text-align:center}
+.falte>div{overflow:hidden;color:var(--grau)}.falte>div p+p{margin-top:8px}.falte b{color:var(--ink);font-weight:600}
+.falte .quellen{margin:10px 0 14px}
+.leise{color:var(--grau)}
+.mehr{min-height:52px;color:var(--petrol);font-weight:600}
+.schluss{margin-top:34px!important;text-align:center;text-wrap:balance;font-weight:500;color:var(--petrol)!important}
+
+
+
+/* Erster Start: Nachtbild auf der Landschaft, darunter gespiegelter Schnee bis zum Rand */
+.start{overflow:hidden;background:#060b1f}
+.start #app{background:#060b1f}
+.start .hero{background:#060b1f}
+.start .scene{visibility:hidden}.los .scene,.hoch .scene{visibility:visible}
+/* 6 Pixel über den Rand der Landschaft, davon 4 weich und 2 deckend, damit an der Naht nie der dunkle Grund durchscheint */
+#nachtboden{display:none;position:absolute;top:0;left:0;right:0;margin-top:calc(145% - 6px);-webkit-mask-image:linear-gradient(transparent,#000 4px);mask-image:linear-gradient(transparent,#000 4px);height:100vh;overflow:hidden;pointer-events:none}
+.start #nachtboden{display:block}
+#nachtbild i,#nachtboden i{position:absolute;inset:0;background-size:100% 100%}
+#nachtbild i+i,#nachtboden i+i{opacity:0}
+.los #nachtbild i+i,.los #nachtboden i+i{animation:an .7s ease forwards}
+/* Dunkle Decke über allem, bis beide Nachtbilder fertig gemalt sind */
+.start #v-heute::after{content:"";position:absolute;z-index:1;top:0;left:0;right:0;height:100vh;background:#060b1f;pointer-events:none}
+.los #v-heute::after,.hoch #v-heute::after{opacity:0;transition:opacity .5s ease}
+#nachtboden i{--f:41,56,81;height:100vh;background:none!important}
+#nachtboden i+i{--f:73,103,147}
+#nachtboden i::before{content:"";position:absolute;inset:0 0 auto;aspect-ratio:1000/2600;background:var(--b) 0 0/100% 100%;transform:scaleY(-1)}
+#nachtboden i::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(var(--f),0),rgb(var(--f)) 88px)}
+.los #nachtbild i:last-child,.los #nachtboden i:last-of-type{animation-duration:.9s}
+#nachtboden::after{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(rgba(10,18,48,0) 40px,rgba(10,18,48,.6) 420px)}
+.start #snow{opacity:.6;-webkit-mask-image:linear-gradient(#000 78%,transparent 97%);mask-image:linear-gradient(#000 78%,transparent 97%)}
+.start .sky,.start #leben{opacity:0}
+.start .boden{transform:translateY(100vh)}
+.start #nav{transform:translate(-50%,200%)}
+.hoch #snow{opacity:1;transition:opacity 1.4s .3s}
+/* Die Nacht blendet erst aus, wenn die Karte die Naht verdeckt */
+.hoch #nachtbild{opacity:0;transition:opacity 1.1s .9s ease-in-out}
+.hoch #leben{opacity:1;transition:opacity 1.1s .9s ease-in-out}
+.hoch .boden{transform:none;transition:transform 1.4s cubic-bezier(.2,.75,.2,1)}
+.hoch #nav{transform:translate(-50%,0);transition:transform 1.3s .2s cubic-bezier(.2,.75,.2,1)}
+.hoch .sky{opacity:1;transition:opacity 1.1s .8s ease}
+.flott .boden,.flott #nav,.flott .sky,.flott #snow{transition-duration:.8s;transition-delay:.05s}
+.flott #nachtbild,.flott #leben{transition-duration:.4s;transition-delay:.55s}
+@keyframes an{to{opacity:1}}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}.scene div{transform:none}}
+
+/* ---------- Neue Inhalte: Wald, Jahre, Tagebuch, Vorlesen ---------- */
+#luft{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;-webkit-mask:var(--maske,none) 0 0/100% 100% no-repeat;mask:var(--maske,none) 0 0/100% 100% no-repeat}
+#gleich{display:none}
+.wald svg{display:block;width:100%;height:auto;margin-top:18px;overflow:visible}
+.wald use{transition:opacity .3s;animation:wachsen .5s calc(var(--k)*9ms + .15s) var(--weich) backwards;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes wachsen{from{opacity:0;transform:scale(.2)}}
+.legende{display:grid;margin-top:14px}
+.legende button,.legende.still span{display:flex;align-items:center;gap:12px;min-height:44px;line-height:1.3}
+.legende button+button{border-top:1px solid var(--linie)}
+.legende button span{flex:1}.legende button b{font-weight:600}
+.legende button[aria-pressed=true]{color:var(--petrol);font-weight:600}
+.legende i{flex:none;width:14px;height:14px;border-radius:5px}
+.legende.still{display:flex;gap:22px;margin-top:6px;color:var(--grau);font-size:1rem}.legende.still span{gap:8px;min-height:30px}
+.box h3{margin:22px 0 2px;font-size:1rem;font-weight:700;color:var(--petrol)}
+.box .firmen li{display:grid;grid-template-columns:1fr auto;gap:0 12px;align-items:baseline}
+.box .firmen span{grid-column:1;grid-row:2;font-size:1rem;line-height:1.35}
+.firmen em{grid-column:2;grid-row:1;font-style:normal;font-weight:600;color:var(--petrol)}
+.klein{margin-top:16px!important;font-size:.9375rem;line-height:1.45;color:var(--grau)}.klein a{color:var(--petrol)}
+.jahre svg{display:block;margin-top:10px;overflow:visible;touch-action:pan-y;cursor:pointer}
+.jahre line{stroke:#c4cbcf;stroke-width:1}
+.jahre .plus{fill:#2d7f86}.jahre .minus{fill:#c8694c}
+.jahre rect{animation:auf .5s calc(var(--k)*8ms) var(--weich) backwards;transition:opacity .2s}
+@keyframes auf{from{opacity:0}}
+.wahl rect{opacity:.35}.wahl rect.an{opacity:1}
+.jahre .lies{min-height:4.6em;margin-top:4px;color:var(--grau)}.lies b{color:var(--ink)}
+.achse{display:flex;justify-content:space-between;margin-top:6px;color:var(--grau);font-size:.9375rem}
+.riesig{display:block;margin-top:14px;font-size:2.4rem;line-height:1.1;letter-spacing:-.03em;font-weight:700;color:var(--petrol)}
+input[type=range]{-webkit-appearance:none;appearance:none;display:block;width:100%;height:44px;margin:4px 0 0;background:none;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:9px;background:linear-gradient(90deg,var(--petrol) calc(var(--w,.5)*100%),#d6dcdf 0)}
+input[type=range]::-moz-range-track{height:8px;border-radius:9px;background:#d6dcdf}input[type=range]::-moz-range-progress{height:8px;border-radius:9px;background:var(--petrol)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:32px;height:32px;margin-top:-12px;border-radius:50%;background:#fff;box-shadow:0 2px 10px rgba(20,35,45,.28),0 0 0 .5px rgba(20,35,45,.15)}
+input[type=range]::-moz-range-thumb{width:32px;height:32px;border:0;border-radius:50%;background:#fff;box-shadow:0 2px 10px rgba(20,35,45,.28)}
+.punkte{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}.punkte i{width:11px;height:11px;border-radius:50%;background:#2d7f86}.punkte .minus{background:#c8694c}
+.jahre .punkte{min-height:43px;align-content:flex-start}
+.ergebnis{margin-top:12px;font-weight:500}
+.tagebuch{margin-top:38px}.tagebuch>p{margin-top:4px;color:var(--grau)}
+.tagebuch ol{margin:10px 0 0;padding:0;list-style:none}
+.tagebuch li{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--linie)}
+.tagebuch li svg{flex:none;width:30px;height:30px;margin-top:1px;fill:none;stroke:#c98d2b;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tagebuch li.bewegt svg{stroke:#5b7a94}
+.tagebuch b,.tagebuch span{display:block}.tagebuch b{font-weight:600}.tagebuch span{color:var(--grau);line-height:1.42}
+.vorlesen{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:14px;padding:0 18px 0 13px;border-radius:99px;background:var(--flaeche);color:var(--petrol);font-size:1rem;font-weight:600}
+.vorlesen svg{width:23px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.vorlesen.an{background:var(--petrol);color:#fff}
+.tafel .vorlesen{display:flex;justify-content:center;width:100%;min-height:50px;margin-top:20px}.tafel .vorlesen.an{background:var(--petrol)}
+
+/* ---------- MacBook und andere breite Fenster ---------- */
+.breit,.breit body{height:100%;overflow:hidden}
+.breit body{font-size:1.0625rem}
+.breit{--pb:min(33vw,480px);--rand:clamp(20px,2.1vw,34px);--bw:max(49.6vw,84vh);--oben:calc(var(--rand) + 104px)}
+.breit #app{max-width:none;height:100vh;min-height:0;overflow:hidden;background:var(--himmel)}
+.breit .hero{position:fixed;inset:0;aspect-ratio:auto}
+.breit #tief{inset:auto;left:calc(42.5vw - var(--bw)/2);bottom:calc(var(--bw)*-.095);width:var(--bw);height:calc(var(--bw)*1.45)}
+/* Alles Breite reicht 0,8 Handybreiten nach links und 0,75 nach rechts über das Handybild hinaus */
+.breit .scene,.breit #luft,.breit #snow,.breit #leben,.breit #nachtbild{left:-80%;right:auto;width:255%}
+.breit .scene div::after{display:none}
+.breit .hero::after{content:"";position:absolute;inset:0 40% 55% 0;pointer-events:none;background:radial-gradient(90% 100% at 0 0,rgba(8,20,48,.38),transparent)}
+.breit .sky{z-index:1;inset:0 auto auto 0;padding:calc(var(--rand) + 12px) 0 0 calc(var(--rand) + 16px)}
+.breit .sky p{font-size:1.25rem}
+.breit .sky h1{max-width:9.5em;margin-top:6px;font-size:clamp(2.6rem,4.1vw,4rem);line-height:1.04;text-shadow:0 2px 30px rgba(8,20,48,.25)}
+.breit #lampe{position:absolute;left:calc(var(--rand) + 16px);top:calc(100vh - var(--rand) - 56px);float:none;margin:0;width:56px;height:56px}
+.breit #gleich{display:block;position:absolute;left:calc(var(--rand) + 86px);top:calc(100vh - var(--rand) - 56px)}
+.breit #gleich a{display:grid;grid-template-columns:auto auto;gap:0 10px;align-content:center;height:56px;padding:0 24px;border-radius:99px;background:rgba(255,255,255,.82);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);box-shadow:0 8px 30px rgba(20,35,45,.16);color:var(--ink);line-height:1.25;text-decoration:none;transition:background .3s}
+.breit #gleich a:hover{background:#fff}
+.breit #gleich small{grid-column:1/3;font-size:.8125rem;color:var(--grau)}
+.breit #gleich b{font-weight:600}.breit #gleich b,.breit #gleich span{font-size:1rem;white-space:nowrap}.breit #gleich span{color:var(--grau)}
+.breit #nav{left:auto;right:var(--rand);top:var(--rand);bottom:auto;width:var(--pb);transform:none}
+.breit #nav a{height:46px}.breit #nav a:not([aria-current]):hover{color:var(--petrol)}
+.breit .boden,.breit .page{position:fixed;z-index:2;right:var(--rand);top:var(--oben);bottom:var(--rand);width:var(--pb);margin:0}
+.breit .sheet,.breit .page,.breit #detail{border-radius:32px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#c9d1d5 transparent}
+.breit .sheet{height:100%;padding:30px 28px 40px}
+.breit .page{padding:32px 28px 40px;background:#fff}
+.breit .page>h1{margin-bottom:22px;font-size:2rem}
+.breit .band{display:none}
+.breit[data-tab=termine] .boden,.breit[data-tab=anlagen] .boden,.breit[data-tab=wissen] .boden{display:none}
+.breit .boden,.breit .page,.breit #detail{filter:drop-shadow(0 16px 40px rgba(10,24,40,.20))}
+.breit #detail{position:fixed;height:auto;left:auto;right:calc(var(--rand) + var(--pb) + 16px);top:var(--oben);bottom:var(--rand);width:var(--pb);max-width:none;margin:0;padding:22px 28px 40px}
+.breit .zurueck{min-height:42px;margin-bottom:16px;background:rgba(244,244,246,.9);box-shadow:none}
+.breit .zurueck::before{content:"×";width:auto;height:auto;border:0;transform:none;margin:0;font-size:1.5rem;font-weight:400;line-height:1}
+.breit #d-titel{font-size:2rem}
+.breit .karte{transition:transform .35s var(--weich),background .25s,box-shadow .25s}
+.breit .karte:not(.dunkel):hover{background:#ecedf0}.breit .dunkel:hover{background:#1d3d4a}
+.breit .karte.offen{box-shadow:0 0 0 2.5px var(--petrol)}.breit .dunkel.offen{box-shadow:0 0 0 2.5px #fff,0 0 0 5px var(--petrol)}
+.breit .quellen a:hover{text-decoration:underline}
+.breit #haus>button{cursor:pointer}
+.breit #blase{right:auto;left:70%;width:max-content;max-width:280px}.breit #blase::after{right:auto;left:42px}
+.breit .tafel{max-width:480px}
+/* Erster Start am MacBook */
+.breit #nachtboden{display:none!important}
+.breit.start .boden{transform:translateX(calc(100% + 60px))}.breit.hoch .boden{transform:none}
+.breit.start #nav{transform:translateY(-200%)}.breit.hoch #nav{transform:none}
+.breit.start #snow{-webkit-mask-image:none;mask-image:none}
+.breit.start #luft{opacity:0}
+/* Sehr breite Fenster: Einzelseite darf mehr Platz haben */
+@media(min-width:1700px){.breit{--pb:520px}.breit body{font-size:1.125rem}}
+@media(max-width:1120px){.breit #detail{right:var(--rand)}.breit #gleich span{display:none}}
+.breit #gleich{transition:opacity .3s}.breit:has(#detail:not([hidden])) #gleich{opacity:0;pointer-events:none}
+.breit .zurueck{background:#f1f2f4;box-shadow:0 0 0 6px #fff}
+.legende small{display:block;font-size:.9375rem;font-weight:400;color:var(--grau)}.legende button{padding:6px 0}
+.box .firmen{margin-top:10px}
+/* clip statt hidden: sonst schiebt ein Klick auf Flächen am Rand die ganze Landschaft weg */
+.breit #app,.breit .hero,.breit body{overflow:clip}
+.breit #blase{left:auto;right:12%;max-width:230px}.breit #blase::after{left:auto;right:38px}
+
+/* ---------- Geänderte Termine ---------- */
+.anders{margin:14px 0 6px}.anders h2{margin:0 0 10px;font-size:1.25rem;line-height:1.3;font-weight:600;letter-spacing:-.012em}.anders .karte+.karte{margin-top:12px}
+dl{margin:10px 0 12px;display:grid;gap:4px}dl div{display:grid;grid-template-columns:5.2em 1fr;gap:8px}dt{color:var(--grau)}dd{margin:0;font-weight:600;color:var(--petrol)}.war dd{font-weight:400;color:var(--grau);text-decoration:line-through;text-decoration-thickness:1px}
+/* ---------- Handy quer: Tal füllt das Bild, Bitte zum Drehen ---------- */
+#quer{display:none}
+@media (orientation:landscape) and (max-height:500px) and (pointer:coarse){
+  #quer{position:fixed;z-index:60;inset:0;display:grid;align-content:start;justify-items:center;gap:2px;padding-top:max(5vh,14px);text-align:center;color:#fff;font-size:1.0625rem;text-shadow:0 1px 14px rgba(5,15,40,.55);background:linear-gradient(rgba(8,18,45,.30),rgba(8,18,45,.42)),var(--quer) 50% 46%/cover #14264a}
+  #quer b{font-size:1.625rem;letter-spacing:-.02em}
+  #quer svg{width:52px;margin-bottom:2px;fill:none;stroke:#fff;stroke-width:1.300;stroke-linecap:round;animation:drehen 3.2s var(--weich,ease) infinite}
+  html,body{overflow:hidden}
 }
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@keyframes drehen{0%,18%{transform:rotate(90deg)}52%,86%{transform:none}100%{transform:rotate(90deg)}}
+@media (prefers-reduced-motion:reduce){#quer svg{animation:none}}
+/* ---------- Vorlesen: der gelesene Absatz ist leicht hervorgehoben ---------- */
+#detail p,#detail li,#detail h1,#detail h2,.tafel p,.tafel h2,.tafel h3{transition:opacity .4s}
+#detail:has(.liest) :is(p,li>b,li>span,h2,dd,dt):not(.liest),.tafel:has(.liest) :is(p,h3):not(.liest,.art){opacity:.5}
+#detail:has(.liest) .liest,.tafel:has(.liest) .liest{opacity:1}
+/* ---------- Geöffnete Seite am Handy: die ganze Seite scrollt ---------- */
+.voll #main{display:none}
+.voll #detail{position:relative;top:0!important;height:auto;min-height:100vh;min-height:100dvh;overflow:visible}
+/* Kein fest stehendes Element darf den oberen Rand beruehren, sonst nimmt das iPhone dessen Farbe fuer die Leiste */
+html:not(.breit) #detail>.zurueck{top:12px}
+/* ---------- Auswahl der Anlagen ---------- */
+.wahl>p:first-child{margin-top:4px}
+.wahl>p{color:var(--grau)}
+.wahl .liste button{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:76px;padding:16px 20px;border-radius:26px;background:var(--flaeche);text-align:left;line-height:1.35;transition:transform .35s var(--weich),background .35s,box-shadow .35s}
+.wahl .liste button:active{transform:scale(.98)}
+.wahl b{display:block;font-size:1.125rem;font-weight:600;letter-spacing:-.01em}
+.wahl small{display:block;margin-top:2px;font-size:1rem;color:var(--grau)}
+.wahl i{position:relative;flex:none;width:28px;height:28px;border-radius:50%;box-shadow:inset 0 0 0 2px #a9b4b9;transition:background .25s,box-shadow .25s}
+.wahl i::after{content:"";position:absolute;left:10px;top:6px;width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) scale(.4);opacity:0;transition:transform .3s var(--weich),opacity .2s}
+.wahl [aria-checked=true]{background:#e9f0f3;box-shadow:inset 0 0 0 2px var(--petrol)}
+.wahl [aria-checked=true] i{background:var(--petrol);box-shadow:none}
+.wahl [aria-checked=true] i::after{transform:rotate(45deg);opacity:1}
+.wahl .leise{margin:18px 0 0;font-size:.9375rem;line-height:1.45}
+.wahl .fertig{margin-top:20px;transition:opacity .25s}.wahl .fertig:disabled{opacity:.35}
+#detail .wahl{margin-top:14px}
+.aendern{display:flex;justify-content:center;align-items:center;min-height:52px;margin-top:14px;border-radius:99px;box-shadow:inset 0 0 0 1.5px var(--linie);color:var(--petrol);font-weight:600;text-decoration:none}
+.aendern:active{background:var(--flaeche)}
+.breit .aendern:hover,.breit .wahl .liste button:hover{background:#ecedf0}.breit .wahl [aria-checked=true]:hover{background:#e0eaee}
+#heute-titel{outline:none}
+#test{display:block;margin-bottom:6px;font-size:.8125rem;font-weight:500;line-height:1.4;opacity:.85}
+.breit .vorlesen:not(.an):hover{background:#e9ebee}

@@ -1,0 +1,48 @@
+{
+ "hinweis": "Besondere Tage. von und bis: Monat-Tag, auf Wunsch mit Uhrzeit. Jeder Eintrag gilt jedes Jahr. Steht bei von null, passiert nichts. Neuer Tag: Eintrag kopieren und ändern. Vorschau: #tag- und die id an den Link hängen, z. B. #tag-silvester.",
+ "tage": [
+  {
+   "id": "heiligabend",
+   "von": "12-24 15:30",
+   "bis": "12-25 03:00",
+   "gruss": "Frohe Weihnachten",
+   "ueberschrift": "Genieß die Feiertage.",
+   "schlitten": true
+  },
+  {
+   "id": "weihnachten",
+   "von": "12-24",
+   "bis": "12-26",
+   "gruss": "Frohe Weihnachten",
+   "ueberschrift": "Genieß die Feiertage."
+  },
+  {
+   "id": "silvester",
+   "von": "12-31 16:00",
+   "bis": "12-31",
+   "gruss": "Guten Rutsch",
+   "ueberschrift": "Schön, dass du da bist.",
+   "feuerwerk": true
+  },
+  {
+   "id": "neujahr",
+   "von": "01-01",
+   "bis": "01-01",
+   "gruss": "Frohes neues Jahr",
+   "ueberschrift": "Auf ein schönes neues Jahr.",
+   "feuerwerk": true
+  }
+ ],
+ "schneemann": [
+  "Schön, dich zu sehen.",
+  "Mir ist überhaupt nicht kalt.",
+  "Hast du heute schon einen Tee getrunken?",
+  "Ich passe hier auf dein Haus auf.",
+  "Meine Nase ist übrigens Bio.",
+  "Kein Stress. Ich stehe auch nur herum.",
+  "Dein Haus sieht gemütlich aus.",
+  "Schnee kommt, Schnee geht. Ich bleibe entspannt.",
+  "Der Schal steht mir, oder?",
+  "Heute ist ein guter Tag für etwas Süßes."
+ ]
+}
