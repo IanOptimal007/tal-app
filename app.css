@@ -1,0 +1,122 @@
+@font-face{font-family:Newsreader;src:url(schrift/newsreader.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:Inter;src:url(schrift/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--tinte:#12282f;--grau:#4d636a;--see:#1d4c5c;--papier:#f7f9f9;--flaeche:#fff;--linie:#dbe4e5;--nacht:#1f4454;--weich:cubic-bezier(.22,.8,.24,1)}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{background:var(--nacht);-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--tinte);font:400 1.0625rem/1.55 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul{margin:0;padding:0}
+ul{list-style:none}
+button,input{font:inherit;color:inherit}
+button{border:0;background:none;padding:0;text-align:left;cursor:pointer}
+a{color:inherit}
+[hidden]{display:none!important}
+:focus{outline:none}
+:focus-visible{outline:3px solid #e9a978;outline-offset:3px}
+h1:focus-visible{outline:none}
+
+/* Der See liegt fest hinter allem, die Blätter gleiten darüber */
+#see{position:fixed;inset:0;background:var(--nacht) url(bilder/see-hoch.webp) 50% 0/cover no-repeat;transform:scale(1.03);transform-origin:50% 56%;animation:ankommen 2.6s var(--weich)}
+#see::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(19,54,67,.62),rgba(19,54,67,.5) 24%,rgba(19,54,67,0) 46%)}
+@keyframes ankommen{from{transform:scale(1.09)}}
+#leiste{position:absolute;z-index:3;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:calc(14px + env(safe-area-inset-top)) 22px 0;color:#fff}
+#marke{display:inline-flex;align-items:center;min-height:44px;font:500 1.375rem/1 Newsreader,Georgia,serif;text-decoration:none}
+#test{padding:5px 12px;border:1px solid rgba(255,255,255,.5);border-radius:99px;font-size:.8125rem;font-weight:500}
+main{position:relative;z-index:2}
+.kopf{display:flex;flex-direction:column;justify-content:flex-end;padding:calc(84px + env(safe-area-inset-top)) 24px 30px;color:#fff;animation:auf .7s var(--weich) both}
+.kopf h1{font:400 clamp(2.125rem,9.4vw,2.875rem)/1.08 Newsreader,Georgia,serif;letter-spacing:-.018em;text-wrap:balance}
+.kopf p{margin-top:10px;max-width:34ch}
+@keyframes auf{from{opacity:0;transform:translateY(12px)}}
+
+/* Ankommen */
+.start{display:flex;flex-direction:column;justify-content:space-between;min-height:100vh;min-height:100svh}
+.start .kopf{padding-top:calc(104px + env(safe-area-inset-top))}
+.start h1{max-width:9.5em;font-size:clamp(2.125rem,min(11.4vw,6.4svh),3.25rem)}
+.start .fuss{padding:0 24px calc(30px + env(safe-area-inset-bottom));color:#fff;animation:auf .9s .15s var(--weich) both}
+.start .fuss p{margin-bottom:18px;font-size:1.125rem;text-wrap:balance}
+.knopf{display:flex;justify-content:center;align-items:center;width:100%;min-height:58px;padding:0 28px;border-radius:18px;background:var(--see);color:#fff;font-weight:600;text-decoration:none;transition:transform .3s var(--weich),background .3s}
+.knopf:active{transform:scale(.98)}
+.knopf[aria-disabled=true]{background:#dde6e7;color:#4d636a;cursor:default}
+.start .knopf{background:#fff;color:var(--tinte);box-shadow:0 18px 40px -18px rgba(3,18,24,.7)}
+
+/* Blatt */
+.blatt{padding:28px 20px calc(48px + env(safe-area-inset-bottom));border-radius:30px 30px 0 0;background:var(--papier);box-shadow:0 -20px 60px -20px rgba(6,28,36,.45);min-height:58vh;animation:auf .7s .06s var(--weich) both}
+.blatt h2{font-size:1.0625rem;font-weight:600;letter-spacing:-.005em}
+.klein{color:var(--grau);font-size:.9375rem;line-height:1.5}
+
+/* Auswählen */
+.suche{display:flex;align-items:center;gap:10px;min-height:52px;padding:0 16px;border:1px solid #c3d0d3;border-radius:16px;background:var(--flaeche)}
+.suche svg{flex:none;width:20px;fill:none;stroke:var(--grau);stroke-width:1.8;stroke-linecap:round}
+.suche input{flex:1;height:50px;border:0;background:none;outline:none}
+.suche input::placeholder{color:var(--grau);opacity:1}
+.suche:focus-within{border-color:var(--see);box-shadow:0 0 0 1px var(--see)}
+.gruppe{margin-top:26px}
+.gruppe h2{padding:0 4px 8px}
+.wahl{overflow:hidden;border-radius:22px;background:var(--flaeche);box-shadow:0 1px 2px rgba(18,40,47,.06),0 14px 34px -22px rgba(18,40,47,.35)}
+.wahl li+li{border-top:1px solid var(--linie)}
+.wahl button{display:flex;align-items:center;gap:14px;width:100%;min-height:68px;padding:11px 18px;transition:background .25s}
+.wahl button:focus-visible{outline-offset:-4px;border-radius:22px}
+.wahl b{display:block;font-weight:600;line-height:1.35}
+.wahl span{flex:1}
+.wahl small{display:block;color:var(--grau);font-size:.9375rem;line-height:1.4}
+.wahl i{flex:none;display:grid;place-items:center;width:28px;height:28px;border:1.5px solid #8fa4aa;border-radius:50%;transition:background .25s,border-color .25s}
+.wahl i::after{content:"";width:12px;height:6px;margin-top:-4px;border:solid #fff;border-width:0 0 2.2px 2.2px;transform:rotate(-45deg) scale(.4);opacity:0;transition:.3s var(--weich)}
+.wahl [aria-checked=true]{background:#edf4f5}
+.wahl [aria-checked=true] i{background:var(--see);border-color:var(--see)}
+.wahl [aria-checked=true] i::after{opacity:1;transform:rotate(-45deg)}
+.blatt>.klein{margin-top:22px;padding:0 4px}
+.weiter{position:sticky;z-index:2;bottom:0;margin:22px -20px calc(-48px - env(safe-area-inset-bottom));padding:22px 20px calc(18px + env(safe-area-inset-bottom));background:linear-gradient(rgba(247,249,249,0),var(--papier) 26%)}
+
+/* Dein Morgen */
+.karten{display:grid;gap:14px}
+.karte{display:block;padding:22px;border-radius:24px;background:var(--flaeche);box-shadow:0 1px 2px rgba(18,40,47,.06),0 18px 40px -24px rgba(18,40,47,.4);text-decoration:none;transition:transform .35s var(--weich),box-shadow .35s}
+.karte:active{transform:scale(.985)}
+.karte h2{font:500 1.5rem/1.2 Newsreader,Georgia,serif;letter-spacing:-.01em}
+.karte p{margin-top:8px}
+.karte .mehr{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:16px;color:var(--grau);font-size:.9375rem}
+.karte .mehr b{flex:none;display:inline-flex;align-items:center;gap:8px;color:var(--see);font-weight:600}
+.karte .mehr b::after,.zurueck::before{content:"";flex:none;width:8px;height:8px;border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg)}
+.bald{margin-top:30px}
+.bald h2{padding:0 4px}
+.bald ul{margin-top:8px;border-top:1px solid var(--linie)}
+.bald li{display:flex;justify-content:space-between;gap:16px;padding:14px 4px;border-bottom:1px solid var(--linie)}
+.bald li span{color:var(--grau);font-size:.9375rem;white-space:nowrap}
+.hinweis{margin-bottom:18px;padding:16px 18px;border-radius:18px;background:#e6eeef;font-size:.9375rem;line-height:1.5}
+.ende{margin-top:32px}
+.ende a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;margin-bottom:18px;border:1px solid #a9bcc0;border-radius:16px;color:var(--see);font-weight:600;text-decoration:none}
+.ende .klein{padding:0 4px}
+
+/* Detailseite */
+.zurueck{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-bottom:26px;padding-right:10px;font-weight:500;text-decoration:none}
+.zurueck::before{transform:rotate(-135deg);margin-left:3px}
+.lesen{padding:32px 24px calc(48px + env(safe-area-inset-bottom))}
+.lesen section+section{margin-top:34px}
+.lesen h2{margin-bottom:10px;font:500 1.5rem/1.2 Newsreader,Georgia,serif;letter-spacing:-.01em}
+.lesen section p{max-width:62ch}
+.lesen section p+p{margin-top:12px}
+.quellen li{border-top:1px solid var(--linie)}
+.quellen li:last-child{border-bottom:1px solid var(--linie)}
+.quellen a{display:flex;align-items:center;min-height:52px;padding:10px 0;color:var(--see);line-height:1.4;text-underline-offset:3px;text-decoration-color:#6f8f98}
+.lesen>.klein{margin-top:28px}
+.ohne{position:relative;padding:120px 24px;color:#fff}
+
+@media(hover:hover){.karte:hover{transform:translateY(-2px);box-shadow:0 1px 2px rgba(18,40,47,.06),0 26px 46px -24px rgba(18,40,47,.5)}.wahl button:hover{background:#f1f6f6}.knopf:not([aria-disabled=true]):hover{background:#163e4c}.start .knopf:hover{background:#eef4f4}}
+
+/* MacBook: der See füllt das Fenster, das Blatt liegt rechts */
+@media(min-width:900px){
+  #see{background-image:url(bilder/see-breit.webp);background-position:50% 50%;transform-origin:36% 69%}
+  #see::after{background:linear-gradient(100deg,rgba(17,50,62,.66),rgba(17,50,62,.42) 34%,rgba(17,50,62,0) 60%)}
+  #leiste{position:fixed;right:auto;gap:18px;padding:34px 0 0 clamp(40px,5vw,80px)}
+  #marke{font-size:1.625rem}
+  .start{padding:0 clamp(40px,5vw,80px) clamp(40px,8vh,80px)}
+  .start .kopf{padding:clamp(120px,17vh,180px) 0 0}
+  .start h1{font-size:clamp(3.25rem,5.2vw,4.75rem)}
+  .start .fuss{padding:0;max-width:340px}
+  .geteilt{display:grid;grid-template-columns:minmax(0,1fr) clamp(460px,44vw,640px);min-height:100vh}
+  .geteilt .kopf{position:sticky;top:0;height:100vh;justify-content:flex-start;padding:clamp(120px,17vh,180px) 40px 40px clamp(40px,5vw,80px)}
+  .geteilt .kopf h1{font-size:clamp(2.75rem,4.3vw,4rem)}
+  .geteilt .kopf p{font-size:1.125rem}
+  .blatt{min-height:calc(100vh - 40px);margin:20px 20px 20px 0;padding:32px 32px 44px;border-radius:30px;box-shadow:0 40px 90px -30px rgba(3,18,24,.65)}
+  .lesen{padding:44px 48px}
+  .weiter{bottom:0;margin:22px -32px -44px;padding:26px 32px 32px;border-radius:0 0 30px 30px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

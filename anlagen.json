@@ -1,0 +1,128 @@
+{
+  "stand": "2026-12-24",
+  "quellen": {
+    "ariva-dax": {"name": "ARIVA, dpa-AFX", "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-12250792"},
+    "aktiencheck-dax": {"name": "aktiencheck", "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-23"},
+    "boerse-dax": {"name": "Deutsche Börse: Was ist der DAX? (Englisch)", "url": "https://deutsche-boerse.com/dbg-en/media/news-stories/explainers/financial-market-know-how/explainer-dax", "amtlich": true},
+    "boerse-kalender": {"name": "Deutsche Börse: Handelskalender", "url": "https://live.deutsche-boerse.com/handeln/handelszeiten-und-kalender", "amtlich": true},
+    "marketscreener-us": {"name": "MarketScreener (Englisch)", "url": "https://www.marketscreener.com/news/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains-ce7959dbdb8df321"},
+    "mlq-us": {"name": "MLQ (Englisch)", "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"},
+    "spectrum-zoll": {"name": "Spectrum News (Englisch)", "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/23/us-china-trade-truce-july-2027"},
+    "msci-world": {"name": "MSCI: Datenblatt MSCI World (Englisch, PDF)", "url": "https://www.msci.com/documents/10199/255599/msci-world-index.pdf", "amtlich": true},
+    "sp-500": {"name": "S&P Dow Jones Indices (Englisch)", "url": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/", "amtlich": true},
+    "kalkine-nvidia": {"name": "Kalkine (Englisch)", "url": "https://kalkine.com/news/general-news/ai-stocks-rise-on-christmas-eve-anthropic-nasdaqant-and-nvidia-nasdaqnvda-close-higher"},
+    "yahoo-nvidia": {"name": "Yahoo Finance (Englisch)", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html"},
+    "benzinga-nvidia": {"name": "Benzinga (Englisch)", "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64427199/whats-going-on-with-nvidia-stock-thursday-8"},
+    "reuters-gesetz": {"name": "Reuters bei Yahoo (Englisch)", "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"},
+    "fred-estr": {"name": "FRED: €STR, Daten der EZB (Englisch)", "url": "https://fred.stlouisfed.org/series/ECBESTRVOLWGTTRMDMNRT", "amtlich": true},
+    "ezb-beschluss": {"name": "EZB: Beschluss vom 17. Dezember 2026 (Englisch)", "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html", "amtlich": true},
+    "ezb-zinsen": {"name": "EZB: Leitzinsen (Englisch)", "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html", "amtlich": true},
+    "ezb-estr": {"name": "EZB: Was ist der €STR? (Englisch)", "url": "https://www.ecb.europa.eu/stats/euro-short-term-rates/html/index.en.html", "amtlich": true},
+    "inside-geldmarkt": {"name": "inside digital", "url": "https://www.inside-digital.de/news/tagesgeld-alternative-schluss-mit-zins-hopping"}
+  },
+  "anlagen": [
+    {
+      "id": "msci-world", "name": "MSCI World", "art": "etf", "kurz": "Große Firmen aus Industrieländern",
+      "text": {
+        "datum": "2026-12-24",
+        "satz": "Die US-Börsen sind am 24. Dezember gestiegen. US-Firmen machen den größten Teil des MSCI World aus.",
+        "passiert": [
+          "In den USA wurde am 24. Dezember nur verkürzt gehandelt. Der S&P 500, ein Index großer US-Firmen, schloss 0,71 Prozent höher.",
+          "Am Tag davor hatten die USA und China ihre Vereinbarung über niedrigere Zölle bis zum 10. Juli 2027 verlängert. Marktberichte nennen das als einen Grund für die steigenden Kurse.",
+          "Für den MSCI World selbst liegt uns für diesen Tag kein geprüfter Schlussstand vor. Deshalb nennen wir keinen."
+        ],
+        "heisst": [
+          "Der MSCI World fasst 1.249 große und mittlere Firmen aus 23 Industrieländern zusammen. US-Firmen haben darin ein Gewicht von 72,85 Prozent. Diese Angaben sind vom 30. November 2026.",
+          "Bewegen sich die US-Börsen, ist das im MSCI World deshalb deutlich zu sehen. Bei einem ETF in Euro zählt außerdem, wie sich der Dollar zum Euro verändert."
+        ],
+        "belege": {"0,71": ["marketscreener-us", "mlq-us"], "1.249": ["msci-world"], "23": ["msci-world"], "72,85": ["msci-world"]},
+        "quellen": ["msci-world", "marketscreener-us", "mlq-us", "spectrum-zoll"]
+      }
+    },
+    {"id": "ftse-all-world", "name": "FTSE All-World", "art": "etf", "kurz": "Firmen aus Industrie- und Schwellenländern"},
+    {
+      "id": "sp-500", "name": "S&P 500", "art": "etf", "kurz": "Große Firmen aus den USA",
+      "text": {
+        "datum": "2026-12-24",
+        "satz": "Der S&P 500 stieg am 24. Dezember um 0,71 Prozent. Es war ein verkürzter Handelstag.",
+        "passiert": [
+          "Der S&P 500 schloss am 24. Dezember bei rund 7.431 Punkten. Das sind 0,71 Prozent mehr als am Tag davor.",
+          "Marktberichte nennen zwei Gründe: Einige der größten Firmen legten zu. Außerdem hatten die USA und China am 23. Dezember ihre Vereinbarung über niedrigere Zölle bis zum 10. Juli 2027 verlängert."
+        ],
+        "heisst": [
+          "Der S&P 500 zeigt, wie sich die Kurse von 500 führenden US-Firmen zusammen bewegen. Sie machen etwa 80 Prozent vom Wert des US-Aktienmarkts aus.",
+          "Große Firmen haben darin mehr Gewicht als kleine. Bewegen sich wenige sehr große Firmen stark, bewegt sich der ganze Index mit. Punkte sind kein Geldbetrag, sie zeigen nur den Stand des Index."
+        ],
+        "belege": {"7.431": ["marketscreener-us", "mlq-us"], "0,71": ["marketscreener-us", "mlq-us"], "500": ["sp-500"], "80": ["sp-500"]},
+        "quellen": ["marketscreener-us", "mlq-us", "spectrum-zoll", "sp-500"]
+      }
+    },
+    {"id": "nasdaq-100", "name": "Nasdaq-100", "art": "etf", "kurz": "Große Firmen der US-Börse Nasdaq"},
+    {"id": "msci-em", "name": "MSCI Emerging Markets", "art": "etf", "kurz": "Firmen aus Schwellenländern"},
+    {"id": "ftse-dividende", "name": "FTSE All-World High Dividend", "art": "etf", "kurz": "Firmen mit höheren Ausschüttungen"},
+    {"id": "stoxx-600", "name": "STOXX Europe 600", "art": "etf", "kurz": "Firmen aus Europa"},
+    {
+      "id": "dax", "name": "DAX", "art": "etf", "kurz": "Die größten deutschen Börsenfirmen",
+      "text": {
+        "datum": "2026-12-23",
+        "satz": "Der DAX stieg am 23. Dezember um 1,41 Prozent. Seitdem ist die Börse über Weihnachten geschlossen.",
+        "passiert": [
+          "Der DAX schloss am 23. Dezember bei rund 26.306 Punkten, 1,41 Prozent höher als am Tag davor. Es war der fünfte Tag in Folge mit einem Plus.",
+          "Marktberichte nennen unter anderem billigeres Öl sowie höhere Kurse bei Banken und Autofirmen.",
+          "Am 24. und 25. Dezember wird in Frankfurt nicht gehandelt. Der nächste Handelstag ist der 28. Dezember."
+        ],
+        "heisst": [
+          "Der DAX fasst die 40 größten Firmen am deutschen Aktienmarkt zusammen. Sie machen etwa 80 Prozent vom Wert der deutschen Börsenfirmen aus.",
+          "Ein Plus im DAX heißt: Zusammengerechnet sind die Kurse dieser Firmen gestiegen. Einzelne Firmen können sich am selben Tag anders bewegen. Solange die Börse geschlossen ist, ändert sich der DAX nicht."
+        ],
+        "belege": {"1,41": ["aktiencheck-dax", "ariva-dax"], "26.306": ["aktiencheck-dax", "ariva-dax"], "40": ["boerse-dax"], "80": ["boerse-dax"]},
+        "quellen": ["aktiencheck-dax", "ariva-dax", "boerse-kalender", "boerse-dax"]
+      }
+    },
+    {
+      "id": "geldmarkt", "name": "Geldmarkt (€STR)", "art": "etf", "kurz": "Zins für Geld über Nacht",
+      "text": {
+        "datum": "2026-12-23",
+        "satz": "Der €STR stieg am 23. Dezember von 2,446 auf 2,697 Prozent. An diesem Tag trat die Zinserhöhung der EZB in Kraft.",
+        "passiert": [
+          "Die Europäische Zentralbank, kurz EZB, hatte am 17. Dezember höhere Zinsen beschlossen. Seit dem 23. Dezember liegt ihr Einlagensatz bei 2,75 Prozent, vorher waren es 2,50 Prozent. Das ist der Zins, den Banken für Geld bekommen, das sie über Nacht bei der EZB lassen.",
+          "Der €STR stieg am selben Tag von 2,446 auf 2,697 Prozent."
+        ],
+        "heisst": [
+          "Der €STR zeigt, zu welchem Zins sich Banken im Euroraum über Nacht Geld leihen. Er wird aufs Jahr gerechnet angegeben.",
+          "Ein Geldmarkt-ETF auf den €STR bildet diesen Zins nach, abzüglich seiner Kosten. Ist der Zins höher, wächst der Wert des ETFs schneller. Ist er niedriger, wächst er langsamer. Unter null würde der Wert sinken.",
+          "Ein Geldmarkt-ETF ist kein Bankkonto. Die gesetzliche Einlagensicherung gilt für ihn nicht."
+        ],
+        "belege": {"2,446": ["fred-estr"], "2,697": ["fred-estr"], "2,75": ["ezb-beschluss", "ezb-zinsen"], "2,50": ["ezb-zinsen"]},
+        "quellen": ["fred-estr", "ezb-beschluss", "ezb-zinsen", "ezb-estr", "inside-geldmarkt"]
+      }
+    },
+    {
+      "id": "nvidia", "name": "Nvidia", "art": "aktie", "kurz": "Computerchips, vor allem für KI",
+      "text": {
+        "datum": "2026-12-24",
+        "satz": "Die Aktie stieg am 24. Dezember um 0,72 Prozent. Am selben Tag kündigte Trump an, ein Gesetz zu KI-Chips zu unterschreiben.",
+        "passiert": [
+          "Nvidia schloss am 24. Dezember 0,72 Prozent höher. Am 23. Dezember war die Aktie um 4,36 Prozent gestiegen.",
+          "US-Präsident Trump sagte am 24. Dezember, dass er ein neues Gesetz unterschreiben wird. Es soll den Verkauf von KI-Chips und Maschinen zur Chipherstellung ins Ausland strenger regeln, vor allem nach China. Als darüber berichtet wurde, war es noch nicht unterschrieben."
+        ],
+        "heisst": [
+          "Nvidia baut Chips, um die es in diesem Gesetz geht. Strengere Regeln können beeinflussen, wohin die Firma verkaufen darf. Wie stark sich das auf ihr Geschäft auswirkt, ist offen.",
+          "Nvidia steckt auch im MSCI World. Dort hatte die Firma am 30. November 2026 ein Gewicht von 4,04 Prozent."
+        ],
+        "belege": {"0,72": ["mlq-us", "kalkine-nvidia"], "4,36": ["yahoo-nvidia", "benzinga-nvidia"], "4,04": ["msci-world"]},
+        "quellen": ["mlq-us", "kalkine-nvidia", "yahoo-nvidia", "benzinga-nvidia", "reuters-gesetz", "msci-world"]
+      }
+    },
+    {"id": "apple", "name": "Apple", "art": "aktie", "kurz": "iPhones und Computer"},
+    {"id": "microsoft", "name": "Microsoft", "art": "aktie", "kurz": "Windows, Office und Cloud"},
+    {"id": "alphabet", "name": "Alphabet", "art": "aktie", "kurz": "Die Firma hinter Google"},
+    {"id": "amazon", "name": "Amazon", "art": "aktie", "kurz": "Onlinehandel und Cloud"},
+    {"id": "tesla", "name": "Tesla", "art": "aktie", "kurz": "Elektroautos"},
+    {"id": "allianz", "name": "Allianz", "art": "aktie", "kurz": "Versicherungen"},
+    {"id": "sap", "name": "SAP", "art": "aktie", "kurz": "Programme für Firmen"},
+    {"id": "siemens", "name": "Siemens", "art": "aktie", "kurz": "Züge und Fabriktechnik"},
+    {"id": "muenchener-rueck", "name": "Münchener Rück", "art": "aktie", "kurz": "Versicherung für Versicherungen"},
+    {"id": "rheinmetall", "name": "Rheinmetall", "art": "aktie", "kurz": "Rüstung"}
+  ]
+}
