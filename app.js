@@ -76,7 +76,7 @@ function morgen() {
   const karte = a => `<a class="karte" href="#anlage/${esc(a.id)}"><h2>${esc(a.name)}</h2><p>${esc(a.text.satz)}</p>
     <div class="mehr"><span>${datum(a.text.datum)} · ${a.text.quellen.length} Quellen</span><b>Mehr</b></div></a>`;
   return { titel: 'Dein Morgen · Klarsee', html: geteilt(
-    `<h1 tabindex="-1">${gruss}</h1><p>Das ist zu deinen Anlagen passiert. Stand: ${datum(D.stand)}.</p>`,
+    `<h1 tabindex="-1">${gruss}</h1><p>Das ist zu deinen Anlagen passiert. Stand:&nbsp;${datum(D.stand).replaceAll(" ", "&nbsp;")}.</p>`,
     `${alter(D.stand) > 1 ? `<p class="hinweis">Diese Texte sind vom ${datum(D.stand)}. In der Testversion kommen noch nicht jeden Morgen neue.</p>` : ''}
     ${mit.length ? `<div class="karten">${mit.map(karte).join('')}</div>` : '<p class="hinweis">Zu deiner Auswahl gibt es in der Testversion noch keinen Text.</p>'}
     ${ohne.length ? `<section class="bald"><h2>Noch ohne Text</h2><ul>${ohne.map(a => `<li>${esc(a.name)}<span>kommt bald</span></li>`).join('')}</ul></section>` : ''}

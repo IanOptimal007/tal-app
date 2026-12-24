@@ -25,7 +25,7 @@ main{position:relative;z-index:2}
 .kopf{display:flex;flex-direction:column;justify-content:flex-end;padding:calc(84px + env(safe-area-inset-top)) 24px 30px;color:#fff;animation:auf .7s var(--weich) both}
 .kopf h1{font:400 clamp(2.125rem,9.4vw,2.875rem)/1.08 Newsreader,Georgia,serif;letter-spacing:-.018em;text-wrap:balance}
 .kopf p{margin-top:10px;max-width:34ch}
-@keyframes auf{from{opacity:0;transform:translateY(12px)}}
+@keyframes auf{from{opacity:.4;transform:translateY(12px)}}
 
 /* Ankommen */
 .start{display:flex;flex-direction:column;justify-content:space-between;min-height:100vh;min-height:100svh}
