@@ -147,15 +147,33 @@ if r and d:
             if t not in THEMEN: fehler(f'{n}: Thema "{t}" gibt es nicht')
     drin = {e.get('id') for e in r['ereignisse']}
     if any(x['id'] not in drin for x in d['nachrichten'] if (dt.date.fromisoformat(d['stand']) - dt.date.fromisoformat(x['datum'])).days <= 60): fehler('rueckblick.json ist nicht aktuell: werkzeug/rueckblick.py starten')
+tf = lade(os.path.join(W, 'tiefe.json'))
+if tf and d:  # Zahlen, Zusammenhaenge, Konkurrenz und Meinungen je Firma
+    for i, x in tf['anlagen'].items():
+        if i not in da: fehler(f'tiefe.json: "{i}" gibt es nicht')
+        if x['paar'] not in tf['paare'] or x['vergleich'] not in tf['vergleiche']: fehler(f'tiefe/{i}: paar oder vergleich fehlt')
+        elif i not in [z['id'] for z in tf['vergleiche'][x['vergleich']]['zeilen']]: fehler(f'tiefe/{i}: steht nicht im eigenen Vergleich')
+        if not x['meinungen']['dafuer'] or not x['meinungen']['dagegen']: fehler(f'tiefe/{i}: beide Seiten muessen zu Wort kommen')
+        for r in x['zahlen']['reihen']:
+            for w in r['werte']:
+                if len(w) > 2 and w[2] not in ('firma', 'markt'): fehler(f'tiefe/{i}/{r["name"]}: Prognose von wem?')
+    for n, x in [*tf['paare'].items(), *tf['vergleiche'].items(), *tf['anlagen'].items()]:
+        if not x.get('quellen'): fehler(f'tiefe/{n}: Quellen fehlen')
+    for x in tf['paare'].values():
+        for i in x['von'] + [j for e in x['kette'] for j in e['ids']]:
+            if i not in da: fehler(f'tiefe/paare: "{i}" gibt es nicht')
+        for e in x['ereignisse']: tag(e['datum'], 'tiefe/paare')
+    for t in d['termine']:
+        if t.get('firma') and t['firma'] not in tf['anlagen']: fehler(f'termine/{t["id"]}: firma steht nicht in tiefe.json')
 # Alles, was jemand liest: nichts Persoenliches, keine Empfehlung
 RAT = r'\b(kaufe?n? jetzt|nicht verkaufen|solltest|sollten Sie|musst du|du musst|empfehl\w*|lohnt sich|am besten|gute Nachricht|Kursziel\w*|dabei ?bleiben|durchhalten|passt zu dir|dein Plan|deinem Plan|geduld\w*|bessere (Wahl|Entscheidung)|guter Weg|günstig bewertet|unterbewertet|überbewertet|Einstiegschance\w*|Kaufgelegenheit\w*|jetzt halten|Analyst\w*|Kurspotenzial\w*)\b'
 PRIVAT = r'\b(Mama|Mutter|Muttertag|Ian|Mein Tal|Mein Depot|zweiter Kauf|Dein Weg)\b'
-for n in ('inhalt.json', 'anlagen.json', 'fakten.json', 'tage.json', 'firmen.json', 'rueckblick.json', 'werkzeug/fest.json', 'manifest.json'):
+for n in ('inhalt.json', 'anlagen.json', 'fakten.json', 'tage.json', 'firmen.json', 'rueckblick.json', 'tiefe.json', 'werkzeug/fest.json', 'manifest.json'):
     for p, t in texte(lade(os.path.join(W, n)) or {}):
         if p.endswith(('.url', 'hinweis')): continue
         if re.search(PRIVAT, t, re.I): fehler(f'{n} {p}: persoenlich? "{t[:80]}"')
         if re.search(RAT, t, re.I): fehler(f'{n} {p}: klingt nach Rat: "{t[:80]}"')
-for n in ('app.js', 'wahl.js', 'extra.js', 'index.html'):
+for n in ('app.js', 'wahl.js', 'extra.js', 'tiefe.js', 'index.html'):
     if 'depot-' in open(os.path.join(W, n), encoding='utf-8').read(): fehler(f'{n}: Speicher-Vorsatz "depot-" gehoert einer anderen Seite')
     if 'localStorage.clear' in open(os.path.join(W, n), encoding='utf-8').read(): fehler(f'{n}: nie den ganzen Speicher loeschen')
 for t in F: print('FEHLER  ', t)

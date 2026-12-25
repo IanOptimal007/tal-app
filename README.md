@@ -9,7 +9,8 @@ Eine Info-App für Menschen, die gerade anfangen, Geld anzulegen. Man wählt aus
 - Nur erklären, nie empfehlen, auch nicht zwischen den Zeilen. Kein Kaufen, Halten oder Verkaufen, keine Kursziele.
 - Pro Anlage ein Text für alle. Gefragt wird nur, welche Anlagen jemand hat. Keine Beträge, kein Konto.
 - Jede Zahl braucht eine geprüfte Quelle. Lieber keine Nachricht als eine falsche.
-- Nie Wörter wie „günstig bewertet“ oder „Einstiegschance“, keine Urteile von Analysten, Ampeln, Ranglisten oder Bankprognosen.
+- Nie Wörter wie „günstig bewertet“ oder „Einstiegschance“, keine Kaufurteile von Analysten, Ampeln oder Ranglisten.
+- Erlaubt sind belegte Angaben mit Quelle und Datum zu Firmenzahlen, Prognosen der Firma, Erwartungen des Marktes und zur Stimmung, damit man es selbst einschätzen kann. Zuversicht und Zweifel stehen immer nebeneinander.
 - Keine Kurs- und Indextabellen, keine genauen Anteile der Firmen in ETFs. Die Rechte daran sind nicht geklärt.
 - Es bleibt gut sichtbar, dass Texte und Stimme mit KI entstehen.
 - Nichts Persönliches. Der Ordner und die Seite sind öffentlich.
@@ -27,6 +28,7 @@ Die App ist eine eigenständige Kopie der Seite in mein-depot. Die wird von hier
 | `anlagen.json` | Feste Seiten der Anlagen: Erklärung, Kosten, Kennungen, Themen. Ändert sich selten |
 | `inhalt.json` | Was sich täglich ändert: `lage` je Anlage, Nachrichten, Termine, dazu Wissen und Tagebuch |
 | `firmen.json` | Welche bekannten Firmen in mehreren Anlagen stecken, nur Namen und keine Anteile |
+| `tiefe.json` | Mehr Tiefe je Firma: Zusammenhänge, Zahlen, Erwartungen, Konkurrenz, Meinungen |
 | `fakten.json` | Fakt des Tages |
 | `tage.json` | Besondere Tage und die Sätze des Schneemanns |
 | `landschaften.json` | Jahreszeiten, Bilder, Farben, Tippflächen |
@@ -45,7 +47,15 @@ Die App ist eine eigenständige Kopie der Seite in mein-depot. Die wird von hier
 - `gruppe`: welt, region, dividende, thema, zins, rohstoff, krypto, aktie-de, aktie-eu, aktie-us oder aktie-asien, darin nach dem Alphabet. `bei` ist der Name im Satz zur Lage („beim DAX“). `vielLos` nur bei wichtigen Nachrichten oder starken Schwankungen.
 - `suche` enthält weitere Wörter für das Suchfeld. `kennungen` nennt ISIN, WKN und Kürzel. Verschiedene ETFs auf denselben Index stehen bei einer Anlage und führen zur selben Seite. Fehlt WKN oder Kürzel, ist es nicht belegt.
 - Neue Anlage: Eintrag in `anlagen.json` mit `themen`, dazu `lage` in `inhalt.json`. Passende Nachrichten und Termine findet die App über die Themen.
+- „Wer hängt noch dran?“ auf einer Nachricht zeigt bis zu drei Einzelaktien aus `fuer`, die man nicht ausgewählt hat. Die Reihenfolge in `fuer` zählt. Deshalb Rivalen und Zulieferer mit eigenem Satz nach vorn stellen.
 - Termine ohne festen Tag bekommen `ungefaehr` („Ende Januar“). `datum` dient dann nur zum Sortieren und Ausblenden.
+
+### Mehr Tiefe je Firma
+
+- `tiefe.json` hat drei Teile. `anlagen` enthält je Firma `zahlen`, `ausblick`, `meinungen` und `quellen` und verweist auf ein `paar` und einen `vergleich`. `paare` zeigt zwei Rivalen an denselben Tagen (Schlusskurse in Prozent, mit Quelle). `vergleiche` ist die Tabelle einer Branche und gilt für alle Firmen darin.
+- Eine Zahl mit `firma` ist eine Prognose der Firma, mit `markt` eine Schätzung des Marktes. Beides erscheint gestreift. Die vierte Stelle ist die Spanne nach oben und unten.
+- Ein Termin mit `firma` zeigt die Erwartungen auch auf seiner Seite.
+- Nach neuen Quartalszahlen anpassen: `zahlen`, `ausblick` und die Zeile der Firma im `vergleich`. Fehlt eine Firma, bleibt ihre Seite einfach kürzer.
 
 Vor jedem Veröffentlichen: `python3 werkzeug/pruefen.py <alte inhalt.json>`
 
@@ -58,6 +68,7 @@ Vor jedem Veröffentlichen: `python3 werkzeug/pruefen.py <alte inhalt.json>`
 - `app.js`, `app.css`: Seiten, Auswahl und Gestaltung. Ab 960 Pixel Breite gilt die Klasse `breit` (MacBook).
 - Startbildschirm: `#auftakt` in `index.html`, Ablauf in `Intro` (`app.js`), Bewegung in `app.css`. Er läuft bei jedem Öffnen der Startseite rund drei Sekunden, Antippen überspringt ihn. Nicht bei Links auf eine einzelne Seite und nicht bei „Bewegung reduzieren“.
 - `wahl.js`: Auswahl der Anlagen mit Suche, Gruppen und Kennungen
+- `tiefe.js`: Zahlen, Zusammenhänge und Konkurrenz aus `tiefe.json`
 - `extra.js`: Firmen in mehreren Anlagen, Tagebuch, Vorlesen
 - `winter.js` Schneefall und Rauch, `schneehaus.js` Schnee zum Anfassen, `leben.js` Fensterlicht, Briefkasten, Fuchs, Sternschnuppe, `himmel.js` Polarlicht, Vögel, Schlitten, `feuerwerk.js` Silvester
 - `bilder/winter`: Handybilder 1000 x 1450. `bilder/winter/weit`: Panorama, 2,55 Handybilder breit. Das Handybild liegt darin deckungsgleich ab 0,8 Breiten von links.

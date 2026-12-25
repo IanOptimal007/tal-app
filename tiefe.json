@@ -1,0 +1,660 @@
+{
+ "hinweis": "Zahlen, Konkurrenz und Zusammenhänge je Firma. Aufbau steht im README. Jede Zahl braucht eine Quelle, keine Kursziele und kein Kaufen oder Verkaufen.",
+ "paare": {
+  "nvidia-amd": {
+   "von": [
+    "a-nvidia",
+    "a-amd"
+   ],
+   "namen": [
+    "Nvidia",
+    "AMD"
+   ],
+   "intro": "Nvidia und AMD verkaufen beide Chips für künstliche Intelligenz. Mal gewinnt der eine, wenn der andere stolpert. Mal fallen beide zusammen. Diese fünf Tage zeigen den Unterschied.",
+   "ereignisse": [
+    {
+     "datum": "2026-11-12",
+     "titel": "Nvidia-Chef Jensen Huang tritt zurück",
+     "werte": [
+      -4.3,
+      5.9
+     ],
+     "satz": "Das Problem hatte nur Nvidia. Viele setzten darauf, dass Kunden zur Konkurrenz wechseln. Am Tag danach gab AMD aber 8,8 Prozent ab."
+    },
+    {
+     "datum": "2026-11-18",
+     "titel": "Nvidia hat Rekordzahlen gezeigt",
+     "werte": [
+      -2.9,
+      5.3
+     ],
+     "satz": "Der Umsatz war höher als erwartet, trotzdem fiel der Kurs. Nvidia rechnet damit, dass von jedem Verkauf künftig etwas weniger übrig bleibt. Ob das der Grund war, ist nicht sicher."
+    },
+    {
+     "datum": "2026-11-20",
+     "titel": "Bericht über eine Prüfung bei Nvidia",
+     "werte": [
+      -14.0,
+      -13.2
+     ],
+     "satz": "Medien schrieben, die Börsenaufsicht sehe sich die Bücher von Nvidia an. Diesmal fiel fast die ganze Chipbranche mit. Einen einzigen gesicherten Grund gibt es nicht."
+    },
+    {
+     "datum": "2026-11-23",
+     "titel": "Jensen Huang kommt zurück",
+     "werte": [
+      31,
+      7
+     ],
+     "satz": "Nvidia sprang um rund 31 Prozent. AMD stieg mit, aber viel weniger. Ein Grund dafür kann sein, dass die Krise beim Rivalen vorbei schien."
+    },
+    {
+     "datum": "2026-12-22",
+     "titel": "Neues Chip-Gesetz in den USA",
+     "werte": [
+      -4.6,
+      -5.8
+     ],
+     "satz": "Das Gesetz gilt für alle, die starke KI-Chips verkaufen. Deshalb half es AMD nicht, dass auch Nvidia betroffen ist."
+    }
+   ],
+   "merke": "Frag bei einer Nachricht zuerst, wen sie trifft. Hat nur eine Firma ein Problem, kann das der Konkurrenz helfen. Trifft es die ganze Branche, fallen oft alle. Eine feste Regel ist das nicht.",
+   "kette": [
+    {
+     "titel": "TSMC baut für beide",
+     "text": "Nvidia und AMD entwerfen ihre Chips nur. Die wichtigsten baut TSMC aus Taiwan. Fällt TSMC aus, haben beide ein Problem. Wechselt ein Kunde nur von Nvidia zu AMD, verdient TSMC trotzdem.",
+     "ids": [
+      "a-tsmc"
+     ]
+    },
+    {
+     "titel": "Die größten Kunden sind auch Rivalen",
+     "text": "Google und Amazon kaufen Chips ein und entwickeln zugleich eigene. Google arbeitet dafür mit Broadcom. Jeder eigene Chip ist einer, den Nvidia oder AMD nicht verkauft.",
+     "ids": [
+      "a-alphabet",
+      "a-amazon",
+      "a-broadcom"
+     ]
+    },
+    {
+     "titel": "Alle hängen am selben Geldhahn",
+     "text": "Bezahlt wird das von wenigen Firmen, die sehr viel Geld in KI stecken. Sparen sie, trifft es Nvidia, AMD, Broadcom und TSMC zugleich. Wer mehrere davon hat, spürt es dann mehrfach.",
+     "ids": [
+      "a-microsoft",
+      "a-meta"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Ventura, 12. November (Englisch)",
+     "url": "https://www.venturasecurities.com/news/other/nvidia-shares-crash-amd-broadcom-up-nearly-6/"
+    },
+    {
+     "name": "EdgeX, 13. November (Englisch)",
+     "url": "https://pro.edgex.exchange/en-US/news/article/amd-stock-sinks-chip-rally-falters-after-huang-exit"
+    },
+    {
+     "name": "Techi, 18. November (Englisch)",
+     "url": "https://www.techi.com/nvidia-stock-falls-day-after-earnings-ten-report-record/"
+    },
+    {
+     "name": "If You Spent, 20. November (Englisch)",
+     "url": "https://news.ifyouspent.com/en/news/chip-stocks-plunge-semiconductor-index-november-20-2026-explained"
+    },
+    {
+     "name": "SentiSight, 23. November (Englisch)",
+     "url": "https://www.sentisight.ai/ai-stocks-reaction-jensen-huang-nvidia-return/"
+    },
+    {
+     "name": "24/7 Wall St., 22. Dezember (Englisch)",
+     "url": "https://247wallst.com/investing/2026/12/23/nvidia-fell-4-6-and-amd-dropped-5-8-should-investors-buy-the-ai-chip-sell-off-heading-into-2027/"
+    },
+    {
+     "name": "Wccftech zu TSMC (Englisch)",
+     "url": "https://wccftech.com/while-nvidia-and-amd-compete-fiercely-in-the-ai-wars-its-tsmc-which-is-actually-playing-on-both-sides/"
+    },
+    {
+     "name": "Tom’s Hardware zu eigenen KI-Chips (Englisch)",
+     "url": "https://www.tomshardware.com/tech-industry/semiconductors/custom-ai-asics-examined-from-broadcom-to-mtia"
+    }
+   ]
+  }
+ },
+ "vergleiche": {
+  "ki-chips": {
+   "stand": "Letztes gemeldetes Quartal, je nach Firma bis Ende September, Oktober oder Anfang November 2026. KGV vom 9. Dezember 2026.",
+   "zeilen": [
+    {
+     "id": "a-nvidia",
+     "name": "Nvidia",
+     "umsatz": 115.8,
+     "plus": 103,
+     "bleibt": 67,
+     "kgv": 13
+    },
+    {
+     "id": "a-broadcom",
+     "name": "Broadcom",
+     "umsatz": 35.4,
+     "plus": 97,
+     "bleibt": 55,
+     "kgv": 27
+    },
+    {
+     "id": "a-intel",
+     "name": "Intel",
+     "umsatz": 16.5,
+     "plus": 21,
+     "bleibt": 15,
+     "kgv": 37
+    },
+    {
+     "id": "a-amd",
+     "name": "AMD",
+     "umsatz": 13.4,
+     "plus": 45,
+     "bleibt": 21,
+     "kgv": 52
+    }
+   ],
+   "lesen": [
+    [
+     "Bleibt übrig",
+     "So viel bleibt von 100 Dollar Umsatz nach allen laufenden Kosten. Je mehr, desto stärker kann eine Firma Preise senken, ohne Verlust zu machen."
+    ],
+    [
+     "KGV",
+     "Der Kurs geteilt durch den Gewinn, den der Markt für ein Jahr erwartet. Ein hohes KGV heißt: Hier ist schon viel Wachstum eingerechnet. Bleibt es aus, ist die Fallhöhe größer. Ein niedriges heißt oft: Viele zweifeln, dass es so weitergeht. Je nach Rechenweise kommen andere Werte heraus, bei Nvidia am selben Tag auch 9."
+    ]
+   ],
+   "anteil": {
+    "titel": "Wer liefert die Rechenleistung für KI?",
+    "satz": "Anteil an der verkauften Rechenleistung im Frühjahr 2026, geschätzt von Epoch AI.",
+    "werte": [
+     [
+      "Nvidia",
+      63
+     ],
+     [
+      "Google",
+      25
+     ],
+     [
+      "Amazon",
+      5
+     ],
+     [
+      "AMD",
+      4
+     ],
+     [
+      "Huawei",
+      3
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Nvidia, Quartal bis Oktober 2026 (Englisch)",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
+    },
+    {
+     "name": "AMD bei der SEC, Quartal bis September 2026 (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm"
+    },
+    {
+     "name": "Broadcom bei der SEC (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+    },
+    {
+     "name": "Intel, Mitteilung bei Finviz (Englisch)",
+     "url": "https://finviz.com/news/412059/intel-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "XTB mit Daten von LSEG, KGV (Englisch)",
+     "url": "https://www.xtb.com/en/market-analysis/are-semiconductor-stocks-cheap-13-leaders-compared"
+    },
+    {
+     "name": "Epoch AI, Rechenleistung (Englisch)",
+     "url": "https://epoch.ai/graphs/ai-chip-market-share-by-designer"
+    }
+   ]
+  }
+ },
+ "anlagen": {
+  "a-nvidia": {
+   "paar": "nvidia-amd",
+   "vergleich": "ki-chips",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Okt 25",
+        57.0
+       ],
+       [
+        "Jan 26",
+        68.1
+       ],
+       [
+        "Apr 26",
+        81.6
+       ],
+       [
+        "Jul 26",
+        96.2
+       ],
+       [
+        "Okt 26",
+        115.8
+       ],
+       [
+        "Jan 27",
+        130.0,
+        "firma",
+        3.9
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. In einem Jahr hat er sich verdoppelt. 107,6 von 115,8 Milliarden kamen zuletzt aus Rechenzentren. Das laufende Quartal hat eine Woche mehr als sonst. Ein Teil vom erwarteten Plus kommt daher."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Okt 25",
+        31.9
+       ],
+       [
+        "Jan 26",
+        43.0
+       ],
+       [
+        "Apr 26",
+        58.3
+       ],
+       [
+        "Jul 26",
+        59.7
+       ],
+       [
+        "Okt 26",
+        65.3
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Im Quartal bis April steckte ein Sondereffekt: Beteiligungen an anderen Firmen wurden 15,9 Milliarden mehr wert. Mit dem Verkauf von Chips hat das nichts zu tun."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (Bruttomarge)",
+      "werte": [
+       [
+        "Okt 25",
+        73.4
+       ],
+       [
+        "Jan 26",
+        75.0
+       ],
+       [
+        "Apr 26",
+        74.9
+       ],
+       [
+        "Jul 26",
+        75.0
+       ],
+       [
+        "Okt 26",
+        74.8
+       ],
+       [
+        "Jan 27",
+        71.5,
+        "firma",
+        0.5
+       ]
+      ],
+      "satz": "Die Bruttomarge zeigt, was nach den Kosten der Herstellung übrig bleibt. Nvidia erwartet nun 71 bis 72 Prozent. Genau hier schauen viele hin, denn eine sinkende Marge kann heißen, dass Bauteile teurer werden oder die Konkurrenz drückt."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Geschäftsjahr, Ende im Januar",
+      "werte": [
+       [
+        "2025",
+        130.5
+       ],
+       [
+        "2026",
+        215.9
+       ],
+       [
+        "2027",
+        423.8,
+        "markt"
+       ],
+       [
+        "2028",
+        727.0,
+        "markt"
+       ]
+      ],
+      "satz": "Die gestreiften Jahre sind Schätzungen des Marktes vom 4. Dezember. Für das Jahr bis Januar 2028 liegen sie zwischen 546 und 778 Milliarden. So weit gehen die Meinungen auseinander."
+     }
+    ]
+   },
+   "ausblick": {
+    "zuletzt": {
+     "erwartet": 108.7,
+     "gemeldet": 115.8
+    },
+    "naechstes": {
+     "quartal": "bis Januar 2027",
+     "firma": "126 bis 134",
+     "markt": "131"
+    },
+    "satz": "Der Markt erwartet etwa das, was Nvidia selbst ankündigt. Für den Kurs zählt deshalb weniger, ob die Zahlen gut sind. Es zählt, ob sie besser oder schlechter sind als erwartet.",
+    "fragen": [
+     [
+      "Hält die Marge?",
+      "Angekündigt sind 71 bis 72 Prozent. Weniger wäre eine Überraschung."
+     ],
+     [
+      "Was sagt Nvidia zum Frühjahr?",
+      "Der Markt rechnet für das Quartal bis April mit rund 148 Milliarden Umsatz."
+     ],
+     [
+      "Wie viele Kunden tragen das Geschäft?",
+      "Zuletzt kamen 36 Prozent vom Umsatz von nur drei direkten Kunden."
+     ]
+    ],
+    "andere": "Die Zahlen von Nvidia sind auch für andere wichtig. Bestellen die Kunden mehr, kann das auch TSMC helfen. Verliert Nvidia Aufträge an Rivalen, können AMD und Broadcom profitieren. Geben die Kunden insgesamt weniger aus, trifft es alle."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Die Nachfrage ist da",
+      "Nvidia erwartet weiter Wachstum und rechnet dabei ohne Chips für Rechenzentren in China."
+     ],
+     [
+      "Viel Sorge steckt schon im Kurs",
+      "Das KGV lag am 9. Dezember nahe am tiefsten Stand seit fünf Jahren."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Die Erwartungen sind sehr hoch",
+      "Manche Fachleute halten die Gewinnschätzungen für 2027 und 2028 für zu hoch."
+     ],
+     [
+      "Unruhe an der Spitze",
+      "Rücktritt und Rückkehr des Chefs haben Vertrauen gekostet. S&P hat deshalb die Kreditnote gesenkt."
+     ],
+     [
+      "Große Kunden bauen selbst",
+      "Google liefert laut Epoch AI schon ein Viertel der Rechenleistung für KI mit eigenen Chips."
+     ]
+    ],
+    "privat": "Im November fiel die Aktie um 25,5 Prozent. Private Anleger kauften trotzdem für 4,4 Milliarden Dollar mehr Aktien, als sie verkauften. Anfang Dezember ließ das nach: von 219 auf 123 Millionen Dollar am Tag.",
+    "privatHinweis": "Das zeigt, was viele tun. Ob es richtig ist, zeigt es nicht."
+   },
+   "quellen": [
+    {
+     "name": "Nvidia, Quartal bis Oktober 2026 (Englisch)",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
+    },
+    {
+     "name": "Nvidia, Geschäftsjahr bis Januar 2026 (Englisch)",
+     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2026/default.aspx"
+    },
+    {
+     "name": "Nvidia, Quartal bis April 2026 (Englisch)",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2027"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/NVDA/analysis"
+    },
+    {
+     "name": "24/7 Wall St., erwartet und gemeldet (Englisch)",
+     "url": "https://247wallst.com/cards/nvidia-q3-2027-earnings-nvda-01m7nph36m2fmpwcfatxg16f2z"
+    },
+    {
+     "name": "FourWeekMBA, größte Kunden (Englisch)",
+     "url": "https://fourweekmba.com/ai-nvidia-top-3-direct-customers-36-percent-q3-revenue/"
+    },
+    {
+     "name": "TIKR, Sorgen und KGV (Englisch)",
+     "url": "https://www.tikr.com/blog/chip-earnings-estimates-are-just-too-high-for-2027-per-a-closing-bell-guest-nvidia-and-amd-have-more-downside"
+    },
+    {
+     "name": "onvista, Kreditnote",
+     "url": "https://www.onvista.de/news/2026/12-23-s-p-senkt-bonitaetsnote-fuer-nvidia-sorgen-ueber-unternehmensfuehrung-0-20-26596247"
+    },
+    {
+     "name": "Axios, private Anleger (Englisch)",
+     "url": "https://axios.com/2026/12/07/schwab-retail-investors-november"
+    },
+    {
+     "name": "Aktiencheck mit Daten von Vanda",
+     "url": "https://aktiencheck.de/artikel/privatanleger-nachkaeufe-nvidia-anthropic-sandisk-spacex-alphabet-bilanz"
+    }
+   ]
+  },
+  "a-amd": {
+   "paar": "nvidia-amd",
+   "vergleich": "ki-chips",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        9.2
+       ],
+       [
+        "Dez 25",
+        10.3
+       ],
+       [
+        "Mär 26",
+        10.3
+       ],
+       [
+        "Jun 26",
+        11.5
+       ],
+       [
+        "Sep 26",
+        13.4
+       ],
+       [
+        "Dez 26",
+        17.0,
+        "firma",
+        0.5
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt waren es 45 Prozent mehr als ein Jahr davor. Rechenzentren brachten 8,5 Milliarden, fast doppelt so viel wie im Vorjahr. Chips für Spiele fielen dagegen um 40 Prozent."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        1.2
+       ],
+       [
+        "Dez 25",
+        1.5
+       ],
+       [
+        "Mär 26",
+        1.4
+       ],
+       [
+        "Jun 26",
+        2.3
+       ],
+       [
+        "Sep 26",
+        2.4
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. AMD gibt großen KI-Kunden Rechte auf eigene Aktien, damit sie bestellen. Das kostete im letzten Quartal rund 1,1 Milliarden Dollar Gewinn, ohne dass Geld floss."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (Bruttomarge)",
+      "werte": [
+       [
+        "Sep 25",
+        52
+       ],
+       [
+        "Dez 25",
+        54
+       ],
+       [
+        "Mär 26",
+        53
+       ],
+       [
+        "Jun 26",
+        54
+       ],
+       [
+        "Sep 26",
+        54
+       ]
+      ],
+      "satz": "Die Bruttomarge zeigt, was nach den Kosten der Herstellung übrig bleibt. Bei Nvidia sind es rund 75 Prozent. Ein so großer Abstand kann zeigen, dass der Marktführer höhere Preise verlangen kann."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2024",
+        25.8
+       ],
+       [
+        "2025",
+        34.6
+       ],
+       [
+        "2026",
+        52.2,
+        "markt"
+       ],
+       [
+        "2027",
+        95.8,
+        "markt"
+       ]
+      ],
+      "satz": "Die gestreiften Jahre sind Schätzungen des Marktes vom 3. Dezember. AMD selbst rechnet für 2027 mit mehr als 80 Prozent Wachstum. Der Markt hat das also schon eingerechnet."
+     }
+    ]
+   },
+   "ausblick": {
+    "zuletzt": {
+     "erwartet": 13.1,
+     "gemeldet": 13.4
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "16,5 bis 17,5",
+     "markt": "16,1",
+     "marktHinweis": "Stand Oktober, vor der Ankündigung von AMD"
+    },
+    "satz": "AMD hat mehr angekündigt, als der Markt vorher erwartet hatte. Damit liegt die Latte jetzt höher. Für den Kurs zählt, ob die Zahlen besser oder schlechter sind als erwartet.",
+    "fragen": [
+     [
+      "Kommen die neuen KI-Rechner an?",
+      "AMD liefert sein System Helios seit Herbst aus, unter anderem an OpenAI, Meta und Microsoft."
+     ],
+     [
+      "Bleibt es bei mehr als 80 Prozent für 2027?",
+      "Das hat die Finanzchefin Anfang Dezember bestätigt."
+     ],
+     [
+      "Wie schwach wird das Geschäft mit PCs?",
+      "AMD plant für 2027 mit deutlich weniger verkauften PCs."
+     ]
+    ],
+    "andere": "Gewinnt AMD große KI-Kunden, kann das Nvidia Aufträge kosten. TSMC baut die Chips für beide und verdient in jedem Fall mit. Schwache Zahlen bei PCs können auch ein Zeichen für Intel sein."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Klein gegen groß",
+      "AMD liefert laut Epoch AI erst 4 Prozent der Rechenleistung für KI. Wer zuversichtlich ist, sieht darin viel Platz zum Wachsen."
+     ],
+     [
+      "Namhafte Kunden",
+      "OpenAI, Meta, Microsoft, Oracle und Anthropic nutzen das neue System. Wer zuversichtlich ist, sieht darin ein Zeichen: Sie wollen nicht nur von Nvidia abhängen."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Es muss sehr viel klappen",
+      "Der Markt erwartet, dass sich der Gewinn je Aktie 2027 mehr als verdoppelt. Schon ein kleiner Rückstand kann den Kurs treffen."
+     ],
+     [
+      "Wenig Geld bleibt hängen",
+      "Nach allen Ausgaben blieben im letzten Quartal 0,6 Milliarden Dollar in der Kasse, ein halbes Jahr davor waren es 2,6."
+     ],
+     [
+      "Kunden mit geliehenem Geld",
+      "Einige KI-Firmen müssen das Geld für die bestellten Chips erst noch auftreiben."
+     ]
+    ],
+    "privat": "Als AMD um den 10. November stark stieg, war die Stimmung im Forum Stocktwits „extrem zuversichtlich“. Zehn Tage später fiel die Aktie an einem einzigen Tag um 13,2 Prozent. Neuere geprüfte Zahlen zu privaten Anlegern haben wir für AMD nicht gefunden.",
+    "privatHinweis": "Die Stimmung in Foren kann schnell kippen. Wie es weitergeht, zeigt sie nicht."
+   },
+   "quellen": [
+    {
+     "name": "AMD bei der SEC, Quartal bis September 2026 (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm"
+    },
+    {
+     "name": "AMD, Quartal bis März 2026 (Englisch)",
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1284/amd-reports-first-quarter-2026-financial-results"
+    },
+    {
+     "name": "AMD, Jahr 2025 (Englisch)",
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1276/amd-advances-ai-leadership-with-new-instinct-gpus-and-epyc-cpus"
+    },
+    {
+     "name": "Finviz, Stärken und Schwächen (Englisch)",
+     "url": "https://finviz.com/news/415034/amds-modest-beat-gives-way-to-a-much-bigger-2027-outlook-while-pc-weakness-and-thin-free-cash-flow-test-the-story"
+    },
+    {
+     "name": "TIKR, Ausblick auf 2027 (Englisch)",
+     "url": "https://www.tikr.com/blog/amds-cfo-expects-revenue-to-grow-more-than-80-in-2027-heres-what-the-stock-prices-in"
+    },
+    {
+     "name": "TIKR, Sorgen (Englisch)",
+     "url": "https://www.tikr.com/blog/chip-earnings-estimates-are-just-too-high-for-2027-per-a-closing-bell-guest-nvidia-and-amd-have-more-downside"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/AMD/analysis"
+    },
+    {
+     "name": "Stocktwits, Stimmung (Englisch)",
+     "url": "https://stocktwits.com/news-articles/markets/equity/amd-stock-michael-burry-wont-touch-nvidia-headline-trade/cNGu40nR97l"
+    }
+   ]
+  }
+ }
+}

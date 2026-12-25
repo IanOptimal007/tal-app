@@ -23,6 +23,7 @@
    "datum": "2026-12-24",
    "satz": "Der Kurs von Nvidia fiel erst um 4,6 Prozent und stieg am nächsten Tag um 4,4 Prozent.",
    "fuer": [
+    "a-amd",
     "a-halbleiter",
     "a-kietf",
     "a-nasdaq",
@@ -69,6 +70,8 @@
     "a-allworld",
     "a-alphabet",
     "a-amazon",
+    "a-amd",
+    "a-broadcom",
     "a-dax",
     "a-em",
     "a-europa",

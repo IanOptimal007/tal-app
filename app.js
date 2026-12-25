@@ -467,7 +467,12 @@ function nachricht(n) {
   const m = meine(n);
   return block('Was ist passiert?', n.passiert) + block('Was bedeutet das?', n.bedeutet)
     + (m.length ? `<div class="block box meins"><h2>Für deine Anlagen</h2>${m.map(a => `<div><h3>${esc(a.titel)}</h3>${p(satzFuer(n, a))}</div>`).join('')}</div>` : '<div class="block box"><p>Diese Nachricht betrifft keine der Anlagen, die du ausgewählt hast.</p></div>')
-    + quellen(n.quellen);
+    + haengtDran(n) + quellen(n.quellen);
+}
+/* Zusammenhänge: Firmen mit eigenem Satz zu dieser Nachricht, die man nicht ausgewählt hat. Höchstens drei */
+function haengtDran(n) {
+  const g = auswahl(), l = D.anlagen.filter(a => a.gruppe.startsWith('aktie') && n.fuer?.[a.id] && !g.includes(a.id)).sort((a, b) => Object.keys(n.fuer).indexOf(a.id) - Object.keys(n.fuer).indexOf(b.id)).slice(0, 3);
+  return l.length ? `<div class="block box meins"><h2>Wer hängt noch dran?</h2>${l.map(a => `<div><h3><a href="#${esc(a.id)}">${esc(a.titel)}</a></h3>${p(n.fuer[a.id])}</div>`).join('')}</div>` : '';
 }
 /* Rückblick: was bei einer Anlage in den letzten Wochen los war. Aktuelle Nachrichten kommen von selbst dazu,
    ältere stehen in rueckblick.json. Was nur wenige Anlagen betrifft, geht vor. Ohne Ereignis bleibt der feste Satz. */
@@ -488,13 +493,14 @@ function seite(id) {
   if (n) return ['heute', n.titel, `<div id="n-text">${nachricht(n)}</div>`, `<p class="wann">${datumJahr(n.datum)}</p>`];
   if (t) { const m = meine(t); return ['termine', t.titel,
     (g => g ? box('Das hat sich geändert', `<dl><div class="war"><dt>Vorher</dt><dd>${esc(g.vorher)}</dd></div><div><dt>Jetzt</dt><dd>${esc(g.jetzt)}</dd></div></dl>${p(g.warum)}`) : '')((D.geaendert || []).find(g => g.ziel === id && -abstand(g.datum) <= 90))
-    + block('Worum geht es?', t.worum) + box('Wenn es ruhig läuft', p(t.gut)) + box('Wenn es anders kommt', p(t.wenigerGut))
+    + block('Worum geht es?', t.worum) + box('Wenn es ruhig läuft', p(t.gut)) + box('Wenn es anders kommt', p(t.wenigerGut)) + Tiefe.termin(t.firma)
     + (m.length ? box('Das betrifft bei dir', `<div class="chips">${m.map(a => `<span>${esc(a.titel)}</span>`).join('')}</div>`) : '') + quellen(t.quellen),
     `<p class="wann" data-lies="${esc(wannText(t))}">${esc(wannText(t))}${t.ungefaehr ? '' : abstand(t.datum) >= 0 ? `<br>${inTagen(t.datum)}` : '<br>Schon vorbei'}</p>`]; }
   if (a) {
     const termine = D.termine.filter(x => trifft(x, a) && abstand(x.datum) >= 0).sort((x, y) => weite(x) - weite(y) || (x.datum > y.datum ? 1 : -1)).slice(0, 4).sort((x, y) => x.datum > y.datum ? 1 : -1);
     const zeile = (x, d) => `<a href="#${esc(x.id)}"><small>${d}</small><b>${esc(x.titel)}</b></a>`;
-    return ['anlagen', a.titel, block('Wie ist die Lage?', a.zeile) + box('Was ist das?', p(a.was)) + box('Was steckt drin?', p(a.drin))
+    const tf = Tiefe.seite(id);
+    return ['anlagen', a.titel, block('Wie ist die Lage?', a.zeile) + (tf ? Tiefe.sprung : '') + box('Was ist das?', p(a.was)) + tf + box('Was steckt drin?', p(a.drin))
       + (a.kosten ? box('Was kostet das im Jahr?', p(a.kosten)) : '') + (a.ausschuettung ? box('Wird etwas ausgezahlt?', p(a.ausschuettung)) : '')
       + rueckblick(a)
       + `<div class="block box ansteht"><h2>Was steht an?</h2>${termine.length ? `<div class="verweise">${termine.map(x => zeile(x, wann(x) + (x.unbestaetigt && !x.ungefaehr ? ', noch offen' : ''))).join('')}</div>` : '<p>Gerade steht kein Termin fest.</p>'}</div>`
@@ -645,11 +651,11 @@ const lade = f => fetch(f, { cache: 'no-cache' }).then(r => { if (!r.ok) throw n
 // Dieselbe Bedingung steht in index.html: Startbildschirm bei jedem Öffnen der Startseite, nicht bei Links auf eine einzelne Seite
 const auftakt = document.documentElement.classList.contains('start');
 if (auftakt) Intro.zeige(); else $('zoom').classList.add('heran');
-Promise.all([...['inhalt', 'landschaften', 'fakten', 'tage', 'anlagen'].map(f => lade(f + '.json')), lade('firmen.json').catch(() => null), lade('rueckblick.json').catch(() => null)]).then(([d, l, f, b, a, firmen, rueck]) => {
+Promise.all([...['inhalt', 'landschaften', 'fakten', 'tage', 'anlagen'].map(f => lade(f + '.json')), lade('firmen.json').catch(() => null), lade('rueckblick.json').catch(() => null), lade('tiefe.json').catch(() => null)]).then(([d, l, f, b, a, firmen, rueck, tief]) => {
   d.rueckblick = rueck?.ereignisse || [];
   // Feste Seite und tägliche Lage gehören zusammen
   d.anlagen = a.anlagen.map(x => { const g = d.lage[x.id] || {}; return { ...x, ...g, quellen: [...(g.quellen || []), ...x.quellen] }; });
-  Extra.laden(firmen); D = d; Wahl.laden({ anlagen: d.anlagen, gruppen: GRUPPEN, gewaehlt: auswahl, fertig: gewaehlt }); L = l; F = f; B = b; auffrischen(); weg();
+  Extra.laden(firmen); Tiefe.laden(tief, d.anlagen); D = d; Wahl.laden({ anlagen: d.anlagen, gruppen: GRUPPEN, gewaehlt: auswahl, fertig: gewaehlt }); L = l; F = f; B = b; auffrischen(); weg();
   if (auftakt && location.hash !== '#willkommen') Intro.spiele();
 }).catch(e => {
   console.error(e); Intro.ende(true);

@@ -17,6 +17,8 @@
    "bedeutet": "Firmen, die solche Chips oder Maschinen dafür bauen, könnten weniger nach China verkaufen. China hat Gegenmaßnahmen angekündigt.",
    "fuer": {
     "a-nvidia": "Nvidia ist direkt betroffen. Die stärksten Chips der Firma dürften dann nicht mehr an Firmen in China gehen. Für ältere Modelle bleibt eine Erlaubnis möglich.",
+    "a-amd": "AMD fiel am 22. Dezember um 5,8 Prozent und damit stärker als Nvidia. Das Gesetz gilt für beide. Dass auch der Rivale betroffen ist, half hier nicht.",
+    "a-broadcom": "Broadcom fiel am 22. Dezember um 2,7 Prozent, weniger als Nvidia und AMD. Auch Broadcom verdient viel mit Chips für künstliche Intelligenz.",
     "a-world": "Nvidia ist im MSCI World eine der größten Firmen, aber nur eine von rund 1.250. Auch andere Chipfirmen stecken darin.",
     "a-allworld": "Im FTSE All-World stecken Nvidia und auch der Chiphersteller TSMC aus Taiwan. Beide sind dort zwei von mehreren Tausend Firmen.",
     "a-acwi": "Im MSCI ACWI stecken Nvidia und der Chiphersteller TSMC aus Taiwan. Zusammen mit rund 2.400 anderen Firmen.",
@@ -49,6 +51,10 @@
     {
      "name": "ntg24, 24. Dezember",
      "url": "https://www.ntg24.de/Asien-Schluss-Chip-Erholung-und-Handelsdeal-treiben-Asien-24122026-MF"
+    },
+    {
+     "name": "24/7 Wall St., 22. Dezember (Englisch)",
+     "url": "https://247wallst.com/investing/2026/12/23/nvidia-fell-4-6-and-amd-dropped-5-8-should-investors-buy-the-ai-chip-sell-off-heading-into-2027/"
     }
    ],
    "themen": {
@@ -110,6 +116,7 @@
    "bedeutet": "Die Kreditnote sagt, wie sicher eine Firma ihre Schulden zurückzahlen kann. AA- liegt drei Stufen unter der besten Note.",
    "fuer": {
     "a-nvidia": "Bei einer einzelnen Aktie hängt alles an einer Firma. Solche Sprünge gleicht hier nichts aus.",
+    "a-amd": "Die gesenkte Kreditnote betrifft nur Nvidia. Trotzdem fiel AMD am selben Tag um 5,8 Prozent, denn das neue Chip-Gesetz traf die ganze Branche.",
     "a-nasdaq": "Nvidia ist eine der größten Firmen im Nasdaq-100. Ein Sprung von mehreren Prozent bewegt dort den ganzen Index ein Stück.",
     "a-halbleiter": "Nvidia gehört zu den größten Firmen in vielen Halbleiter-ETFs. Schwankt die Aktie stark, spürt man das dort.",
     "a-kietf": "Nvidia gehört zu den größten Firmen im bekanntesten KI-ETF. Dort stecken aber noch viele andere Firmen.",
@@ -131,6 +138,10 @@
     {
      "name": "Kalkine (Englisch)",
      "url": "https://kalkine.com/news/general-news/ai-stocks-rise-on-christmas-eve-anthropic-nasdaqant-and-nvidia-nasdaqnvda-close-higher"
+    },
+    {
+     "name": "24/7 Wall St., 22. Dezember (Englisch)",
+     "url": "https://247wallst.com/investing/2026/12/23/nvidia-fell-4-6-and-amd-dropped-5-8-should-investors-buy-the-ai-chip-sell-off-heading-into-2027/"
     }
    ]
   },
@@ -1044,7 +1055,10 @@
     "a-sp500",
     "a-world",
     "a-allworld",
-    "a-acwi"
+    "a-acwi",
+    "a-amd",
+    "a-broadcom",
+    "a-tsmc"
    ],
    "datum": "2027-02-24",
    "unbestaetigt": true,
@@ -1059,7 +1073,8 @@
      "name": "Wall Street Horizon (Englisch)",
      "url": "https://www.wallstreethorizon.com/nvidia-earnings-calendar"
     }
-   ]
+   ],
+   "firma": "a-nvidia"
   },
   {
    "id": "t-allianz",
@@ -2059,7 +2074,8 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Anfang Februar"
+   "ungefaehr": "Anfang Februar",
+   "firma": "a-amd"
   },
   {
    "id": "t-pg",
@@ -3548,9 +3564,13 @@
    ]
   },
   "a-amd": {
-   "zeile": "Anfang Dezember baute AMD eine Zusammenarbeit mit HPE aus.",
-   "zuletzt": "Am 3. November meldete AMD 45 Prozent mehr Umsatz für das dritte Quartal. Am 2. Dezember gab die Firma eine größere Zusammenarbeit mit dem Technikkonzern HPE für KI-Rechner bekannt.",
+   "zeile": "Das neue Chip-Gesetz drückte den Kurs vor Weihnachten.",
+   "zuletzt": "Am 22. Dezember fiel AMD um 5,8 Prozent, weil die USA den Verkauf von KI-Chips nach China strenger regeln wollen. Im Sommerquartal war der Umsatz um 45 Prozent gewachsen.",
    "quellen": [
+    {
+     "name": "24/7 Wall St., 22. Dezember (Englisch)",
+     "url": "https://247wallst.com/investing/2026/12/23/nvidia-fell-4-6-and-amd-dropped-5-8-should-investors-buy-the-ai-chip-sell-off-heading-into-2027/"
+    },
     {
      "name": "AMD, Quartalszahlen bei Finviz (Englisch)",
      "url": "https://finviz.com/news/414840/amd-reports-third-quarter-2026-financial-results"

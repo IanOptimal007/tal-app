@@ -387,3 +387,72 @@ html:not(.breit) #detail>.zurueck{top:12px}
 .tagebuch h2{font-size:1.4rem;letter-spacing:-.015em}
 h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
 @media(max-width:340px){h1,h2,h3{hyphens:auto}}
+/* ---------- Mehr Tiefe je Firma (tiefe.js) ---------- */
+.tief,#detail{--f0:#00859f;--f1:#c07a1a}
+.tief{scroll-margin-top:76px}
+.tief>p{color:var(--grau)}.tief h3+p{color:var(--grau)}
+.sprung{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.sprung button,.wege a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:99px;background:#e9f0f3;color:var(--petrol);font-size:1rem;font-weight:600;text-decoration:none}
+.sprung button:active,.wege a:active{background:#dbe6ea}
+.wege{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.wege a{background:#fff}.wege.allein{margin-top:14px}.wege.allein a{background:#e9f0f3}
+.meins h3 a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+.box .tage{margin-top:16px;border-bottom:1px solid var(--linie)}
+.auf-t{padding:16px 0;border-top:1px solid var(--linie)}
+.auf-t summary{position:relative;padding-right:30px;list-style:none;cursor:pointer}.auf-t summary::-webkit-details-marker{display:none}
+.auf-t summary::after{content:"+";position:absolute;right:0;top:-4px;font-size:1.5rem;line-height:1.3;color:var(--petrol);transition:transform .35s var(--weich)}.auf-t[open] summary::after{transform:rotate(45deg)}
+.auf-t summary .schau{margin-right:-30px}
+.tage+.merke{margin-top:20px}
+.wann-t{font-size:.9375rem;font-weight:600;color:var(--petrol)}
+.box .tage h3{margin:0 0 10px;color:var(--ink);font-size:1.0625rem;font-weight:600;line-height:1.35}
+.auf-t>p{margin-top:10px;color:var(--grau)}
+.box .auf-t summary>h3:last-child{margin:0}
+.z{display:grid;grid-template-columns:4em 1fr 4.6em;align-items:center;gap:8px;min-height:26px;font-size:.9375rem}
+.z small{font-size:inherit;color:var(--ink)}
+.box .z b{display:block;text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.bahn{position:relative;height:14px;background:linear-gradient(#b9c0c5,#b9c0c5) 50% 0/1px 100% no-repeat}
+.bahn i{position:absolute;top:0;bottom:0;width:calc(50% * var(--w));background:var(--f0)}
+.bahn .f1{background:var(--f1)}
+.bahn .auf{left:50%;border-radius:0 4px 4px 0}.bahn .ab{right:50%;border-radius:4px 0 0 4px}
+/* Balken geht über den Rand hinaus: ausgefranstes Ende */
+.bahn .offen{border-radius:0;-webkit-mask:linear-gradient(90deg,#000 78%,transparent 78% 82%,#000 82% 90%,transparent 90% 94%,#000 94%);mask:linear-gradient(90deg,#000 78%,transparent 78% 82%,#000 82% 90%,transparent 90% 94%,#000 94%)}
+.merke{padding:18px 20px;border-radius:20px;background:var(--petrol);color:#fff}
+.box .merke h3{margin:0 0 4px;color:#fff}.box .merke p{color:#e3ebee}
+.wahlleiste{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;margin-top:12px;padding:4px;border-radius:99px;background:#e4e8eb}
+.wahlleiste button{min-height:44px;border-radius:99px;text-align:center;font-size:1rem;font-weight:600;color:#3a3a3e;transition:background .25s,color .25s}
+.wahlleiste [aria-selected=true]{background:#fff;color:var(--petrol);box-shadow:0 1px 5px rgba(20,35,45,.14)}
+.tief .einheit{margin-top:14px;font-size:.9375rem;line-height:1.4;color:var(--grau)}
+.saeulen{display:flex;gap:8px;height:210px;margin:12px 0 10px}
+.saeulen div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:5px}
+.saeulen b{font-size:.9375rem;font-weight:600;font-variant-numeric:tabular-nums}
+.saeulen i{width:100%;max-width:46px;height:calc(150px * var(--h));border-radius:5px 5px 0 0;background:var(--f0)}
+.saeulen .plan i,.legende i{background:repeating-linear-gradient(135deg,var(--f0) 0 3px,#cfe3e5 3px 8px)}
+.saeulen small{font-size:.8125rem;color:var(--grau);white-space:nowrap}
+.tief .legende{display:flex;align-items:center;gap:8px;margin-bottom:12px;font-size:.9375rem;color:var(--grau)}
+.legende i{flex:none;width:18px;height:12px;border-radius:3px}
+.reihe>p:last-child{color:var(--grau)}
+.tief dl{gap:0;margin:8px 0 0}.tief dl div{grid-template-columns:1fr auto;align-items:baseline;gap:14px;padding:10px 0;border-bottom:1px solid var(--linie)}
+.tief dd{font-size:1.125rem;font-variant-numeric:tabular-nums}.tief dt small{display:block;font-size:.875rem;line-height:1.35}
+.tief dl+.einheit{margin:10px 0 14px}
+.tief ul+h3,.tief p+h3,.wege+h3{margin-top:24px}
+.tief h3+ul{margin-top:8px}
+.tief table{width:100%;margin-top:10px;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.tief th,.tief td{padding:11px 0 11px 6px;border-bottom:1px solid var(--linie);text-align:right;font-weight:500}
+.tief th:first-child{padding-left:0;text-align:left}
+.tief thead th{vertical-align:bottom;font-size:.8125rem;line-height:1.25;color:var(--grau)}
+.tief tbody th{font-weight:600}.tief tbody a{color:var(--petrol);text-underline-offset:4px;text-decoration-thickness:1px}
+.tief .ich>*{background:#e2ecef;color:var(--petrol);font-weight:700}
+.tief .ich th{padding-left:10px;border-radius:10px 0 0 10px}.tief .ich td:last-child{padding-right:10px;border-radius:0 10px 10px 0}
+.tief th:last-child,.tief td:last-child{padding-left:12px;padding-right:10px}
+.tief .einheit+ul{margin-top:16px}
+.tief .anteile{margin-top:12px}
+.tief .anteile li{display:grid;grid-template-columns:5em 1fr;align-items:center;gap:8px;margin:0;padding:4px 0;border:0}
+.anteile li{grid-template-columns:5em 1fr 3em!important}
+.anteile span{color:var(--ink)!important}.anteile i{width:calc(100% * var(--w));height:14px;border-radius:0 4px 4px 0;background:var(--f0)}
+.anteile b{text-align:right;font-variant-numeric:tabular-nums}
+.belege{margin-top:18px;font-size:1rem}.belege summary{min-height:44px;display:flex;align-items:center;gap:8px;color:var(--petrol);font-weight:600;cursor:pointer;list-style:none}
+.belege summary::-webkit-details-marker{display:none}.belege summary::after{content:"+";font-size:1.3rem;font-weight:400}.belege[open] summary::after{content:"−"}
+.belege a{display:flex;align-items:center;min-height:44px;color:var(--petrol);font-weight:500;line-height:1.35;text-underline-offset:4px}
+.belegbox{margin-top:4px;padding:0 22px}
+.breit .sprung button:hover,.breit .wege.allein a:hover{background:#dbe6ea}
+#detail:has(.liest) :is(.tief h3,.wann-t):not(.liest){opacity:.5}
+@media(max-width:360px){.tief.box{padding:20px 16px}.tief table{font-size:.9375rem}.tief thead th{font-size:.75rem}.tief th,.tief td{padding-left:3px}.tief th:last-child,.tief td:last-child{padding-left:6px;padding-right:4px}.tief .ich th{padding-left:4px}.wahlleiste button{font-size:.9375rem}.saeulen{gap:5px}.saeulen small{font-size:.6875rem}.saeulen b{font-size:.8125rem}}
