@@ -177,40 +177,11 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}.scene div{transform:none}}
 
-/* ---------- Neue Inhalte: Wald, Jahre, Tagebuch, Vorlesen ---------- */
+/* ---------- Tagebuch, Vorlesen ---------- */
 #luft{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;-webkit-mask:var(--maske,none) 0 0/100% 100% no-repeat;mask:var(--maske,none) 0 0/100% 100% no-repeat}
 #gleich{display:none}
-.wald svg{display:block;width:100%;height:auto;margin-top:18px;overflow:visible}
-.wald use{transition:opacity .3s;animation:wachsen .5s calc(var(--k)*9ms + .15s) var(--weich) backwards;transform-box:fill-box;transform-origin:50% 100%}
-@keyframes wachsen{from{opacity:0;transform:scale(.2)}}
-.legende{display:grid;margin-top:14px}
-.legende button,.legende.still span{display:flex;align-items:center;gap:12px;min-height:44px;line-height:1.3}
-.legende button+button{border-top:1px solid var(--linie)}
-.legende button span{flex:1}.legende button b{font-weight:600}
-.legende button[aria-pressed=true]{color:var(--petrol);font-weight:600}
-.legende i{flex:none;width:14px;height:14px;border-radius:5px}
-.legende.still{display:flex;gap:22px;margin-top:6px;color:var(--grau);font-size:1rem}.legende.still span{gap:8px;min-height:30px}
 .box h3{margin:22px 0 2px;font-size:1rem;font-weight:700;color:var(--petrol)}
-.box .firmen li{display:grid;grid-template-columns:1fr auto;gap:0 12px;align-items:baseline}
-.box .firmen span{grid-column:1;grid-row:2;font-size:1rem;line-height:1.35}
-.firmen em{grid-column:2;grid-row:1;font-style:normal;font-weight:600;color:var(--petrol)}
-.klein{margin-top:16px!important;font-size:.9375rem;line-height:1.45;color:var(--grau)}.klein a{color:var(--petrol)}
-.jahre svg{display:block;margin-top:10px;overflow:visible;touch-action:pan-y;cursor:pointer}
-.jahre line{stroke:#c4cbcf;stroke-width:1}
-.jahre .plus{fill:#2d7f86}.jahre .minus{fill:#c8694c}
-.jahre rect{animation:auf .5s calc(var(--k)*8ms) var(--weich) backwards;transition:opacity .2s}
-@keyframes auf{from{opacity:0}}
-.wahl rect{opacity:.35}.wahl rect.an{opacity:1}
-.jahre .lies{min-height:4.6em;margin-top:4px;color:var(--grau)}.lies b{color:var(--ink)}
-.achse{display:flex;justify-content:space-between;margin-top:6px;color:var(--grau);font-size:.9375rem}
-.riesig{display:block;margin-top:14px;font-size:2.4rem;line-height:1.1;letter-spacing:-.03em;font-weight:700;color:var(--petrol)}
-input[type=range]{-webkit-appearance:none;appearance:none;display:block;width:100%;height:44px;margin:4px 0 0;background:none;cursor:pointer}
-input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:9px;background:linear-gradient(90deg,var(--petrol) calc(var(--w,.5)*100%),#d6dcdf 0)}
-input[type=range]::-moz-range-track{height:8px;border-radius:9px;background:#d6dcdf}input[type=range]::-moz-range-progress{height:8px;border-radius:9px;background:var(--petrol)}
-input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:32px;height:32px;margin-top:-12px;border-radius:50%;background:#fff;box-shadow:0 2px 10px rgba(20,35,45,.28),0 0 0 .5px rgba(20,35,45,.15)}
-input[type=range]::-moz-range-thumb{width:32px;height:32px;border:0;border-radius:50%;background:#fff;box-shadow:0 2px 10px rgba(20,35,45,.28)}
 .punkte{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}.punkte i{width:11px;height:11px;border-radius:50%;background:#2d7f86}.punkte .minus{background:#c8694c}
-.jahre .punkte{min-height:43px;align-content:flex-start}
 .ergebnis{margin-top:12px;font-weight:500}
 .tagebuch{margin-top:38px}.tagebuch>p{margin-top:4px;color:var(--grau)}
 .tagebuch ol{margin:10px 0 0;padding:0;list-style:none}
@@ -275,8 +246,6 @@ input[type=range]::-moz-range-thumb{width:32px;height:32px;border:0;border-radiu
 @media(max-width:1120px){.breit #detail{right:var(--rand)}.breit #gleich span{display:none}}
 .breit #gleich{transition:opacity .3s}.breit:has(#detail:not([hidden])) #gleich{opacity:0;pointer-events:none}
 .breit .zurueck{background:#f1f2f4;box-shadow:0 0 0 6px #fff}
-.legende small{display:block;font-size:.9375rem;font-weight:400;color:var(--grau)}.legende button{padding:6px 0}
-.box .firmen{margin-top:10px}
 /* clip statt hidden: sonst schiebt ein Klick auf Flächen am Rand die ganze Landschaft weg */
 .breit #app,.breit .hero,.breit body{overflow:clip}
 .breit #blase{left:auto;right:12%;max-width:230px}.breit #blase::after{left:auto;right:38px}
@@ -319,8 +288,49 @@ html:not(.breit) #detail>.zurueck{top:12px}
 .wahl .fertig{margin-top:20px;transition:opacity .25s}.wahl .fertig:disabled{opacity:.35}
 #detail .wahl{margin-top:14px}
 .aendern{display:flex;justify-content:center;align-items:center;min-height:52px;margin-top:14px;border-radius:99px;box-shadow:inset 0 0 0 1.5px var(--linie);color:var(--petrol);font-weight:600;text-decoration:none}
-.aendern:active{background:var(--flaeche)}
+#n-mehr{width:100%}.aendern:active{background:var(--flaeche)}
 .breit .aendern:hover,.breit .wahl .liste button:hover{background:#ecedf0}.breit .wahl [aria-checked=true]:hover{background:#e0eaee}
 #heute-titel{outline:none}
 #test{display:block;margin-bottom:6px;font-size:.8125rem;font-weight:500;line-height:1.4;opacity:.85}
 .breit .vorlesen:not(.an):hover{background:#e9ebee}
+/* ---------- Suche und Gruppen in der Auswahl ---------- */
+.suche{display:flex;align-items:center;gap:10px;margin-top:20px;padding:0 18px;border-radius:99px;background:var(--flaeche);transition:box-shadow .25s,background .25s}
+.suche:focus-within{background:#fff;box-shadow:inset 0 0 0 2px var(--petrol)}
+.suche svg{flex:none;width:22px;fill:none;stroke:var(--grau);stroke-width:1.8;stroke-linecap:round}
+.suche input{flex:1;height:52px;border:0;background:none;font:inherit;font-size:1.0625rem;color:var(--ink);-webkit-appearance:none;appearance:none}
+.suche input::placeholder{color:#73737a;opacity:1}
+.suche input::-webkit-search-cancel-button{-webkit-appearance:none}
+.wahl section{margin-top:26px}.wahl section h3{font-size:1rem;font-weight:700;color:var(--petrol)}
+.wahl .liste,.page .wahl .liste{gap:10px;margin-top:10px}
+.wahl .fehlt{margin-top:18px;color:var(--ink);font-weight:500}
+.wahl .hinweis{margin-top:26px;padding:18px 20px;border-radius:22px;background:var(--flaeche);color:var(--grau)}.wahl .hinweis b{font-size:1.0625rem;color:var(--ink)}.wahl .hinweis p{margin-top:2px;line-height:1.42}
+/* ---------- Heute: Lage, Länge, Nachrichten ---------- */
+.sheet .lagesatz{font-size:1.625rem;line-height:1.2;letter-spacing:-.022em;text-wrap:pretty}
+.ki{display:inline-flex;align-items:center;gap:7px;min-height:44px;margin-top:6px;color:var(--petrol);font-size:.9375rem;font-weight:600;text-decoration:none}
+.ki svg{flex:none;width:21px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round}
+.ki span{text-decoration:underline;text-decoration-color:rgba(23,50,61,.28);text-underline-offset:4px}
+.ki.klein{margin:14px 0 0;text-decoration:underline;text-decoration-color:rgba(23,50,61,.28);text-underline-offset:4px}
+.leistung{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px}
+.heutedran{margin-top:14px}
+.laenge{margin-top:18px}.laenge .leise{margin-top:8px;font-size:.9375rem;line-height:1.4}
+.stufen{position:relative;display:grid;grid-template-columns:repeat(3,1fr);padding:4px;border-radius:99px;background:var(--flaeche)}
+.stufen>i{position:absolute;inset:4px auto 4px 4px;width:calc((100% - 8px)/3);border-radius:99px;background:#fff;box-shadow:0 2px 10px rgba(20,35,45,.14),0 0 0 .5px rgba(20,35,45,.08);transform:translateX(calc(var(--i)*100%));transition:transform .45s var(--weich)}
+.stufen button{position:relative;min-height:44px;border-radius:99px;text-align:center;font-size:1rem;font-weight:600;color:var(--grau);transition:color .3s}
+.stufen [aria-checked=true]{color:var(--petrol)}
+#news{margin-top:30px}#news>p{margin-top:4px;color:var(--grau)}#news .liste{margin-top:14px}
+.news small{display:block;margin-bottom:4px;font-size:.875rem;color:var(--grau)}
+.trifft{display:block;margin-top:12px;font-size:.9375rem;font-weight:600;line-height:1.35;color:var(--petrol)}
+/* ---------- Nachricht und Anlage ---------- */
+.einsatz p{font-size:1.25rem;line-height:1.42;letter-spacing:-.01em;font-weight:500}
+.meins{background:#e9f0f3!important}.meins h2{margin-bottom:0!important}
+.meins h3{margin:16px 0 1px;font-size:1rem;font-weight:700;color:var(--petrol)}.meins div+div{margin-top:16px;border-top:1px solid #d3dfe4}
+.box+.block:not(.box){margin-top:26px}
+#n-text .leise{margin-top:20px;font-size:.9375rem}
+.verweise{margin:12px 0 -8px}
+.verweise a{display:block;padding:12px 0;border-top:1px solid var(--linie);color:inherit;text-decoration:none}.ansteht .verweise a:first-child{border-top:0}
+.verweise small{display:block;font-size:.9375rem;color:var(--grau)}.verweise b{font-weight:600;color:var(--petrol)}
+.box .chips{margin-top:8px}.paar+.paar{margin-top:10px}
+.mehrfach small{display:block;font-size:1rem;color:var(--grau)}.mehrfach .chips span{padding:5px 13px;font-size:.9375rem;color:var(--ink)}
+.breit .verweise a:hover b,.breit .ki:hover{text-decoration:underline;text-underline-offset:4px}
+.breit .sheet .lagesatz{font-size:1.5rem}
+.tagebuch h2{font-size:1.4rem;letter-spacing:-.015em}

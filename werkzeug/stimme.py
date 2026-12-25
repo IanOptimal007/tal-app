@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Spricht alle Texte der App ein und legt sie als stimme/<pruefsumme>.mp3 ab. Schon vorhandene Texte werden nicht neu gesprochen.
-Aufruf im Hauptordner:  pip install --break-system-packages supertonic num2words   und dann   python3 werkzeug/stimme.py
+Aufruf im Hauptordner:  pip install --break-system-packages supertonic   und   pip install --break-system-packages --no-deps num2words   und dann   python3 werkzeug/stimme.py
 Braucht ffmpeg. Beim ersten Mal laedt es die Stimme (rund 390 MB) von HuggingFace. Klappt das nicht, 5 Minuten warten und wiederholen."""
-import json, os, re, subprocess, sys, tempfile
+import json, os, re, subprocess, sys, tempfile, types
 W = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); Z = os.path.join(W, 'stimme')
 # F1 bis F5 weiblich, M1 bis M5 maennlich. Bei einer anderen Stimme vorher alle mp3 loeschen
 STIMME, TEMPO = 'M4', 1.0
@@ -14,13 +14,16 @@ def summe(t):
     for x in glatt(t).encode(): h = ((h ^ x) * 0x01000193) & 0xffffffff; g = ((g ^ x) * 0x85ebca6b) & 0xffffffff
     return f'{h:08x}{g:08x}'
 def datum(s): j, m, d = map(int, s.split('-')); return f'{d}. {MON[m - 1]} {j}'
+def datum_jahr(s, heute): return datum(s) if s[:4] != heute[:4] else datum(s)[:-5]
 def sprich(t):
     """Zahlen und Abkuerzungen so ausschreiben, wie man sie sagt"""
+    try: import docopt
+    except ImportError: sys.modules['docopt'] = types.ModuleType('docopt'); sys.modules['docopt'].docopt = None  # num2words braucht es nur fuer die Kommandozeile
     from num2words import num2words
     z = lambda n, **k: num2words(n, lang='de', **k)
     jahr = lambda n: z(n) if n >= 2000 else z(n, to='year')
-    t = glatt(t).replace('S&P 500', 'S und P fünfhundert').replace('S&P', 'S und P').replace('&', ' und ')
-    for a, b in (('MSCI', 'M S C I'), ('FTSE', 'Futsi'), ('All-World', 'Oll Wörld'), ('€STR', 'Ester'), ('NBC', 'N B C'), ('AA-', 'Doppel A minus'), ('AAA', 'Dreifach A'), ('AA', 'Doppel A'), ('ETFs', 'E T Effs'), ('ETF', 'E T F'), ('EZB', 'E Zett Be'), ('US-', 'U S '), ('USA', 'U S A'), ('World', 'Wörld'), ('DAX', 'Dax'), ('Nvidia', 'Enwidia'), ('z. B.', 'zum Beispiel'), ('%', ' Prozent')): t = re.sub(r'(?<![A-Za-z])' + re.escape(a) + r'(?![a-z])' if a[-1].isalpha() else re.escape(a), b, t)
+    t = re.sub('[„“”‚‘»«]', '', glatt(t)).replace('·', ',').replace('…', '.').replace('S&P 500', 'S und P fünfhundert').replace('S&P', 'S und P').replace('&', ' und ')
+    for a, b in (('MSCI', 'M S C I'), ('ACWI', 'A C W I'), ('TSMC', 'T S M C'), ('HSBC', 'H S B C'), ('ASML', 'A S M L'), ('AWS', 'A W S'), ('SAP', 'S A P'), ('ETCs', 'E T C s'), ('ETC', 'E T C'), ('EUWAX', 'Eu-Wax'), ('iOS 27.3.1', 'i O S siebenundzwanzig Punkt drei Punkt eins'), ('km/h', 'Stundenkilometer'), ('KI', 'K I'), ('Nasdaq-100', 'Nasdak hundert'), ('Nasdaq', 'Nasdak'), ('Xetra', 'Xetra'), ('YouTube', 'Ju Tjub'), ('Apple', 'Äppel'), ('Google', 'Guhgel'), ('FTSE', 'Futsi'), ('All-World', 'Oll Wörld'), ('€STR', 'Ester'), ('NBC', 'N B C'), ('AA-', 'Doppel A minus'), ('AAA', 'Dreifach A'), ('AA', 'Doppel A'), ('ETFs', 'E T Effs'), ('ETF', 'E T F'), ('EZB', 'E Zett Be'), ('US-', 'U S '), ('USA', 'U S A'), ('World', 'Wörld'), ('DAX', 'Dax'), ('Nvidia', 'Enwidia'), ('z. B.', 'zum Beispiel'), ('%', ' Prozent')): t = re.sub(r'(?<![A-Za-z])' + re.escape(a) + r'(?![a-z])' if a[-1].isalpha() else re.escape(a), b, t)
     def dat(m):
         v = (m.group(1) or '').strip().lower(); n = z(int(m.group(2)), to='ordinal'); return f'{m.group(1) or ""}{n}{"" if v in ("der", "das", "die") else ("r" if not v else "n")} {m.group(3)}'
     t = re.sub(r'((?:\b\w+ )?)(\d{1,2})\. (' + '|'.join(MON) + ')', lambda m: dat(m) if m.group(1).strip().lower() in ('der', 'am', 'zum', 'vom', 'dem', 'den', '', 'bis') else f'{m.group(1)}{z(int(m.group(2)), to="ordinal")}n {m.group(3)}', t)
@@ -33,14 +36,17 @@ def sprich(t):
     return t if re.search(r'[.!?:]$', t) else t + '.'
 def texte():
     d = json.load(open(os.path.join(W, 'inhalt.json'), encoding='utf-8')); T = json.load(open(os.path.join(W, 'werkzeug', 'fest.json'), encoding='utf-8'))
-    for n in d['nachrichten']: T += [n[k] for k in ('titel', 'passiert', 'fuerDich', 'fest', 'einschaetzung')]
+    for n in d['nachrichten']: T += [n[k] for k in ('titel', 'kurz', 'passiert', 'bedeutet', 'hintergrund', 'fest', 'offen')] + list(n['fuer'].values()) + [datum_jahr(n['datum'], d['stand'])]
     for t in d['termine']:
         import datetime as dt
         T += [t[k] for k in ('titel', 'worum', 'gut', 'wenigerGut')]
-        T.append(f"{TAGE[dt.date.fromisoformat(t['datum']).weekday()]}, {datum(t['datum'])}" + (f", {t['uhrzeit']}" if t.get('uhrzeit') else '') + (' (nicht bestätigt)' if t.get('unbestaetigt') else ''))
+        for tag in {datum(t['datum']), datum_jahr(t['datum'], t['datum'])}:   # mit und ohne Jahr, je nachdem, wann jemand liest
+            T.append((t.get('ungefaehr') or f"{TAGE[dt.date.fromisoformat(t['datum']).weekday()]}, {tag}" + (f", {t['uhrzeit']}" if t.get('uhrzeit') else '')) + (' (nicht bestätigt)' if t.get('unbestaetigt') else ''))
     for g in d.get('geaendert') or []: T += [g['vorher'], g['jetzt'], g['warum']]
-    for a in d['anlagen']: T += [a[k] for k in ('titel', 'zeile', 'was', 'achten')]
-    s, o = d['wissen']['sturm'], d['wissen']['ausblick']; T += [s['titel'], s['einleitung'], s['schluss'], o['titel'], o['einleitung'], o['fuerDich']] + o['dafuer'] + o['dagegen']
+    for a in d['anlagen']: T += [a.get(k) for k in ('titel', 'zeile', 'was', 'drin', 'kosten', 'ausschuettung', 'zuletzt', 'schwankt')]
+    T += [x['text'] for x in json.load(open(os.path.join(W, 'firmen.json'), encoding='utf-8'))['paare']]
+    s, o = d['wissen']['sturm'], d['wissen']['ki']; T += [s['titel'], s['einleitung'], s['schluss'], o['titel']]
+    for x in o['teile']: T += [x['titel'], x['text']]
     for r in s['regeln']: T += [r['titel'], r['text']]
     for f in json.load(open(os.path.join(W, 'fakten.json'), encoding='utf-8'))['fakten']: T += [f['titel'], f['text'], f['mitnehmen']]
     return {summe(t): glatt(t) for t in T if t and glatt(t)}

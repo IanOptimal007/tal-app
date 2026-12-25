@@ -1,0 +1,379 @@
+{
+ "hinweis": "Welche bekannten Firmen in mehreren Anlagen stecken. in: ETFs, aktie: einzelne Aktie. Keine Anteile eintragen (Rechte ungeklaert). Geprueft am 25.12.2026 mit den Listen der groessten Firmen unter quellen, bei multi ueber die enthaltenen ETFs.",
+ "firmen": [
+  {
+   "name": "Apple",
+   "was": "iPhones und Computer",
+   "in": [
+    "a-world",
+    "a-allworld",
+    "a-acwi",
+    "a-sp500",
+    "a-nasdaq",
+    "a-multi"
+   ],
+   "aktie": "a-apple"
+  },
+  {
+   "name": "Nvidia",
+   "was": "Computerchips",
+   "in": [
+    "a-world",
+    "a-allworld",
+    "a-acwi",
+    "a-sp500",
+    "a-nasdaq",
+    "a-multi"
+   ],
+   "aktie": "a-nvidia"
+  },
+  {
+   "name": "Microsoft",
+   "was": "Windows, Office und Cloud",
+   "in": [
+    "a-world",
+    "a-allworld",
+    "a-acwi",
+    "a-sp500",
+    "a-nasdaq",
+    "a-multi"
+   ],
+   "aktie": "a-microsoft"
+  },
+  {
+   "name": "Amazon",
+   "was": "Onlinehandel und Cloud",
+   "in": [
+    "a-world",
+    "a-allworld",
+    "a-acwi",
+    "a-sp500",
+    "a-nasdaq",
+    "a-multi"
+   ],
+   "aktie": "a-amazon"
+  },
+  {
+   "name": "Alphabet",
+   "was": "die Firma hinter Google",
+   "in": [
+    "a-world",
+    "a-allworld",
+    "a-acwi",
+    "a-sp500",
+    "a-nasdaq",
+    "a-multi"
+   ],
+   "aktie": "a-alphabet"
+  },
+  {
+   "name": "Broadcom",
+   "was": "Computerchips",
+   "in": [
+    "a-world",
+    "a-allworld",
+    "a-acwi",
+    "a-sp500",
+    "a-nasdaq",
+    "a-multi"
+   ]
+  },
+  {
+   "name": "Meta",
+   "was": "Facebook, Instagram und WhatsApp",
+   "in": [
+    "a-world",
+    "a-allworld",
+    "a-acwi",
+    "a-sp500",
+    "a-nasdaq",
+    "a-multi"
+   ]
+  },
+  {
+   "name": "Tesla",
+   "was": "Elektroautos",
+   "in": [
+    "a-world",
+    "a-allworld",
+    "a-acwi",
+    "a-sp500",
+    "a-nasdaq",
+    "a-multi"
+   ],
+   "aktie": "a-tesla"
+  },
+  {
+   "name": "TSMC",
+   "was": "Chiphersteller aus Taiwan",
+   "in": [
+    "a-em",
+    "a-allworld",
+    "a-acwi",
+    "a-multi"
+   ]
+  },
+  {
+   "name": "Samsung",
+   "was": "Handys und Speicherchips",
+   "in": [
+    "a-em",
+    "a-allworld",
+    "a-acwi",
+    "a-multi"
+   ]
+  },
+  {
+   "name": "Tencent",
+   "was": "Spiele und Internet aus China",
+   "in": [
+    "a-em",
+    "a-allworld",
+    "a-acwi",
+    "a-multi"
+   ]
+  },
+  {
+   "name": "Alibaba",
+   "was": "Onlinehandel aus China",
+   "in": [
+    "a-em",
+    "a-allworld",
+    "a-acwi",
+    "a-multi"
+   ]
+  },
+  {
+   "name": "SAP",
+   "was": "Programme für Firmen",
+   "in": [
+    "a-dax",
+    "a-europa",
+    "a-world",
+    "a-allworld",
+    "a-acwi",
+    "a-multi"
+   ],
+   "aktie": "a-sap"
+  },
+  {
+   "name": "Siemens",
+   "was": "Züge und Fabriktechnik",
+   "in": [
+    "a-dax",
+    "a-europa",
+    "a-world",
+    "a-allworld",
+    "a-acwi",
+    "a-multi"
+   ]
+  },
+  {
+   "name": "Allianz",
+   "was": "Versicherungen",
+   "in": [
+    "a-dax",
+    "a-europa",
+    "a-world",
+    "a-allworld",
+    "a-acwi",
+    "a-multi"
+   ],
+   "aktie": "a-allianz"
+  },
+  {
+   "name": "Airbus",
+   "was": "Flugzeuge",
+   "in": [
+    "a-dax",
+    "a-europa",
+    "a-world",
+    "a-allworld",
+    "a-acwi",
+    "a-multi"
+   ]
+  },
+  {
+   "name": "ASML",
+   "was": "Maschinen für Chips",
+   "in": [
+    "a-europa",
+    "a-nasdaq",
+    "a-world",
+    "a-allworld",
+    "a-acwi",
+    "a-multi"
+   ]
+  },
+  {
+   "name": "Nestlé",
+   "was": "Lebensmittel",
+   "in": [
+    "a-dividende",
+    "a-europa",
+    "a-world",
+    "a-allworld",
+    "a-acwi",
+    "a-multi"
+   ]
+  },
+  {
+   "name": "HSBC",
+   "was": "Bank",
+   "in": [
+    "a-dividende",
+    "a-europa",
+    "a-world",
+    "a-allworld",
+    "a-acwi",
+    "a-multi"
+   ]
+  },
+  {
+   "name": "Shell",
+   "was": "Öl und Gas",
+   "in": [
+    "a-dividende",
+    "a-europa",
+    "a-world",
+    "a-allworld",
+    "a-acwi",
+    "a-multi"
+   ]
+  },
+  {
+   "name": "Pfizer",
+   "was": "Medikamente",
+   "in": [
+    "a-dividende",
+    "a-sp500",
+    "a-world",
+    "a-allworld",
+    "a-acwi",
+    "a-multi"
+   ]
+  },
+  {
+   "name": "Verizon",
+   "was": "Telefon und Internet in den USA",
+   "in": [
+    "a-dividende",
+    "a-sp500",
+    "a-world",
+    "a-allworld",
+    "a-acwi",
+    "a-multi"
+   ]
+  }
+ ],
+ "paare": [
+  {
+   "von": [
+    "a-world",
+    "a-acwi"
+   ],
+   "text": "Alle Firmen aus dem MSCI World stecken auch im MSCI ACWI. Dort kommen Schwellenländer dazu."
+  },
+  {
+   "von": [
+    "a-em",
+    "a-acwi"
+   ],
+   "text": "Alle Firmen aus dem MSCI Emerging Markets stecken auch im MSCI ACWI."
+  },
+  {
+   "von": [
+    "a-allworld",
+    "a-acwi"
+   ],
+   "text": "FTSE All-World und MSCI ACWI decken beide Industrie- und Schwellenländer ab. Die meisten großen Firmen stecken in beiden."
+  },
+  {
+   "von": [
+    "a-world",
+    "a-allworld"
+   ],
+   "text": "Die meisten Firmen aus dem MSCI World stecken auch im FTSE All-World. Dort kommen Schwellenländer dazu."
+  },
+  {
+   "von": [
+    "a-em",
+    "a-allworld"
+   ],
+   "text": "Die meisten großen Firmen aus dem Schwellenländer-ETF stecken auch im FTSE All-World."
+  },
+  {
+   "von": [
+    "a-sp500",
+    "a-world"
+   ],
+   "text": "Der MSCI World besteht zum größten Teil aus US-Firmen. Die meisten davon stecken auch im S&P 500."
+  },
+  {
+   "von": [
+    "a-sp500",
+    "a-allworld"
+   ],
+   "text": "Der FTSE All-World besteht zu mehr als der Hälfte aus US-Firmen. Die meisten davon stecken auch im S&P 500."
+  },
+  {
+   "von": [
+    "a-sp500",
+    "a-acwi"
+   ],
+   "text": "Der MSCI ACWI besteht zu mehr als der Hälfte aus US-Firmen. Die meisten davon stecken auch im S&P 500."
+  },
+  {
+   "von": [
+    "a-sp500",
+    "a-nasdaq"
+   ],
+   "text": "Die größten Firmen im Nasdaq-100 gehören auch zu den größten im S&P 500."
+  },
+  {
+   "von": [
+    "a-dax",
+    "a-europa"
+   ],
+   "text": "Große DAX-Firmen wie SAP, Siemens und Allianz gehören auch zu den größeren im STOXX Europe 600."
+  }
+ ],
+ "quellen": [
+  {
+   "name": "MSCI (Englisch, PDF)",
+   "url": "https://www.msci.com/documents/10199/255599/msci-world-index.pdf"
+  },
+  {
+   "name": "MSCI (Englisch, PDF)",
+   "url": "https://www.msci.com/documents/10199/255599/msci-acwi-net.pdf"
+  },
+  {
+   "name": "MSCI (Englisch, PDF)",
+   "url": "https://www.msci.com/documents/10199/c0db0a48-01f2-4ba9-ad01-226fd5678111"
+  },
+  {
+   "name": "Vanguard",
+   "url": "https://global.vanguard.com/de-de/investment-products/etf/equities/9679/ftse-all-world-ucits-etf-usd-accumulating"
+  },
+  {
+   "name": "PennyCalc (Englisch)",
+   "url": "https://pennycalc.com/sp500-concentration/"
+  },
+  {
+   "name": "Jorgai, Liste der Firmen (Englisch)",
+   "url": "https://jorgai.com/blog/nasdaq-100-changes-december-2026"
+  },
+  {
+   "name": "Stock Analysis (Englisch)",
+   "url": "https://stockanalysis.com/quote/swx/STT6/holdings/"
+  },
+  {
+   "name": "Dividendenknecht",
+   "url": "https://dividendenknecht.de/etf-analysen/vaneck-morningstar-developed-markets-dividend-leaders-etf/"
+  },
+  {
+   "name": "Amundi (PDF)",
+   "url": "https://www.amundietf.de/pdfDocuments/Amundi_Verm%C3%B6gensaufbau_Multi-Asset_Portfolio_UCITS_ETF_September_2026.pdf"
+  }
+ ]
+}

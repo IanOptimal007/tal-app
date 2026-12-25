@@ -1,29 +1,87 @@
 {
-  "stand": "2026-12-24",
-  "standText": "24. Dezember 2026, abends",
+  "stand": "2026-12-25",
+  "standText": "25. Dezember 2026, früh am Morgen",
+  "neuAb": "2026-12-24",
   "tageslage": "ruhig",
   "heute": {
-    "ueberschrift": "Ruhig in die Feiertage.",
-    "titel": "Das gibt es Neues."
+    "ueberschrift": "Ruhig in die Feiertage."
   },
   "nachrichten": [
     {
+      "id": "n-chips",
+      "datum": "2026-12-24",
+      "gewicht": 3,
+      "titel": "Neues Chip-Gesetz in den USA",
+      "kurz": "Trump will ein Gesetz unterschreiben, das starke KI-Chips von China fernhält.",
+      "passiert": "Das Parlament der USA hat strengere Regeln für den Verkauf von KI-Chips nach China beschlossen, ohne Gegenstimme. Präsident Trump sagte am 24. Dezember, dass er das Gesetz unterschreiben will. In Kraft ist es noch nicht.",
+      "bedeutet": "Firmen, die solche Chips oder Maschinen dafür bauen, könnten weniger nach China verkaufen. China hat Gegenmaßnahmen angekündigt.",
+      "hintergrund": "Das Gesetz teilt Chips in zwei Gruppen. Für die stärksten soll es gar keine Erlaubnis mehr geben, sie an Firmen in China zu liefern. Für ältere bleibt eine Erlaubnis möglich. Hersteller sollen außerdem verfolgen, wo ihre Chips landen. Auch Verbündete wie Japan und die Niederlande sollen ihre Regeln für Chip-Maschinen verschärfen.",
+      "fest": "Beide Kammern des Parlaments haben zugestimmt. Trump hat seine Unterschrift angekündigt.",
+      "offen": "Offen ist, wann er unterschreibt und wie China antwortet. Nach einem Bericht denkt China darüber nach, weniger seltene Erden zu verkaufen. Das sind Rohstoffe, die viele Fabriken brauchen.",
+      "fuer": {
+        "a-nvidia": "Nvidia ist direkt betroffen. Die stärksten Chips der Firma dürften dann nicht mehr an Firmen in China gehen. Für ältere Modelle bleibt eine Erlaubnis möglich.",
+        "a-world": "Nvidia ist im MSCI World eine der größten Firmen, aber nur eine von rund 1.250. Auch andere Chipfirmen stecken darin.",
+        "a-allworld": "Im FTSE All-World stecken Nvidia und auch der Chiphersteller TSMC aus Taiwan. Beide sind dort zwei von mehreren Tausend Firmen.",
+        "a-acwi": "Im MSCI ACWI stecken Nvidia und der Chiphersteller TSMC aus Taiwan. Zusammen mit rund 2.400 anderen Firmen.",
+        "a-sp500": "Chipfirmen wie Nvidia und Broadcom gehören zu den größten im S&P 500. Schwanken sie stark, spürt man das im ganzen Index.",
+        "a-nasdaq": "Im Nasdaq-100 haben Technikfirmen besonders viel Gewicht. Nachrichten über Chips wirken hier meist stärker als in einem weltweiten ETF.",
+        "a-em": "Der Chiphersteller TSMC aus Taiwan ist hier die größte Firma. Taiwans Börse fiel am 23. Dezember um 3,6 Prozent und stieg am Tag darauf um 2,1 Prozent.",
+        "a-europa": "ASML aus den Niederlanden baut Maschinen für die Chipherstellung und gehört zu den größten Firmen im STOXX Europe 600. ASML wird in Berichten als möglicher Betroffener genannt.",
+        "a-dax": "Der DAX ist vor allem indirekt betroffen. Liefert China weniger seltene Erden, könnte das Fabriken in Deutschland treffen.",
+        "a-amazon": "Amazon vermietet Rechenleistung an andere Firmen. Das Gesetz soll auch verhindern, dass Firmen aus China starke Chips einfach über solche Anbieter mieten.",
+        "a-microsoft": "Microsoft vermietet Rechenleistung an andere Firmen. Das Gesetz soll auch verhindern, dass Firmen aus China starke Chips einfach über solche Anbieter mieten.",
+        "a-alphabet": "Google vermietet Rechenleistung an andere Firmen. Das Gesetz soll auch verhindern, dass Firmen aus China starke Chips einfach über solche Anbieter mieten."
+      },
+      "quellen": [
+        {
+          "name": "ABC News (Englisch)",
+          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+        },
+        {
+          "name": "Arab News mit Reuters (Englisch)",
+          "url": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/handel-china-erwaegt-offenbar-exportverbot-fuer-seltene-erden/100279966.html"
+        },
+        {
+          "name": "ntg24, 23. Dezember",
+          "url": "https://www.ntg24.de/Asien-Schluss-Chip-Schock-trifft-Tokio-und-Taipeh-Hongkong-trotzt-23122026-MF"
+        },
+        {
+          "name": "ntg24, 24. Dezember",
+          "url": "https://www.ntg24.de/Asien-Schluss-Chip-Erholung-und-Handelsdeal-treiben-Asien-24122026-MF"
+        }
+      ]
+    },
+    {
       "id": "n-china",
-      "fuer": [
-        "a-nvidia",
-        "a-world",
-        "a-allworld",
-        "a-sp500",
-        "a-dax",
-        "a-multi",
-        "a-dividende"
-      ],
+      "datum": "2026-12-23",
+      "gewicht": 3,
       "titel": "Handelsfrieden verlängert",
-      "zeile": "Die Pause zwischen den USA und China gilt bis Juli.",
-      "passiert": "Die USA und China verzichten weiter auf sehr hohe Zölle gegeneinander. Zölle sind Abgaben auf Waren aus anderen Ländern. Das gab die US-Regierung am 23. Dezember bekannt. Die Pause sollte am 10. Januar enden. Jetzt gilt sie bis zum 10. Juli 2027.",
-      "fuerDich": "Viele große Firmen verkaufen in die ganze Welt. Für sie bleiben die Abgaben zwischen den beiden Ländern vorerst, wie sie sind.",
-      "fest": "Das neue Enddatum ist der 10. Juli 2027. Auch China lockert weiter seine Ausfuhrregeln für seltene Erden. Das sind Rohstoffe, die viele Fabriken brauchen.",
-      "einschaetzung": "Der Streit ist aufgeschoben und nicht gelöst. Ein neues Chip-Gesetz der USA könnte das Verhältnis wieder belasten.",
+      "kurz": "Die USA und China verzichten bis Juli 2027 weiter auf sehr hohe Zölle.",
+      "passiert": "Die USA und China verlängern ihre Pause im Handelsstreit. Das wurde am 23. Dezember bekannt. Eigentlich sollte sie am 10. Januar enden. Jetzt gilt sie bis zum 10. Juli 2027.",
+      "bedeutet": "Zölle sind Abgaben auf Waren aus anderen Ländern. Für Firmen, die in beiden Ländern verkaufen, bleibt erst einmal alles, wie es ist.",
+      "hintergrund": "Beide Seiten hatten sich gegenseitig mit sehr hohen Abgaben gedroht. Die Pause soll Zeit für Verhandlungen geben. Auch China lockert für diese Zeit weiter seine Regeln für den Verkauf seltener Erden.",
+      "fest": "Das neue Enddatum ist der 10. Juli 2027. China hat die Verlängerung bestätigt.",
+      "offen": "Der Streit ist aufgeschoben und nicht gelöst. Das neue Chip-Gesetz der USA könnte das Verhältnis wieder belasten.",
+      "fuer": {
+        "a-nvidia": "Für Nvidia zählen vor allem die Regeln für Chips. Die sind von dieser Pause getrennt.",
+        "a-apple": "Apple verkauft auch in China und lässt dort Geräte bauen. Neue hohe Zölle hätten die Firma direkt treffen können.",
+        "a-tesla": "Tesla baut und verkauft auch in China Autos. Für die Firma bleibt der Handel zwischen beiden Ländern vorerst berechenbar.",
+        "a-amazon": "Viele Waren bei Amazon kommen aus China. Höhere Zölle hätten sie in den USA teurer machen können.",
+        "a-world": "Im MSCI World stecken viele Firmen, die in die ganze Welt verkaufen. Für sie bleiben die Abgaben vorerst gleich.",
+        "a-allworld": "Im FTSE All-World stecken Firmen aus beiden Ländern, aus den USA und aus China.",
+        "a-acwi": "Im MSCI ACWI stecken Firmen aus beiden Ländern, aus den USA und aus China.",
+        "a-sp500": "Viele Firmen im S&P 500 verkaufen in China oder kaufen dort ein. Für sie bleiben die Abgaben vorerst gleich.",
+        "a-nasdaq": "Im Nasdaq-100 stecken viele Firmen, die in China verkaufen oder dort bauen lassen. Für sie bleiben die Abgaben vorerst gleich.",
+        "a-em": "China ist eines der größten Länder in diesem ETF. Der Handel mit den USA ist für viele Firmen dort wichtig.",
+        "a-europa": "Europas Firmen sind nicht direkt Teil der Abmachung. Ein ruhigerer Welthandel betrifft aber auch sie.",
+        "a-dax": "Viele DAX-Firmen verkaufen in die USA und nach China. Ein Streit zwischen beiden trifft oft auch sie.",
+        "a-multi": "Diese Mischung enthält Aktien aus den USA und aus Schwellenländern. Beide Teile hängen am Welthandel.",
+        "a-dividende": "In diesem ETF stecken Firmen aus vielen Industrieländern, die weltweit verkaufen. Direkt betroffen ist er nicht."
+      },
       "quellen": [
         {
           "name": "Joyn Newstime",
@@ -32,50 +90,28 @@
         {
           "name": "Spectrum News (Englisch)",
           "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/23/us-china-trade-truce-july-2027"
-        }
-      ]
-    },
-    {
-      "id": "n-chips",
-      "fuer": [
-        "a-nvidia",
-        "a-world",
-        "a-allworld",
-        "a-sp500",
-        "a-dax"
-      ],
-      "titel": "Trump will Chip-Gesetz unterschreiben",
-      "zeile": "Am 24. Dezember war es noch nicht in Kraft.",
-      "passiert": "Der US-Kongress, also das Parlament der USA, will leistungsstarke KI-Chips von China fernhalten. Trump sagte am 24. Dezember dem Sender NBC, dass er das Gesetz unterschreiben will. Nach einem Bericht vom 23. Dezember überlegt China, den Verkauf seltener Erden ins Ausland stark zu begrenzen. Das sind Rohstoffe, die viele Fabriken brauchen.",
-      "fuerDich": "Nvidia könnte dann weniger Chips nach China verkaufen. Die Firma steckt auch in vielen großen ETFs. Fehlen seltene Erden, kann das auch Fabriken in Deutschland treffen.",
-      "fest": "Der Kongress hat das Gesetz beschlossen. Unterschrieben war es am 24. Dezember noch nicht. Die Verlängerung des Handelsfriedens gilt nicht für solche Exportregeln.",
-      "einschaetzung": "Ob China wirklich antwortet, ist nicht bekannt. Der Bericht dazu stützt sich auf Personen, die nicht genannt werden.",
-      "quellen": [
-        {
-          "name": "Yahoo mit Reuters (Englisch)",
-          "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
         },
         {
-          "name": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/international/handel-china-erwaegt-offenbar-exportverbot-fuer-seltene-erden/100279966.html"
-        },
-        {
-          "name": "Berliner Zeitung",
-          "url": "https://www.berliner-zeitung.de/article/bericht-china-erwaegt-schaerfere-exportbeschraenkungen-fuer-seltene-erden-wegen-us-chipgesetzen-10730891"
+          "name": "Arab News mit Reuters (Englisch)",
+          "url": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718"
         }
       ]
     },
     {
       "id": "n-note",
-      "fuer": [
-        "a-nvidia"
-      ],
+      "datum": "2026-12-24",
+      "gewicht": 2,
       "titel": "Nvidia schwankt stark",
-      "zeile": "Erst 4,6 Prozent runter, dann 4,4 Prozent rauf.",
-      "passiert": "Am 22. Dezember fiel Nvidia um 4,6 Prozent. Am 23. Dezember stieg die Aktie um 4,4 Prozent und am 24. Dezember um 0,7 Prozent. Am 22. Dezember hatte die Prüffirma S&P die Kreditnote von Nvidia gesenkt, von AA auf AA-. Die Kreditnote sagt, wie sicher eine Firma ihre Schulden zurückzahlen kann.",
-      "fuerDich": "Der Kurs einer einzelnen Aktie kann sich in wenigen Tagen stark bewegen. Auf der Notenskala von S&P liegt AA- drei Stufen unter der besten Note AAA.",
-      "fest": "Die Prüfer bemängeln die Führung und die internen Kontrollen. Behörden untersuchen, ob Nvidia die Exportregeln eingehalten hat. Bisher wurde laut Bericht kein Verstoß festgestellt.",
-      "einschaetzung": "Der Ausblick der Prüfer ist negativ. Eine weitere Senkung ist also möglich, aber nicht sicher. Ein Zeitungsbericht nennt auch einen großen Auftrag von SpaceX. Bestätigt ist er nicht.",
+      "kurz": "Der Kurs von Nvidia fiel erst um 4,6 Prozent und stieg am nächsten Tag um 4,4 Prozent.",
+      "passiert": "Am 22. Dezember fiel Nvidia um 4,6 Prozent, am 23. Dezember stieg die Aktie um 4,4 Prozent. Am 22. Dezember hatte die Prüffirma S&P auch die Kreditnote von Nvidia gesenkt, von AA auf AA-.",
+      "bedeutet": "Die Kreditnote sagt, wie sicher eine Firma ihre Schulden zurückzahlen kann. AA- liegt drei Stufen unter der besten Note.",
+      "hintergrund": "Die Prüfer bemängeln die Führung und die internen Kontrollen. Behörden untersuchen, ob Nvidia die Exportregeln eingehalten hat. Bisher wurde laut Bericht kein Verstoß festgestellt.",
+      "fest": "Die Note ist jetzt AA-. Der Ausblick der Prüfer ist negativ.",
+      "offen": "Ob die Note noch einmal sinkt, ist offen. Auch das Ergebnis der Untersuchungen steht noch aus.",
+      "fuer": {
+        "a-nvidia": "Bei einer einzelnen Aktie hängt alles an einer Firma. Solche Sprünge gleicht hier nichts aus.",
+        "a-nasdaq": "Nvidia ist eine der größten Firmen im Nasdaq-100. Ein Sprung von mehreren Prozent bewegt dort den ganzen Index ein Stück."
+      },
       "quellen": [
         {
           "name": "onvista",
@@ -92,84 +128,274 @@
         {
           "name": "Kalkine (Englisch)",
           "url": "https://kalkine.com/news/general-news/ai-stocks-rise-on-christmas-eve-anthropic-nasdaqant-and-nvidia-nasdaqnvda-close-higher"
+        }
+      ]
+    },
+    {
+      "id": "n-tesla",
+      "datum": "2026-12-22",
+      "gewicht": 2,
+      "titel": "Teslas Fahrassistent darf nach Deutschland",
+      "kurz": "Deutschland erkennt seit dem 22. Dezember das Assistenzsystem von Tesla an.",
+      "passiert": "Das System heißt Tesla Assisted Driving. Bis 130 km/h dürfen die Hände vom Lenkrad. Wer fährt, muss trotzdem auf die Straße schauen, sofort eingreifen können und bleibt verantwortlich.",
+      "bedeutet": "Tesla kann das System nun auch hier als Abo verkaufen. Ein selbstfahrendes Auto ist es nicht.",
+      "hintergrund": "Grundlage ist eine vorläufige Genehmigung aus den Niederlanden vom April. Am 15. Dezember stimmten genug EU-Länder für eine Anerkennung in der ganzen EU. Deutschland wartet den letzten Schritt der EU nicht ab. Nötig ist ein neuerer Bordcomputer, ältere Autos sind ausgeschlossen.",
+      "fest": "Die Anerkennung in Deutschland gilt. Die Freischaltung kommt nach und nach als Software-Update.",
+      "offen": "Wie viele Menschen das Abo nehmen, ist nicht bekannt. Auch der letzte Schritt für die ganze EU stand Mitte Dezember noch aus.",
+      "fuer": {
+        "a-tesla": "Für Tesla kommt mit Deutschland ein großer Automarkt dazu. Was das im Geschäft ausmacht, zeigen erst spätere Zahlen."
+      },
+      "quellen": [
+        {
+          "name": "Dr. Web",
+          "url": "https://www.drweb.de/tesla-assisted-driving-deutschland-freigabe/"
+        },
+        {
+          "name": "electrive.net",
+          "url": "https://www.electrive.net/2026/12/15/tesla-assisted-driving-eu-zulassung/"
+        }
+      ]
+    },
+    {
+      "id": "n-sap",
+      "datum": "2026-12-22",
+      "gewicht": 2,
+      "titel": "SAP will Pigment kaufen",
+      "kurz": "SAP verhandelt über den Kauf von Pigment, einer Firma für Planungsprogramme aus Frankreich.",
+      "passiert": "SAP und Pigment haben am 22. Dezember bekannt gegeben, dass sie nur noch miteinander verhandeln. Mit dem Programm von Pigment planen Firmen zum Beispiel ihre Ausgaben und ihr Personal. Es nutzt künstliche Intelligenz.",
+      "bedeutet": "Noch ist nichts unterschrieben. Klappt es, will SAP das Programm in die eigenen Angebote einbauen.",
+      "hintergrund": "Pigment gibt es seit 2019. Im Oktober bekam die Firma frisches Geld von Investoren und wurde dabei mit 2,3 Milliarden Dollar bewertet.",
+      "fest": "Beide Firmen bestätigen die Gespräche. Der Abschluss ist für die erste Hälfte 2027 geplant.",
+      "offen": "SAP nennt keinen Preis. In Zeitungsberichten stehen rund 3 Milliarden, bestätigt ist das nicht. Behörden müssen noch zustimmen, und der Betriebsrat von Pigment wird noch angehört.",
+      "fuer": {
+        "a-sap": "Für SAP wäre es ein weiterer Schritt zu Programmen mit künstlicher Intelligenz. Ob sich der Kauf auszahlt, weiß man erst Jahre später.",
+        "a-dax": "SAP ist eine der größten Firmen im DAX. Nachrichten von dort bewegen den Index oft ein Stück mit.",
+        "a-europa": "SAP gehört zu den größten Firmen im STOXX Europe 600, ist dort aber eine von 600."
+      },
+      "quellen": [
+        {
+          "name": "SAP bei Morningstar (Englisch)",
+          "url": "https://www.morningstar.com/news/pr-newswire/20261222ln25435/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning"
+        },
+        {
+          "name": "t-online",
+          "url": "https://www.t-online.de/finanzen/aktuelles/id_101588920/sap-will-ki-planungsspezialisten-pigment-uebernehmen.html"
+        },
+        {
+          "name": "aktiencheck, SAP",
+          "url": "https://aktiencheck.de/artikel/sap-aktienanalyse-cloud-pigment-bewertung-23-12-2026"
+        }
+      ]
+    },
+    {
+      "id": "n-alphabet",
+      "datum": "2026-12-21",
+      "gewicht": 2,
+      "titel": "Google bringt neue KI heraus",
+      "kurz": "Google hat am 18. Dezember seine neue künstliche Intelligenz Gemini Helium vorgestellt.",
+      "passiert": "Helium ist das neue KI-Modell von Google. In einem unabhängigen Test schnitt es ähnlich ab wie ein teureres Modell eines Konkurrenten. Die Aktie von Alphabet stieg vom 15. bis 21. Dezember um 10,5 Prozent.",
+      "bedeutet": "Alphabet ist die Firma hinter Google. Sie steht bei künstlicher Intelligenz im Wettbewerb mit vielen anderen.",
+      "hintergrund": "Der größte Teil des Anstiegs kam schon vor der Vorstellung, als fast alle Technikfirmen zulegten. Zugleich gibt Alphabet sehr viel Geld für Rechenzentren aus. Zuletzt war das mehr, als im laufenden Geschäft hereinkam.",
+      "fest": "Das Modell ist auf dem Markt.",
+      "offen": "Offen ist, ob sich die hohen Ausgaben für künstliche Intelligenz später auszahlen. Schon am 21. Dezember kam auch ein neues Modell der Konkurrenz heraus.",
+      "fuer": {
+        "a-alphabet": "Trotz des Anstiegs lag die Aktie am 21. Dezember noch rund 28 Prozent unter ihrem höchsten Stand vom Mai.",
+        "a-nasdaq": "Alphabet gehört zu den größten Firmen im Nasdaq-100. Starke Tage dort sind auch im Index zu spüren."
+      },
+      "quellen": [
+        {
+          "name": "24/7 Wall St. (Englisch)",
+          "url": "https://247wallst.com/investing/2026/12/22/wall-street-is-piling-into-alphabet-stock-up-10-5-in-4-days-on-gemini-helium/"
+        },
+        {
+          "name": "Benzinga (Englisch)",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64385409/whats-going-on-with-alphabet-stock-today-4"
+        }
+      ]
+    },
+    {
+      "id": "n-microsoft",
+      "datum": "2026-12-16",
+      "gewicht": 2,
+      "titel": "Störungen bei Microsoft",
+      "kurz": "Am 13. Dezember fiel ein Teil der Microsoft-Cloud weltweit rund elf Stunden aus.",
+      "passiert": "In der Cloud speichern Firmen ihre Daten und lassen Programme laufen. Am 13. Dezember kamen viele nicht mehr daran. Eine Fluglinie in Indien strich mehr als 260 Flüge. Am 14. Dezember gab es eine zweite Störung, vor allem in Europa.",
+      "bedeutet": "Die Cloud ist für Microsoft ein sehr wichtiges Geschäft. Kunden erwarten, dass sie immer läuft.",
+      "hintergrund": "Microsoft fand keine Hinweise auf einen Angriff. Nach einer ersten Prüfung hat ein eigener Sicherheitstest der Firma die Störung ausgelöst. Am 14. Dezember fiel die Aktie um 2,7 Prozent. An diesem Tag gab auch der ganze US-Markt nach.",
+      "fest": "Beide Störungen sind behoben.",
+      "offen": "Ob Kunden deshalb Verträge ändern, ist nicht bekannt.",
+      "fuer": {
+        "a-microsoft": "Seitdem hat sich der Kurs wieder erholt. Am 24. Dezember stieg er um 1,4 Prozent."
+      },
+      "quellen": [
+        {
+          "name": "GeekWire (Englisch)",
+          "url": "https://geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps"
+        },
+        {
+          "name": "24/7 Wall St. (Englisch)",
+          "url": "https://247wallst.com/investing/2026/12/15/microsoft-stock-hits-its-lowest-since-july-after-a-second-outage-in-2-days/"
+        },
+        {
+          "name": "Kalkine (Englisch)",
+          "url": "https://kalkine.com/news/general-news/gemini-helium-launch-and-a-holiday-rebound-frame-mega-cap-tech-apple-nasdaqaapl-alphabet-nasdaqgoogl-close-higher"
+        }
+      ]
+    },
+    {
+      "id": "n-amazon",
+      "datum": "2026-12-21",
+      "gewicht": 2,
+      "titel": "Amazon kauft Atomstrom für 20 Jahre",
+      "kurz": "Amazon hat sich am 21. Dezember Strom aus einem Atomkraftwerk in den USA gesichert.",
+      "passiert": "Der Vertrag mit dem Stromkonzern Vistra läuft über 20 Jahre. Das Kraftwerk Beaver Valley steht im Bundesstaat Pennsylvania. Am selben Tag gab Amazon bekannt, dass der KI-Helfer Instinct künftig Produkte von Amazon vorschlagen darf.",
+      "bedeutet": "Rechenzentren für künstliche Intelligenz brauchen sehr viel Strom. Große Technikfirmen sichern ihn sich deshalb oft für viele Jahre.",
+      "hintergrund": "Neben dem Vertrag prüfen die Firmen einen Neubau mit kleineren Reaktoren am selben Ort. Beim KI-Helfer bleibt das Bezahlen bei Amazon. Einen ähnlichen Helfer von Meta hatte Amazon im September noch gesperrt.",
+      "fest": "Der Stromvertrag ist geschlossen. Die Zusammenarbeit mit Instinct gilt zunächst in den USA.",
+      "offen": "Ob der Neubau kommt, ist noch nicht entschieden. Was Amazon für die Zusammenarbeit zahlt oder bekommt, ist nicht bekannt.",
+      "fuer": {
+        "a-amazon": "Amazon gibt gerade sehr viel Geld für Rechenzentren aus. Der Strom dafür ist nun ein Stück weiter gesichert."
+      },
+      "quellen": [
+        {
+          "name": "Vistra (Englisch)",
+          "url": "https://investor.vistracorp.com/news-events/news-releases/detail/348/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm"
+        },
+        {
+          "name": "GeekWire (Englisch)",
+          "url": "https://geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout"
+        },
+        {
+          "name": "HeyGoTrade (Englisch)",
+          "url": "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-23-2026/"
+        }
+      ]
+    },
+    {
+      "id": "n-apple",
+      "datum": "2026-12-21",
+      "gewicht": 2,
+      "titel": "Apple schließt Sicherheitslücke",
+      "kurz": "Apple hat am 21. Dezember ein wichtiges Update für iPhone und iPad veröffentlicht.",
+      "passiert": "Das Update heißt iOS 27.3.1. Es schließt eine Lücke bei der Datensicherung. Apple sagt, sie könnte bei sehr gezielten Angriffen auf einzelne Personen ausgenutzt worden sein.",
+      "bedeutet": "Solche Updates gehören bei Apple dazu. Für das Geschäft der Firma ist eine einzelne Lücke meist nicht entscheidend.",
+      "hintergrund": "Es ist die dritte Lücke dieser Art, die Apple in diesem Jahr schließt. Gefunden haben sie Fachleute von OpenAI und von einer Forschungsgruppe in Kanada.",
+      "fest": "Das Update ist da. Es gilt für das iPhone 11 und alle neueren Modelle.",
+      "offen": "Wer angegriffen wurde und von wem, sagt Apple nicht.",
+      "fuer": {
+        "a-apple": "Der Kurs reagierte kaum. Für das Geschäft schauen viele gerade eher auf die Preise für Speicherchips, weil sie iPhones in der Herstellung teurer machen."
+      },
+      "quellen": [
+        {
+          "name": "BleepingComputer (Englisch)",
+          "url": "https://bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks"
         },
         {
           "name": "The Next Web (Englisch)",
-          "url": "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt"
+          "url": "https://thenextweb.com/news/apple-earnings-q4-2026-memory-costs-margins"
         }
       ]
     },
     {
-      "id": "n-usboerse",
-      "fuer": [
-        "a-sp500",
-        "a-world",
-        "a-allworld"
-      ],
-      "titel": "US-Börsen vor Weihnachten im Plus",
-      "zeile": "Der S&P 500 stieg an Heiligabend um 0,7 Prozent.",
-      "passiert": "Am 24. Dezember wurde in den USA kürzer gehandelt. Der S&P 500 stieg um 0,7 Prozent, nach 0,8 Prozent am Tag davor. Zugelegt haben vor allem große Technikfirmen.",
-      "fuerDich": "US-Firmen machen auch in weltweiten ETFs den größten Teil aus. Ein paar gute Tage sagen aber wenig darüber, wie das nächste Jahr wird.",
-      "fest": "Am 25. Dezember bleibt die Börse in den USA geschlossen. Am 28. Dezember geht es weiter.",
-      "einschaetzung": "Rund um die Feiertage wird weniger gehandelt. Dann können Kurse schneller ausschlagen, in beide Richtungen.",
+      "id": "n-nasdaq",
+      "datum": "2026-12-21",
+      "gewicht": 2,
+      "titel": "Fünf neue Firmen im Nasdaq-100",
+      "kurz": "Seit dem 21. Dezember hat der Nasdaq-100 fünf neue Mitglieder.",
+      "passiert": "Neu dabei sind Anthropic, General Motors, Hilton, Kimberly-Clark und Medline. Dafür gehen Alnylam, CoreWeave, DexCom, Microchip und Old Dominion.",
+      "bedeutet": "Einmal im Jahr wird die Liste nach festen Regeln neu sortiert. ETFs auf den Index passen sich von selbst an.",
+      "hintergrund": "Entscheidend ist vor allem, wie viel eine Firma an der Börse wert ist. Stichtag war der 30. November. Ein Hinweis in eigener Sache: Die Texte dieser App schreibt eine KI von Anthropic.",
+      "fest": "Der Wechsel gilt seit dem 21. Dezember.",
+      "offen": "Wie sich die neuen Firmen entwickeln, weiß niemand.",
+      "fuer": {
+        "a-nasdaq": "Fünf von 100 Firmen sind neu. Die größten Firmen im Index sind dieselben geblieben."
+      },
       "quellen": [
         {
-          "name": "MarketScreener (Englisch)",
-          "url": "https://www.marketscreener.com/news/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains-ce7959dbdb8df321"
+          "name": "StockTitan (Englisch)",
+          "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed"
         },
         {
-          "name": "MLQ (Englisch)",
-          "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"
-        },
-        {
-          "name": "ABC News (Englisch)",
-          "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
-        },
-        {
-          "name": "CapTrader, Handelstage",
-          "url": "https://www.captrader.com/mediathek/boerse-weihnachten-silvester-2026-handelstage/"
+          "name": "Jorgai, Liste der Firmen (Englisch)",
+          "url": "https://jorgai.com/blog/nasdaq-100-changes-december-2026"
         }
       ]
     },
     {
-      "id": "n-dax",
-      "fuer": [
-        "a-dax"
-      ],
-      "titel": "DAX steigt fünf Tage in Folge",
-      "zeile": "Am 23. Dezember waren es 1,4 Prozent.",
-      "passiert": "Der DAX stieg am 23. Dezember um 1,4 Prozent. Es war der fünfte Gewinntag in Folge. Bis zu seinem Rekord von Mitte November fehlten weniger als 700 Punkte, also knapp 3 Prozent. Öl wurde billiger, und vor allem Banken und Autofirmen legten zu.",
-      "fuerDich": "Der DAX zeigt, wie sich 40 große deutsche Firmen zusammen entwickeln. Fünf Tage sind ein kurzer Zeitraum.",
-      "fest": "Die Frankfurter Börse macht am 24. und 25. Dezember Pause. Am 28. Dezember geht es weiter. Der 30. Dezember ist der letzte Handelstag des Jahres.",
-      "einschaetzung": "Ob der DAX seinen Rekord noch in diesem Jahr erreicht, weiß niemand.",
+      "id": "n-gold",
+      "datum": "2026-12-24",
+      "gewicht": 2,
+      "titel": "Gold vor schwachem Jahr",
+      "kurz": "Gold kostete an Heiligabend rund 16 Prozent weniger als zu Jahresbeginn.",
+      "passiert": "Eine Feinunze, das sind rund 31 Gramm, kostete am 24. Dezember etwa 3.645 Dollar. Ende Januar lag der Preis noch bei über 5.500 Dollar. So hoch war er nie zuvor.",
+      "bedeutet": "Gold bringt keine Zinsen. Steigen die Zinsen, wirken andere Anlagen im Vergleich attraktiver. Das drückt oft auf den Goldpreis.",
+      "hintergrund": "Die US-Notenbank hat am 9. Dezember ihre Zinsen erhöht. Auch der Dollar ist stark, dadurch wird Gold für Käufer außerhalb der USA teurer. Gleichzeitig kaufen Notenbanken weiter Gold. Von Juli bis September waren es unter dem Strich 321 Tonnen.",
+      "fest": "Die Zahlen gelten für den Preis in Dollar am 24. Dezember.",
+      "offen": "Wie es mit dem Preis weitergeht, weiß niemand. Viel hängt an den Zinsen in den USA.",
+      "fuer": {
+        "a-gold": "In Euro kann die Entwicklung anders aussehen als in Dollar, weil sich auch der Wechselkurs bewegt."
+      },
       "quellen": [
         {
-          "name": "ARIVA",
-          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-12250792"
+          "name": "aktiencheck, 24. Dezember",
+          "url": "https://aktiencheck.de/artikel/goldpreis-heiligabend-jahresbilanz-minus-16-prozent-fed-januar-24-12-2026-22-uhr"
         },
         {
-          "name": "finanzen.ch",
-          "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-richtung-rekordhoch-1036852037"
+          "name": "World Gold Council (Englisch)",
+          "url": "https://www.gold.org/news-and-events/press-releases/central-bank-buying-and-etf-inflows-support-gold-demand-q3/"
         },
         {
-          "name": "Börse Frankfurt, Handelszeiten",
-          "url": "https://live.deutsche-boerse.com/handeln/handelszeiten-und-kalender"
+          "name": "aktiencheck, Zentralbanken",
+          "url": "https://aktiencheck.de/artikel/goldpreis-zentralbanken-675-tonnen-warum-faellt-gold-24-12-2026-10-uhr"
+        }
+      ]
+    },
+    {
+      "id": "n-asien",
+      "datum": "2026-12-24",
+      "gewicht": 2,
+      "titel": "Taiwans Börse fällt und erholt sich",
+      "kurz": "Erst ging es in Taiwan um 3,6 Prozent abwärts, am Tag darauf um 2,1 Prozent aufwärts.",
+      "passiert": "Am 23. Dezember fielen Chipfirmen in Taiwan deutlich, auch der große Hersteller TSMC. Grund war das neue Chip-Gesetz der USA. Am 24. Dezember erholten sich die Kurse zu einem guten Teil.",
+      "bedeutet": "Taiwan lebt stark von Computerchips. Nachrichten dazu bewegen die Börse dort besonders.",
+      "hintergrund": "Am 24. Dezember half auch, dass der Handelsfrieden zwischen den USA und China verlängert wurde. Die Börse in Südkorea stieg an beiden Tagen.",
+      "fest": "Die beiden Tagesbewegungen stehen fest.",
+      "offen": "Nach diesen Kursen sagte Trump, dass er das Gesetz unterschreiben will. Wie Asiens Börsen darauf reagieren, ist noch offen.",
+      "fuer": {
+        "a-em": "Taiwan ist das Land mit dem größten Gewicht in diesem ETF. Deshalb spürt man solche Tage hier deutlich.",
+        "a-allworld": "Taiwan gehört auch zum FTSE All-World, hat dort aber viel weniger Gewicht als in einem reinen Schwellenländer-ETF.",
+        "a-acwi": "Taiwan gehört auch zum MSCI ACWI, hat dort aber viel weniger Gewicht als in einem reinen Schwellenländer-ETF."
+      },
+      "quellen": [
+        {
+          "name": "ntg24, 23. Dezember",
+          "url": "https://www.ntg24.de/Asien-Schluss-Chip-Schock-trifft-Tokio-und-Taipeh-Hongkong-trotzt-23122026-MF"
+        },
+        {
+          "name": "ntg24, 24. Dezember",
+          "url": "https://www.ntg24.de/Asien-Schluss-Chip-Erholung-und-Handelsdeal-treiben-Asien-24122026-MF"
         }
       ]
     },
     {
       "id": "n-ezb",
-      "fuer": [
-        "a-overnight",
-        "a-multi",
-        "a-dax"
-      ],
+      "datum": "2026-12-23",
+      "gewicht": 2,
       "titel": "Höherer Zins in Europa",
-      "zeile": "Seit dem 23. Dezember gelten 2,75 Prozent.",
-      "passiert": "Die Europäische Zentralbank, kurz EZB, hat am 17. Dezember ihren Einlagenzins erhöht, von 2,5 auf 2,75 Prozent. Das gilt seit dem 23. Dezember. Auch der Zins, zu dem sich Banken über Nacht Geld leihen, stieg an diesem Tag auf rund 2,7 Prozent.",
-      "fuerDich": "Der Overnight Return folgt diesem Zins über Nacht. Bei Anleihen ist es oft anders: Steigen die Zinsen, fallen meist die Kurse von Anleihen, die es schon gibt. Für Firmen werden Kredite teurer.",
+      "kurz": "Seit dem 23. Dezember gilt im Euroraum ein höherer Leitzins von 2,75 Prozent.",
+      "passiert": "Die Europäische Zentralbank, kurz EZB, hat am 17. Dezember ihren Einlagenzins von 2,5 auf 2,75 Prozent erhöht. Das gilt seit dem 23. Dezember.",
+      "bedeutet": "Höhere Zinsen sollen den Anstieg der Preise bremsen. Kredite werden teurer, Sparen bringt mehr.",
+      "hintergrund": "Im November waren die Preise im Euroraum 3,7 Prozent höher als ein Jahr davor. Das Ziel der EZB sind 2 Prozent. Auch der Zins, zu dem sich Banken über Nacht Geld leihen, stieg auf rund 2,7 Prozent.",
       "fest": "Am 4. Februar 2027 entscheidet die EZB wieder.",
-      "einschaetzung": "Wie es mit den Zinsen weitergeht, ist nicht entschieden. Fachleute sind sich nicht einig.",
+      "offen": "Wie es mit den Zinsen weitergeht, ist nicht entschieden. Fachleute sind sich nicht einig.",
+      "fuer": {
+        "a-overnight": "Dieser ETF folgt dem Zins über Nacht. Steigt der Zins, steigt auch sein laufender Ertrag. Fällt der Zins, sinkt er wieder.",
+        "a-multi": "Ein Teil dieser Mischung sind Anleihen. Steigen die Zinsen, fallen meist die Kurse von Anleihen, die es schon gibt.",
+        "a-dax": "Für viele Firmen im DAX werden Kredite teurer. Banken können an höheren Zinsen dagegen oft mehr verdienen.",
+        "a-europa": "Für viele Firmen in Europa werden Kredite teurer. Banken können an höheren Zinsen dagegen oft mehr verdienen.",
+        "a-dividende": "Banken und Versicherungen haben in diesem ETF viel Gewicht. Ihr Geschäft hängt besonders stark an den Zinsen.",
+        "a-allianz": "Versicherer legen das Geld ihrer Kunden zum großen Teil in Anleihen an. Neue Anleihen bringen jetzt mehr Zinsen, ältere verlieren an Kurswert."
+      },
       "quellen": [
         {
           "name": "EZB, Leitzinsen (Englisch)",
@@ -180,26 +406,32 @@
           "url": "https://fred.stlouisfed.org/series/ECBESTRVOLWGTTRMDMNRT"
         },
         {
-          "name": "LBBW",
-          "url": "https://www.lbbw.de/artikel/maerkte-verstehen/ezb-zinsentscheid-leitzins-prognosen_ait4bfmrfe_d.html"
+          "name": "aktiencheck, Börsentermine",
+          "url": "https://aktiencheck.de/boersentermine/eurozone-inflation"
         }
       ]
     },
     {
       "id": "n-usa",
-      "fuer": [
-        "a-sp500",
-        "a-world",
-        "a-allworld",
-        "a-nvidia",
-        "a-multi"
-      ],
-      "titel": "Preise in den USA",
-      "zeile": "Sie steigen schneller, als die Notenbank will.",
-      "passiert": "In den USA waren die Preise im November 3,7 Prozent höher als ein Jahr davor. Ein zweites Maß, auf das die US-Notenbank besonders schaut, kam am 23. Dezember heraus: 3,8 Prozent. Ihr Ziel sind 2 Prozent. Deshalb hat sie am 9. Dezember die Zinsen erhöht, auf 4 bis 4,25 Prozent.",
-      "fuerDich": "Höhere Zinsen bremsen oft die Kurse von Aktien und Anleihen. Wie stark, lässt sich vorher nicht sagen.",
+      "datum": "2026-12-23",
+      "gewicht": 2,
+      "titel": "Preise in den USA steigen schnell",
+      "kurz": "Die Preise in den USA steigen schneller, als die Notenbank will.",
+      "passiert": "Im November waren die Preise in den USA 3,7 Prozent höher als ein Jahr davor. Ein zweites Maß, auf das die Notenbank besonders schaut, lag bei 3,8 Prozent. Es kam am 23. Dezember heraus.",
+      "bedeutet": "Das Ziel der Notenbank sind 2 Prozent. Steigen die Preise schneller, erhöht sie oft die Zinsen. Das bremst manchmal auch die Börse.",
+      "hintergrund": "Am 9. Dezember hat die US-Notenbank ihre Zinsen schon erhöht, auf 4 bis 4,25 Prozent.",
       "fest": "Am 13. Januar kommen neue Zahlen zu den Preisen. Am 27. Januar entscheidet die Notenbank wieder.",
-      "einschaetzung": "Viele an der Börse rechnen im Januar mit einer weiteren Erhöhung. Die Notenbanker selbst halten 2027 im Mittel zwei weitere Schritte für passend.",
+      "offen": "Viele an der Börse rechnen im Januar mit einer weiteren Erhöhung. Entschieden ist nichts.",
+      "fuer": {
+        "a-sp500": "Höhere Zinsen machen Kredite für US-Firmen teurer. Im S&P 500 stecken nur solche Firmen.",
+        "a-nasdaq": "Aktien von Technikfirmen reagieren oft besonders stark auf Zinsen, weil bei ihnen viel Hoffnung auf spätere Gewinne im Kurs steckt.",
+        "a-world": "US-Firmen machen den größten Teil des MSCI World aus. Zinsen in den USA wirken deshalb auch hier.",
+        "a-allworld": "US-Firmen machen den größten Teil des FTSE All-World aus. Zinsen in den USA wirken deshalb auch hier.",
+        "a-acwi": "US-Firmen machen den größten Teil des MSCI ACWI aus. Zinsen in den USA wirken deshalb auch hier.",
+        "a-em": "Hohe US-Zinsen ziehen oft Geld aus Schwellenländern ab. Das kann dort auf Kurse und Währungen drücken.",
+        "a-multi": "Diese Mischung enthält auch Staatsanleihen aus den USA. Steigen die Zinsen dort, fallen meist deren Kurse.",
+        "a-gold": "Gold bringt keine Zinsen. Hohe Zinsen in den USA drücken deshalb oft auf den Preis."
+      },
       "quellen": [
         {
           "name": "US-Statistikamt (Englisch)",
@@ -212,10 +444,61 @@
         {
           "name": "finanzwissen.de",
           "url": "https://finanzwissen.de/news/fed-zinsentscheid-dezember-2026-zinserhoehung/"
+        }
+      ]
+    },
+    {
+      "id": "n-usboerse",
+      "datum": "2026-12-24",
+      "gewicht": 1,
+      "titel": "US-Börsen vor Weihnachten im Plus",
+      "kurz": "Am kurzen Handelstag vor Weihnachten legten die US-Börsen etwas zu.",
+      "passiert": "Der S&P 500 stieg am 24. Dezember um 0,7 Prozent, der Nasdaq-100 um 0,5 Prozent. Zugelegt haben vor allem große Technikfirmen.",
+      "bedeutet": "Rund um die Feiertage wird weniger gehandelt. Einzelne Tage sagen dann noch weniger aus als sonst.",
+      "hintergrund": "Eine Stunde vor Schluss gab der Nasdaq-100 einen Teil seiner Gewinne ab. Da hatte Trump angekündigt, das Chip-Gesetz zu unterschreiben.",
+      "fest": "Am 25. Dezember ist die US-Börse geschlossen. Am 28. Dezember geht es weiter.",
+      "offen": "Wie das neue Jahr beginnt, weiß niemand.",
+      "fuer": {
+        "a-sp500": "Der S&P 500 legte damit den zweiten Tag in Folge zu.",
+        "a-nasdaq": "Der Nasdaq-100 stieg etwas weniger als der breite US-Markt.",
+        "a-world": "Rund sieben von zehn Teilen des MSCI World stecken in US-Firmen. Deren Kurse bestimmen also viel.",
+        "a-allworld": "Mehr als die Hälfte des FTSE All-World steckt in US-Firmen. Deren Kurse bestimmen also viel.",
+        "a-acwi": "Mehr als die Hälfte des MSCI ACWI steckt in US-Firmen. Deren Kurse bestimmen also viel."
+      },
+      "quellen": [
+        {
+          "name": "finanzen.at",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-gewinne-vor-der-weihnachtspause-1036852861"
         },
         {
-          "name": "Yahoo Finance (Englisch)",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+          "name": "MarketScreener (Englisch)",
+          "url": "https://www.marketscreener.com/news/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains-ce7959dbdb8df321"
+        }
+      ]
+    },
+    {
+      "id": "n-europa",
+      "datum": "2026-12-23",
+      "gewicht": 1,
+      "titel": "Europas Börsen vor der Pause im Plus",
+      "kurz": "Am letzten vollen Handelstag vor Weihnachten stiegen die Kurse in Europa.",
+      "passiert": "Der DAX stieg am 23. Dezember um 1,4 Prozent. Es war sein fünfter Gewinntag in Folge. Auch in anderen Ländern Europas ging es an diesem Tag aufwärts.",
+      "bedeutet": "Öl wurde billiger. Das hilft vielen Firmen, weil Energie für sie weniger kostet. Firmen, die Öl verkaufen, hatten es schwerer.",
+      "hintergrund": "Der Ölpreis fiel, nachdem Trump gesagt hatte, es gebe keinen konkreten Plan für neue Angriffe auf den Iran. Vor allem Banken und Autofirmen legten zu.",
+      "fest": "Die Frankfurter Börse öffnet wieder am 28. Dezember. Der 30. Dezember ist der letzte Handelstag des Jahres.",
+      "offen": "Fünf gute Tage sagen nichts darüber, wie es weitergeht.",
+      "fuer": {
+        "a-dax": "Der DAX war an diesem Tag stärker als viele andere Börsen in Europa.",
+        "a-europa": "Der STOXX Europe 600 umfasst viele Länder. Gute Tage in einem Land gleichen dort schlechte in einem anderen aus. Diesmal ging es fast überall aufwärts."
+      },
+      "quellen": [
+        {
+          "name": "finanzen.ch",
+          "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-richtung-rekordhoch-1036852037"
+        },
+        {
+          "name": "ARIVA",
+          "url": "https://www.ariva.de/news/roundup-aktien-europa-schluss-aufwaerts-normales-12250809"
         }
       ]
     }
@@ -227,14 +510,18 @@
         "a-nvidia",
         "a-sp500",
         "a-world",
-        "a-allworld"
+        "a-allworld",
+        "a-acwi",
+        "a-nasdaq",
+        "a-em",
+        "a-europa"
       ],
       "datum": "2027-01-01",
       "unbestaetigt": true,
       "titel": "Frist für das Chip-Gesetz",
       "zeile": "Trump kann auch früher unterschreiben.",
       "heute": "Heute endet wohl die Frist für das Chip-Gesetz.",
-      "worum": "Der US-Kongress will leistungsstarke KI-Chips von China fernhalten. Trump sagte am 24. Dezember, dass er das Gesetz unterschreiben will. Unterschrieben war es da noch nicht. Mehrere Medien berechnen den 1. Januar als letzten Tag, eines nennt den 2. Januar. Am 1. Januar haben die Börsen geschlossen.",
+      "worum": "Das Parlament der USA will starke KI-Chips von China fernhalten. Trump sagte am 24. Dezember, dass er das Gesetz unterschreiben will. Mehrere Medien nennen den 1. Januar als letzten Tag dafür, eines den 2. Januar. Am 1. Januar haben die Börsen geschlossen.",
       "gut": "Die Regeln sind klar, und China antwortet nicht mit neuen Beschränkungen. Dann bleibt es an der Börse eher ruhig.",
       "wenigerGut": "China antwortet mit Gegenmaßnahmen, zum Beispiel bei wichtigen Rohstoffen. Dann können Chip-Aktien wie Nvidia stark schwanken.",
       "quellen": [
@@ -265,8 +552,12 @@
       "fuer": [
         "a-world",
         "a-allworld",
+        "a-acwi",
         "a-sp500",
+        "a-nasdaq",
         "a-dax",
+        "a-europa",
+        "a-em",
         "a-multi",
         "a-dividende",
         "a-overnight"
@@ -290,12 +581,59 @@
       ]
     },
     {
+      "id": "t-tesla-auto",
+      "datum": "2027-01-05",
+      "titel": "Tesla nennt seine Auslieferungen",
+      "zeile": "So viele Autos hat Tesla zuletzt übergeben.",
+      "heute": "In diesen Tagen werden die Auslieferungen von Tesla erwartet.",
+      "worum": "Tesla sagt vier Mal im Jahr, wie viele Autos es ausgeliefert hat. Die Zahl für Oktober bis Dezember wird Anfang Januar erwartet. Einen festen Tag hat Tesla nicht genannt.",
+      "gut": "Die Zahl liegt nah an dem, was die meisten erwarten. Dann reagiert der Kurs oft nur wenig.",
+      "wenigerGut": "Die Zahl liegt deutlich daneben. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+      "fuer": [
+        "a-tesla"
+      ],
+      "quellen": [
+        {
+          "name": "aktiencheck, Tesla",
+          "url": "https://aktiencheck.de/artikel/tesla-aktienanalyse-assistenzsystem-deutschland-lieferungen-bewertung-23-12-2026"
+        }
+      ],
+      "unbestaetigt": true,
+      "ungefaehr": "Anfang Januar"
+    },
+    {
+      "id": "t-euinflation",
+      "datum": "2027-01-06",
+      "titel": "Neue Preise aus dem Euroraum",
+      "zeile": "Die Inflation im Dezember.",
+      "heute": "Heute kommen neue Inflationszahlen aus dem Euroraum.",
+      "worum": "Das Statistikamt der EU meldet, wie stark die Preise im Dezember gestiegen sind. Im November waren es 3,7 Prozent in einem Jahr. Die EZB will 2 Prozent.",
+      "gut": "Die Preise steigen langsamer. Dann sinkt der Druck auf die EZB, die Zinsen zu erhöhen.",
+      "wenigerGut": "Die Preise steigen schneller als erwartet. Dann werden höhere Zinsen wahrscheinlicher.",
+      "fuer": [
+        "a-dax",
+        "a-europa",
+        "a-overnight",
+        "a-multi",
+        "a-dividende",
+        "a-allianz"
+      ],
+      "quellen": [
+        {
+          "name": "aktiencheck, Börsentermine",
+          "url": "https://aktiencheck.de/boersentermine/eurozone-inflation"
+        }
+      ],
+      "uhrzeit": "11:00 Uhr"
+    },
+    {
       "id": "t-jobs",
       "fuer": [
         "a-sp500",
+        "a-nasdaq",
         "a-world",
         "a-allworld",
-        "a-nvidia"
+        "a-acwi"
       ],
       "datum": "2027-01-08",
       "uhrzeit": "14:30 Uhr",
@@ -320,10 +658,13 @@
       "id": "t-inflation",
       "fuer": [
         "a-sp500",
+        "a-nasdaq",
         "a-world",
         "a-allworld",
-        "a-nvidia",
-        "a-multi"
+        "a-acwi",
+        "a-em",
+        "a-multi",
+        "a-gold"
       ],
       "datum": "2027-01-13",
       "uhrzeit": "14:30 Uhr",
@@ -344,10 +685,13 @@
       "id": "t-fed",
       "fuer": [
         "a-sp500",
+        "a-nasdaq",
         "a-world",
         "a-allworld",
-        "a-nvidia",
-        "a-multi"
+        "a-acwi",
+        "a-em",
+        "a-multi",
+        "a-gold"
       ],
       "datum": "2027-01-27",
       "uhrzeit": "abends",
@@ -370,12 +714,143 @@
       ]
     },
     {
+      "id": "t-tesla",
+      "datum": "2027-01-27",
+      "titel": "Tesla zeigt seine Zahlen",
+      "zeile": "Erwartet, aber noch nicht bestätigt.",
+      "heute": "Heute werden die Zahlen von Tesla erwartet.",
+      "worum": "Tesla berichtet, wie viel es von Oktober bis Dezember verdient hat. Der 27. Januar ist eine Schätzung.",
+      "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+      "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+      "fuer": [
+        "a-tesla"
+      ],
+      "quellen": [
+        {
+          "name": "aktiencheck, Tesla",
+          "url": "https://aktiencheck.de/artikel/tesla-aktienanalyse-assistenzsystem-deutschland-lieferungen-bewertung-23-12-2026"
+        }
+      ],
+      "unbestaetigt": true
+    },
+    {
+      "id": "t-microsoft",
+      "datum": "2027-01-27",
+      "titel": "Microsoft zeigt seine Zahlen",
+      "zeile": "Erwartet, aber noch nicht bestätigt.",
+      "heute": "Heute werden die Zahlen von Microsoft erwartet.",
+      "worum": "Microsoft berichtet über die Monate Oktober bis Dezember. Viele schauen darauf, wie schnell die Cloud wächst und wie viel sie kostet. Der 27. Januar ist eine Schätzung.",
+      "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+      "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+      "fuer": [
+        "a-microsoft",
+        "a-nasdaq"
+      ],
+      "quellen": [
+        {
+          "name": "24/7 Wall St. (Englisch)",
+          "url": "https://247wallst.com/investing/2026/12/15/microsoft-stock-hits-its-lowest-since-july-after-a-second-outage-in-2-days/"
+        },
+        {
+          "name": "FX Leaders (Englisch)",
+          "url": "https://www.fxleaders.com/news/2026/12/23/microsoft-msft-extends-four-day-rally-to-459-as-ai-spending-debate-intensifies/"
+        }
+      ],
+      "unbestaetigt": true
+    },
+    {
+      "id": "t-sap",
+      "datum": "2027-01-28",
+      "titel": "SAP zeigt seine Zahlen",
+      "zeile": "Das ganze Jahr 2026 im Überblick.",
+      "heute": "Heute zeigt SAP seine Zahlen für 2026.",
+      "worum": "SAP berichtet über das letzte Quartal und das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
+      "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+      "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+      "fuer": [
+        "a-sap",
+        "a-dax"
+      ],
+      "quellen": [
+        {
+          "name": "SAP, Finanzkalender",
+          "url": "https://www.sap.com/investors/de/financial-documents-and-events/events.html"
+        }
+      ]
+    },
+    {
+      "id": "t-apple",
+      "datum": "2027-01-29",
+      "titel": "Apple zeigt seine Zahlen",
+      "zeile": "Mit dem Weihnachtsgeschäft.",
+      "heute": "In diesen Tagen werden die Zahlen von Apple erwartet.",
+      "worum": "Apple berichtet über die Monate Oktober bis Dezember. Darin steckt das Weihnachtsgeschäft. Der Termin wird für Ende Januar erwartet, Apple hat ihn noch nicht genannt.",
+      "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+      "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+      "fuer": [
+        "a-apple",
+        "a-nasdaq"
+      ],
+      "quellen": [
+        {
+          "name": "CM Elite Group (Englisch)",
+          "url": "https://www.cmelitegroup.com/knowledge-hub/apple-earnings-date/"
+        }
+      ],
+      "unbestaetigt": true,
+      "ungefaehr": "Ende Januar"
+    },
+    {
+      "id": "t-alphabet",
+      "datum": "2027-02-03",
+      "titel": "Alphabet zeigt seine Zahlen",
+      "zeile": "Erwartet, aber noch nicht bestätigt.",
+      "heute": "Heute werden die Zahlen von Alphabet erwartet.",
+      "worum": "Alphabet berichtet über die Monate Oktober bis Dezember. Viele schauen auf die Werbung, die Cloud und die Ausgaben für künstliche Intelligenz. Der 3. Februar ist eine Schätzung.",
+      "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+      "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+      "fuer": [
+        "a-alphabet",
+        "a-nasdaq"
+      ],
+      "quellen": [
+        {
+          "name": "24/7 Wall St. (Englisch)",
+          "url": "https://247wallst.com/investing/2026/12/22/wall-street-is-piling-into-alphabet-stock-up-10-5-in-4-days-on-gemini-helium/"
+        }
+      ],
+      "unbestaetigt": true
+    },
+    {
+      "id": "t-amazon",
+      "datum": "2027-02-04",
+      "titel": "Amazon zeigt seine Zahlen",
+      "zeile": "Erwartet, aber noch nicht bestätigt.",
+      "heute": "Heute werden die Zahlen von Amazon erwartet.",
+      "worum": "Amazon berichtet über die Monate Oktober bis Dezember. Darin steckt das Weihnachtsgeschäft. Der 4. Februar ist eine Schätzung.",
+      "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+      "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+      "fuer": [
+        "a-amazon",
+        "a-nasdaq"
+      ],
+      "quellen": [
+        {
+          "name": "Wall Street Horizon (Englisch)",
+          "url": "https://www.wallstreethorizon.com/amazon-earnings-calendar"
+        }
+      ],
+      "unbestaetigt": true
+    },
+    {
       "id": "t-ezb",
       "fuer": [
         "a-dax",
+        "a-europa",
         "a-multi",
         "a-overnight",
-        "a-dividende"
+        "a-dividende",
+        "a-allianz"
       ],
       "datum": "2027-02-04",
       "uhrzeit": "14:15 Uhr",
@@ -394,15 +869,18 @@
           "name": "LBBW",
           "url": "https://www.lbbw.de/artikel/maerkte-verstehen/ezb-zinsentscheid-leitzins-prognosen_ait4bfmrfe_d.html"
         }
-      ]
+      ],
+      "wichtig": true
     },
     {
       "id": "t-nvidia",
       "fuer": [
         "a-nvidia",
+        "a-nasdaq",
         "a-sp500",
         "a-world",
-        "a-allworld"
+        "a-allworld",
+        "a-acwi"
       ],
       "datum": "2027-02-24",
       "unbestaetigt": true,
@@ -420,13 +898,40 @@
       ]
     },
     {
+      "id": "t-allianz",
+      "datum": "2027-02-24",
+      "titel": "Allianz zeigt ihre Zahlen",
+      "zeile": "Das ganze Jahr 2026 im Überblick.",
+      "heute": "Heute zeigt die Allianz ihre Zahlen für 2026.",
+      "worum": "Die Allianz berichtet, wie das Jahr 2026 gelaufen ist. An diesem Tag geht es meist auch um die Dividende. Die Firma weist darauf hin, dass sich Termine verschieben können.",
+      "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+      "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+      "fuer": [
+        "a-allianz",
+        "a-dax"
+      ],
+      "quellen": [
+        {
+          "name": "Allianz, Finanzkalender",
+          "url": "https://www.allianz.com/de/investor_relations/konferenzen-praesentationen/finanzkalender.html"
+        }
+      ]
+    },
+    {
       "id": "t-china",
       "fuer": [
         "a-nvidia",
+        "a-apple",
+        "a-tesla",
+        "a-amazon",
         "a-dax",
+        "a-europa",
         "a-world",
         "a-allworld",
+        "a-acwi",
         "a-sp500",
+        "a-nasdaq",
+        "a-em",
         "a-dividende",
         "a-multi"
       ],
@@ -471,33 +976,47 @@
   "anlagen": [
     {
       "id": "a-dax",
+      "gruppe": "etf",
       "titel": "DAX",
+      "bei": "beim DAX",
       "kurz": "ETF mit 40 großen deutschen Firmen",
+      "suche": "deutschland ishares core dax xtrackers",
       "zeile": "Fünf Gewinntage in Folge vor Weihnachten.",
-      "was": "Der DAX ist eine Liste mit den 40 größten deutschen Börsenfirmen. So eine Liste heißt Index. Ein ETF auf den DAX bildet sie nach.",
-      "achten": "Viele dieser Firmen verkaufen in die ganze Welt. Der Handelsfrieden zwischen den USA und China gilt jetzt bis zum 10. Juli 2027. Liefert China weniger seltene Erden, könnte das auch deutsche Fabriken treffen.",
+      "was": "Der DAX ist eine Liste mit 40 großen deutschen Firmen an der Börse. So eine Liste heißt Index. Ein ETF auf den DAX bildet sie nach.",
+      "drin": "Zu den größten gehören SAP, Siemens, die Allianz und Airbus. Dazu kommen Autofirmen, Banken und Chemie. Wenige große Firmen haben viel Gewicht.",
+      "kosten": "ETFs auf diesen Index kosten laufend zwischen 0,08 und 0,16 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+      "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+      "zuletzt": "Am 23. Dezember stieg der DAX um 1,4 Prozent. Vor allem Banken und Autofirmen legten zu. SAP verhandelt gerade über den Kauf einer französischen Firma.",
+      "schwankt": "Der DAX hat nur 40 Firmen aus einem Land. Viele davon verkaufen in die ganze Welt. Streit um Zölle, teure Energie und Zinsen wirken deshalb schnell.",
       "quellen": [
         {
           "name": "finanzen.ch",
           "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-richtung-rekordhoch-1036852037"
         },
         {
-          "name": "Joyn Newstime",
-          "url": "https://newstime.joyn.de/themen/politik/trump-verlaengert-pause-im-handelsstreit-mit-china-um-sechs-monate-236965"
+          "name": "justETF, DAX",
+          "url": "https://www.justetf.com/de/how-to/dax-etfs.html"
         },
         {
-          "name": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/international/handel-china-erwaegt-offenbar-exportverbot-fuer-seltene-erden/100279966.html"
+          "name": "SAP bei Morningstar (Englisch)",
+          "url": "https://www.morningstar.com/news/pr-newswire/20261222ln25435/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning"
         }
       ]
     },
     {
       "id": "a-dividende",
+      "gruppe": "etf",
       "titel": "Dividenden-ETF",
-      "kurz": "ETF von VanEck, Developed Markets Dividend Leaders",
+      "bei": "beim Dividenden-ETF",
+      "kurz": "VanEck Developed Markets Dividend Leaders",
+      "suche": "vaneck morningstar developed markets dividend leaders tdiv",
       "zeile": "Nichts Neues. Zuletzt zahlte er Anfang Dezember aus.",
-      "was": "Ein ETF von VanEck mit 100 Firmen aus Industrieländern, die viel Dividende zahlen. Dividende ist der Teil vom Gewinn, den eine Firma an ihre Besitzer auszahlt. Der ETF zahlt vier Mal im Jahr aus, zuletzt Anfang Dezember.",
-      "achten": "Banken, Energie und Versicherungen haben hier viel Gewicht. Was dort passiert, wirkt sich auf diesen ETF besonders aus.",
+      "was": "Ein ETF von VanEck mit 100 Firmen aus Industrieländern, die viel Dividende zahlen. Dividende ist der Teil vom Gewinn, den eine Firma an ihre Besitzer auszahlt.",
+      "drin": "Banken, Energie, Versicherungen und Pharma haben viel Gewicht. Bekannte Namen sind Nestlé, HSBC, Shell, Pfizer und Verizon. Große Technikfirmen spielen kaum eine Rolle.",
+      "kosten": "Er kostet laufend 0,38 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht.",
+      "ausschuettung": "Er zahlt vier Mal im Jahr aus, im März, Juni, September und Dezember.",
+      "zuletzt": "Anfang Dezember hat er ausgezahlt. Eigene Nachrichten zu diesem ETF haben wir nicht gefunden.",
+      "schwankt": "Wenige Branchen bestimmen viel. Zinsen bewegen Banken und Versicherungen, der Ölpreis bewegt die Energiefirmen. Dividenden sind nicht garantiert, Firmen können sie kürzen.",
       "quellen": [
         {
           "name": "Finanzfluss",
@@ -506,56 +1025,126 @@
         {
           "name": "Stock-World",
           "url": "https://www.stock-world.de/vaneck-dividend-leaders-etf-ex-tag-heute-zahlung-am-9-dezember/"
+        },
+        {
+          "name": "Dividendenknecht",
+          "url": "https://dividendenknecht.de/etf-analysen/vaneck-morningstar-developed-markets-dividend-leaders-etf/"
         }
       ]
     },
     {
       "id": "a-allworld",
+      "gruppe": "etf",
       "titel": "FTSE All-World",
+      "bei": "beim FTSE All-World",
       "kurz": "ETF mit Firmen aus Industrie- und Schwellenländern",
-      "zeile": "Nichts Eigenes. Die US-Börsen legten am 24. Dezember zu.",
-      "was": "Der FTSE All-World ist eine Liste mit großen und mittleren Firmen aus der ganzen Welt. Auch Schwellenländer wie China und Indien gehören dazu. Der ETF von Vanguard darauf enthielt Ende November rund 3.570 Aktien.",
-      "achten": "Rund 63 Prozent steckten Ende November in US-Firmen. Was dort passiert, wirkt sich hier stark aus.",
+      "suche": "vanguard vwce welt weltweit ftse all world invesco",
+      "zeile": "Ruhig. Große US-Firmen legten vor Weihnachten etwas zu.",
+      "was": "Der FTSE All-World ist eine Liste mit großen und mittleren Firmen aus der ganzen Welt. Auch Schwellenländer wie China und Indien gehören dazu.",
+      "drin": "Mehrere Tausend Firmen. Mehr als die Hälfte vom Gewicht liegt in den USA, danach folgt Japan. Am größten sind Apple, Microsoft, Nvidia, Amazon und Alphabet.",
+      "kosten": "ETFs auf diesen Index kosten laufend zwischen 0,07 und 0,15 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+      "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+      "zuletzt": "Die US-Börsen stiegen am 24. Dezember etwas. In Taiwan schwankten Chipfirmen stark, weil die USA strengere Regeln für Chips planen.",
+      "schwankt": "So viele Firmen gleichen vieles aus. Fällt aber der ganze Markt, fällt auch dieser ETF. Außerdem haben wenige große US-Firmen viel Gewicht, und der Wechselkurs zum Dollar spielt mit.",
       "quellen": [
         {
           "name": "Vanguard",
           "url": "https://global.vanguard.com/de-de/investment-products/etf/equities/9679/ftse-all-world-ucits-etf-usd-accumulating"
         },
         {
-          "name": "aktiencheck",
-          "url": "https://aktiencheck.de/artikel/vanguard-ftse-all-world-zufluesse-november-klumpenrisiko"
+          "name": "justETF, Welt-ETFs",
+          "url": "https://www.justetf.com/de/how-to/invest-worldwide.html"
         },
         {
-          "name": "MLQ (Englisch)",
-          "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"
+          "name": "finanzen.at",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-gewinne-vor-der-weihnachtspause-1036852861"
+        },
+        {
+          "name": "ntg24, 24. Dezember",
+          "url": "https://www.ntg24.de/Asien-Schluss-Chip-Erholung-und-Handelsdeal-treiben-Asien-24122026-MF"
+        }
+      ]
+    },
+    {
+      "id": "a-acwi",
+      "gruppe": "etf",
+      "titel": "MSCI ACWI",
+      "bei": "beim MSCI ACWI",
+      "kurz": "ETF mit Firmen aus Industrie- und Schwellenländern",
+      "suche": "all country world spdr ishares welt weltweit msci acwi scalable",
+      "zeile": "Ruhig. Große US-Firmen legten vor Weihnachten etwas zu.",
+      "was": "ACWI steht für „All Country World Index“, also ein Index für alle Länder. Er enthält große und mittlere Firmen aus 23 Industrieländern und 24 Schwellenländern.",
+      "drin": "Rund 2.400 Firmen. Alles aus dem MSCI World steckt auch hier drin, dazu kommen Schwellenländer. Am größten sind Apple, Nvidia, Microsoft, Amazon und Alphabet. Auch TSMC aus Taiwan ist weit vorn.",
+      "kosten": "ETFs auf diesen Index kosten laufend zwischen 0 und 0,45 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+      "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+      "zuletzt": "Die US-Börsen stiegen am 24. Dezember etwas. In Taiwan schwankten Chipfirmen stark, weil die USA strengere Regeln für Chips planen.",
+      "schwankt": "So viele Firmen gleichen vieles aus. Fällt aber der ganze Markt, fällt auch dieser ETF. Mehr als die Hälfte vom Gewicht liegt in den USA, und der Wechselkurs zum Dollar spielt mit.",
+      "quellen": [
+        {
+          "name": "MSCI (Englisch, PDF)",
+          "url": "https://www.msci.com/documents/10199/255599/msci-acwi-net.pdf"
+        },
+        {
+          "name": "justETF, MSCI ACWI",
+          "url": "https://www.justetf.com/de/how-to/msci-acwi-etfs.html"
+        },
+        {
+          "name": "finanzen.at",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-gewinne-vor-der-weihnachtspause-1036852861"
+        },
+        {
+          "name": "ntg24, 24. Dezember",
+          "url": "https://www.ntg24.de/Asien-Schluss-Chip-Erholung-und-Handelsdeal-treiben-Asien-24122026-MF"
         }
       ]
     },
     {
       "id": "a-world",
+      "gruppe": "etf",
       "titel": "MSCI World",
+      "bei": "beim MSCI World",
       "kurz": "ETF mit Firmen aus 23 Industrieländern",
-      "zeile": "Nichts Eigenes. Die US-Börsen legten am 24. Dezember zu.",
-      "was": "Der MSCI World ist eine Liste mit rund 1.250 großen und mittleren Firmen aus 23 Industrieländern. So eine Liste heißt Index. Ein ETF darauf bildet sie nach.",
-      "achten": "Rund 73 Prozent steckten Ende November in US-Firmen. Was dort passiert, wirkt sich hier stark aus.",
+      "suche": "ishares core msci world iwda eunl welt xtrackers",
+      "zeile": "Ruhig. Große US-Firmen legten vor Weihnachten etwas zu.",
+      "was": "Der MSCI World ist eine Liste mit rund 1.250 großen und mittleren Firmen aus 23 Industrieländern. Schwellenländer wie China oder Indien fehlen, auch wenn der Name nach der ganzen Welt klingt.",
+      "drin": "Der größte Teil liegt in den USA. Danach folgen Japan, Großbritannien und Kanada. Am größten sind Apple, Nvidia, Microsoft, Amazon und Alphabet.",
+      "kosten": "ETFs auf diesen Index kosten laufend zwischen 0,05 und 0,50 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+      "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+      "zuletzt": "Die US-Börsen stiegen am 24. Dezember etwas. Das neue Chip-Gesetz der USA betrifft einzelne Firmen darin, vor allem Nvidia.",
+      "schwankt": "So viele Firmen gleichen vieles aus. Fällt aber der ganze Markt, fällt auch dieser ETF. Große US-Technikfirmen haben viel Gewicht, und der Wechselkurs zum Dollar spielt mit.",
       "quellen": [
         {
           "name": "MSCI (Englisch, PDF)",
           "url": "https://www.msci.com/documents/10199/255599/msci-world-index.pdf"
         },
         {
-          "name": "MLQ (Englisch)",
-          "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"
+          "name": "justETF, MSCI World",
+          "url": "https://www.justetf.com/de/how-to/msci-world-etfs.html"
+        },
+        {
+          "name": "finanzen.at",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-gewinne-vor-der-weihnachtspause-1036852861"
+        },
+        {
+          "name": "ABC News (Englisch)",
+          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
         }
       ]
     },
     {
       "id": "a-multi",
+      "gruppe": "etf",
       "titel": "Multi-Asset",
+      "bei": "beim Multi-Asset-ETF",
       "kurz": "ETF von Amundi mit Aktien, Anleihen und Rohstoffen",
+      "suche": "amundi vermögensaufbau multi asset portfolio mischung",
       "zeile": "Nichts Eigenes gefunden. Die Zinsen sind in Europa gestiegen.",
-      "was": "Eine fertige Mischung: vor allem Aktien aus aller Welt, dazu Anleihen und einige Rohstoffe. Eine Anleihe ist Geld, das man einem Staat oder einer Firma leiht. Einmal im Jahr wird die Mischung wieder geradegerückt.",
-      "achten": "Steigen die Zinsen, fallen meist die Kurse der Anleihen. Dafür bringen neue Anleihen später mehr Zinsen.",
+      "was": "Der Amundi Multi-Asset Portfolio ist eine fertige Mischung aus mehreren ETFs. Er verbindet Aktien, Anleihen und Rohstoffe. Eine Anleihe ist Geld, das man einem Staat oder einer Firma leiht.",
+      "drin": "Geplant sind 60 Teile Aktien, 30 Teile Anleihen und 10 Teile Rohstoffe. Die Aktien kommen aus Europa, den USA, Asien und Schwellenländern. Die Anleihen sind Staatsanleihen und deutsche Pfandbriefe.",
+      "kosten": "Er kostet laufend 0,41 Prozent im Jahr. Darin sind die Kosten der enthaltenen ETFs schon enthalten.",
+      "ausschuettung": "Er zahlt Erträge aus und legt sie nicht wieder an.",
+      "zuletzt": "Der Zins der EZB ist am 23. Dezember gestiegen. Das wirkt auf den Teil mit Anleihen. Eigene Nachrichten zu diesem ETF haben wir nicht gefunden.",
+      "schwankt": "Die drei Teile bewegen sich oft verschieden und gleichen sich manchmal aus. Es gibt aber auch Zeiten, in denen Aktien und Anleihen zusammen fallen. Einmal im Jahr wird die Mischung wieder geradegerückt.",
       "quellen": [
         {
           "name": "Amundi (PDF)",
@@ -568,12 +1157,357 @@
       ]
     },
     {
+      "id": "a-nasdaq",
+      "gruppe": "etf",
+      "titel": "Nasdaq-100",
+      "bei": "beim Nasdaq-100",
+      "kurz": "ETF mit 100 großen Firmen der US-Börse Nasdaq",
+      "suche": "nasdaq 100 invesco eqqq ishares technologie tech qqq",
+      "zeile": "Fünf neue Firmen sind dabei.",
+      "was": "Der Nasdaq-100 ist eine Liste mit 100 großen Firmen, die an der US-Börse Nasdaq gehandelt werden. Fast alle kommen aus den USA.",
+      "drin": "Sehr viel Technik: Apple, Nvidia, Microsoft, Amazon, Alphabet, Meta, Broadcom und Tesla. Es gibt aber auch andere, seit Dezember zum Beispiel die Hotelkette Hilton und den Autobauer General Motors.",
+      "kosten": "ETFs auf diesen Index kosten laufend zwischen 0,13 und 0,30 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+      "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+      "zuletzt": "Am 21. Dezember wurde die Liste neu sortiert, fünf Firmen kamen dazu. Am 24. Dezember stieg der Index um 0,5 Prozent.",
+      "schwankt": "Wenige große Technikfirmen haben sehr viel Gewicht. Nachrichten über Chips, künstliche Intelligenz oder Zinsen wirken deshalb stärker als in einem weltweiten ETF.",
+      "quellen": [
+        {
+          "name": "StockTitan (Englisch)",
+          "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed"
+        },
+        {
+          "name": "Jorgai, Liste der Firmen (Englisch)",
+          "url": "https://jorgai.com/blog/nasdaq-100-changes-december-2026"
+        },
+        {
+          "name": "justETF, Nasdaq-100",
+          "url": "https://www.justetf.com/ch/how-to/nasdaq-100-etfs.html"
+        },
+        {
+          "name": "finanzen.at",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-gewinne-vor-der-weihnachtspause-1036852861"
+        }
+      ]
+    },
+    {
+      "id": "a-overnight",
+      "gruppe": "etf",
+      "titel": "Overnight Return",
+      "bei": "beim Overnight Return",
+      "kurz": "ETF von Amundi, folgt dem Zins über Nacht",
+      "suche": "amundi geldmarkt estr €str tagesgeld overnight smart",
+      "zeile": "Der höhere Zins in Europa gilt seit dem 23. Dezember.",
+      "was": "Dieser ETF folgt dem €STR. Das ist der Zins, zu dem sich Banken im Euroraum über Nacht Geld leihen.",
+      "drin": "Hier stecken keine Firmen drin, auf deren Kurs es ankommt. Der ETF tauscht mit einer Bank Erträge und bekommt dafür den Zins über Nacht. So ein Tausch heißt Swap.",
+      "kosten": "Er kostet laufend 0,10 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht.",
+      "ausschuettung": "Er zahlt nichts aus. Die Zinsen bleiben im ETF und erhöhen seinen Kurs.",
+      "zuletzt": "Die EZB hat ihren Zins auf 2,75 Prozent erhöht. Der Zins über Nacht stieg mit, auf rund 2,7 Prozent.",
+      "schwankt": "Er schwankt kaum. Sein Ertrag steigt und fällt mit dem Zins. Er ist aber kein Bankkonto und hat keine Einlagensicherung.",
+      "quellen": [
+        {
+          "name": "extraETF",
+          "url": "https://extraetf.com/de/etf-profile/LU1190417599"
+        },
+        {
+          "name": "Finanztip",
+          "url": "https://www.finanztip.de/investmentfonds/geldmarktfonds/"
+        },
+        {
+          "name": "EZB, Leitzinsen (Englisch)",
+          "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+        },
+        {
+          "name": "US-Notenbank St. Louis, €STR (Englisch)",
+          "url": "https://fred.stlouisfed.org/series/ECBESTRVOLWGTTRMDMNRT"
+        }
+      ]
+    },
+    {
+      "id": "a-sp500",
+      "gruppe": "etf",
+      "titel": "S&P 500",
+      "bei": "beim S&P 500",
+      "kurz": "ETF mit 500 großen US-Firmen",
+      "suche": "s&p500 sp500 usa amerika vanguard ishares core",
+      "zeile": "Vor Weihnachten zwei Tage im Plus.",
+      "was": "Der S&P 500 ist eine Liste mit rund 500 führenden Firmen aus den USA. Ein ETF darauf bildet sie nach.",
+      "drin": "Firmen aus allen Branchen, von Banken bis Medikamente. Technik hat das größte Gewicht. Vorn liegen Apple, Nvidia, Microsoft, Alphabet und Amazon.",
+      "kosten": "ETFs auf diesen Index kosten laufend zwischen 0,03 und 0,17 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+      "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+      "zuletzt": "Am 24. Dezember stieg der S&P 500 um 0,7 Prozent. Die Notenbank der USA hat Anfang Dezember die Zinsen erhöht.",
+      "schwankt": "Alle Firmen kommen aus einem Land. Zinsen und Politik in den USA wirken deshalb direkt. Für Anleger im Euroraum kommt der Wechselkurs zum Dollar dazu.",
+      "quellen": [
+        {
+          "name": "PennyCalc (Englisch)",
+          "url": "https://pennycalc.com/sp500-concentration/"
+        },
+        {
+          "name": "justETF, S&P 500",
+          "url": "https://justetf.com/de/how-to/sp-500-etfs.html"
+        },
+        {
+          "name": "finanzen.at",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-gewinne-vor-der-weihnachtspause-1036852861"
+        },
+        {
+          "name": "finanzwissen.de",
+          "url": "https://finanzwissen.de/news/fed-zinsentscheid-dezember-2026-zinserhoehung/"
+        }
+      ]
+    },
+    {
+      "id": "a-em",
+      "gruppe": "etf",
+      "titel": "Schwellenländer",
+      "bei": "beim Schwellenländer-ETF",
+      "kurz": "ETF auf den MSCI Emerging Markets",
+      "suche": "emerging markets msci em eimi china indien taiwan",
+      "zeile": "Taiwan schwankte kurz vor Weihnachten stark.",
+      "was": "Schwellenländer sind Länder, deren Wirtschaft noch aufholt. Der Index MSCI Emerging Markets sammelt rund 1.170 große und mittlere Firmen aus 24 solchen Ländern.",
+      "drin": "Am meisten Gewicht haben Taiwan, China, Südkorea und Indien. Die größte Firma ist der Chiphersteller TSMC. Danach folgen Samsung, SK Hynix, Tencent und Alibaba.",
+      "kosten": "ETFs auf diesen Index kosten laufend zwischen 0,09 und 0,55 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+      "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+      "zuletzt": "Am 23. Dezember fiel Taiwans Börse um 3,6 Prozent, am 24. Dezember stieg sie um 2,1 Prozent. Es ging um neue Regeln der USA für Chips.",
+      "schwankt": "Politik, Währungen und Handelsstreit wirken hier oft stärker als in Industrieländern. Dazu kommt, dass wenige Chipfirmen aus Asien viel Gewicht haben.",
+      "vielLos": true,
+      "quellen": [
+        {
+          "name": "MSCI (Englisch, PDF)",
+          "url": "https://www.msci.com/documents/10199/c0db0a48-01f2-4ba9-ad01-226fd5678111"
+        },
+        {
+          "name": "justETF, Emerging Markets",
+          "url": "https://www.justetf.com/de/how-to/msci-emerging-markets-etfs.html"
+        },
+        {
+          "name": "ntg24, 23. Dezember",
+          "url": "https://www.ntg24.de/Asien-Schluss-Chip-Schock-trifft-Tokio-und-Taipeh-Hongkong-trotzt-23122026-MF"
+        },
+        {
+          "name": "ntg24, 24. Dezember",
+          "url": "https://www.ntg24.de/Asien-Schluss-Chip-Erholung-und-Handelsdeal-treiben-Asien-24122026-MF"
+        }
+      ]
+    },
+    {
+      "id": "a-europa",
+      "gruppe": "etf",
+      "titel": "STOXX Europe 600",
+      "bei": "beim STOXX Europe 600",
+      "kurz": "ETF mit 600 Firmen aus Europa",
+      "suche": "europa stoxx europe 600 ishares msci europe",
+      "zeile": "Freundliche Tage vor der Weihnachtspause.",
+      "was": "Der STOXX Europe 600 ist eine Liste mit 600 großen, mittleren und kleineren Firmen aus Europa. Auch Länder ohne Euro gehören dazu, zum Beispiel Großbritannien und die Schweiz.",
+      "drin": "Viele Branchen: Medikamente, Banken, Energie, Industrie und Lebensmittel. Zu den größten gehören ASML, Roche, Novartis, HSBC, AstraZeneca und Nestlé. Auch SAP, Siemens und die Allianz sind dabei.",
+      "kosten": "ETFs auf diesen Index kosten laufend zwischen 0,05 und 0,20 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+      "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+      "zuletzt": "Am 23. Dezember ging es an vielen Börsen in Europa aufwärts. Öl wurde billiger. Die EZB hat ihren Zins erhöht.",
+      "schwankt": "Viele Länder und Branchen gleichen sich zum Teil aus. Zinsen, Energiepreise und der Welthandel wirken aber auf fast alle.",
+      "quellen": [
+        {
+          "name": "Stock Analysis (Englisch)",
+          "url": "https://stockanalysis.com/quote/swx/STT6/holdings/"
+        },
+        {
+          "name": "justETF, STOXX Europe 600 (Französisch)",
+          "url": "https://www.justetf.com/fr/how-to/stoxx-europe-600-etfs.html"
+        },
+        {
+          "name": "ARIVA",
+          "url": "https://www.ariva.de/news/roundup-aktien-europa-schluss-aufwaerts-normales-12250809"
+        },
+        {
+          "name": "EZB, Leitzinsen (Englisch)",
+          "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+        }
+      ]
+    },
+    {
+      "id": "a-gold",
+      "gruppe": "gold",
+      "titel": "Gold",
+      "bei": "bei Gold",
+      "kurz": "Gold-ETC, zum Beispiel Xetra-Gold oder EUWAX Gold",
+      "suche": "xetra gold euwax etc edelmetall rohstoff barren",
+      "zeile": "Rund 16 Prozent unter dem Preis vom Jahresbeginn.",
+      "was": "Gold ist ein Rohstoff und keine Firma. An der Börse gibt es dafür meist ETCs. Das sind Wertpapiere, die dem Goldpreis folgen. Reine Gold-ETFs sind in Deutschland nicht zugelassen.",
+      "drin": "Bei vielen ETCs liegt echtes Gold in einem Tresor. Rechtlich ist ein ETC eine Schuldverschreibung. Man leiht dem Anbieter also Geld. Anders als ein ETF ist er kein geschütztes Sondervermögen.",
+      "kosten": "Je nach Anbieter fallen laufend bis rund 0,4 Prozent im Jahr an. Bei einigen gibt es keine laufende Gebühr, dafür können Bank oder Handel etwas kosten.",
+      "ausschuettung": "Gold bringt keine Zinsen und keine Dividende.",
+      "zuletzt": "Der Preis lag am 24. Dezember etwa 35 Prozent unter seinem Rekord vom Januar. Hohe Zinsen in den USA und ein starker Dollar drückten ihn.",
+      "schwankt": "Gold verdient nichts und zahlt keine Zinsen. Sein Preis hängt nur daran, was andere dafür zahlen. Zinsen, der Dollar, Krisen und Käufe von Notenbanken bewegen ihn.",
+      "quellen": [
+        {
+          "name": "aktiencheck, 24. Dezember",
+          "url": "https://aktiencheck.de/artikel/goldpreis-heiligabend-jahresbilanz-minus-16-prozent-fed-januar-24-12-2026-22-uhr"
+        },
+        {
+          "name": "aktiencheck, Zentralbanken",
+          "url": "https://aktiencheck.de/artikel/goldpreis-zentralbanken-675-tonnen-warum-faellt-gold-24-12-2026-10-uhr"
+        },
+        {
+          "name": "onvista, Gold-ETCs",
+          "url": "https://www.onvista.de/ratgeber/gold-anlegen/gold-etf-etc"
+        },
+        {
+          "name": "Finanzfluss, Gold",
+          "url": "https://www.finanzfluss.de/etf/thema/gold/"
+        }
+      ]
+    },
+    {
+      "id": "a-allianz",
+      "gruppe": "aktie",
+      "titel": "Allianz",
+      "bei": "bei der Allianz",
+      "kurz": "Einzelne Aktie, Versicherungen",
+      "suche": "versicherung pimco alv",
+      "zeile": "Ruhig. Die nächsten Zahlen kommen im Februar.",
+      "was": "Die Allianz ist einer der größten Versicherer der Welt und kommt aus München.",
+      "drin": "Drei Geschäfte: Versicherungen für Schäden und Unfälle, Versicherungen für Leben und Gesundheit und das Verwalten von Geld für andere. Dazu gehört die Firma Pimco in den USA.",
+      "ausschuettung": "Die Allianz zahlt einmal im Jahr, meist im Mai. Die Höhe steht erst nach der Hauptversammlung fest und kann auch sinken.",
+      "zuletzt": "Von Januar bis September 2026 verdiente die Allianz im laufenden Geschäft 14,1 Milliarden Euro, mehr als je zuvor in neun Monaten. Im Sommer kosteten Naturkatastrophen mehr als im Jahr davor.",
+      "schwankt": "Große Unwetter kosten Versicherer viel Geld. Auch Zinsen sind wichtig, weil die Allianz sehr viel Geld anlegt. Und es bleibt eine einzelne Firma: Läuft es dort schlecht, gleicht das keine andere aus.",
+      "quellen": [
+        {
+          "name": "Allianz, Quartalsmitteilung",
+          "url": "https://www.allianz.com/de/mediencenter/news/medienmitteilungen/finanzen/261112-3q-2026-quartalsmitteilung.html"
+        },
+        {
+          "name": "aktiencheck, Allianz",
+          "url": "https://aktiencheck.de/artikel/allianz-aktie-analyse"
+        },
+        {
+          "name": "Allianz, Finanzkalender",
+          "url": "https://www.allianz.com/de/investor_relations/konferenzen-praesentationen/finanzkalender.html"
+        }
+      ]
+    },
+    {
+      "id": "a-alphabet",
+      "gruppe": "aktie",
+      "titel": "Alphabet",
+      "bei": "bei Alphabet",
+      "kurz": "Einzelne Aktie, die Firma hinter Google",
+      "suche": "google youtube gemini goog googl",
+      "zeile": "In vier Tagen um 10,5 Prozent gestiegen, bis 21. Dezember.",
+      "was": "Alphabet ist die Firma hinter Google. Dazu gehören auch YouTube und das Handy-System Android.",
+      "drin": "Viel Geld kommt aus Werbung, zum Beispiel in der Google-Suche und bei YouTube. Stark gewachsen ist zuletzt die Cloud. Das heißt: Google vermietet Rechenleistung an andere Firmen.",
+      "zuletzt": "Am 18. Dezember kam die neue KI Gemini Helium heraus. Von Juli bis September hat sich der Umsatz mit der Cloud gegenüber dem Vorjahr etwa verdoppelt. Gleichzeitig waren die Ausgaben für Rechenzentren sehr hoch.",
+      "schwankt": "Der Kurs hängt stark an den Erwartungen bei künstlicher Intelligenz und Werbung. Auch Verfahren von Behörden können ihn bewegen. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+      "vielLos": true,
+      "quellen": [
+        {
+          "name": "24/7 Wall St. (Englisch)",
+          "url": "https://247wallst.com/investing/2026/12/22/wall-street-is-piling-into-alphabet-stock-up-10-5-in-4-days-on-gemini-helium/"
+        },
+        {
+          "name": "Benzinga (Englisch)",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64385409/whats-going-on-with-alphabet-stock-today-4"
+        },
+        {
+          "name": "Kalkine (Englisch)",
+          "url": "https://kalkine.com/news/general-news/gemini-helium-launch-and-a-holiday-rebound-frame-mega-cap-tech-apple-nasdaqaapl-alphabet-nasdaqgoogl-close-higher"
+        }
+      ]
+    },
+    {
+      "id": "a-amazon",
+      "gruppe": "aktie",
+      "titel": "Amazon",
+      "bei": "bei Amazon",
+      "kurz": "Einzelne Aktie, Onlinehandel und Cloud",
+      "suche": "aws prime amzn",
+      "zeile": "Neuer Stromvertrag über 20 Jahre.",
+      "was": "Amazon ist der bekannte Onlinehändler aus den USA. Die Firma vermietet außerdem Rechenleistung an andere Firmen.",
+      "drin": "Der Onlinehandel ist am bekanntesten. Sehr wichtig ist auch die Cloud mit dem Namen AWS. Dazu kommen Werbung und Prime mit Filmen und Serien.",
+      "zuletzt": "Am 21. Dezember sicherte sich Amazon Atomstrom für seine Rechenzentren. Von Juli bis September wuchs der Umsatz mit AWS um 39 Prozent. Die hohen Ausgaben für künstliche Intelligenz kosten gerade mehr Geld, als übrig bleibt.",
+      "schwankt": "Der Kurs reagiert auf die Kauflust der Menschen, auf das Wachstum der Cloud und auf die hohen Ausgaben. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+      "quellen": [
+        {
+          "name": "Vistra (Englisch)",
+          "url": "https://investor.vistracorp.com/news-events/news-releases/detail/348/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm"
+        },
+        {
+          "name": "HeyGoTrade (Englisch)",
+          "url": "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-23-2026/"
+        },
+        {
+          "name": "GeekWire (Englisch)",
+          "url": "https://geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout"
+        }
+      ]
+    },
+    {
+      "id": "a-apple",
+      "gruppe": "aktie",
+      "titel": "Apple",
+      "bei": "bei Apple",
+      "kurz": "Einzelne Aktie, iPhones und Computer",
+      "suche": "iphone mac aapl",
+      "zeile": "Ruhig. Speicherchips werden teurer.",
+      "was": "Apple baut iPhones, iPads und Computer und kommt aus den USA.",
+      "drin": "Das iPhone ist das wichtigste Produkt. Dazu kommen Dienste wie der App Store, Musik und Speicherplatz. Sie bringen jedes Jahr mehr ein.",
+      "zuletzt": "Anfang November meldete Apple für Juli bis September mehr Umsatz als je zuvor in diesen Monaten. Zugleich sagte die Firma, dass Speicherchips teurer werden und deshalb weniger vom Umsatz übrig bleibt.",
+      "schwankt": "Viel hängt daran, wie gut sich das neueste iPhone verkauft. Auch teure Bauteile, Zölle und der Verkauf in China bewegen den Kurs. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+      "quellen": [
+        {
+          "name": "The Next Web (Englisch)",
+          "url": "https://thenextweb.com/news/apple-earnings-q4-2026-memory-costs-margins"
+        },
+        {
+          "name": "CM Elite Group (Englisch)",
+          "url": "https://www.cmelitegroup.com/knowledge-hub/apple-earnings-date/"
+        },
+        {
+          "name": "BleepingComputer (Englisch)",
+          "url": "https://bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks"
+        }
+      ]
+    },
+    {
+      "id": "a-microsoft",
+      "gruppe": "aktie",
+      "titel": "Microsoft",
+      "bei": "bei Microsoft",
+      "kurz": "Einzelne Aktie, Windows, Office und Cloud",
+      "suche": "windows office azure msft copilot xbox",
+      "zeile": "Nach den Störungen vom Dezember wieder im Plus.",
+      "was": "Microsoft macht Programme wie Windows, Word und Excel und kommt aus den USA.",
+      "drin": "Drei große Bereiche: Büroprogramme, Windows mit Spielen und die Cloud mit dem Namen Azure. In der Cloud mieten andere Firmen Rechenleistung. Dieser Teil wächst am schnellsten.",
+      "zuletzt": "Mitte Dezember fielen Teile der Cloud aus. Danach erholte sich der Kurs. Von Juli bis September wuchs Azure um 48 Prozent. Microsoft gibt sehr viel Geld für künstliche Intelligenz aus.",
+      "schwankt": "Der Kurs hängt stark daran, ob sich die hohen Ausgaben für künstliche Intelligenz auszahlen. Auch Störungen und Angriffe auf Programme spielen eine Rolle. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+      "quellen": [
+        {
+          "name": "24/7 Wall St. (Englisch)",
+          "url": "https://247wallst.com/investing/2026/12/15/microsoft-stock-hits-its-lowest-since-july-after-a-second-outage-in-2-days/"
+        },
+        {
+          "name": "GeekWire (Englisch)",
+          "url": "https://geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps"
+        },
+        {
+          "name": "FX Leaders (Englisch)",
+          "url": "https://www.fxleaders.com/news/2026/12/23/microsoft-msft-extends-four-day-rally-to-459-as-ai-spending-debate-intensifies/"
+        },
+        {
+          "name": "Kalkine (Englisch)",
+          "url": "https://kalkine.com/news/general-news/gemini-helium-launch-and-a-holiday-rebound-frame-mega-cap-tech-apple-nasdaqaapl-alphabet-nasdaqgoogl-close-higher"
+        }
+      ]
+    },
+    {
       "id": "a-nvidia",
+      "gruppe": "aktie",
       "titel": "Nvidia",
+      "bei": "bei Nvidia",
       "kurz": "Einzelne Aktie, Computerchips",
+      "suche": "nvda chips ki",
       "zeile": "Drei bewegte Tage vor Weihnachten.",
-      "was": "Nvidia baut Computerchips, vor allem für künstliche Intelligenz. Es ist eine einzelne Aktie. Läuft es bei dieser einen Firma schlecht, gleicht das keine andere aus. Deshalb schwankt sie oft stärker als ein ETF mit vielen Firmen.",
-      "achten": "Trump will das Chip-Gesetz unterschreiben. Offen ist, wie China antwortet. Behörden untersuchen, ob Nvidia die Exportregeln eingehalten hat. Der Chef Jensen Huang steht in der Kritik. Für den Fall, dass er ausfällt, gibt es jetzt ein Notfallteam.",
+      "was": "Nvidia entwickelt Computerchips, vor allem für künstliche Intelligenz. Die Firma kommt aus den USA.",
+      "drin": "Das meiste Geld kommt von großen Rechenzentren. Dort stehen die Chips, mit denen künstliche Intelligenz läuft. Bekannt wurde Nvidia mit Grafikkarten für Computerspiele.",
+      "zuletzt": "Trump will das Chip-Gesetz unterschreiben. Behörden untersuchen, ob Nvidia die Exportregeln eingehalten hat. Die Firma hat ein Notfallteam benannt für den Fall, dass Chef Jensen Huang ausfällt.",
+      "schwankt": "Wenige große Kunden kaufen sehr viel. Regeln für den Verkauf nach China können sich schnell ändern. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
       "vielLos": true,
       "quellen": [
         {
@@ -585,12 +1519,8 @@
           "url": "https://www.onvista.de/news/2026/12-23-s-p-senkt-bonitaetsnote-fuer-nvidia-sorgen-ueber-unternehmensfuehrung-0-20-26596247"
         },
         {
-          "name": "Kalkine (Englisch)",
-          "url": "https://kalkine.com/news/general-news/ai-stocks-rise-on-christmas-eve-anthropic-nasdaqant-and-nvidia-nasdaqnvda-close-higher"
-        },
-        {
-          "name": "Yahoo mit Reuters (Englisch)",
-          "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
+          "name": "ABC News (Englisch)",
+          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
         },
         {
           "name": "infranken.de",
@@ -599,50 +1529,57 @@
       ]
     },
     {
-      "id": "a-overnight",
-      "titel": "Overnight Return",
-      "kurz": "ETF von Amundi, folgt dem Zins über Nacht",
-      "zeile": "Der höhere Zins in Europa gilt seit dem 23. Dezember.",
-      "was": "Dieser ETF folgt dem €STR. Das ist der Zins, zu dem sich Banken im Euroraum über Nacht Geld leihen. Er schwankt kaum.",
-      "achten": "Sein Ertrag hängt an diesem Zins. Steigt er, bringt der ETF mehr, fällt er, bringt er weniger. Am 4. Februar entscheidet die EZB wieder. Der ETF ist kein Bankkonto und hat keine Einlagensicherung.",
+      "id": "a-sap",
+      "gruppe": "aktie",
+      "titel": "SAP",
+      "bei": "bei SAP",
+      "kurz": "Einzelne Aktie, Programme für Firmen",
+      "suche": "software walldorf",
+      "zeile": "Gespräche über einen Zukauf in Frankreich.",
+      "was": "SAP macht Programme, mit denen Firmen ihre Buchhaltung, ihr Personal und ihre Lager steuern. SAP kommt aus Walldorf in Deutschland.",
+      "drin": "Früher kauften Kunden die Programme einmal. Heute mieten viele sie über das Internet. Dieser Teil heißt Cloud und bringt inzwischen den größten Teil vom Umsatz.",
+      "ausschuettung": "SAP zahlt einmal im Jahr. Für 2027 ist der 11. Mai geplant. Die Höhe steht erst nach der Hauptversammlung fest.",
+      "zuletzt": "SAP verhandelt über den Kauf von Pigment. Von Juli bis September stieg der Umsatz mit der Cloud um 26 Prozent.",
+      "schwankt": "Der Kurs reagiert stark darauf, wie schnell die Cloud wächst. Viele fragen sich auch, wie künstliche Intelligenz das Geschäft mit Programmen verändert. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
       "quellen": [
         {
-          "name": "extraETF",
-          "url": "https://extraetf.com/de/etf-profile/LU1190417599"
+          "name": "SAP bei Morningstar (Englisch)",
+          "url": "https://www.morningstar.com/news/pr-newswire/20261222ln25435/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning"
         },
         {
-          "name": "Finanztip",
-          "url": "https://www.finanztip.de/investmentfonds/geldmarktfonds/"
+          "name": "aktiencheck, SAP",
+          "url": "https://aktiencheck.de/artikel/sap-aktienanalyse-cloud-pigment-bewertung-23-12-2026"
         },
         {
-          "name": "EZB, €STR (Englisch)",
-          "url": "https://www.ecb.europa.eu/stats/euro-short-term-rates/html/index.en.html"
-        },
-        {
-          "name": "US-Notenbank St. Louis, €STR (Englisch)",
-          "url": "https://fred.stlouisfed.org/series/ECBESTRVOLWGTTRMDMNRT"
+          "name": "SAP, Finanzkalender",
+          "url": "https://www.sap.com/investors/de/financial-documents-and-events/events.html"
         }
       ]
     },
     {
-      "id": "a-sp500",
-      "titel": "S&P 500",
-      "kurz": "ETF mit 500 großen US-Firmen",
-      "zeile": "Am 24. Dezember 0,7 Prozent im Plus.",
-      "was": "Der S&P 500 ist eine Liste mit 500 führenden Firmen aus den USA. So eine Liste heißt Index. Ein ETF darauf bildet sie nach.",
-      "achten": "Große Technikfirmen wie Nvidia haben hier viel Gewicht. Im Januar geht es um neue Zahlen zu den Preisen und um die Zinsen in den USA.",
+      "id": "a-tesla",
+      "gruppe": "aktie",
+      "titel": "Tesla",
+      "bei": "bei Tesla",
+      "kurz": "Einzelne Aktie, Elektroautos und Speicher",
+      "suche": "elon musk tsla elektroauto",
+      "zeile": "Der Fahrassistent ist jetzt in Deutschland anerkannt.",
+      "was": "Tesla baut Elektroautos und kommt aus den USA. Eine Fabrik steht auch in Grünheide bei Berlin.",
+      "drin": "Das meiste Geld kommt aus dem Verkauf von Autos. Dazu kommen große Batteriespeicher und Programme wie der Fahrassistent. An fahrerlosen Taxis und Robotern arbeitet Tesla noch.",
+      "zuletzt": "Deutschland erkennt den Fahrassistenten seit dem 22. Dezember an. Von Juli bis September lieferte Tesla 486.532 Autos aus, etwas weniger als ein Jahr davor.",
+      "schwankt": "Im Kurs steckt viel Hoffnung auf Dinge, die es noch nicht fertig gibt. Auch Aussagen von Chef Elon Musk bewegen ihn oft. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
       "quellen": [
         {
-          "name": "MarketScreener (Englisch)",
-          "url": "https://www.marketscreener.com/news/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains-ce7959dbdb8df321"
+          "name": "Dr. Web",
+          "url": "https://www.drweb.de/tesla-assisted-driving-deutschland-freigabe/"
         },
         {
-          "name": "MLQ (Englisch)",
-          "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"
+          "name": "aktiencheck, Tesla",
+          "url": "https://aktiencheck.de/artikel/tesla-aktienanalyse-assistenzsystem-deutschland-lieferungen-bewertung-23-12-2026"
         },
         {
-          "name": "S&P Dow Jones Indices (Englisch)",
-          "url": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/"
+          "name": "electrive.net",
+          "url": "https://www.electrive.net/2026/12/15/tesla-assisted-driving-eu-zulassung/"
         }
       ]
     }
@@ -673,37 +1610,6 @@
       ],
       "schluss": "Eine Garantie gibt es nicht. Der breite Weltmarkt hat seine großen Rückgänge bisher wieder aufgeholt. Das hat manchmal viele Jahre gedauert. Einzelne Firmen haben sich manchmal gar nicht erholt."
     },
-    "ausblick": {
-      "id": "w-ausblick",
-      "titel": "Ausblick 2027",
-      "zeile": "Banken sind vorsichtig zuversichtlich.",
-      "einleitung": "Viele Banken erwarten für 2027 ein eher gutes Aktienjahr mit Schwankungen. Das sind Einschätzungen und keine Fakten.",
-      "dafuer": [
-        "Banken rechnen damit, dass die Firmen mehr verdienen, in Deutschland und in den USA.",
-        "Der deutsche Staat gibt viel Geld für Investitionen aus. Das stützt die Wirtschaft.",
-        "Die Notenbanken erwarten, dass die Preise auf lange Sicht wieder langsamer steigen."
-      ],
-      "dagegen": [
-        "Die Zinsen könnten weiter steigen. Das bremst Aktien und Anleihen.",
-        "Wenige große Technikfirmen haben sehr viel Gewicht. Enttäuschen sie, trifft es viele ETFs.",
-        "Streit um Zölle, Kriege und teure Energie können die Lage schnell ändern."
-      ],
-      "fuerDich": "Vorhersagen liegen oft daneben. Wie 2027 wirklich wird, weiß heute niemand.",
-      "quellen": [
-        {
-          "name": "Börsen-Zeitung",
-          "url": "https://www.boersen-zeitung.de/kapitalmaerkte/strategen-trauen-dem-dax-bis-zu-12-prozent-plus-zu"
-        },
-        {
-          "name": "finanzen.net",
-          "url": "https://www.finanzen.net/ratgeber/news/dax-prognose-2027-was-hinter-den-banken-zielen-steckt-18-12-2026-01/"
-        },
-        {
-          "name": "Deutsche Bank (Englisch)",
-          "url": "https://www.db.com/news/detail/20261126-capital-market-outlook-2027?language_id=3"
-        }
-      ]
-    },
     "begriffe": [
       {
         "frage": "Was ist ein ETF?",
@@ -720,6 +1626,26 @@
       {
         "frage": "Was ist eine Anleihe?",
         "antwort": "Geld, das man einem Staat oder einer Firma leiht. Dafür gibt es Zinsen. Am Ende soll das Geld zurückkommen."
+      },
+      {
+        "frage": "Was ist ein ETC?",
+        "antwort": "Ein Wertpapier, das dem Preis eines Rohstoffs folgt, zum Beispiel Gold. Anders als ein ETF ist es eine Schuldverschreibung. Geht der Anbieter pleite, ist das Geld also nicht genauso geschützt."
+      },
+      {
+        "frage": "Was kostet ein ETF im Jahr?",
+        "antwort": "Die laufenden Kosten heißen oft TER. 0,2 Prozent bedeuten: Von 1.000 Teilen gehen im Jahr 2 für die Verwaltung weg. Das wird automatisch im Kurs verrechnet."
+      },
+      {
+        "frage": "Was heißt ausschüttend und thesaurierend?",
+        "antwort": "Ein ausschüttender ETF überweist Dividenden auf dein Konto. Ein thesaurierender legt sie automatisch wieder im ETF an."
+      },
+      {
+        "frage": "Was ist eine Dividende?",
+        "antwort": "Ein Teil vom Gewinn, den eine Firma an ihre Aktionäre auszahlt. Die Firma entscheidet jedes Jahr neu, ob und wie viel."
+      },
+      {
+        "frage": "Was ist die Cloud?",
+        "antwort": "Rechner und Speicher, die Firmen über das Internet mieten, statt eigene zu kaufen. Große Anbieter sind Amazon, Microsoft und Google."
       },
       {
         "frage": "Warum sind Zinsen wichtig?",
@@ -785,23 +1711,46 @@
           ]
         }
       ]
+    },
+    "ki": {
+      "id": "w-ki",
+      "titel": "So entstehen die Texte",
+      "zeile": "Texte und Stimme kommen von einer KI.",
+      "teile": [
+        {
+          "titel": "Wer schreibt hier?",
+          "text": "Alle Texte über Nachrichten, Termine und Anlagen schreibt eine künstliche Intelligenz. Auch die Stimme zum Vorlesen ist künstlich. Es spricht kein echter Mensch."
+        },
+        {
+          "titel": "Woher kommen die Zahlen?",
+          "text": "Die KI sucht sie in öffentlichen Quellen, zum Beispiel bei Firmen, Behörden und Zeitungen. Die Quellen stehen am Ende jeder Seite. Bei Nachrichten siehst du sie in der Länge „Genau“. Fehlt eine Quelle, soll die Zahl wegbleiben."
+        },
+        {
+          "titel": "Kann etwas falsch sein?",
+          "text": "Ja. Eine KI kann sich irren, und nicht jeder Text wird vorher von einem Menschen gelesen. Schau bei wichtigen Dingen in die Quelle."
+        },
+        {
+          "titel": "Was die App nicht macht",
+          "text": "Sie sagt dir nicht, was du kaufen oder verkaufen sollst. Alle bekommen zu einer Anlage denselben Text. Deine Auswahl bleibt auf deinem Gerät."
+        }
+      ]
     }
   },
   "tagebuch": [
     {
       "datum": "2026-12-24",
       "lage": "ruhig",
-      "satz": "Kurzer Handelstag in den USA. Der S&P 500 stieg um 0,7 Prozent. Frankfurt hatte geschlossen."
+      "satz": "Kurzer Handelstag in den USA mit einem kleinen Plus. Frankfurt hatte geschlossen."
     },
     {
       "datum": "2026-12-23",
       "lage": "ruhig",
-      "satz": "Der DAX stieg um 1,4 Prozent, der S&P 500 um 0,8 Prozent."
+      "satz": "Ein freundlicher Tag in Europa und in den USA. Taiwans Börse fiel deutlich."
     },
     {
       "datum": "2026-12-22",
       "lage": "ruhig",
-      "satz": "Nvidia fiel um 4,6 Prozent. Der DAX stieg ein Stück."
+      "satz": "Chipfirmen wie Nvidia gaben spürbar nach. In Deutschland blieb es ruhig."
     }
   ]
 }
