@@ -345,7 +345,8 @@
    "fest": "Die Zahlen gelten für den Preis in Dollar am 24. Dezember.",
    "offen": "Wie es mit dem Preis weitergeht, weiß niemand. Viel hängt an den Zinsen in den USA.",
    "fuer": {
-    "a-gold": "In Euro kann die Entwicklung anders aussehen als in Dollar, weil sich auch der Wechselkurs bewegt."
+    "a-gold": "In Euro kann die Entwicklung anders aussehen als in Dollar, weil sich auch der Wechselkurs bewegt.",
+    "a-goldminen": "Goldminen verkaufen ihr Gold zum aktuellen Preis. Ein niedrigerer Goldpreis drückt deshalb oft auf ihren Gewinn."
    },
    "quellen": [
     {
@@ -454,6 +455,7 @@
     "a-em": "Hohe US-Zinsen ziehen oft Geld aus Schwellenländern ab. Das kann dort auf Kurse und Währungen drücken.",
     "a-multi": "Diese Mischung enthält auch Staatsanleihen aus den USA. Steigen die Zinsen dort, fallen meist deren Kurse.",
     "a-gold": "Gold bringt keine Zinsen. Hohe Zinsen in den USA drücken deshalb oft auf den Preis.",
+    "a-russell": "Kleinere Firmen leihen sich oft Geld zu wechselnden Zinsen. Höhere Zinsen in den USA können sie deshalb schneller treffen.",
     "a-allcap": "US-Firmen haben in diesem ETF am meisten Gewicht. Zinsen in den USA wirken deshalb auch hier.",
     "a-acwiimi": "US-Firmen haben in diesem ETF am meisten Gewicht. Zinsen in den USA wirken deshalb auch hier.",
     "a-tech": "Aktien von Technikfirmen reagieren oft besonders stark auf Zinsen, weil bei ihnen viel Hoffnung auf spätere Gewinne im Kurs steckt."
@@ -494,6 +496,7 @@
     "a-world": "Rund sieben von zehn Teilen des MSCI World stecken in US-Firmen. Deren Kurse bestimmen also viel.",
     "a-allworld": "Mehr als die Hälfte des FTSE All-World steckt in US-Firmen. Deren Kurse bestimmen also viel.",
     "a-acwi": "Mehr als die Hälfte des MSCI ACWI steckt in US-Firmen. Deren Kurse bestimmen also viel.",
+    "a-russell": "Zugelegt haben vor allem große Technikfirmen. In diesem ETF stecken dagegen kleinere Firmen.",
     "a-tech": "Technikfirmen bestimmen auch den Nasdaq-100. Er stieg an diesem Tag um 0,5 Prozent."
    },
    "quellen": [
@@ -797,7 +800,8 @@
     "a-multi",
     "a-dividende",
     "a-allianz",
-    "a-eurostoxx"
+    "a-eurostoxx",
+    "a-mdax"
    ],
    "quellen": [
     {
@@ -819,7 +823,9 @@
     "a-world",
     "a-allworld",
     "a-acwi",
-    "a-tech"
+    "a-tech",
+    "a-russell",
+    "a-aristokraten"
    ],
    "datum": "2027-01-08",
    "uhrzeit": "14:30 Uhr",
@@ -855,7 +861,10 @@
     "a-em",
     "a-multi",
     "a-gold",
-    "a-tech"
+    "a-tech",
+    "a-russell",
+    "a-aristokraten",
+    "a-highdiv"
    ],
    "datum": "2027-01-13",
    "uhrzeit": "14:30 Uhr",
@@ -890,7 +899,12 @@
     "a-multi",
     "a-gold",
     "a-tech",
-    "a-realty"
+    "a-russell",
+    "a-aristokraten",
+    "a-realty",
+    "a-highdiv",
+    "a-jgpi",
+    "a-fidelity"
    ],
    "datum": "2027-01-27",
    "uhrzeit": "abends",
@@ -1058,7 +1072,8 @@
     "a-dividende",
     "a-allianz",
     "a-vonovia",
-    "a-eurostoxx"
+    "a-eurostoxx",
+    "a-mdax"
    ],
    "datum": "2027-02-04",
    "uhrzeit": "14:15 Uhr",
@@ -1617,6 +1632,193 @@
    "ungefaehr": "Ende Januar"
   },
   {
+   "id": "t-lvmh",
+   "datum": "2027-01-28",
+   "titel": "LVMH zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von LVMH erwartet.",
+   "worum": "LVMH berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-lvmh"
+   ],
+   "quellen": [
+    {
+     "name": "Idéal Investisseur (Englisch)",
+     "url": "https://www.ideal-investisseur.fr/en/stock-calendar/LVMH-FR0000121014.html"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Ende Januar"
+  },
+  {
+   "id": "t-bat",
+   "datum": "2027-02-11",
+   "titel": "BAT zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von BAT erwartet.",
+   "worum": "BAT berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-bat"
+   ],
+   "quellen": [
+    {
+     "name": "marketscreener, Termine",
+     "url": "https://de.marketscreener.com/kurs/aktie/BRITISH-AMERICAN-TOBACCO--4001163/termine/"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Mitte Februar"
+  },
+  {
+   "id": "t-shell",
+   "datum": "2027-02-04",
+   "titel": "Shell zeigt seine Zahlen",
+   "zeile": "Die letzten drei Monate im Überblick.",
+   "heute": "Heute zeigt Shell neue Zahlen.",
+   "worum": "Shell berichtet über die Monate Oktober bis Dezember. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-shell"
+   ],
+   "quellen": [
+    {
+     "name": "Shell, 3. Quartal (Englisch)",
+     "url": "https://www.morningstar.com/news/globe-newswire/1001280565/shell-plc-publishes-third-quarter-2026-press-release"
+    }
+   ]
+  },
+  {
+   "id": "t-unilever",
+   "datum": "2027-02-11",
+   "titel": "Unilever zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Unilever erwartet.",
+   "worum": "Unilever berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-unilever"
+   ],
+   "quellen": [
+    {
+     "name": "marketscreener, Termine",
+     "url": "https://de.marketscreener.com/kurs/aktie/UNILEVER-PLC-9590186/termine/"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Mitte Februar"
+  },
+  {
+   "id": "t-airbus",
+   "datum": "2027-02-18",
+   "titel": "Airbus zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Airbus erwartet.",
+   "worum": "Airbus berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-airbus"
+   ],
+   "quellen": [
+    {
+     "name": "marketscreener (Englisch)",
+     "url": "https://www.marketscreener.com/quote/stock/AIRBUS-SE-4637/calendar/"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Mitte Februar"
+  },
+  {
+   "id": "t-nestle",
+   "datum": "2027-02-18",
+   "titel": "Nestlé zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Nestlé erwartet.",
+   "worum": "Nestlé berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-nestle"
+   ],
+   "quellen": [
+    {
+     "name": "marketscreener (Englisch)",
+     "url": "https://www.marketscreener.com/quote/stock/NESTLE-S-A-9365334/calendar/"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Mitte Februar"
+  },
+  {
+   "id": "t-byd",
+   "datum": "2027-03-26",
+   "titel": "BYD zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von BYD erwartet.",
+   "worum": "BYD berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-byd"
+   ],
+   "quellen": [
+    {
+     "name": "marketscreener, Termine",
+     "url": "https://ch.marketscreener.com/kurs/aktie/BYD-COMPANY-LIMITED-5640763/termine/"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Ende März"
+  },
+  {
+   "id": "t-xiaomi",
+   "datum": "2027-03-23",
+   "titel": "Xiaomi zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Xiaomi erwartet.",
+   "worum": "Xiaomi berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-xiaomi"
+   ],
+   "quellen": [
+    {
+     "name": "marketscreener, Termine",
+     "url": "https://de.marketscreener.com/kurs/aktie/XIAOMI-CORPORATION-45271958/termine/"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Ende März"
+  },
+  {
+   "id": "t-alibaba",
+   "datum": "2027-02-18",
+   "titel": "Alibaba zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Alibaba erwartet.",
+   "worum": "Alibaba berichtet über die Monate Oktober bis Dezember. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-alibaba"
+   ],
+   "quellen": [
+    {
+     "name": "marketscreener (Englisch)",
+     "url": "https://www.marketscreener.com/quote/stock/ALIBABA-GROUP-HOLDING-LIM-17916677/calendar/"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Februar"
+  },
+  {
    "id": "t-cocacola",
    "datum": "2027-02-09",
    "titel": "Coca-Cola zeigt seine Zahlen",
@@ -1844,6 +2046,214 @@
    ],
    "unbestaetigt": true,
    "ungefaehr": "Ende Februar"
+  },
+  {
+   "id": "t-netflix",
+   "datum": "2027-01-21",
+   "titel": "Netflix zeigt seine Zahlen",
+   "zeile": "Das ganze Jahr 2026 im Überblick.",
+   "heute": "Heute zeigt Netflix neue Zahlen.",
+   "worum": "Netflix berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-netflix"
+   ],
+   "quellen": [
+    {
+     "name": "Netflix, Terminmitteilung (Englisch)",
+     "url": "https://s22.q4cdn.com/959853165/files/doc_news/Netflix-to-Announce-Fourth-Quarter-2026-Financial-Results-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "t-jnj",
+   "datum": "2027-01-26",
+   "titel": "Johnson & Johnson zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Johnson & Johnson erwartet.",
+   "worum": "Johnson & Johnson berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-jnj"
+   ],
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US4781601046"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Ende Januar"
+  },
+  {
+   "id": "t-visa",
+   "datum": "2027-01-28",
+   "titel": "Visa zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Visa erwartet.",
+   "worum": "Visa berichtet über die Monate Oktober bis Dezember. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-visa"
+   ],
+   "quellen": [
+    {
+     "name": "Zacks, Visa-Zahlen (Englisch)",
+     "url": "https://www.zacks.com/stock/news/3017346/visa-q4-earnings-beat-estimates-on-strong-payment-volumes"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Ende Januar"
+  },
+  {
+   "id": "t-intel",
+   "datum": "2027-01-28",
+   "titel": "Intel zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Intel erwartet.",
+   "worum": "Intel berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-intel"
+   ],
+   "quellen": [
+    {
+     "name": "Intel, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000050863/000005086326000188/q326earningsrelease.htm"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Ende Januar"
+  },
+  {
+   "id": "t-disney",
+   "datum": "2027-02-03",
+   "titel": "Disney zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Disney erwartet.",
+   "worum": "Disney berichtet über die Monate Oktober bis Dezember. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-disney"
+   ],
+   "quellen": [
+    {
+     "name": "Finviz, Disney-Zahlen (Englisch)",
+     "url": "https://finviz.com/news/424018/disney-beats-fourth-quarter-earnings-estimates-as-streaming-revenue-rises-19"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Anfang Februar"
+  },
+  {
+   "id": "t-unitedhealth",
+   "datum": "2027-01-15",
+   "titel": "UnitedHealth zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von UnitedHealth erwartet.",
+   "worum": "UnitedHealth berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-unitedhealth"
+   ],
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US91324P1021"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Mitte Januar"
+  },
+  {
+   "id": "t-pfizer",
+   "datum": "2027-02-02",
+   "titel": "Pfizer zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Pfizer erwartet.",
+   "worum": "Pfizer berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-pfizer"
+   ],
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US7170811035"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Anfang Februar"
+  },
+  {
+   "id": "t-3m",
+   "datum": "2027-01-26",
+   "titel": "3M zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von 3M erwartet.",
+   "worum": "3M berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-3m"
+   ],
+   "quellen": [
+    {
+     "name": "3M bei Finviz, Zahlen (Englisch)",
+     "url": "https://finviz.com/news/404345/3m-reports-third-quarter-2026-results-raises-full-year-eps-guidance"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Ende Januar"
+  },
+  {
+   "id": "t-broadcom",
+   "datum": "2027-03-04",
+   "titel": "Broadcom zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Broadcom erwartet.",
+   "worum": "Broadcom berichtet über die Monate November bis Januar. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-broadcom"
+   ],
+   "quellen": [
+    {
+     "name": "Broadcom, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Anfang März"
+  },
+  {
+   "id": "t-mastercard",
+   "datum": "2027-01-28",
+   "titel": "Mastercard zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Mastercard erwartet.",
+   "worum": "Mastercard berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-mastercard"
+   ],
+   "quellen": [
+    {
+     "name": "Mastercard, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001141391/000114139126000122/ma09302026-exx991xearnings.htm"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Ende Januar"
   }
  ],
  "geaendert": [
@@ -2118,7 +2528,19 @@
     }
    ]
   },
+  "a-momentum": {
+   "zeile": "Keine eigenen Nachrichten.",
+   "zuletzt": "Eigene Nachrichten zu diesem Index haben wir nicht gefunden."
+  },
+  "a-smallcap": {
+   "zeile": "Keine eigenen Nachrichten.",
+   "zuletzt": "Eigene Nachrichten zu diesem Index haben wir nicht gefunden."
+  },
   "a-worldsri": {
+   "zeile": "Keine eigenen Nachrichten.",
+   "zuletzt": "Eigene Nachrichten zu diesem Index haben wir nicht gefunden."
+  },
+  "a-value": {
    "zeile": "Keine eigenen Nachrichten.",
    "zuletzt": "Eigene Nachrichten zu diesem Index haben wir nicht gefunden."
   },
@@ -2131,6 +2553,10 @@
      "url": "https://www.amundietf.de/pdfDocuments/Amundi_Verm%C3%B6gensaufbau_Multi-Asset_Portfolio_UCITS_ETF_September_2026.pdf"
     }
    ]
+  },
+  "a-lifestrategy": {
+   "zeile": "Keine eigenen Nachrichten.",
+   "zuletzt": "Eigene Nachrichten zu dieser ETF-Reihe haben wir nicht gefunden."
   },
   "a-dax": {
    "zeile": "Fünf Gewinntage in Folge vor Weihnachten.",
@@ -2156,6 +2582,38 @@
     }
    ]
   },
+  "a-mdax": {
+   "zeile": "Keine eigenen Nachrichten.",
+   "zuletzt": "Eigene Nachrichten zu diesem Index haben wir nicht gefunden."
+  },
+  "a-china": {
+   "zeile": "Die Pause im Handelsstreit mit den USA ist verlängert.",
+   "zuletzt": "Am 23. Dezember wurde bekannt: Die USA und China verlängern ihre Pause im Handelsstreit bis zum 10. Juli 2027. Eigentlich sollte sie am 10. Januar enden.",
+   "quellen": [
+    {
+     "name": "Joyn Newstime",
+     "url": "https://newstime.joyn.de/themen/politik/trump-verlaengert-pause-im-handelsstreit-mit-china-um-sechs-monate-236965"
+    }
+   ]
+  },
+  "a-indien": {
+   "zeile": "Keine eigenen Nachrichten.",
+   "zuletzt": "Eigene Nachrichten zu diesem Index haben wir nicht gefunden."
+  },
+  "a-japan": {
+   "zeile": "Japans Notenbank hat im Dezember den Zins erhöht.",
+   "zuletzt": "Im Dezember erhöhte Japans Notenbank ihren Zins. Eigene Nachrichten zu diesem Index haben wir nicht gefunden.",
+   "quellen": [
+    {
+     "name": "aktiencheck, Dezember",
+     "url": "https://aktiencheck.de/artikel/gibt-es-2026-eine-weihnachtsrallye-dax-im-dezember-nur-plus-04-prozent-sp-500-im"
+    }
+   ]
+  },
+  "a-pazifik": {
+   "zeile": "Keine eigenen Nachrichten.",
+   "zuletzt": "Eigene Nachrichten zu diesem Index haben wir nicht gefunden."
+  },
   "a-nasdaq": {
    "zeile": "Fünf neue Firmen sind dabei.",
    "zuletzt": "Am 21. Dezember wurde die Liste neu sortiert, fünf Firmen kamen dazu. Am 24. Dezember stieg der Index um 0,5 Prozent.",
@@ -2173,6 +2631,10 @@
      "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-gewinne-vor-der-weihnachtspause-1036852861"
     }
    ]
+  },
+  "a-russell": {
+   "zeile": "Keine eigenen Nachrichten.",
+   "zuletzt": "Eigene Nachrichten zu diesem Index haben wir nicht gefunden."
   },
   "a-sp500": {
    "zeile": "Vor Weihnachten zwei Tage im Plus.",
@@ -2213,9 +2675,33 @@
     }
    ]
   },
+  "a-aristokraten": {
+   "zeile": "Keine eigenen Nachrichten.",
+   "zuletzt": "Eigene Nachrichten zu diesem ETF haben wir nicht gefunden."
+  },
   "a-dividende": {
    "zeile": "Nichts Neues. Zuletzt zahlte er Anfang Dezember aus.",
    "zuletzt": "Anfang Dezember hat er ausgezahlt. Eigene Nachrichten zu diesem ETF haben wir nicht gefunden."
+  },
+  "a-fidelity": {
+   "zeile": "Keine eigenen Nachrichten.",
+   "zuletzt": "Eigene Nachrichten zu diesem ETF haben wir nicht gefunden."
+  },
+  "a-highdiv": {
+   "zeile": "Keine eigenen Nachrichten.",
+   "zuletzt": "Eigene Nachrichten zu diesem ETF haben wir nicht gefunden."
+  },
+  "a-jgpi": {
+   "zeile": "Keine eigenen Nachrichten.",
+   "zuletzt": "Eigene Nachrichten zu diesem ETF haben wir nicht gefunden."
+  },
+  "a-select100": {
+   "zeile": "Keine eigenen Nachrichten.",
+   "zuletzt": "Eigene Nachrichten zu diesem Index haben wir nicht gefunden."
+  },
+  "a-batterie": {
+   "zeile": "Keine eigenen Nachrichten.",
+   "zuletzt": "Eigene Nachrichten zu Batterie-ETFs und ihren Indizes haben wir nicht gefunden."
   },
   "a-cyber": {
    "zeile": "Anfang Dezember stiegen Cyber-Aktien kräftig.",
@@ -2237,6 +2723,16 @@
     }
    ]
   },
+  "a-goldminen": {
+   "zeile": "Der Goldpreis liegt weit unter seinem Rekord vom Januar.",
+   "zuletzt": "Am 24. Dezember lag der Goldpreis etwa 35 Prozent unter seinem Rekord vom Januar. Das ist wichtig für Minen, weil sie ihr Gold zu diesem Preis verkaufen.",
+   "quellen": [
+    {
+     "name": "aktiencheck, 24. Dezember",
+     "url": "https://aktiencheck.de/artikel/goldpreis-heiligabend-jahresbilanz-minus-16-prozent-fed-januar-24-12-2026-22-uhr"
+    }
+   ]
+  },
   "a-halbleiter": {
    "zeile": "US-Gesetz zum Chiphandel mit China drückte Chipaktien.",
    "zuletzt": "Am 22. Dezember beschloss der US-Kongress Regeln, die starke KI-Chips von China fernhalten sollen. Am 24. Dezember kündigte Präsident Trump an, zu unterschreiben. Mehrere Chipaktien gaben nach.",
@@ -2252,6 +2748,10 @@
     }
    ]
   },
+  "a-immobilien": {
+   "zeile": "Keine eigenen Nachrichten.",
+   "zuletzt": "Eigene Nachrichten zu weltweiten Immobilien-ETFs und ihren Indizes haben wir nicht gefunden."
+  },
   "a-kietf": {
    "zeile": "Neues US-Gesetz zu KI-Chips. Nvidia fiel am 22. Dezember.",
    "zuletzt": "Am 22. Dezember beschloss der US-Kongress Regeln, die starke KI-Chips von China fernhalten sollen. Die Aktie des Chipherstellers Nvidia fiel an diesem Tag um 4,6 Prozent.",
@@ -2262,6 +2762,10 @@
      "url": "https://www.ariva.de/news/wdh-roundup-aktien-new-york-schluss-erschwerte-12250160"
     }
    ]
+  },
+  "a-weltraum": {
+   "zeile": "Keine eigenen Nachrichten.",
+   "zuletzt": "Eigene Nachrichten zu Raumfahrt-ETFs und ihren Indizes haben wir nicht gefunden."
   },
   "a-robotik": {
    "zeile": "Keine eigenen Nachrichten.",
@@ -2301,6 +2805,14 @@
      "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-gewinne-vor-der-weihnachtspause-1036852861"
     }
    ]
+  },
+  "a-uran": {
+   "zeile": "Keine eigenen Nachrichten.",
+   "zuletzt": "Eigene Nachrichten zu Uran-ETFs und ihren Indizes haben wir nicht gefunden."
+  },
+  "a-wasser": {
+   "zeile": "Keine eigenen Nachrichten.",
+   "zuletzt": "Eigene Nachrichten zu Wasser-ETFs und ihren Indizes haben wir nicht gefunden."
   },
   "a-globalagg": {
    "zeile": "Die Zinsen am Anleihemarkt sind zuletzt gestiegen.",
@@ -2758,6 +3270,10 @@
     }
    ]
   },
+  "a-airbus": {
+   "zeile": "Bis November 709 Flugzeuge ausgeliefert. Ziel sind rund 870.",
+   "zuletzt": "Im November lieferte Airbus 88 Flugzeuge aus. Seit Jahresbeginn waren es 709. Das Ziel für 2026 sind rund 870. Von Januar bis September wuchs der Umsatz um 7 Prozent."
+  },
   "a-asml": {
    "zeile": "Neue Regeln aus den USA könnten das Geschäft treffen.",
    "zuletzt": "Kurz vor Weihnachten beschloss das US-Parlament strengere Regeln für die Ausfuhr rund um Chips. ASML warnte am 22. Dezember, das könne Chips weltweit noch knapper machen.",
@@ -2773,6 +3289,28 @@
     }
    ]
   },
+  "a-bat": {
+   "zeile": "Im Dezember Ausblick bestätigt und Aktienrückkauf angekündigt.",
+   "zuletzt": "Am 8. Dezember erwartete BAT für 2026 ein Umsatzplus am unteren Ende von 3 bis 5 Prozent. 2027 soll ähnlich wachsen. Die Firma will zudem 2027 eigene Aktien zurückkaufen."
+  },
+  "a-lvmh": {
+   "zeile": "Im Sommerquartal leicht gewachsen. Zahlen folgen Ende Januar.",
+   "zuletzt": "Am 12. Oktober meldete LVMH für Juli bis September ein Plus von 1 Prozent. Gemeint ist Wachstum ohne Wechselkurse und Zukäufe. Am 3. Dezember gab es eine Zwischendividende.",
+   "quellen": [
+    {
+     "name": "LVMH, 3. Quartal (Englisch)",
+     "url": "https://www.lvmh.com/en/publications/continued-growth-in-the-third-quarter-of-2026"
+    },
+    {
+     "name": "aktiencheck, Dividende",
+     "url": "https://aktiencheck.de/artikel/lvmh-aktie-zwischendividende-bewertung-2026-12-03"
+    }
+   ]
+  },
+  "a-nestle": {
+   "zeile": "Im Sommerquartal gewachsen. Jahreszahlen folgen im Februar.",
+   "zuletzt": "Am 22. Oktober meldete Nestlé für Juli bis September 4,0 Prozent Wachstum. Gemeint ist das Plus ohne Wechselkurse, Zukäufe und Verkäufe."
+  },
   "a-novo": {
    "zeile": "Neue Abnehmspritze in den USA zugelassen.",
    "zuletzt": "Am 17. Dezember ließen die USA Glemway zu, eine Spritze zum Abnehmen, die man einmal pro Woche nimmt. Sie soll Anfang Januar 2027 in den USA in den Verkauf gehen.",
@@ -2785,6 +3323,34 @@
     {
      "name": "aktiencheck",
      "url": "https://aktiencheck.de/artikel/novo-nordisk-aktie-die-abnehmpille-kommt-an-heiligabend-reicht-das-fuer-die"
+    }
+   ]
+  },
+  "a-shell": {
+   "zeile": "Im Dezember Verkauf einer Solar-Beteiligung vereinbart.",
+   "zuletzt": "Am 29. Oktober meldete Shell mehr Gewinn als im Frühjahrsquartal. Im Dezember vereinbarte Shell, seinen Anteil an der US-Solarfirma Silicon Ranch an einen Fonds von Apollo zu verkaufen.",
+   "quellen": [
+    {
+     "name": "Shell, 3. Quartal (Englisch)",
+     "url": "https://www.morningstar.com/news/globe-newswire/1001280565/shell-plc-publishes-third-quarter-2026-press-release"
+    },
+    {
+     "name": "AJOT, Dividende (Englisch)",
+     "url": "https://www.ajot.com/news/shell-plc-third-quarter-2026-euro-and-gbp-equivalent-dividend-payments"
+    }
+   ]
+  },
+  "a-unilever": {
+   "zeile": "Im Herbst gewachsen. Die Lebensmittelsparte soll abgegeben werden.",
+   "zuletzt": "Am 28. Oktober meldete Unilever für das Sommerquartal 5,2 Prozent Umsatzplus, ohne Wechselkurse und Zukäufe. Seit Dezember 2025 gilt eine neue ISIN: Aus 9 alten Aktien wurden 8 neue."
+  },
+  "a-3m": {
+   "zeile": "Ruhig. Die nächsten Jahreszahlen stehen noch aus.",
+   "zuletzt": "Am 20. Oktober meldete 3M 1 Prozent mehr Umsatz für Juli bis September. Die Firma hob auch ihre Gewinnprognose für das Jahr an.",
+   "quellen": [
+    {
+     "name": "3M bei Finviz, Zahlen (Englisch)",
+     "url": "https://finviz.com/news/404345/3m-reports-third-quarter-2026-results-raises-full-year-eps-guidance"
     }
    ]
   },
@@ -2876,6 +3442,16 @@
     }
    ]
   },
+  "a-broadcom": {
+   "zeile": "Am 9. Dezember kamen die letzten Quartalszahlen.",
+   "zuletzt": "Am 9. Dezember meldete Broadcom 97 Prozent mehr Umsatz für das Quartal bis Anfang November. Der Umsatz mit KI-Chips wuchs besonders stark. Die Dividende wurde erhöht.",
+   "quellen": [
+    {
+     "name": "Broadcom, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+    }
+   ]
+  },
   "a-cocacola": {
    "zeile": "Ruhig. Die nächsten Jahreszahlen stehen noch aus.",
    "zuletzt": "Am 27. Oktober meldete die Firma 7 Prozent mehr Umsatz für Juli bis September. Am 27. November gab sie die Mehrheit an ihrem Abfüller in Afrika ab.",
@@ -2891,6 +3467,48 @@
     {
      "name": "Coca-Cola, Mitteilungen (Englisch)",
      "url": "https://investors.coca-colacompany.com/news-events/press-releases?page=1&year=2026"
+    }
+   ]
+  },
+  "a-intel": {
+   "zeile": "Ruhig. Die nächsten Jahreszahlen stehen noch aus.",
+   "zuletzt": "Am 29. Oktober meldete Intel 21 Prozent mehr Umsatz für Juli bis September. Das Geschäft mit Rechenzentren wuchs stark, das mit PC-Chips schrumpfte etwas.",
+   "quellen": [
+    {
+     "name": "Intel, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000050863/000005086326000188/q326earningsrelease.htm"
+    }
+   ]
+  },
+  "a-jnj": {
+   "zeile": "Mitte Dezember hat die Firma ihre Führung neu geordnet.",
+   "zuletzt": "Am 13. Oktober meldete die Firma rund 6 Prozent mehr Umsatz für Juli bis September. Am 14. Dezember kündigte sie Wechsel in der Führung an.",
+   "quellen": [
+    {
+     "name": "J&J, Quartalszahlen bei der SEC (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000200406/000020040626000189/a2026q3exhibit991.htm"
+    },
+    {
+     "name": "J&J, Dividende (Englisch)",
+     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-quarterly-dividend-for-fourth-quarter-2026"
+    },
+    {
+     "name": "J&J bei Morningstar (Englisch)",
+     "url": "https://www.morningstar.com/news/business-wire/20261214605714/johnson-johnson-announces-executive-committee-retirements-and-appointments"
+    }
+   ]
+  },
+  "a-mastercard": {
+   "zeile": "Anfang Dezember hat Mastercard die Dividende erhöht.",
+   "zuletzt": "Am 29. Oktober meldete die Firma 14 Prozent mehr Umsatz für Juli bis September. Am 1. Dezember erhöhte sie die Dividende und beschloss, mehr eigene Aktien zurückzukaufen.",
+   "quellen": [
+    {
+     "name": "Mastercard, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001141391/000114139126000122/ma09302026-exx991xearnings.htm"
+    },
+    {
+     "name": "Mastercard, Dividende (Englisch)",
+     "url": "https://s25.q4cdn.com/479285134/files/doc_news/Mastercard-Board-of-Directors-Announces-Quarterly-Dividend-and-16-Billion-Share-Repurchase-Program-2026.pdf"
     }
    ]
   },
@@ -2949,6 +3567,20 @@
     {
      "name": "Kalkine (Englisch)",
      "url": "https://kalkine.com/news/general-news/gemini-helium-launch-and-a-holiday-rebound-frame-mega-cap-tech-apple-nasdaqaapl-alphabet-nasdaqgoogl-close-higher"
+    }
+   ]
+  },
+  "a-netflix": {
+   "zeile": "Am 21. Januar kommen die Zahlen für das Jahr 2026.",
+   "zuletzt": "Am 20. Oktober meldete Netflix 12 Prozent mehr Umsatz für Juli bis September. Als Gründe nannte die Firma mehr Mitglieder, höhere Preise und mehr Werbung.",
+   "quellen": [
+    {
+     "name": "Netflix, Aktionärsbrief (Englisch)",
+     "url": "https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf"
+    },
+    {
+     "name": "Netflix, Terminmitteilung (Englisch)",
+     "url": "https://s22.q4cdn.com/959853165/files/doc_news/Netflix-to-Announce-Fourth-Quarter-2026-Financial-Results-2026.pdf"
     }
    ]
   },
@@ -3037,6 +3669,20 @@
     }
    ]
   },
+  "a-pfizer": {
+   "zeile": "Mitte Dezember nannte Pfizer seine Erwartung für 2027.",
+   "zuletzt": "Am 3. November meldete Pfizer für Juli bis September fast gleich viel Umsatz wie im Vorjahr. Am 15. Dezember erklärte die Firma, dass auslaufende Patente 2027 Umsatz kosten.",
+   "quellen": [
+    {
+     "name": "Pfizer bei Finviz, Zahlen (Englisch)",
+     "url": "https://finviz.com/news/414019/pfizer-reports-strong-third-quarter-2026-results-and-raises-2026-guidance"
+    },
+    {
+     "name": "Finviz, Pfizer-Ausblick (Englisch)",
+     "url": "https://finviz.com/news/433713/pfizer-forecasts-2027-earnings-below-expectations-as-patent-expirations-expected-to-cost-5-billion"
+    }
+   ]
+  },
   "a-pg": {
    "zeile": "Ruhig. Die nächsten Zahlen kommen am 22. Januar.",
    "zuletzt": "Am 22. Oktober meldete die Firma 4 Prozent mehr Umsatz für Juli bis September. Am 18. Dezember nannte sie den 22. Januar 2027 als Termin für die nächsten Zahlen.",
@@ -3080,6 +3726,64 @@
     {
      "name": "electrive.net",
      "url": "https://www.electrive.net/2026/12/15/tesla-assisted-driving-eu-zulassung/"
+    }
+   ]
+  },
+  "a-unitedhealth": {
+   "zeile": "Ruhig. Die nächsten Jahreszahlen stehen noch aus.",
+   "zuletzt": "Am 13. Oktober meldete die Firma etwas weniger Umsatz für Juli bis September als ein Jahr zuvor. Ihre Gewinnprognose für 2026 hob sie an.",
+   "quellen": [
+    {
+     "name": "UnitedHealth, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000731766/000073176626000255/earningsrelease3q26unh.htm"
+    }
+   ]
+  },
+  "a-visa": {
+   "zeile": "Ruhig. Die nächsten Quartalszahlen stehen noch aus.",
+   "zuletzt": "Ende Oktober meldete Visa 13 Prozent mehr Umsatz für Juli bis September. Am 15. Dezember meldete die Firma, dass Handys als Kartenleser 2026 über 1 Milliarde Zahlungen annahmen.",
+   "quellen": [
+    {
+     "name": "Zacks, Visa-Zahlen (Englisch)",
+     "url": "https://www.zacks.com/stock/news/3017346/visa-q4-earnings-beat-estimates-on-strong-payment-volumes"
+    },
+    {
+     "name": "Visa bei Finviz, Dezember (Englisch)",
+     "url": "https://finviz.com/news/433632/a-billion-reasons-to-tap-visa-tap-to-phone-surpasses-1-billion-transactions-globally"
+    }
+   ]
+  },
+  "a-disney": {
+   "zeile": "Mitte November kamen die letzten Quartalszahlen.",
+   "zuletzt": "Am 17. November meldete Disney 16 Prozent mehr Umsatz für sein letztes Geschäftsquartal. Alle drei Bereiche wuchsen. Die Firma will die Dividende erhöhen.",
+   "quellen": [
+    {
+     "name": "Finviz, Disney-Zahlen (Englisch)",
+     "url": "https://finviz.com/news/424018/disney-beats-fourth-quarter-earnings-estimates-as-streaming-revenue-rises-19"
+    }
+   ]
+  },
+  "a-alibaba": {
+   "zeile": "Cloud-Geschäft im Sommerquartal stark gewachsen.",
+   "zuletzt": "Am 19. November meldete Alibaba für Juli bis September 10 Prozent mehr Umsatz. Das Geschäft mit Cloud und KI-Rechenleistung wuchs um 53 Prozent.",
+   "quellen": [
+    {
+     "name": "marketscreener (Englisch)",
+     "url": "https://www.marketscreener.com/quote/stock/ALIBABA-GROUP-HOLDING-LIM-17916677/calendar/"
+    }
+   ]
+  },
+  "a-byd": {
+   "zeile": "Im November rund 500.000 Fahrzeuge verkauft.",
+   "zuletzt": "Im November verkaufte BYD 500.170 Fahrzeuge mit Elektro- oder Hybridantrieb, 4,2 Prozent mehr als ein Jahr davor. Die Exporte stiegen um 31 Prozent. Das wurde Anfang Dezember bekannt."
+  },
+  "a-xiaomi": {
+   "zeile": "Im Sommerquartal weniger Umsatz und deutlich weniger Gewinn.",
+   "zuletzt": "Am 24. November wurde bekannt: Im Sommerquartal sank der Umsatz um rund 5 Prozent, der Gewinn um 57 Prozent. Es wurden weniger Handys verkauft. Speicherchips waren viel teurer geworden.",
+   "quellen": [
+    {
+     "name": "marketscreener, Termine",
+     "url": "https://de.marketscreener.com/kurs/aktie/XIAOMI-CORPORATION-45271958/termine/"
     }
    ]
   }

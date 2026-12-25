@@ -11,6 +11,7 @@
     "a-sp500",
     "a-nasdaq",
     "a-multi",
+    "a-fidelity",
     "a-tech",
     "a-kietf",
     "a-allcap",
@@ -28,6 +29,7 @@
     "a-sp500",
     "a-nasdaq",
     "a-multi",
+    "a-fidelity",
     "a-tech",
     "a-halbleiter",
     "a-kietf",
@@ -47,6 +49,8 @@
     "a-sp500",
     "a-nasdaq",
     "a-multi",
+    "a-fidelity",
+    "a-jgpi",
     "a-tech",
     "a-kietf",
     "a-allcap",
@@ -80,6 +84,8 @@
     "a-sp500",
     "a-nasdaq",
     "a-multi",
+    "a-momentum",
+    "a-fidelity",
     "a-kietf",
     "a-allcap",
     "a-acwiimi"
@@ -96,11 +102,13 @@
     "a-sp500",
     "a-nasdaq",
     "a-multi",
-    "a-tech",
-    "a-halbleiter",
     "a-allcap",
-    "a-acwiimi"
-   ]
+    "a-acwiimi",
+    "a-fidelity",
+    "a-tech",
+    "a-halbleiter"
+   ],
+   "aktie": "a-broadcom"
   },
   {
    "name": "Meta",
@@ -114,6 +122,7 @@
     "a-multi",
     "a-allcap",
     "a-acwiimi",
+    "a-fidelity",
     "a-kietf"
    ],
    "aktie": "a-meta"
@@ -167,6 +176,7 @@
     "a-allworld",
     "a-acwi",
     "a-multi",
+    "a-china",
     "a-allcap",
     "a-acwiimi"
    ]
@@ -179,9 +189,11 @@
     "a-allworld",
     "a-acwi",
     "a-multi",
+    "a-china",
     "a-allcap",
     "a-acwiimi"
-   ]
+   ],
+   "aktie": "a-alibaba"
   },
   {
    "name": "SAP",
@@ -213,6 +225,7 @@
     "a-eurostoxx",
     "a-allcap",
     "a-acwiimi",
+    "a-batterie",
     "a-exusa"
    ],
    "aktie": "a-siemens"
@@ -245,7 +258,8 @@
     "a-multi",
     "a-allcap",
     "a-acwiimi"
-   ]
+   ],
+   "aktie": "a-airbus"
   },
   {
    "name": "ASML",
@@ -260,6 +274,9 @@
     "a-eurostoxx",
     "a-allcap",
     "a-acwiimi",
+    "a-momentum",
+    "a-fidelity",
+    "a-jgpi",
     "a-tech",
     "a-halbleiter",
     "a-exusa"
@@ -279,7 +296,8 @@
     "a-exusa",
     "a-allcap",
     "a-acwiimi"
-   ]
+   ],
+   "aktie": "a-nestle"
   },
   {
    "name": "HSBC",
@@ -291,6 +309,7 @@
     "a-allworld",
     "a-acwi",
     "a-multi",
+    "a-highdiv",
     "a-exusa",
     "a-allcap",
     "a-acwiimi"
@@ -309,7 +328,8 @@
     "a-exusa",
     "a-allcap",
     "a-acwiimi"
-   ]
+   ],
+   "aktie": "a-shell"
   },
   {
    "name": "Pfizer",
@@ -322,8 +342,10 @@
     "a-acwi",
     "a-multi",
     "a-allcap",
-    "a-acwiimi"
-   ]
+    "a-acwiimi",
+    "a-value"
+   ],
+   "aktie": "a-pfizer"
   },
   {
    "name": "Verizon",
@@ -335,6 +357,8 @@
     "a-allworld",
     "a-acwi",
     "a-multi",
+    "a-value",
+    "a-aristokraten",
     "a-allcap",
     "a-acwiimi"
    ]
@@ -477,6 +501,14 @@
    "aktie": "a-vonovia"
   },
   {
+   "name": "Lufthansa",
+   "was": "Fluglinie",
+   "in": [
+    "a-mdax"
+   ],
+   "aktie": "a-lufthansa"
+  },
+  {
    "name": "Infineon",
    "was": "Computerchips",
    "in": [
@@ -553,6 +585,14 @@
    "aktie": "a-adidas"
   },
   {
+   "name": "Hensoldt",
+   "was": "Rüstung und Radar",
+   "in": [
+    "a-mdax"
+   ],
+   "aktie": "a-hensoldt"
+  },
+  {
    "name": "Novo Nordisk",
    "was": "Medikamente aus Dänemark",
    "in": [
@@ -566,6 +606,28 @@
    "aktie": "a-novo"
   },
   {
+   "name": "LVMH",
+   "was": "Luxusgüter aus Frankreich",
+   "in": [
+    "a-eurostoxx",
+    "a-europa",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-lvmh"
+  },
+  {
+   "name": "Xiaomi",
+   "was": "Handys und Autos aus China",
+   "in": [
+    "a-china"
+   ],
+   "aktie": "a-xiaomi"
+  },
+  {
    "name": "Coca-Cola",
    "was": "Getränke",
    "in": [
@@ -574,7 +636,8 @@
     "a-acwi",
     "a-allworld",
     "a-allcap",
-    "a-acwiimi"
+    "a-acwiimi",
+    "a-jgpi"
    ],
    "aktie": "a-cocacola"
   },
@@ -601,7 +664,9 @@
     "a-acwi",
     "a-allworld",
     "a-allcap",
-    "a-acwiimi"
+    "a-acwiimi",
+    "a-aristokraten",
+    "a-immobilien"
    ],
    "aktie": "a-realty"
   },
@@ -614,7 +679,9 @@
     "a-acwi",
     "a-allworld",
     "a-allcap",
-    "a-acwiimi"
+    "a-acwiimi",
+    "a-aristokraten",
+    "a-jgpi"
    ],
    "aktie": "a-mcdonalds"
   },
@@ -627,7 +694,8 @@
     "a-acwi",
     "a-allworld",
     "a-allcap",
-    "a-acwiimi"
+    "a-acwiimi",
+    "a-aristokraten"
    ],
    "aktie": "a-nike"
   },
@@ -658,7 +726,9 @@
     "a-acwi",
     "a-allworld",
     "a-allcap",
-    "a-acwiimi"
+    "a-acwiimi",
+    "a-aristokraten",
+    "a-jgpi"
    ],
    "aktie": "a-pepsi"
   },
@@ -673,6 +743,7 @@
     "a-allworld",
     "a-allcap",
     "a-acwiimi",
+    "a-momentum",
     "a-tech",
     "a-halbleiter",
     "a-kietf",
@@ -702,33 +773,242 @@
     "a-acwi",
     "a-allworld",
     "a-allcap",
-    "a-acwiimi"
+    "a-acwiimi",
+    "a-jgpi"
    ],
    "aktie": "a-berkshire"
+  },
+  {
+   "name": "Netflix",
+   "was": "Filme und Serien im Internet",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-netflix"
+  },
+  {
+   "name": "Johnson & Johnson",
+   "was": "Medikamente und Medizintechnik",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi",
+    "a-momentum",
+    "a-highdiv",
+    "a-jgpi",
+    "a-gesundheit"
+   ],
+   "aktie": "a-jnj"
+  },
+  {
+   "name": "Visa",
+   "was": "Netz für Kartenzahlungen",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi",
+    "a-fidelity"
+   ],
+   "aktie": "a-visa"
+  },
+  {
+   "name": "Intel",
+   "was": "Computerchips",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi",
+    "a-momentum",
+    "a-tech",
+    "a-halbleiter"
+   ],
+   "aktie": "a-intel"
+  },
+  {
+   "name": "Walt Disney",
+   "was": "Filme und Freizeitparks",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-disney"
+  },
+  {
+   "name": "UnitedHealth",
+   "was": "Krankenversicherung in den USA",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi",
+    "a-highdiv",
+    "a-gesundheit"
+   ],
+   "aktie": "a-unitedhealth"
+  },
+  {
+   "name": "3M",
+   "was": "Industrieprodukte",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-3m"
+  },
+  {
+   "name": "Mastercard",
+   "was": "Netz für Kartenzahlungen",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-mastercard"
   },
   {
    "name": "Micron",
    "was": "Speicherchips",
    "in": [
+    "a-momentum",
+    "a-value",
     "a-tech",
     "a-halbleiter",
     "a-allcap"
    ]
   },
   {
+   "name": "ExxonMobil",
+   "was": "Öl und Gas",
+   "in": [
+    "a-momentum",
+    "a-highdiv"
+   ]
+  },
+  {
    "name": "Cisco",
    "was": "Netzwerktechnik",
    "in": [
+    "a-momentum",
+    "a-value",
+    "a-highdiv",
     "a-tech",
     "a-cyber"
    ]
   },
   {
-   "name": "Intel",
-   "was": "Computerchips",
+   "name": "Applied Materials",
+   "was": "Maschinen für Chips",
    "in": [
-    "a-tech",
+    "a-momentum",
     "a-halbleiter"
+   ]
+  },
+  {
+   "name": "Toyota",
+   "was": "Autos aus Japan",
+   "in": [
+    "a-value",
+    "a-japan"
+   ]
+  },
+  {
+   "name": "AT&T",
+   "was": "Telefon und Internet in den USA",
+   "in": [
+    "a-value",
+    "a-jgpi"
+   ]
+  },
+  {
+   "name": "Advantest",
+   "was": "Prüfgeräte für Chips",
+   "in": [
+    "a-japan",
+    "a-robotik"
+   ]
+  },
+  {
+   "name": "Hitachi",
+   "was": "Technik und Industrie aus Japan",
+   "in": [
+    "a-japan",
+    "a-uran",
+    "a-batterie"
+   ]
+  },
+  {
+   "name": "JPMorgan Chase",
+   "was": "Großbank aus den USA",
+   "in": [
+    "a-highdiv",
+    "a-fidelity"
+   ]
+  },
+  {
+   "name": "AbbVie",
+   "was": "Medikamente",
+   "in": [
+    "a-highdiv",
+    "a-gesundheit"
+   ]
+  },
+  {
+   "name": "Chevron",
+   "was": "Öl und Gas",
+   "in": [
+    "a-highdiv",
+    "a-aristokraten"
+   ]
+  },
+  {
+   "name": "Merck",
+   "was": "Medikamente",
+   "in": [
+    "a-highdiv",
+    "a-gesundheit"
+   ]
+  },
+  {
+   "name": "Southern Company",
+   "was": "Stromversorger in den USA",
+   "in": [
+    "a-aristokraten",
+    "a-jgpi"
+   ]
+  },
+  {
+   "name": "Eli Lilly",
+   "was": "Medikamente",
+   "in": [
+    "a-fidelity",
+    "a-gesundheit"
    ]
   },
   {
@@ -903,6 +1183,55 @@
     "a-eurostoxx"
    ],
    "text": "Große DAX-Firmen wie Siemens, SAP und Allianz stecken auch im EURO STOXX 50."
+  },
+  {
+   "von": [
+    "a-sp500",
+    "a-aristokraten"
+   ],
+   "text": "Beide ETFs enthalten US-Firmen. Einige stecken in beiden."
+  },
+  {
+   "von": [
+    "a-dax",
+    "a-mdax"
+   ],
+   "text": "Im MDAX stehen die Firmen, die nach der Größe auf den DAX folgen. Keine Firma steckt in beiden."
+  },
+  {
+   "von": [
+    "a-em",
+    "a-china"
+   ],
+   "text": "Firmen aus dem MSCI China stecken auch im MSCI Emerging Markets. China ist dort eines der größten Länder."
+  },
+  {
+   "von": [
+    "a-em",
+    "a-indien"
+   ],
+   "text": "Firmen aus dem MSCI India stecken auch im MSCI Emerging Markets."
+  },
+  {
+   "von": [
+    "a-world",
+    "a-japan"
+   ],
+   "text": "Firmen aus dem MSCI Japan stecken auch im MSCI World."
+  },
+  {
+   "von": [
+    "a-gold",
+    "a-goldminen"
+   ],
+   "text": "Goldminen verdienen ihr Geld mit Gold. Fällt der Goldpreis, trifft das oft auch ihre Aktien."
+  },
+  {
+   "von": [
+    "a-world",
+    "a-smallcap"
+   ],
+   "text": "Der MSCI World Small Cap enthält kleinere Firmen, die im MSCI World fehlen."
   }
  ],
  "quellen": [
