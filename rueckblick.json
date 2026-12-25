@@ -1,0 +1,1647 @@
+{
+ "ereignisse": [
+  {
+   "id": "n-usboerse",
+   "datum": "2026-12-24",
+   "satz": "Am kurzen Handelstag vor Weihnachten legten die US-Börsen etwas zu.",
+   "fuer": [
+    "a-acwi",
+    "a-allworld",
+    "a-nasdaq",
+    "a-russell",
+    "a-sp500",
+    "a-tech",
+    "a-world"
+   ],
+   "quelle": {
+    "name": "finanzen.at",
+    "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-gewinne-vor-der-weihnachtspause-1036852861"
+   }
+  },
+  {
+   "id": "n-note",
+   "datum": "2026-12-24",
+   "satz": "Der Kurs von Nvidia fiel erst um 4,6 Prozent und stieg am nächsten Tag um 4,4 Prozent.",
+   "fuer": [
+    "a-halbleiter",
+    "a-kietf",
+    "a-nasdaq",
+    "a-nvidia",
+    "a-tech"
+   ],
+   "quelle": {
+    "name": "onvista",
+    "url": "https://www.onvista.de/news/2026/12-23-roundup-aktien-new-york-schluss-weiter-aufwaerts-dow-ueber-50-000-punkten-0-10-26596575"
+   }
+  },
+  {
+   "id": "n-krypto",
+   "datum": "2026-12-24",
+   "satz": "Beide Kryptowährungen legten rund um Heiligabend deutlich zu.",
+   "fuer": [
+    "a-bitcoin",
+    "a-ethereum"
+   ],
+   "quelle": {
+    "name": "aktiencheck, 24. Dezember",
+    "url": "https://aktiencheck.de/artikel/krypto-tagesbilanz-bitcoin-kurs-liquidationen-heiligabend-24-12-2026-22-uhr"
+   }
+  },
+  {
+   "id": "n-gold",
+   "datum": "2026-12-24",
+   "satz": "Gold kostete an Heiligabend rund 16 Prozent weniger als zu Jahresbeginn.",
+   "fuer": [
+    "a-gold",
+    "a-goldminen"
+   ],
+   "quelle": {
+    "name": "aktiencheck, 24. Dezember",
+    "url": "https://aktiencheck.de/artikel/goldpreis-heiligabend-jahresbilanz-minus-16-prozent-fed-januar-24-12-2026-22-uhr"
+   }
+  },
+  {
+   "id": "n-chips",
+   "datum": "2026-12-24",
+   "satz": "Trump will ein Gesetz unterschreiben, das starke KI-Chips von China fernhält.",
+   "fuer": [
+    "a-acwi",
+    "a-allworld",
+    "a-alphabet",
+    "a-amazon",
+    "a-dax",
+    "a-em",
+    "a-europa",
+    "a-microsoft",
+    "a-nasdaq",
+    "a-nvidia",
+    "a-sp500",
+    "a-world"
+   ],
+   "quelle": {
+    "name": "ABC News (Englisch)",
+    "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+   },
+   "themen": [
+    "chips"
+   ]
+  },
+  {
+   "id": "n-asien",
+   "datum": "2026-12-24",
+   "satz": "Erst ging es in Taiwan um 3,6 Prozent abwärts, am Tag darauf um 2,1 Prozent aufwärts.",
+   "fuer": [
+    "a-acwi",
+    "a-allworld",
+    "a-em",
+    "a-tsmc"
+   ],
+   "quelle": {
+    "name": "ntg24, 23. Dezember",
+    "url": "https://www.ntg24.de/Asien-Schluss-Chip-Schock-trifft-Tokio-und-Taipeh-Hongkong-trotzt-23122026-MF"
+   },
+   "themen": [
+    "schwellenlaender"
+   ]
+  },
+  {
+   "id": "n-usa",
+   "datum": "2026-12-23",
+   "satz": "Die Preise in den USA steigen schneller, als die Notenbank will.",
+   "fuer": [
+    "a-acwi",
+    "a-acwiimi",
+    "a-allcap",
+    "a-allworld",
+    "a-em",
+    "a-gold",
+    "a-multi",
+    "a-nasdaq",
+    "a-russell",
+    "a-sp500",
+    "a-tech",
+    "a-world"
+   ],
+   "quelle": {
+    "name": "US-Statistikamt (Englisch)",
+    "url": "https://www.bls.gov/news.release/cpi.htm"
+   },
+   "themen": [
+    "anleihen-usa",
+    "silber"
+   ]
+  },
+  {
+   "id": "n-oel",
+   "datum": "2026-12-23",
+   "satz": "Der Preis für Öl der Sorte Brent fiel am 23. Dezember um rund 3,5 Prozent.",
+   "fuer": [
+    "a-lufthansa",
+    "a-rohstoffe"
+   ],
+   "quelle": {
+    "name": "aktiencheck, 24. Dezember",
+    "url": "https://aktiencheck.de/artikel/oelpreis-brent-90-dollar-heiligabend-wochenbilanz-kriegspraemie-24-12-2026-10"
+   },
+   "themen": [
+    "oel"
+   ]
+  },
+  {
+   "id": "n-ezb",
+   "datum": "2026-12-23",
+   "satz": "Seit dem 23. Dezember gilt im Euroraum ein höherer Leitzins von 2,75 Prozent.",
+   "fuer": [
+    "a-allianz",
+    "a-dax",
+    "a-dividende",
+    "a-europa",
+    "a-eurostoxx",
+    "a-multi",
+    "a-overnight",
+    "a-vonovia"
+   ],
+   "quelle": {
+    "name": "EZB, Leitzinsen (Englisch)",
+    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+   },
+   "themen": [
+    "anleihen",
+    "banken",
+    "geldmarkt",
+    "versicherung"
+   ]
+  },
+  {
+   "id": "n-europa",
+   "datum": "2026-12-23",
+   "satz": "Am letzten vollen Handelstag vor Weihnachten stiegen die Kurse in Europa.",
+   "fuer": [
+    "a-dax",
+    "a-europa",
+    "a-eurostoxx"
+   ],
+   "quelle": {
+    "name": "finanzen.ch",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-richtung-rekordhoch-1036852037"
+   }
+  },
+  {
+   "id": "n-china",
+   "datum": "2026-12-23",
+   "satz": "Die USA und China verzichten bis Juli 2027 weiter auf sehr hohe Zölle.",
+   "fuer": [
+    "a-acwi",
+    "a-allworld",
+    "a-amazon",
+    "a-apple",
+    "a-dax",
+    "a-dividende",
+    "a-em",
+    "a-europa",
+    "a-eurostoxx",
+    "a-multi",
+    "a-nasdaq",
+    "a-nvidia",
+    "a-sp500",
+    "a-tesla",
+    "a-world"
+   ],
+   "quelle": {
+    "name": "Joyn Newstime",
+    "url": "https://newstime.joyn.de/themen/politik/trump-verlaengert-pause-im-handelsstreit-mit-china-um-sechs-monate-236965"
+   },
+   "themen": [
+    "auto",
+    "china",
+    "g-welt"
+   ]
+  },
+  {
+   "datum": "2026-12-23",
+   "satz": "Europäische Rüstungsaktien legten deutlich zu.",
+   "fuer": [
+    "a-ruestung"
+   ],
+   "quelle": {
+    "name": "MS Aktuell",
+    "url": "https://ms-aktuell.de/welt/rheinmetall-dax-spitze-24-12-2026/"
+   }
+  },
+  {
+   "id": "n-tesla",
+   "datum": "2026-12-22",
+   "satz": "Deutschland erkennt seit dem 22. Dezember das Assistenzsystem von Tesla an.",
+   "fuer": [
+    "a-tesla"
+   ],
+   "quelle": {
+    "name": "Dr. Web",
+    "url": "https://www.drweb.de/tesla-assisted-driving-deutschland-freigabe/"
+   }
+  },
+  {
+   "id": "n-sap",
+   "datum": "2026-12-22",
+   "satz": "SAP verhandelt über den Kauf von Pigment, einer Firma für Planungsprogramme aus Frankreich.",
+   "fuer": [
+    "a-dax",
+    "a-europa",
+    "a-sap"
+   ],
+   "quelle": {
+    "name": "SAP bei Morningstar (Englisch)",
+    "url": "https://www.morningstar.com/news/pr-newswire/20261222ln25435/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning"
+   }
+  },
+  {
+   "datum": "2026-12-22",
+   "satz": "Der Rückkauf eigener Aktien für dieses Jahr endete.",
+   "fuer": [
+    "a-telekom"
+   ],
+   "quelle": {
+    "name": "aktiencheck, 24. Dezember",
+    "url": "https://aktiencheck.de/artikel/deutsche-telekom-aktie-31-milliarden-euro-rueckkauf-sind-durch-traegt-die-aktie"
+   }
+  },
+  {
+   "datum": "2026-12-22",
+   "satz": "ASML warnte: Die neuen US-Regeln für Chips könnten Chips weltweit noch knapper machen.",
+   "fuer": [
+    "a-asml"
+   ],
+   "quelle": {
+    "name": "EWN (Englisch)",
+    "url": "https://www.ewn.co.za/2026/12/22/us-chip-restrictions-could-disrupt-global-supplies-asml"
+   }
+  },
+  {
+   "id": "n-nasdaq",
+   "datum": "2026-12-21",
+   "satz": "Seit dem 21. Dezember hat der Nasdaq-100 fünf neue Mitglieder.",
+   "fuer": [
+    "a-nasdaq"
+   ],
+   "quelle": {
+    "name": "StockTitan (Englisch)",
+    "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed"
+   }
+  },
+  {
+   "id": "n-apple",
+   "datum": "2026-12-21",
+   "satz": "Apple hat am 21. Dezember ein wichtiges Update für iPhone und iPad veröffentlicht.",
+   "fuer": [
+    "a-apple"
+   ],
+   "quelle": {
+    "name": "BleepingComputer (Englisch)",
+    "url": "https://bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks"
+   }
+  },
+  {
+   "id": "n-amazon",
+   "datum": "2026-12-21",
+   "satz": "Amazon hat sich am 21. Dezember Strom aus einem Atomkraftwerk in den USA gesichert.",
+   "fuer": [
+    "a-amazon"
+   ],
+   "quelle": {
+    "name": "Vistra (Englisch)",
+    "url": "https://investor.vistracorp.com/news-events/news-releases/detail/348/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm"
+   }
+  },
+  {
+   "id": "n-alphabet",
+   "datum": "2026-12-21",
+   "satz": "Google hat am 18. Dezember seine neue künstliche Intelligenz Gemini Helium vorgestellt.",
+   "fuer": [
+    "a-alphabet",
+    "a-nasdaq"
+   ],
+   "quelle": {
+    "name": "24/7 Wall St. (Englisch)",
+    "url": "https://247wallst.com/investing/2026/12/22/wall-street-is-piling-into-alphabet-stock-up-10-5-in-4-days-on-gemini-helium/"
+   }
+  },
+  {
+   "datum": "2026-12-21",
+   "satz": "Vier Mitglieder des Vorstands boten an, früher zu gehen. Der Bank UniCredit aus Italien gehört fast die Hälfte der Commerzbank.",
+   "fuer": [
+    "a-commerzbank"
+   ],
+   "quelle": {
+    "name": "t-online, Commerzbank",
+    "url": "https://www.t-online.de/finanzen/aktuelles/id_101588782/commerzbank-vorstaende-geben-unicredit-druck-nach.html"
+   }
+  },
+  {
+   "datum": "2026-12-18",
+   "satz": "Ein großer Wartungsauftrag für Kraftwerke in Ägypten wurde bekannt.",
+   "fuer": [
+    "a-siemensenergy"
+   ],
+   "quelle": {
+    "name": "finanzen.at, Auftrag",
+    "url": "https://www.finanzen.at/nachrichten/aktien/milliarden-wartungsauftrag-fuer-omterra-in-aegypten-treibt-siemens-energy-aktie-an-1036847055"
+   }
+  },
+  {
+   "datum": "2026-12-18",
+   "satz": "Japans Notenbank erhöhte ihren Zins von 1,25 auf 1,5 Prozent. So hoch war er seit 1995 nicht.",
+   "fuer": [
+    "a-japan",
+    "a-exusa"
+   ],
+   "quelle": {
+    "name": "MS Aktuell",
+    "url": "https://ms-aktuell.de/welt/bank-japan-zinserhoehung-18-12-2026/"
+   }
+  },
+  {
+   "datum": "2026-12-18",
+   "satz": "In zwei Wochen waren fast alle großen Pharma-Aktien gefallen. Eine Firma meldete einen Fehlschlag in einer Studie, eine andere erwartet weniger Umsatz.",
+   "fuer": [
+    "a-gesundheit"
+   ],
+   "quelle": {
+    "name": "aktiencheck",
+    "url": "https://aktiencheck.de/artikel/beste-pharma-aktien-2026-21-12-2026"
+   }
+  },
+  {
+   "id": "n-vw",
+   "datum": "2026-12-17",
+   "satz": "Volkswagen zieht Sparziele aus späteren Jahren auf 2027 vor.",
+   "fuer": [
+    "a-vw"
+   ],
+   "quelle": {
+    "name": "aktiencheck, Volkswagen",
+    "url": "https://aktiencheck.de/artikel/volkswagen-aktie-sparziele-bis-2030-schon-2027-zehn-hebel"
+   }
+  },
+  {
+   "id": "n-rheinmetall",
+   "datum": "2026-12-17",
+   "satz": "Die Bundeswehr bestellt Munition für mehr als eine Milliarde Euro.",
+   "fuer": [
+    "a-hensoldt",
+    "a-rheinmetall",
+    "a-ruestung"
+   ],
+   "quelle": {
+    "name": "aktiencheck, 23. Dezember",
+    "url": "https://aktiencheck.de/artikel/rheinmetall-aktienanalyse-dax-spitze-auftragsbestand-bewertung-23-12-2026"
+   }
+  },
+  {
+   "id": "n-novo",
+   "datum": "2026-12-17",
+   "satz": "Die USA haben ein neues Mittel zum Abnehmen von Novo Nordisk zugelassen.",
+   "fuer": [
+    "a-novo"
+   ],
+   "quelle": {
+    "name": "Finviz (Englisch)",
+    "url": "https://finviz.com/news/435110/novo-nordisk-receives-fda-approval-for-glemway-obesity-treatment-ahead-of-january-2027-launch"
+   }
+  },
+  {
+   "id": "n-nike",
+   "datum": "2026-12-17",
+   "satz": "Nike hat im Herbst 11 Prozent weniger umgesetzt als ein Jahr davor.",
+   "fuer": [
+    "a-adidas",
+    "a-nike"
+   ],
+   "quelle": {
+    "name": "SGI Europe (Englisch)",
+    "url": "https://www.sgieurope.com/financial-results/nike-q2-hill-marketplace-cleanup-is-the-starting-point/124808.article"
+   }
+  },
+  {
+   "datum": "2026-12-17",
+   "satz": "Vor Gericht ging es um eine Klimaklage gegen RWE.",
+   "fuer": [
+    "a-rwe"
+   ],
+   "quelle": {
+    "name": "aktiencheck, 22. Dezember",
+    "url": "https://aktiencheck.de/artikel/rwe-aktienanalyse-nahe-jahreshoch-offshore-wind-gaskraftwerke-22-12-2026"
+   }
+  },
+  {
+   "datum": "2026-12-17",
+   "satz": "Micron meldete mehr als vier Mal so viel Umsatz wie im Jahr davor. Als Grund nannte die Firma die Nachfrage durch KI.",
+   "fuer": [
+    "a-micron"
+   ],
+   "quelle": {
+    "name": "Micron, Quartalszahlen (Englisch)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+   }
+  },
+  {
+   "id": "n-microsoft",
+   "datum": "2026-12-16",
+   "satz": "Am 13. Dezember fiel ein Teil der Microsoft-Cloud weltweit rund elf Stunden aus.",
+   "fuer": [
+    "a-microsoft"
+   ],
+   "quelle": {
+    "name": "GeekWire (Englisch)",
+    "url": "https://geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps"
+   }
+  },
+  {
+   "datum": "2026-12-15",
+   "satz": "Visa meldete: Handys als Kartenleser nahmen 2026 über 1 Milliarde Zahlungen an.",
+   "fuer": [
+    "a-visa"
+   ],
+   "quelle": {
+    "name": "Visa bei Finviz, Dezember (Englisch)",
+    "url": "https://finviz.com/news/433632/a-billion-reasons-to-tap-visa-tap-to-phone-surpasses-1-billion-transactions-globally"
+   }
+  },
+  {
+   "datum": "2026-12-15",
+   "satz": "Pfizer erklärte, dass auslaufende Patente 2027 Umsatz kosten.",
+   "fuer": [
+    "a-pfizer"
+   ],
+   "quelle": {
+    "name": "Finviz, Pfizer-Ausblick (Englisch)",
+    "url": "https://finviz.com/news/433713/pfizer-forecasts-2027-earnings-below-expectations-as-patent-expirations-expected-to-cost-5-billion"
+   }
+  },
+  {
+   "datum": "2026-12-14",
+   "satz": "Oracle meldete 38 Prozent mehr Umsatz. Das Geschäft mit der Cloud wuchs um 80 Prozent.",
+   "fuer": [
+    "a-oracle"
+   ],
+   "quelle": {
+    "name": "Oracle, Quartalszahlen (Englisch)",
+    "url": "https://oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14"
+   }
+  },
+  {
+   "datum": "2026-12-14",
+   "satz": "Die Firma kündigte Wechsel in ihrer Führung an.",
+   "fuer": [
+    "a-jnj"
+   ],
+   "quelle": {
+    "name": "J&J bei Morningstar (Englisch)",
+    "url": "https://www.morningstar.com/news/business-wire/20261214605714/johnson-johnson-announces-executive-committee-retirements-and-appointments"
+   }
+  },
+  {
+   "datum": "2026-12-14",
+   "satz": "Die Netzbehörde hat verschoben, wie viel E.ON mit Gasnetzen verdienen darf. Die Entscheidung soll 2027 fallen.",
+   "fuer": [
+    "a-eon"
+   ],
+   "quelle": {
+    "name": "aktiencheck, Analyse",
+    "url": "https://aktiencheck.de/artikel/eon-aktienanalyse-unter-19-euro-vor-der-zinswoche-traegt-der-48-milliarden-plan"
+   },
+   "stand": true
+  },
+  {
+   "datum": "2026-12-11",
+   "satz": "Mercedes sagte zu, alle deutschen Werke bis Ende 2031 zu erhalten.",
+   "fuer": [
+    "a-mercedes"
+   ],
+   "quelle": {
+    "name": "boerse-express, 19. Dezember",
+    "url": "https://www.boerse-express.com/news/articles/mercedes-benz-aktie-peking-gibt-gruenes-licht-ohne-auflagen-973162"
+   }
+  },
+  {
+   "datum": "2026-12-11",
+   "satz": "Der MDAX verlor in dieser Woche 0,7 Prozent. Sorgen um die Kosten von KI-Rechenzentren drückten auf Technikfirmen.",
+   "fuer": [
+    "a-mdax"
+   ],
+   "quelle": {
+    "name": "aktiencheck",
+    "url": "https://aktiencheck.de/artikel/mdax-analyse-der-woche-kw-50-2026"
+   }
+  },
+  {
+   "datum": "2026-12-11",
+   "satz": "DHL bestätigte: Fremde kamen an interne Daten. Der Betrieb lief weiter.",
+   "fuer": [
+    "a-dhl"
+   ],
+   "quelle": {
+    "name": "aktiencheck, 11. Dezember",
+    "url": "https://aktiencheck.de/artikel/dhl-group-aktie-dax-verlierer-des-tages-2026-12-11"
+   }
+  },
+  {
+   "datum": "2026-12-10",
+   "satz": "TSMC meldete für November 63,5 Prozent mehr Umsatz als im Jahr davor.",
+   "fuer": [
+    "a-tsmc"
+   ],
+   "quelle": {
+    "name": "TSMC, Umsatz im November (Englisch)",
+    "url": "https://pr.tsmc.com/english/news/3361"
+   }
+  },
+  {
+   "datum": "2026-12-10",
+   "satz": "Die Firma nannte ihr Gewinnziel für 2027. Es liegt etwas unter dem Ziel für 2026.",
+   "fuer": [
+    "a-munichre"
+   ],
+   "quelle": {
+    "name": "Munich Re, Ziel 2027 (Englisch)",
+    "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-12-10.html"
+   }
+  },
+  {
+   "datum": "2026-12-10",
+   "satz": "Die Gewerkschaft IGBCE meldete: BASF will in Berlin mindestens 2.000 Stellen streichen.",
+   "fuer": [
+    "a-basf"
+   ],
+   "quelle": {
+    "name": "aktiencheck, Berlin",
+    "url": "https://aktiencheck.de/artikel/basf-aktie-stellenabbau-berlin-2000-stellen-indien"
+   }
+  },
+  {
+   "datum": "2026-12-09",
+   "satz": "Die US-Notenbank erhöhte ihren Leitzins um 0,25 Prozentpunkte. Es war der zweite Schritt in diesem Jahr.",
+   "fuer": [
+    "a-sp500",
+    "a-world",
+    "a-allworld",
+    "a-acwi",
+    "a-allcap",
+    "a-acwiimi",
+    "a-russell",
+    "a-ustreasury",
+    "a-gold",
+    "a-silber"
+   ],
+   "quelle": {
+    "name": "Virginia Business (Englisch)",
+    "url": "https://virginiabusiness.com/sp-500-finishes-about-flat-after-fed-raises-rates-flags-more-hikes/"
+   }
+  },
+  {
+   "datum": "2026-12-09",
+   "satz": "Der Umsatz wuchs im Quartal um 97 Prozent, vor allem durch KI-Chips. Die Dividende wurde erhöht.",
+   "fuer": [
+    "a-broadcom"
+   ],
+   "quelle": {
+    "name": "Broadcom, Quartalszahlen (Englisch)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+   }
+  },
+  {
+   "datum": "2026-12-09",
+   "satz": "BMW kündigte an, wieder eigene Aktien zurückzukaufen.",
+   "fuer": [
+    "a-bmw"
+   ],
+   "quelle": {
+    "name": "finanzen.at, Rückkauf",
+    "url": "https://www.finanzen.at/nachrichten/aktien/rueckkauf-geht-weiter-bmw-legt-im-januar-erneut-ein-aktienprogramm-auf-aktie-in-gruen-1036834508"
+   }
+  },
+  {
+   "datum": "2026-12-09",
+   "satz": "Adobe meldete für sein Geschäftsjahr 12 Prozent mehr Umsatz.",
+   "fuer": [
+    "a-adobe"
+   ],
+   "quelle": {
+    "name": "Adobe, Jahreszahlen (Englisch)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm"
+   }
+  },
+  {
+   "datum": "2026-12-08",
+   "satz": "Die Firma erhöhte ihre Monatsdividende leicht.",
+   "fuer": [
+    "a-realty"
+   ],
+   "quelle": {
+    "name": "Finviz, Dividende (Englisch)",
+    "url": "https://finviz.com/news/431405/138th-common-stock-monthly-dividend-increase-declared-by-realty-income"
+   }
+  },
+  {
+   "datum": "2026-12-08",
+   "satz": "Die Firma hob ihr Gewinnziel für 2026 an. Grund ist der geplante Verkauf der Firma Everllence. Klappt er erst 2027, sinkt das Ziel wieder.",
+   "fuer": [
+    "a-porschese"
+   ],
+   "quelle": {
+    "name": "boerse-express, Prognose",
+    "url": "https://www.boerse-express.com/news/articles/porsche-se-aktie-prognose-nach-oben-970117"
+   }
+  },
+  {
+   "datum": "2026-12-08",
+   "satz": "BAT erwartete für 2026 beim Umsatz ein Plus am unteren Ende von 3 bis 5 Prozent.",
+   "fuer": [
+    "a-bat"
+   ],
+   "quelle": {
+    "name": "stock3, Handelsupdate",
+    "url": "https://stock3.com/news/15-milliarden-pfund-rueckkauf-bat-stemmt-das-rauchen-aus-mit-velo-17435636"
+   }
+  },
+  {
+   "datum": "2026-12-08",
+   "satz": "adidas verkaufte im Sommerquartal 7 Prozent mehr, ohne Wechselkurse gerechnet. Das Jahresziel wurde angehoben.",
+   "fuer": [
+    "a-adidas"
+   ],
+   "quelle": {
+    "name": "aktiencheck",
+    "url": "https://aktiencheck.de/artikel/adidas-aktienanalyse-rekordquartal-hoehere-prognose-und-ein-hedgefonds-auf-der"
+   },
+   "stand": true
+  },
+  {
+   "datum": "2026-12-07",
+   "satz": "Airbus hatte im November 88 Flugzeuge ausgeliefert, seit Jahresbeginn 709.",
+   "fuer": [
+    "a-airbus"
+   ],
+   "quelle": {
+    "name": "Aviation24 (Englisch)",
+    "url": "https://www.aviation24.be/manufacturers/airbus/in-november-2026-airbus-registered-23-orders-and-delivered-88-aircraft/"
+   },
+   "stand": true
+  },
+  {
+   "datum": "2026-12-03",
+   "satz": "Meta kündigte eine Dividende für das Quartal an.",
+   "fuer": [
+    "a-meta"
+   ],
+   "quelle": {
+    "name": "Finviz, Dividende (Englisch)",
+    "url": "https://finviz.com/news/430059/meta-announces-quarterly-cash-dividend"
+   }
+  },
+  {
+   "datum": "2026-12-03",
+   "satz": "LVMH zahlte eine Zwischendividende.",
+   "fuer": [
+    "a-lvmh"
+   ],
+   "quelle": {
+    "name": "aktiencheck, Dividende",
+    "url": "https://aktiencheck.de/artikel/lvmh-aktie-zwischendividende-bewertung-2026-12-03"
+   }
+  },
+  {
+   "datum": "2026-12-03",
+   "satz": "Die Aktie verpasste den Aufstieg in den DAX.",
+   "fuer": [
+    "a-lufthansa"
+   ],
+   "quelle": {
+    "name": "aktiencheck",
+    "url": "https://aktiencheck.de/artikel/lufthansa-aktie-rekordquartal-37-prozent-dividendenrendite-doch-kerosin-frisst"
+   }
+  },
+  {
+   "datum": "2026-12-03",
+   "satz": "CrowdStrike, Fortinet und Palo Alto stiegen um bis zu 15 Prozent. US-Behörden drängten auf bessere Verschlüsselung.",
+   "fuer": [
+    "a-cyber"
+   ],
+   "quelle": {
+    "name": "ARIVA",
+    "url": "https://www.ariva.de/news/aktien-im-fokus-cybersecurity-hoch-im-kurs-angst-vor-12229707"
+   }
+  },
+  {
+   "datum": "2026-12-02",
+   "satz": "Salesforce meldete für August bis Oktober 13 Prozent mehr Umsatz.",
+   "fuer": [
+    "a-salesforce"
+   ],
+   "quelle": {
+    "name": "Salesforce, Quartalszahlen (Englisch)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+   }
+  },
+  {
+   "datum": "2026-12-02",
+   "satz": "PayPal will sich in drei Bereiche gliedern und Kosten sparen.",
+   "fuer": [
+    "a-paypal"
+   ],
+   "quelle": {
+    "name": "Newsminimalist, Umbau (Englisch)",
+    "url": "https://www.newsminimalist.com/articles/paypal-unveils-major-business-overhaul-at-ubs-tech-conference-f44ace6d"
+   }
+  },
+  {
+   "datum": "2026-12-02",
+   "satz": "AMD und der Technikkonzern HPE wollen bei KI-Rechnern enger zusammenarbeiten.",
+   "fuer": [
+    "a-amd"
+   ],
+   "quelle": {
+    "name": "AMD, Mitteilung zu HPE (Englisch)",
+    "url": "https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers"
+   }
+  },
+  {
+   "datum": "2026-12-01",
+   "satz": "Öl der Sorte Brent wurde um fast 5 Prozent teurer. Laut Iran waren drei Tanker in der Straße von Hormus auf Minen gelaufen.",
+   "fuer": [
+    "a-oel"
+   ],
+   "quelle": {
+    "name": "The Nation (Englisch)",
+    "url": "https://www.nationthailand.com/news/world/40074157"
+   }
+  },
+  {
+   "datum": "2026-12-01",
+   "satz": "Mastercard erhöhte die Dividende und will mehr eigene Aktien zurückkaufen.",
+   "fuer": [
+    "a-mastercard"
+   ],
+   "quelle": {
+    "name": "Mastercard, Dividende (Englisch)",
+    "url": "https://s25.q4cdn.com/479285134/files/doc_news/Mastercard-Board-of-Directors-Announces-Quarterly-Dividend-and-16-Billion-Share-Repurchase-Program-2026.pdf"
+   }
+  },
+  {
+   "datum": "2026-12-01",
+   "satz": "BYD hatte im November 500.170 Fahrzeuge verkauft, 4,2 Prozent mehr als ein Jahr davor. Die Exporte stiegen um 31 Prozent.",
+   "fuer": [
+    "a-byd"
+   ],
+   "quelle": {
+    "name": "electrive",
+    "url": "https://www.electrive.net/2026/12/02/byd-kommt-erstmals-im-jahr-auf-eine-halbe-million-nev-verkaeufe/"
+   }
+  },
+  {
+   "datum": "2026-12-01",
+   "satz": "Die Firma meldete den Tod von Warren Buffett. Chef ist seit Januar Greg Abel.",
+   "fuer": [
+    "a-berkshire"
+   ],
+   "quelle": {
+    "name": "Berliner Zeitung",
+    "url": "https://www.berliner-zeitung.de/article/warren-buffett-ist-tot-das-orakel-von-omaha-stirbt-mit-96-jahren-10656981"
+   }
+  },
+  {
+   "datum": "2026-11-30",
+   "satz": "Aktien von Uranminen verloren im November rund 12 Prozent. Der Preis für Uran selbst sank nur um gut 3 Prozent.",
+   "fuer": [
+    "a-uran"
+   ],
+   "quelle": {
+    "name": "Sprott (Englisch)",
+    "url": "https://sprottetfs.com/insights/critical-materials-mining-monthly-december-2026/"
+   }
+  },
+  {
+   "datum": "2026-11-30",
+   "satz": "Silber verlor im November gut 12 Prozent.",
+   "fuer": [
+    "a-silber"
+   ],
+   "quelle": {
+    "name": "Sprott (Englisch)",
+    "url": "https://sprottetfs.com/insights/critical-materials-mining-monthly-december-2026/"
+   }
+  },
+  {
+   "datum": "2026-11-30",
+   "satz": "Der Russell 2000 verlor im November gut 2 Prozent, der S&P 500 gut 3 Prozent.",
+   "fuer": [
+    "a-russell"
+   ],
+   "quelle": {
+    "name": "Tapeboard (Englisch)",
+    "url": "https://tapeboard.com/blog/monthly-recap-2026-11"
+   }
+  },
+  {
+   "datum": "2026-11-30",
+   "satz": "Kupfer verlor im November fast 16 Prozent.",
+   "fuer": [
+    "a-kupfer"
+   ],
+   "quelle": {
+    "name": "Sprott (Englisch)",
+    "url": "https://sprottetfs.com/insights/critical-materials-mining-monthly-december-2026/"
+   }
+  },
+  {
+   "datum": "2026-11-30",
+   "satz": "Der japanische Index Nikkei 225 verlor im November 5,1 Prozent. Er enthält andere Firmen als viele Japan-ETFs, zeigt aber die Richtung.",
+   "fuer": [
+    "a-japan"
+   ],
+   "quelle": {
+    "name": "Nikkei (Japanisch)",
+    "url": "https://indexes.nikkei.co.jp/atoz/2026/12/202611.html"
+   }
+  },
+  {
+   "datum": "2026-11-30",
+   "satz": "Der indische Index Nifty 50 stieg im November um rund 13 Prozent. Ausländische Anleger kauften viel und Öl wurde billiger.",
+   "fuer": [
+    "a-indien"
+   ],
+   "quelle": {
+    "name": "Flattrade (Englisch)",
+    "url": "https://flattrade.in/kosh/november-2026-market-wrap-record-fpi-inflows-falling-crude-and-a-bank-rally-power-niftys-best-month-since-2020/"
+   }
+  },
+  {
+   "datum": "2026-11-30",
+   "satz": "DroneShield meldete neue Aufträge aus den USA.",
+   "fuer": [
+    "a-droneshield"
+   ],
+   "quelle": {
+    "name": "Kalkine, Aufträge (Englisch)",
+    "url": "https://kalkine.com.au/news/technology/why-droneshield-asxdro-is-in-the-spotlight-after-new-us-counter-drone-orders-through-a-pentagon-marketplace"
+   }
+  },
+  {
+   "datum": "2026-11-30",
+   "satz": "Der DAX verlor im November rund 1,8 Prozent. Zwischendurch hatte er einen Rekord erreicht.",
+   "fuer": [
+    "a-dax"
+   ],
+   "quelle": {
+    "name": "MS Aktuell",
+    "url": "https://ms-aktuell.de/welt/dax-november-30-11-2026/"
+   }
+  },
+  {
+   "datum": "2026-11-30",
+   "satz": "Die Gründer Ugur Sahin und Özlem Türeci verließen den Vorstand. Guido Oelkers soll neuer Chef werden.",
+   "fuer": [
+    "a-biontech"
+   ],
+   "quelle": {
+    "name": "Bionity, Führung (Englisch)",
+    "url": "https://www.bionity.com/en/news/1190485/"
+   }
+  },
+  {
+   "datum": "2026-11-27",
+   "satz": "Polen unterschrieb einen Vertrag über fünf Jahre für Software fürs Militär.",
+   "fuer": [
+    "a-palantir"
+   ],
+   "quelle": {
+    "name": "Notes from Poland (Englisch)",
+    "url": "https://notesfrompoland.com/2026/11/27/poland-signs-300m-deal-with-palantir-for-ai-powered-battlefield-software-platform/"
+   }
+  },
+  {
+   "datum": "2026-11-27",
+   "satz": "Coca-Cola gab die Mehrheit an seinem Abfüller in Afrika ab.",
+   "fuer": [
+    "a-cocacola"
+   ],
+   "quelle": {
+    "name": "Coca-Cola, Mitteilungen (Englisch)",
+    "url": "https://investors.coca-colacompany.com/news-events/press-releases?page=1&year=2026"
+   }
+  },
+  {
+   "datum": "2026-11-24",
+   "satz": "Der Umsatz im Sommerquartal sank um rund 5 Prozent, der Gewinn um 57 Prozent. Speicherchips waren viel teurer geworden.",
+   "fuer": [
+    "a-xiaomi"
+   ],
+   "quelle": {
+    "name": "Mobile World Live (Englisch)",
+    "url": "https://www.mobileworldlive.com/xiaomi/component-costs-car-woes-weigh-on-xiaomi-top-line/"
+   }
+  },
+  {
+   "datum": "2026-11-23",
+   "satz": "Jensen Huang wurde wieder Chef. Am 12. November war er zurückgetreten, die Finanzchefin hatte übernommen.",
+   "fuer": [
+    "a-nvidia"
+   ],
+   "quelle": {
+    "name": "Nvidia bei der SEC (Englisch)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+   }
+  },
+  {
+   "datum": "2026-11-23",
+   "satz": "Ether hatte in rund einem Monat mehr als ein Drittel verloren. Der ganze Kryptomarkt war gefallen.",
+   "fuer": [
+    "a-ethereum"
+   ],
+   "quelle": {
+    "name": "ForkLog (Englisch)",
+    "url": "https://forklog.com/en/how-bitcoin-fell-in-november-and-what-comes-next/"
+   },
+   "stand": true
+  },
+  {
+   "datum": "2026-11-23",
+   "satz": "CrowdStrike meldete 28 Prozent mehr Umsatz. Die Firma will Zscaler kaufen und mit eigenen Aktien bezahlen.",
+   "fuer": [
+    "a-crowdstrike"
+   ],
+   "quelle": {
+    "name": "CrowdStrike, Quartalszahlen (Englisch)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm"
+   }
+  },
+  {
+   "datum": "2026-11-21",
+   "satz": "Bitcoin fiel unter 56.000 Dollar, so tief wie seit September 2024 nicht. Gründe waren Sorgen um höhere US-Zinsen und schwache Technikaktien.",
+   "fuer": [
+    "a-bitcoin"
+   ],
+   "quelle": {
+    "name": "MS Aktuell",
+    "url": "https://ms-aktuell.de/?p=184150"
+   }
+  },
+  {
+   "datum": "2026-11-20",
+   "satz": "Die US-Börsen fielen stark, der S&P 500 um 3,7 Prozent. Der Ausverkauf begann bei Technikfirmen und griff auf andere über.",
+   "fuer": [
+    "a-sp500",
+    "a-world",
+    "a-allworld",
+    "a-acwi",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "quelle": {
+    "name": "trend",
+    "url": "https://www.trend.at/news/us-borsen-schliessen-tiefrot-nasdaq-100-an-techborse"
+   }
+  },
+  {
+   "datum": "2026-11-20",
+   "satz": "Die Aktie fiel um knapp 14 Prozent. Medien hatten berichtet, dass die US-Börsenaufsicht die Bücher prüfen könnte.",
+   "fuer": [
+    "a-nvidia"
+   ],
+   "quelle": {
+    "name": "trend",
+    "url": "https://www.trend.at/news/us-borsen-schliessen-tiefrot-nasdaq-100-an-techborse"
+   }
+  },
+  {
+   "datum": "2026-11-20",
+   "satz": "Technikaktien fielen in den USA stark, der Nasdaq-100 um 5,6 Prozent. Am meisten verloren Chipfirmen wie Nvidia.",
+   "fuer": [
+    "a-nasdaq",
+    "a-tech",
+    "a-kietf",
+    "a-halbleiter"
+   ],
+   "quelle": {
+    "name": "trend",
+    "url": "https://www.trend.at/news/us-borsen-schliessen-tiefrot-nasdaq-100-an-techborse"
+   }
+  },
+  {
+   "datum": "2026-11-20",
+   "satz": "Der Goldpreis fiel auf rund 3.530 Dollar. Das waren etwa 37 Prozent weniger als beim Rekord im Januar. Als Hauptgrund galten hohe Zinsen in den USA.",
+   "fuer": [
+    "a-gold",
+    "a-goldminen"
+   ],
+   "quelle": {
+    "name": "cash-online",
+    "url": "https://www.cash-online.de/a/goldpreis-37-prozent-unter-rekordhoch-die-gruende-fuer-den-rueckgang-731081/"
+   }
+  },
+  {
+   "datum": "2026-11-20",
+   "satz": "Ein US-Gericht billigte die Einigung zu Klagen wegen Glyphosat. Es geht um bis zu 7,25 Milliarden Dollar. Sie kann noch angefochten werden.",
+   "fuer": [
+    "a-bayer"
+   ],
+   "quelle": {
+    "name": "Business Wire (Englisch)",
+    "url": "https://www.morningstar.com/news/business-wire/20261120664765/court-grants-final-approval-to-roundup-class-settlement"
+   }
+  },
+  {
+   "datum": "2026-11-19",
+   "satz": "Der Umsatz im Sommerquartal wuchs um 10 Prozent. Das Geschäft mit Cloud und KI wuchs um 53 Prozent.",
+   "fuer": [
+    "a-alibaba"
+   ],
+   "quelle": {
+    "name": "PPC Land (Englisch)",
+    "url": "https://ppc.land/alibabas-taobao-and-tmall-merchant-revenue-drops-5-as-cloud-jumps-53/"
+   }
+  },
+  {
+   "datum": "2026-11-18",
+   "satz": "Der Umsatz im Sommerquartal wuchs um 8 Prozent. Der bereinigte Gewinn sank um 6 Prozent. Tencent gibt sehr viel Geld für KI aus.",
+   "fuer": [
+    "a-tencent"
+   ],
+   "quelle": {
+    "name": "South China Morning Post (Englisch)",
+    "url": "https://www.scmp.com/tech/big-tech/article/3374902/tencent-profit-dips-sixfold-increase-ai-infrastructure-spending-sacrifices-margin"
+   }
+  },
+  {
+   "datum": "2026-11-18",
+   "satz": "PepsiCo kündigte die nächste Dividende an, 4 Prozent höher als ein Jahr zuvor.",
+   "fuer": [
+    "a-pepsi"
+   ],
+   "quelle": {
+    "name": "PepsiCo, Dividende (Englisch)",
+    "url": "https://www.pepsico.com/newsroom/press-releases/2026/pepsico-declares-quarterly-dividend-1126"
+   }
+  },
+  {
+   "datum": "2026-11-17",
+   "satz": "Nvidia meldete für das Quartal bis Oktober 103 Prozent mehr Umsatz.",
+   "fuer": [
+    "a-nvidia"
+   ],
+   "quelle": {
+    "name": "stock3",
+    "url": "https://stock3.com/news/nvidia-uebertrifft-die-erwartungen-deutlich-17400534"
+   }
+  },
+  {
+   "datum": "2026-11-17",
+   "satz": "Disney meldete für sein letztes Geschäftsquartal 16 Prozent mehr Umsatz. Alle drei Bereiche wuchsen.",
+   "fuer": [
+    "a-disney"
+   ],
+   "quelle": {
+    "name": "Finviz, Disney-Zahlen (Englisch)",
+    "url": "https://finviz.com/news/424018/disney-beats-fourth-quarter-earnings-estimates-as-streaming-revenue-rises-19"
+   }
+  },
+  {
+   "datum": "2026-11-17",
+   "satz": "Die Aktie fiel um 6 Prozent, nachdem Medien Vorwürfe erhoben hatten. Gerichtlich festgestellt ist davon nichts.",
+   "fuer": [
+    "a-deutschebank"
+   ],
+   "quelle": {
+    "name": "aktiencheck, Recherche",
+    "url": "https://aktiencheck.de/artikel/deutsche-bank-aktie-datenleck-recherche-minus-6-prozent-an-einem-tag-haelt-der"
+   }
+  },
+  {
+   "datum": "2026-11-12",
+   "satz": "Siemens meldete für sein Geschäftsjahr mehr Umsatz. Aktionäre sollen Aktien der Tochter Healthineers bekommen.",
+   "fuer": [
+    "a-siemens"
+   ],
+   "quelle": {
+    "name": "cio.de, Jahreszahlen",
+    "url": "https://www.cio.de/article/4247747/siemens-liefert-rekordzahlen-und-forciert-industrie-ki.html"
+   }
+  },
+  {
+   "datum": "2026-11-12",
+   "satz": "Cisco meldete für August bis Oktober 24 Prozent mehr Umsatz. Gefragt war vor allem Technik für Netzwerke.",
+   "fuer": [
+    "a-cisco"
+   ],
+   "quelle": {
+    "name": "Cisco, Quartalszahlen (Englisch)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000858877/000085887726000170/exhibit991pressrelease-q1f.htm"
+   }
+  },
+  {
+   "datum": "2026-11-11",
+   "satz": "Die Firma meldete ein Rekordjahr. Der Umsatz stieg vergleichbar um 15,5 Prozent.",
+   "fuer": [
+    "a-siemensenergy"
+   ],
+   "quelle": {
+    "name": "Omterra, Zahlen (Englisch)",
+    "url": "https://www.omterra.com/global/en/home/press-releases/earnings-release-q4-fy-2026-siemens-energy-reports-a-record-year.html?sitc=wwsei10002"
+   }
+  },
+  {
+   "datum": "2026-11-11",
+   "satz": "RWE verdiente in neun Monaten im laufenden Geschäft 35 Prozent mehr, ohne Sondereffekte gerechnet. Unterm Strich stand aber ein Verlust.",
+   "fuer": [
+    "a-rwe"
+   ],
+   "quelle": {
+    "name": "RWE, Zwischenmitteilung",
+    "url": "https://www.rwe.com/-/media/RWE/documents/05-investor-relations/finanzkalendar-und-veroeffentlichungen/2026-Q3/rwe-zwischenmitteilung-q1-q3-2026.pdf"
+   }
+  },
+  {
+   "datum": "2026-11-11",
+   "satz": "Die Allianz verdiente im laufenden Geschäft in neun Monaten 14,1 Milliarden Euro, mehr als je zuvor in diesem Zeitraum. Sie hob ihr Jahresziel an.",
+   "fuer": [
+    "a-allianz"
+   ],
+   "quelle": {
+    "name": "Allianz",
+    "url": "https://www.allianz.com/de/investor_relations/mitteilungen/ir-meldungen/261111.html"
+   }
+  },
+  {
+   "datum": "2026-11-10",
+   "satz": "Infineon meldete für sein Geschäftsjahr 12 Prozent mehr Umsatz.",
+   "fuer": [
+    "a-infineon"
+   ],
+   "quelle": {
+    "name": "onvista, Zahlen",
+    "url": "https://www.onvista.de/news/2026/11-10-eqs-news-infineon-schliesst-gj-2026-mit-rekordquartal-ab-und-erwartet-fuer-gj-2027-starkes-umsatzwachstum-von-mehr-als-20-prozent-und-steigerung-der-profitabilitaet-um-5-prozentpunkte-0-37-26574401"
+   }
+  },
+  {
+   "datum": "2026-11-10",
+   "satz": "Hensoldt nannte höhere Ziele für 2030 und 2035.",
+   "fuer": [
+    "a-hensoldt"
+   ],
+   "quelle": {
+    "name": "aktiencheck, Analyse",
+    "url": "https://aktiencheck.de/artikel/hensoldt-aktienanalyse-rekord-auftragsbestand-rekord-bewertung-wie-viel-rally"
+   }
+  },
+  {
+   "datum": "2026-11-10",
+   "satz": "D-Wave meldete 21 Prozent mehr Umsatz, insgesamt 4,5 Millionen Dollar. Der Verlust war mit 48 Millionen Dollar viel größer.",
+   "fuer": [
+    "a-dwave"
+   ],
+   "quelle": {
+    "name": "D-Wave, Quartalszahlen (Englisch)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000180/qbts-20261110xexx991.htm"
+   }
+  },
+  {
+   "datum": "2026-11-09",
+   "satz": "Der Umsatz im Sommerquartal wuchs um rund 13 Prozent. Ein Gewinn entstand vor allem durch Buchungen, bei denen kein Geld floss.",
+   "fuer": [
+    "a-plugpower"
+   ],
+   "quelle": {
+    "name": "Plug Power, Quartalszahlen (Englisch)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001093691/000110465926124487/tm2629363d1_ex99-1.htm"
+   }
+  },
+  {
+   "datum": "2026-11-09",
+   "satz": "Der Umsatz im Sommerquartal wuchs um 49 Prozent. Unterm Strich stand ein Verlust.",
+   "fuer": [
+    "a-hims"
+   ],
+   "quelle": {
+    "name": "Hims & Hers, Quartalszahlen (Englisch)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001773751/000177375126000242/hims-20260930x8xkearningsr.htm"
+   }
+  },
+  {
+   "datum": "2026-11-07",
+   "satz": "Das laufende Geschäft brachte weniger Gewinn. Die Versicherungen verdienten weniger.",
+   "fuer": [
+    "a-berkshire"
+   ],
+   "quelle": {
+    "name": "AP bei NY1 (Englisch)",
+    "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/07/berkshire-hathaway-buys-back-96-billion-of-its-own-stock-but-its-profits-declined"
+   }
+  },
+  {
+   "datum": "2026-11-06",
+   "satz": "Der Umsatz mit Fahrzeugen wuchs im Sommerquartal um 20 Prozent. In Nordamerika wurden viel mehr Lastwagen verkauft.",
+   "fuer": [
+    "a-daimlertruck"
+   ],
+   "quelle": {
+    "name": "MS Aktuell",
+    "url": "https://ms-aktuell.de/welt/daimler-truck-quartal-06-11-2026/"
+   }
+  },
+  {
+   "datum": "2026-11-05",
+   "satz": "Der Umsatz im Sommerquartal wuchs um 7,5 Prozent.",
+   "fuer": [
+    "a-telekom"
+   ],
+   "quelle": {
+    "name": "aktiencheck, 24. Dezember",
+    "url": "https://aktiencheck.de/artikel/deutsche-telekom-aktie-31-milliarden-euro-rueckkauf-sind-durch-traegt-die-aktie"
+   }
+  },
+  {
+   "datum": "2026-11-05",
+   "satz": "Der Umsatz im Sommerquartal sank um 7 Prozent. Viele Kunden hatten schon vorher bestellt.",
+   "fuer": [
+    "a-solventum"
+   ],
+   "quelle": {
+    "name": "Solventum, Quartalszahlen (Englisch)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001964738/000196473826000055/q32026-8kerexx991.htm"
+   }
+  },
+  {
+   "datum": "2026-11-05",
+   "satz": "Der Umsatz wuchs in neun Monaten um 38 Prozent. Rheinmetall senkte aber das Umsatzziel für 2026.",
+   "fuer": [
+    "a-rheinmetall"
+   ],
+   "quelle": {
+    "name": "Rheinmetall, 3. Quartal 2026",
+    "url": "https://www.rheinmetall.com/de/media/news-watch/news/2026/11/2026-11-05-rheinmetall-pressemitteilung-quartalsmitteilung-q3"
+   }
+  },
+  {
+   "datum": "2026-11-05",
+   "satz": "RENK meldete für neun Monate 5,8 Prozent mehr Umsatz und ein Drittel mehr Aufträge. Der Gewinn unterm Strich sank.",
+   "fuer": [
+    "a-renk"
+   ],
+   "quelle": {
+    "name": "MS Aktuell, Quartalszahlen",
+    "url": "https://ms-aktuell.de/welt/renk-aktie-quartalszahlen-05-11-2026/"
+   }
+  },
+  {
+   "datum": "2026-11-05",
+   "satz": "Die Erträge im Sommerquartal wuchsen um 2 Prozent.",
+   "fuer": [
+    "a-mainstreet"
+   ],
+   "quelle": {
+    "name": "Main Street, Quartalszahlen (Englisch)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001396440/000139644026000156/main-q32026xearningsreleas.htm"
+   }
+  },
+  {
+   "datum": "2026-11-05",
+   "satz": "Der Umsatz wuchs in neun Monaten um 21 Prozent. Das Jahresziel wurde angehoben.",
+   "fuer": [
+    "a-hensoldt"
+   ],
+   "quelle": {
+    "name": "aktiencheck, Analyse",
+    "url": "https://aktiencheck.de/artikel/hensoldt-aktienanalyse-rekord-auftragsbestand-rekord-bewertung-wie-viel-rally"
+   }
+  },
+  {
+   "datum": "2026-11-05",
+   "satz": "Der Umsatz im Sommerquartal wuchs um 12,6 Prozent.",
+   "fuer": [
+    "a-dhl"
+   ],
+   "quelle": {
+    "name": "DHL, 3. Quartal 2026",
+    "url": "https://group.dhl.com/de/presse/pressemitteilungen/2026/dhl-group-konzernergebnisse-q3-2026.html"
+   }
+  },
+  {
+   "datum": "2026-11-04",
+   "satz": "Die Mieten stiegen in neun Monaten aus eigener Kraft um 3,8 Prozent. Beim Gewinn für 2026 erwartet Vonovia eher das untere Ende des Ziels.",
+   "fuer": [
+    "a-vonovia"
+   ],
+   "quelle": {
+    "name": "Vonovia, Mitteilung",
+    "url": "https://www.vonovia.com/content/download/358354/file/9M2026_Vonovia_Operatives_Gesch__ft_robust_im_aktuell_schwierigen_makro__konomischen_Umfeld.pdf"
+   }
+  },
+  {
+   "datum": "2026-11-04",
+   "satz": "Der Umsatz im Sommerquartal wuchs um 1 Prozent. In den USA sank er in vergleichbaren Restaurants leicht.",
+   "fuer": [
+    "a-mcdonalds"
+   ],
+   "quelle": {
+    "name": "McDonald's, Quartalszahlen (Englisch)",
+    "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/Q3-2026-results.html"
+   }
+  },
+  {
+   "datum": "2026-11-04",
+   "satz": "Fresenius wuchs im Sommerquartal aus eigener Kraft um 5 Prozent. Beim Gewinn im ganzen Jahr ist die Firma etwas zuversichtlicher als vorher.",
+   "fuer": [
+    "a-fresenius"
+   ],
+   "quelle": {
+    "name": "Fresenius, Quartalszahlen",
+    "url": "https://live.deutsche-boerse.com/nachrichten/EQS-News-Fresenius-Q3-2026-5d378104-cff8-4f77-92f5-3423153664f2"
+   }
+  },
+  {
+   "datum": "2026-11-04",
+   "satz": "Der Umsatz im Sommerquartal sank um 5,8 Prozent. BMW senkte das Gewinnziel, China lief schwach.",
+   "fuer": [
+    "a-bmw"
+   ],
+   "quelle": {
+    "name": "BMW, Quartal",
+    "url": "https://www.bmwgroup.jobs/content/dam/grpw/websites/bmwgroup_com/ir/downloads/de/2026/q3/Pressemeldung_BMW_Group_beschleunigt_Neuausrichtung.pdf"
+   }
+  },
+  {
+   "datum": "2026-11-03",
+   "satz": "Der Umsatz im Sommerquartal blieb fast gleich.",
+   "fuer": [
+    "a-pfizer"
+   ],
+   "quelle": {
+    "name": "Pfizer bei Finviz, Zahlen (Englisch)",
+    "url": "https://finviz.com/news/414019/pfizer-reports-strong-third-quarter-2026-results-and-raises-2026-guidance"
+   }
+  },
+  {
+   "datum": "2026-11-03",
+   "satz": "Block meldete für das Sommerquartal 22 Prozent mehr Rohgewinn. Das ist der Umsatz ohne die direkten Kosten.",
+   "fuer": [
+    "a-block"
+   ],
+   "quelle": {
+    "name": "SiliconANGLE (Englisch)",
+    "url": "https://siliconangle.com/2026/11/03/block-shares-rise-after-third-quarter-beat-and-a-third-straight-guidance-raise/"
+   }
+  },
+  {
+   "datum": "2026-11-03",
+   "satz": "Der Umsatz im Sommerquartal sank um etwa 15 Prozent.",
+   "fuer": [
+    "a-biontech"
+   ],
+   "quelle": {
+    "name": "BioSpace, 3. Quartal (Englisch)",
+    "url": "https://biospace.com/press-releases/biontech-announces-third-quarter-2026-financial-results-and-corporate-update"
+   }
+  },
+  {
+   "datum": "2026-11-03",
+   "satz": "Der Umsatz im Sommerquartal wuchs um 45 Prozent.",
+   "fuer": [
+    "a-amd"
+   ],
+   "quelle": {
+    "name": "AMD, Quartalszahlen bei Finviz (Englisch)",
+    "url": "https://finviz.com/news/414840/amd-reports-third-quarter-2026-financial-results"
+   }
+  },
+  {
+   "datum": "2026-11-02",
+   "satz": "Der Umsatz im Sommerquartal wuchs um rund 10 Prozent.",
+   "fuer": [
+    "a-realty"
+   ],
+   "quelle": {
+    "name": "Realty Income, Quartalszahlen (Englisch)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000726728/000072672826000056/o-991q32026.htm"
+   }
+  },
+  {
+   "datum": "2026-11-02",
+   "satz": "Der Umsatz im Sommerquartal wuchs um 96 Prozent.",
+   "fuer": [
+    "a-palantir"
+   ],
+   "quelle": {
+    "name": "Palantir, Quartalszahlen bei der SEC (Englisch)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000045/a2026q3ex991pressrelease.htm"
+   }
+  },
+  {
+   "datum": "2026-11-02",
+   "satz": "Apple meldete für Juli bis September 12 Prozent mehr Umsatz. So viel war es in diesen Monaten noch nie.",
+   "fuer": [
+    "a-apple"
+   ],
+   "quelle": {
+    "name": "9to5Mac (Englisch)",
+    "url": "https://9to5mac.com/2026/11/02/apple-reports-q4-2026-earnings/"
+   }
+  },
+  {
+   "datum": "2026-10-30",
+   "satz": "AbbVie meldete 10,3 Prozent mehr Umsatz. Das Mittel Skyrizi wuchs stark, Humira sank um rund ein Drittel.",
+   "fuer": [
+    "a-abbvie"
+   ],
+   "quelle": {
+    "name": "AbbVie, Quartalszahlen (Englisch)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001551152/000155115226000033/abbv-20260930xexhibit991.htm"
+   }
+  },
+  {
+   "datum": "2026-10-29",
+   "satz": "Strategy meldete Zahlen für das Sommerquartal. Die Firma besaß da rund 848.500 Bitcoin.",
+   "fuer": [
+    "a-strategy"
+   ],
+   "quelle": {
+    "name": "Strategy, Quartalszahlen (Englisch)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000105044626000047/mstr-20261029x8kxex9912.htm"
+   }
+  },
+  {
+   "datum": "2026-10-29",
+   "satz": "Starbucks meldete 4 Prozent weniger Umsatz. Das lag vor allem daran, dass die Filialen in China nun mit einem Partner laufen.",
+   "fuer": [
+    "a-starbucks"
+   ],
+   "quelle": {
+    "name": "Starbucks, Jahreszahlen (Englisch)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000829224/000082922426000154/sbux-09272026xearningsrele.htm"
+   }
+  },
+  {
+   "datum": "2026-10-29",
+   "satz": "Shell meldete mehr Gewinn als im Frühjahrsquartal.",
+   "fuer": [
+    "a-shell"
+   ],
+   "quelle": {
+    "name": "Shell, 3. Quartal (Englisch)",
+    "url": "https://www.morningstar.com/news/globe-newswire/1001280565/shell-plc-publishes-third-quarter-2026-press-release"
+   }
+  },
+  {
+   "datum": "2026-10-29",
+   "satz": "Der Umsatz im Sommerquartal wuchs um 14 Prozent.",
+   "fuer": [
+    "a-mastercard"
+   ],
+   "quelle": {
+    "name": "Mastercard, Quartalszahlen (Englisch)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001141391/000114139126000122/ma09302026-exx991xearnings.htm"
+   }
+  },
+  {
+   "datum": "2026-10-29",
+   "satz": "Der Umsatz im Sommerquartal wuchs aus eigener Kraft um 9,6 Prozent. Für 2026 rechnet die Firma mit mehr Wachstum als vorher.",
+   "fuer": [
+    "a-magnum"
+   ],
+   "quelle": {
+    "name": "Magnum, Quartalszahlen (Englisch)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0002071668/000117184326006949/f6k_102926.htm"
+   }
+  },
+  {
+   "datum": "2026-10-29",
+   "satz": "Der Umsatz im Sommerquartal wuchs um 9 Prozent.",
+   "fuer": [
+    "a-linde"
+   ],
+   "quelle": {
+    "name": "Linde, Dividende (Englisch)",
+    "url": "https://www.investegate.co.uk/announcement/eqs/linde--0m2b/eqs-news-linde-declares-dividend-in-third-qu-/9692145"
+   }
+  },
+  {
+   "datum": "2026-10-29",
+   "satz": "Der Umsatz im Sommerquartal wuchs um 21 Prozent. Das Geschäft mit Rechenzentren wuchs stark.",
+   "fuer": [
+    "a-intel"
+   ],
+   "quelle": {
+    "name": "Intel, Quartalszahlen (Englisch)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000050863/000005086326000188/q326earningsrelease.htm"
+   }
+  },
+  {
+   "datum": "2026-10-29",
+   "satz": "Der Umsatz im Sommerquartal sank um 35 Prozent. Unterm Strich stand trotzdem ein Gewinn.",
+   "fuer": [
+    "a-coinbase"
+   ],
+   "quelle": {
+    "name": "Quartr (Englisch)",
+    "url": "https://quartr.com/events/coinbase-global-inc-coin-q3-2026_3erzpY06"
+   }
+  },
+  {
+   "datum": "2026-10-28",
+   "satz": "Der Umsatz im Sommerquartal wuchs um 5,2 Prozent, ohne Wechselkurse und Zukäufe.",
+   "fuer": [
+    "a-unilever"
+   ],
+   "quelle": {
+    "name": "Unilever, 3. Quartal (Englisch)",
+    "url": "https://www.unilever.com/news/press-and-media/press-releases/2026/continued-strong-performance-in-the-third-quarter/"
+   }
+  },
+  {
+   "datum": "2026-10-28",
+   "satz": "Der Umsatz im Sommerquartal wuchs um 20,5 Prozent.",
+   "fuer": [
+    "a-servicenow"
+   ],
+   "quelle": {
+    "name": "ServiceNow, Quartalszahlen (Englisch)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001373715/000137371526000092/erq3fy26.htm"
+   }
+  },
+  {
+   "datum": "2026-10-28",
+   "satz": "Der Umsatz im Sommerquartal wuchs um 19 Prozent, das Cloud-Geschäft Azure um 48 Prozent.",
+   "fuer": [
+    "a-microsoft"
+   ],
+   "quelle": {
+    "name": "SiliconANGLE (Englisch)",
+    "url": "https://siliconangle.com/2026/10/28/microsofts-stock-rises-on-solid-earnings-and-revenue-beat-with-azure-growing-48/"
+   }
+  },
+  {
+   "datum": "2026-10-28",
+   "satz": "Die Bank meldete für das Sommerquartal 1,9 Milliarden Euro Gewinn.",
+   "fuer": [
+    "a-deutschebank"
+   ],
+   "quelle": {
+    "name": "aktiencheck, Zahlen",
+    "url": "https://aktiencheck.de/artikel/deutsche-bank-aktie-rekordgewinn-minus-11-prozent-buchwert-kgv-2026-12-13"
+   }
+  },
+  {
+   "datum": "2026-10-28",
+   "satz": "Der Umsatz im Sommerquartal wuchs um 14 Prozent.",
+   "fuer": [
+    "a-basf"
+   ],
+   "quelle": {
+    "name": "BASF, 3. Quartal 2026",
+    "url": "https://www.basf.com/global/de/media/news-releases/2026/10/p-26-180"
+   }
+  },
+  {
+   "datum": "2026-10-27",
+   "satz": "Porsche meldete für neun Monate 5,9 Prozent weniger Umsatz und 16 Prozent weniger ausgelieferte Autos.",
+   "fuer": [
+    "a-porscheag"
+   ],
+   "quelle": {
+    "name": "Porsche, Quartalszahlen",
+    "url": "https://newsroom.porsche.com/de/2026/unternehmen/porsche-finanzen-q3-2026-43486.html"
+   }
+  },
+  {
+   "datum": "2026-10-27",
+   "satz": "Der Umsatz im Sommerquartal wuchs um 2 Prozent.",
+   "fuer": [
+    "a-paypal"
+   ],
+   "quelle": {
+    "name": "PayPal Newsroom (Englisch)",
+    "url": "https://newsroom.paypal-corp.com/2026-10-27-PayPal-Reports-Third-Quarter-2026-Results"
+   }
+  },
+  {
+   "datum": "2026-10-27",
+   "satz": "Der Umsatz im Sommerquartal wuchs um 7 Prozent.",
+   "fuer": [
+    "a-cocacola"
+   ],
+   "quelle": {
+    "name": "Coca-Cola, Quartalszahlen (Englisch)",
+    "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1176/coca-cola-reports-third-quarter-2026-results-and-raises-full-year-guidance"
+   }
+  },
+  {
+   "datum": "2026-10-26",
+   "satz": "Der Umsatz im Sommerquartal wuchs um 1,5 Prozent.",
+   "fuer": [
+    "a-verizon"
+   ],
+   "quelle": {
+    "name": "Verizon, Quartalszahlen (Englisch)",
+    "url": "https://verizon.com/about/news/verizon-delivers-another-record-breaking-quarter"
+   }
+  }
+ ]
+}

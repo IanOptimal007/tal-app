@@ -133,10 +133,24 @@ if x and d:
     for e in x['paare']:
         for i in e['von']:
             if i not in da: fehler(f'firmen.json/paare: "{i}" gibt es nicht')
+r = lade(os.path.join(W, 'rueckblick.json'))
+if r and d:
+    for e in r['ereignisse']:
+        n = f'rueckblick/{e.get("datum")} {e.get("fuer")}'; tag(e.get('datum', ''), n)
+        if e.get('datum', '') > d['stand']: fehler(f'{n}: Datum liegt nach dem Stand')
+        if not e.get('satz') or len(e['satz']) > 170: fehler(f'{n}: satz fehlt oder ist laenger als 170 Zeichen')
+        if not str((e.get('quelle') or {}).get('url', '')).startswith('https://') or not e['quelle'].get('name'): fehler(f'{n}: Quelle fehlt')
+        if not e.get('fuer') and not e.get('themen'): fehler(f'{n}: betrifft keine Anlage')
+        for i in e.get('fuer') or []:
+            if i not in da: fehler(f'{n}: "{i}" gibt es nicht')
+        for t in e.get('themen') or []:
+            if t not in THEMEN: fehler(f'{n}: Thema "{t}" gibt es nicht')
+    drin = {e.get('id') for e in r['ereignisse']}
+    if any(x['id'] not in drin for x in d['nachrichten'] if (dt.date.fromisoformat(d['stand']) - dt.date.fromisoformat(x['datum'])).days <= 60): fehler('rueckblick.json ist nicht aktuell: werkzeug/rueckblick.py starten')
 # Alles, was jemand liest: nichts Persoenliches, keine Empfehlung
 RAT = r'\b(kaufe?n? jetzt|nicht verkaufen|solltest|sollten Sie|musst du|du musst|empfehl\w*|lohnt sich|am besten|gute Nachricht|Kursziel\w*|dabei ?bleiben|durchhalten|passt zu dir|dein Plan|deinem Plan|geduld\w*|bessere (Wahl|Entscheidung)|guter Weg|günstig bewertet|unterbewertet|überbewertet|Einstiegschance\w*|Kaufgelegenheit\w*|jetzt halten|Analyst\w*|Kurspotenzial\w*)\b'
 PRIVAT = r'\b(Mama|Mutter|Muttertag|Ian|Mein Tal|Mein Depot|zweiter Kauf|Dein Weg)\b'
-for n in ('inhalt.json', 'anlagen.json', 'fakten.json', 'tage.json', 'firmen.json', 'werkzeug/fest.json', 'manifest.json'):
+for n in ('inhalt.json', 'anlagen.json', 'fakten.json', 'tage.json', 'firmen.json', 'rueckblick.json', 'werkzeug/fest.json', 'manifest.json'):
     for p, t in texte(lade(os.path.join(W, n)) or {}):
         if p.endswith(('.url', 'hinweis')): continue
         if re.search(PRIVAT, t, re.I): fehler(f'{n} {p}: persoenlich? "{t[:80]}"')

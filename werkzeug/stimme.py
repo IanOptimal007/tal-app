@@ -45,6 +45,8 @@ def texte():
     for g in d.get('geaendert') or []: T += [g['vorher'], g['jetzt'], g['warum']]
     anlagen = [{**a, **d['lage'].get(a['id'], {})} for a in json.load(open(os.path.join(W, 'anlagen.json'), encoding='utf-8'))['anlagen']]
     for a in anlagen: T += [a.get(k) for k in ('titel', 'zeile', 'was', 'drin', 'kosten', 'ausschuettung', 'zuletzt', 'schwankt')]
+    for e in json.load(open(os.path.join(W, 'rueckblick.json'), encoding='utf-8'))['ereignisse']:
+        T += [e['satz']] + [('Stand ' if e.get('stand') else '') + x for x in {datum(e['datum']), datum_jahr(e['datum'], e['datum'])}]
     T += [x['text'] for x in json.load(open(os.path.join(W, 'firmen.json'), encoding='utf-8'))['paare']]
     s, o = d['wissen']['sturm'], d['wissen']['ki']; T += [s['titel'], s['einleitung'], s['schluss'], o['titel']]
     for x in o['teile']: T += [x['titel'], x['text']]

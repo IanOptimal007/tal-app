@@ -41,6 +41,7 @@ Die App ist eine eigenständige Kopie der Seite in mein-depot. Die wird von hier
 ### Anlagen und Termine
 
 - `anlagen.json` enthält die festen Felder. `inhalt.json` enthält unter `lage` je Anlage nur `zeile` und `zuletzt`, dazu `vielLos` und `quellen`, wenn nötig. Die App setzt beides zusammen. Bei ruhigen Tagen bleibt `lage` einfach stehen.
+- `rueckblick.json` enthält belegte Ereignisse der letzten 60 Tage mit Datum, Satz und Quelle. Die Seite einer Anlage zeigt daraus und aus den Nachrichten höchstens fünf. Abends nach dem Ändern von `inhalt.json` einmal `python3 werkzeug/rueckblick.py` starten: Es übernimmt neue Nachrichten und entfernt Altes. Gibt es kein Ereignis, steht dort `zuletzt`.
 - `gruppe`: welt, region, dividende, thema, zins, rohstoff, krypto, aktie-de, aktie-eu, aktie-us oder aktie-asien, darin nach dem Alphabet. `bei` ist der Name im Satz zur Lage („beim DAX“). `vielLos` nur bei wichtigen Nachrichten oder starken Schwankungen.
 - `suche` enthält weitere Wörter für das Suchfeld. `kennungen` nennt ISIN, WKN und Kürzel. Verschiedene ETFs auf denselben Index stehen bei einer Anlage und führen zur selben Seite. Fehlt WKN oder Kürzel, ist es nicht belegt.
 - Neue Anlage: Eintrag in `anlagen.json` mit `themen`, dazu `lage` in `inhalt.json`. Passende Nachrichten und Termine findet die App über die Themen.

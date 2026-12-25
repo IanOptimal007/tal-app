@@ -462,6 +462,16 @@ function nachricht(n) {
     + (m.length ? `<div class="block box meins"><h2>Für deine Anlagen</h2>${m.map(a => `<div><h3>${esc(a.titel)}</h3>${p(satzFuer(n, a))}</div>`).join('')}</div>` : '<div class="block box"><p>Diese Nachricht betrifft keine der Anlagen, die du ausgewählt hast.</p></div>')
     + quellen(n.quellen);
 }
+/* Rückblick: was bei einer Anlage in den letzten Wochen los war. Aktuelle Nachrichten kommen von selbst dazu,
+   ältere stehen in rueckblick.json. Was nur wenige Anlagen betrifft, geht vor. Ohne Ereignis bleibt der feste Satz. */
+function rueckblick(a) {
+  const da = new Set(D.nachrichten.map(n => n.id)), neueste = (x, y) => x.datum < y.datum ? 1 : x.datum > y.datum ? -1 : 0;
+  const alle = [...D.nachrichten.map(n => ({ ...n, satz: n.kurz, seite: true })), ...D.rueckblick.filter(e => !da.has(e.id))]
+    .filter(e => trifft(e, a) && tag(D.stand) - tag(e.datum) < 61 * 864e5);
+  if (!alle.length) return box('Was war zuletzt?', p(a.zuletzt));
+  return box('Was war in den letzten Wochen?', `<ul class="rueck">${alle.sort((x, y) => weite(x) - weite(y) || neueste(x, y)).slice(0, 5).sort(neueste).map(e => `<li><b>${e.stand ? 'Stand ' : ''}${datumJahr(e.datum)}</b><span>${esc(e.satz)}</span>${e.seite
+    ? `<a href="#${esc(e.id)}" aria-label="Mehr dazu: ${esc(e.titel)}">Mehr dazu</a>` : `<a href="${esc(e.quelle.url)}" target="_blank" rel="noopener noreferrer">Quelle: ${esc(e.quelle.name)}</a>`}</li>`).join('')}</ul>`);
+}
 const wannText = t => { const d = tag(t.datum); return (t.ungefaehr || `${WOCHENTAGE[d.getDay()]}, ${datumJahr(t.datum)}${t.uhrzeit ? `, ${t.uhrzeit}` : ''}`) + (t.unbestaetigt ? ' (nicht bestätigt)' : ''); };
 function seite(id) {
   if (id === 'auswahl') return ['anlagen', 'Welche Anlagen hast du?', Wahl.html()];
@@ -475,12 +485,11 @@ function seite(id) {
     + (m.length ? box('Das betrifft bei dir', `<div class="chips">${m.map(a => `<span>${esc(a.titel)}</span>`).join('')}</div>`) : '') + quellen(t.quellen),
     `<p class="wann" data-lies="${esc(wannText(t))}">${esc(wannText(t))}${t.ungefaehr ? '' : abstand(t.datum) >= 0 ? `<br>${inTagen(t.datum)}` : '<br>Schon vorbei'}</p>`]; }
   if (a) {
-    const news = D.nachrichten.filter(x => trifft(x, a)).sort((x, y) => weite(x) - weite(y) || (x.datum < y.datum ? 1 : -1)).slice(0, 3);
     const termine = D.termine.filter(x => trifft(x, a) && abstand(x.datum) >= 0).sort((x, y) => weite(x) - weite(y) || (x.datum > y.datum ? 1 : -1)).slice(0, 4).sort((x, y) => x.datum > y.datum ? 1 : -1);
     const zeile = (x, d) => `<a href="#${esc(x.id)}"><small>${d}</small><b>${esc(x.titel)}</b></a>`;
     return ['anlagen', a.titel, block('Wie ist die Lage?', a.zeile) + box('Was ist das?', p(a.was)) + box('Was steckt drin?', p(a.drin))
       + (a.kosten ? box('Was kostet das im Jahr?', p(a.kosten)) : '') + (a.ausschuettung ? box('Wird etwas ausgezahlt?', p(a.ausschuettung)) : '')
-      + box('Was war zuletzt?', p(a.zuletzt) + (news.length ? `<div class="verweise">${news.map(x => zeile(x, datum(x.datum))).join('')}</div>` : ''))
+      + rueckblick(a)
       + `<div class="block box ansteht"><h2>Was steht an?</h2>${termine.length ? `<div class="verweise">${termine.map(x => zeile(x, wann(x) + (x.unbestaetigt && !x.ungefaehr ? ', noch offen' : ''))).join('')}</div>` : '<p>Gerade steht kein Termin fest.</p>'}</div>`
       + box('Warum schwankt es?', p(a.schwankt)) + Extra.auchIn(id, auswahl(), D.anlagen) + Wahl.kennungen(a) + quellen(a.quellen) + `<p class="stand">Stand: ${esc(D.standText)}</p>`];
   }
@@ -629,7 +638,8 @@ const lade = f => fetch(f, { cache: 'no-cache' }).then(r => { if (!r.ok) throw n
 // Beim allerersten Öffnen sofort dunkel, damit vorher nichts aufblitzt
 const erster = location.hash === '#willkommen' || (!Speicher.lies('willkommen') && ['', '#', '#heute'].includes(location.hash));
 if (erster && !still.matches) Intro.zeige(); else $('zoom').classList.add('heran');
-Promise.all([...['inhalt', 'landschaften', 'fakten', 'tage', 'anlagen'].map(f => lade(f + '.json')), lade('firmen.json').catch(() => null)]).then(([d, l, f, b, a, firmen]) => {
+Promise.all([...['inhalt', 'landschaften', 'fakten', 'tage', 'anlagen'].map(f => lade(f + '.json')), lade('firmen.json').catch(() => null), lade('rueckblick.json').catch(() => null)]).then(([d, l, f, b, a, firmen, rueck]) => {
+  d.rueckblick = rueck?.ereignisse || [];
   // Feste Seite und tägliche Lage gehören zusammen
   d.anlagen = a.anlagen.map(x => { const g = d.lage[x.id] || {}; return { ...x, ...g, quellen: [...(g.quellen || []), ...x.quellen] }; });
   Extra.laden(firmen); D = d; Wahl.laden({ anlagen: d.anlagen, gruppen: GRUPPEN, gewaehlt: auswahl, fertig: gewaehlt }); L = l; F = f; B = b; auffrischen(); weg();

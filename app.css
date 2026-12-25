@@ -91,6 +91,7 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 .box li+li{margin-top:12px;padding-top:12px;border-top:1px solid var(--linie)}
 .box li b{display:block;font-weight:600}
 .box li span{color:var(--grau)}
+.rueck a{display:block;width:fit-content;padding:6px 0 2px;font-size:.9375rem;color:var(--petrol);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .chips span{padding:7px 15px;border-radius:99px;background:#fff;font-size:1rem;font-weight:500}
 .quellen{margin-top:26px;color:var(--grau);font-size:1rem}
