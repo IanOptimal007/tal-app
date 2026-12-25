@@ -571,6 +571,7 @@ function zeige(neu) {
   tiefe();
 }
 function weg() {
+  if (!D) return;                       // noch nicht geladen: nach dem Laden läuft weg() ohnehin
   const h = location.hash.slice(1), v = h.match(/^bild-(morgen|mittag|abend|nacht)-(ruhig|bewegt)$/);
   if (blatt !== h) blattZu();
   if (h === 'willkommen') { zu(); zeige('heute'); Intro.spiele(); return; }
