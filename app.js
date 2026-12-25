@@ -303,8 +303,9 @@ function zeichneFakten() {
   if ($('mehr')) $('mehr').onclick = () => { alleFakten = true; zeichneFakten(); };
 }
 
-/* ---------- Erster Start ---------- */
-/* Alles passiert auf der echten Startseite: Das Nachtbild liegt deckungsgleich auf der Landschaft */
+/* ---------- Startbildschirm ---------- */
+/* Bei jedem Öffnen: Der Spruch schwebt Zeile für Zeile auf Schwarz ein, das Schwarz zieht nach unten ab und im Haus gehen die Lichter an.
+   Alles passiert auf der echten Startseite: Das Nachtbild liegt deckungsgleich auf der Landschaft */
 const Intro = {
   an: false, uhr: 0, lauf: null,
   // Lichter: Startzeit in Sekunden und Stellen im Nachtbild (x, y, Breite, Höhe in Prozent)
@@ -312,17 +313,24 @@ const Intro = {
     [2.5, [[26.8, 66.6], [28.4, 64], [30.3, 60.8], [32.3, 58], [34.3, 55.5]]], [2.7, [[35, 57.2], [36.8, 60.5], [38.6, 63], [40.2, 65.6], [41.5, 67.4]]],
     [2.9, [[42.6, 69.1], [45.5, 69.1], [48.8, 69], [52, 69], [55.2, 68.9], [59, 68.6]]], [3.05, [[62.5, 68.6], [66, 68.3], [70.5, 68.1], [75, 67.9], [79, 67.9], [83, 67.5]]],
     [3.2, [[24.8, 77, 10, 9]]], [3.35, null]],
+  tempo: t => .3 + t * .4,                        // Sekunden nach dem Abziehen des Schwarz
   klasse: document.documentElement.classList,
-  zeige() { this.an = true; this.klasse.remove('hoch', 'flott', 'los'); this.klasse.add('start'); scrollTo(0, 0); hintergrund(true); $('nav').inert = true; },
+  zeige() {
+    this.an = true; this.klasse.remove('hoch', 'flott', 'los', 'spricht'); this.klasse.add('start'); scrollTo(0, 0); hintergrund(true); $('nav').inert = true;
+    document.querySelector('meta[name=theme-color]').content = '#000000';
+    // Erst mit geladener Schrift, damit die Buchstaben nicht mitten im Schweben wechseln
+    this.gesprochen = Promise.race([document.fonts.load('700 80px Inter', 'Do less'), new Promise(ok => setTimeout(ok, 700))]).catch(() => {})
+      .then(() => { this.klasse.add('spricht'); return new Promise(ok => setTimeout(ok, 850)); });
+  },
   async spiele() {
     if (still.matches) { this.fertig(); return; }
-    clearTimeout(this.uhr); this.zeige(); Wetter.pruefe();
+    clearTimeout(this.uhr); if (!this.an) this.zeige(); Wetter.pruefe();
     const lauf = this.lauf = {}, w = L.jahreszeiten.winter, n = $('nachtbild'), g = $('nachtboden');
     const wo = breit() && w.weit || w.ordner, hell = `${wo}/nacht-ruhig.jpg`, aus = `${wo}/${w.dunkel}`, pano = wo !== w.ordner;
     const px = pano ? v => (v + 80) / 2.55 : v => v, pb = pano ? v => v / 2.55 : v => v;
     n.innerHTML = g.innerHTML = '';
     const laden = s => new Promise((ok, nein) => { const i = new Image(); i.onload = () => i.decode().then(ok, ok); i.onerror = nein; i.src = s; });
-    try { await Promise.race([Promise.all([hell, aus, bild].map(laden)), new Promise((_, nein) => setTimeout(nein, 6000))]); } catch { if (this.lauf === lauf) this.ende(true); return; }
+    try { await Promise.race([Promise.all([hell, aus, bild].map(laden)), new Promise((_, nein) => setTimeout(nein, 6000))]); await this.gesprochen; } catch { if (this.lauf === lauf) this.ende(true); return; }
     if (this.lauf !== lauf) return;
     const schicht = (ziel, src, t, stellen) => {
       const i = document.createElement('i'); i.style.backgroundImage = `url("${src}")`; i.style.setProperty('--b', `url("${new URL(src, document.baseURI)}")`); i.style.animationDelay = t + 's';
@@ -330,12 +338,12 @@ const Intro = {
       ziel.append(i);
     };
     schicht(n, aus, 0); schicht(g, aus, 0);
-    for (const [t, stellen] of pano ? [...w.dorflichter, ...this.lichter] : this.lichter) { schicht(n, hell, t, stellen); if (!stellen) schicht(g, hell, t); }
-    // Alles liegt fertig gemalt unter der dunklen Decke, erst dann geht sie auf: beide Bilder erscheinen im selben Moment
+    for (const [t, stellen] of pano ? [...w.dorflichter, ...this.lichter] : this.lichter) { schicht(n, hell, this.tempo(t), stellen); if (!stellen) schicht(g, hell, this.tempo(t)); }
+    // Alles liegt fertig gemalt unter dem Schwarz, erst dann zieht es ab: beide Bilder erscheinen im selben Moment
     await new Promise(ok => requestAnimationFrame(() => requestAnimationFrame(ok)));
     if (this.lauf !== lauf) return;
     this.klasse.add('los');
-    this.uhr = setTimeout(() => this.ende(), 4400);
+    this.uhr = setTimeout(() => this.ende(), 2250);
   },
   ende(flott) {                                   // Karte und Leiste fahren hoch, die Nacht blendet in die Tageszeit über
     if (!this.an || this.klasse.contains('hoch')) return;
@@ -345,15 +353,14 @@ const Intro = {
     this.uhr = setTimeout(() => this.fertig(), flott ? 1000 : 2050);
   },
   fertig() {
-    this.klasse.remove('start', 'los', 'hoch', 'flott'); $('nachtbild').innerHTML = $('nachtboden').innerHTML = '';
-    if (D) Speicher.merke('willkommen', true);
-    this.an = false; hintergrund(false); $('nav').inert = false;
+    this.klasse.remove('start', 'spricht', 'los', 'hoch', 'flott'); $('nachtbild').innerHTML = $('nachtboden').innerHTML = '';
+    this.an = false; Leiste.jetzt = ''; Leiste.setze(); hintergrund(false); $('nav').inert = false;
     if (location.hash === '#willkommen') try { history.replaceState(null, '', '#heute'); } catch {}
     Wetter.pruefe();
   }
 };
-addEventListener('click', e => { if (Intro.an) { e.preventDefault(); e.stopPropagation(); Intro.ende(true); } }, true);
-addEventListener('keydown', e => { if (Intro.an && ['Enter', ' ', 'Escape'].includes(e.key)) { e.preventDefault(); Intro.ende(true); } });
+addEventListener('click', e => { if (Intro.an) { e.preventDefault(); e.stopPropagation(); if (D) Intro.ende(true); } }, true);
+addEventListener('keydown', e => { if (Intro.an && ['Enter', ' ', 'Escape'].includes(e.key)) { e.preventDefault(); if (D) Intro.ende(true); } });
 
 /* Tiefe beim Scrollen: Landschaft, Band und Text bewegen sich verschieden schnell */
 let wartet = false;
@@ -635,15 +642,15 @@ addEventListener('keydown', e => { if (!breit() || blatt || Intro.an || e.metaKe
 setInterval(auffrischen, 60000);
 
 const lade = f => fetch(f, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
-// Beim allerersten Öffnen sofort dunkel, damit vorher nichts aufblitzt
-const erster = location.hash === '#willkommen' || (!Speicher.lies('willkommen') && ['', '#', '#heute'].includes(location.hash));
-if (erster && !still.matches) Intro.zeige(); else $('zoom').classList.add('heran');
+// Dieselbe Bedingung steht in index.html: Startbildschirm bei jedem Öffnen der Startseite, nicht bei Links auf eine einzelne Seite
+const auftakt = document.documentElement.classList.contains('start');
+if (auftakt) Intro.zeige(); else $('zoom').classList.add('heran');
 Promise.all([...['inhalt', 'landschaften', 'fakten', 'tage', 'anlagen'].map(f => lade(f + '.json')), lade('firmen.json').catch(() => null), lade('rueckblick.json').catch(() => null)]).then(([d, l, f, b, a, firmen, rueck]) => {
   d.rueckblick = rueck?.ereignisse || [];
   // Feste Seite und tägliche Lage gehören zusammen
   d.anlagen = a.anlagen.map(x => { const g = d.lage[x.id] || {}; return { ...x, ...g, quellen: [...(g.quellen || []), ...x.quellen] }; });
   Extra.laden(firmen); D = d; Wahl.laden({ anlagen: d.anlagen, gruppen: GRUPPEN, gewaehlt: auswahl, fertig: gewaehlt }); L = l; F = f; B = b; auffrischen(); weg();
-  if (erster && location.hash !== '#willkommen') Intro.spiele();
+  if (auftakt && location.hash !== '#willkommen') Intro.spiele();
 }).catch(e => {
   console.error(e); Intro.ende(true);
   $('heute-karte').innerHTML = '<div class="fehler"><h2>Gerade klappt es nicht.</h2><p>Bitte öffne die Seite gleich noch einmal.</p></div>';

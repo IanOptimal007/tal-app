@@ -147,8 +147,28 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 
 
 
-/* Erster Start: Nachtbild auf der Landschaft, darunter gespiegelter Schnee bis zum Rand */
-.start{overflow:hidden;background:#060b1f}
+/* Startbildschirm: Spruch auf Schwarz. Das Schwarz läuft oben weich aus und zieht nach unten ab, dahinter liegt das Haus in der Nacht */
+#auftakt{display:none;position:fixed;z-index:30;inset:0;overflow:hidden;color:#fff;pointer-events:none}
+.start #auftakt{display:block}
+#auftakt::before{content:"";position:absolute;left:0;right:0;top:-60%;height:160%;background:linear-gradient(transparent,#000 37.5%);will-change:transform}
+.los #auftakt::before{transform:translateY(100%);transition:transform 1.5s cubic-bezier(.45,.05,.35,1)}
+#auftakt p{position:absolute;left:max(24px,50vw - 216px);right:max(24px,50vw - 216px)}
+.spruch{top:max(5vh,calc(env(safe-area-inset-top) + 12px));font-size:min(21vw,10.4vh,102px);line-height:.98;letter-spacing:-.05em;font-weight:700;margin-left:-.04em!important}
+.spruch b{display:inline-block;font-weight:inherit;text-shadow:0 .03em .5em rgba(4,8,24,.45)}
+.unter{bottom:max(11vh,env(safe-area-inset-bottom));font-size:clamp(1.3rem,6vw,1.7rem);line-height:1.28;letter-spacing:-.02em;font-weight:600;text-wrap:balance;text-shadow:0 1px 20px rgba(4,8,24,.5)}
+.spruch b,.unter{opacity:0}
+.spricht .spruch b,.spricht .unter{animation:einschweben .95s cubic-bezier(.16,1,.3,1) both}
+.spricht .spruch b:nth-of-type(2){animation-delay:.2s}.spricht .spruch b:nth-of-type(3){animation-delay:.4s}.spricht .unter{animation-delay:.68s}
+@keyframes einschweben{from{opacity:0;transform:translateY(-.7em);filter:blur(12px)}}
+.spricht .spruch b,.spricht .unter{opacity:1}
+.hoch .spruch b,.hoch .unter{animation:ausschweben .5s cubic-bezier(.5,0,.8,.4) both!important}
+.hoch .spruch b:nth-of-type(2){animation-delay:.05s!important}.hoch .spruch b:nth-of-type(3){animation-delay:.1s!important}
+@keyframes ausschweben{to{opacity:0;transform:translateY(-.25em);filter:blur(8px)}}
+.flott #auftakt{opacity:0;transition:opacity .35s}
+.flott .spruch b,.flott .unter{animation:none!important}
+
+/* Danach: Nachtbild auf der Landschaft, darunter gespiegelter Schnee bis zum Rand */
+.start{overflow:hidden;background:#000}
 .start #app{background:#060b1f}
 .start .hero{background:#060b1f}
 .start .scene{visibility:hidden}.los .scene,.hoch .scene{visibility:visible}
@@ -157,15 +177,12 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 .start #nachtboden{display:block}
 #nachtbild i,#nachtboden i{position:absolute;inset:0;background-size:100% 100%}
 #nachtbild i+i,#nachtboden i+i{opacity:0}
-.los #nachtbild i+i,.los #nachtboden i+i{animation:an .7s ease forwards}
-/* Dunkle Decke über allem, bis beide Nachtbilder fertig gemalt sind */
-.start #v-heute::after{content:"";position:absolute;z-index:1;top:0;left:0;right:0;height:100vh;background:#060b1f;pointer-events:none}
-.los #v-heute::after,.hoch #v-heute::after{opacity:0;transition:opacity .5s ease}
+.los #nachtbild i+i,.los #nachtboden i+i{animation:an .5s ease forwards}
 #nachtboden i{--f:41,56,81;height:100vh;background:none!important}
 #nachtboden i+i{--f:73,103,147}
 #nachtboden i::before{content:"";position:absolute;inset:0 0 auto;aspect-ratio:1000/2600;background:var(--b) 0 0/100% 100%;transform:scaleY(-1)}
 #nachtboden i::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(var(--f),0),rgb(var(--f)) 88px)}
-.los #nachtbild i:last-child,.los #nachtboden i:last-of-type{animation-duration:.9s}
+.los #nachtbild i:last-child,.los #nachtboden i:last-of-type{animation-duration:.6s}
 #nachtboden::after{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(rgba(10,18,48,0) 40px,rgba(10,18,48,.6) 420px)}
 .start #snow{opacity:.6;-webkit-mask-image:linear-gradient(#000 78%,transparent 97%);mask-image:linear-gradient(#000 78%,transparent 97%)}
 .start .sky,.start #leben{opacity:0}
@@ -244,6 +261,9 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 .breit .tafel{max-width:480px}
 /* Erster Start am MacBook */
 .breit #nachtboden{display:none!important}
+.breit #auftakt p{right:24px}
+.breit .spruch{top:calc(var(--rand) + 1vh);left:calc(var(--rand) + 16px)!important;font-size:min(10.4vw,19vh)}
+.breit .unter{left:calc(var(--rand) + 20px)!important;bottom:calc(var(--rand) + 3vh);font-size:clamp(1.5rem,2.3vw,2.4rem)}
 .breit.start .boden{transform:translateX(calc(100% + 60px))}.breit.hoch .boden{transform:none}
 .breit.start #nav{transform:translateY(-200%)}.breit.hoch #nav{transform:none}
 .breit.start #snow{-webkit-mask-image:none;mask-image:none}

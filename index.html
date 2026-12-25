@@ -11,10 +11,21 @@
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.json">
+<link rel="preload" href="schrift/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="schrift/inter.css">
-<link rel="stylesheet" href="app.css?v=2512258">
+<link rel="stylesheet" href="app.css?v=2512259">
+<script>
+/* Startbildschirm: sofort schwarz, damit vorher nichts aufblitzt. Den Rest macht Intro in app.js */
+if (['', '#', '#heute', '#willkommen'].includes(location.hash) && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.documentElement.classList.add('start'); document.querySelector('meta[name=theme-color]').content = '#000000';
+}
+</script>
 </head>
 <body>
+<div id="auftakt" lang="en" aria-hidden="true">
+  <p class="spruch"><b>Do less.</b><br><b>Invest</b> <b>smarter.</b></p>
+  <p class="unter" lang="de">Deine Anlagen, jeden Morgen in&nbsp;einer Minute erklärt.</p>
+</div>
 <div id="app">
   <main id="main">
     <section class="view" id="v-heute" aria-label="Heute">
@@ -62,13 +73,13 @@
   </nav>
   <div id="blatt" role="dialog" aria-modal="true" aria-labelledby="bl-titel" hidden></div>
 </div>
-<script src="winter.js?v=2512258"></script>
-<script src="leben.js?v=2512258"></script>
-<script src="schneehaus.js?v=2512258"></script>
-<script src="feuerwerk.js?v=2512258"></script>
-<script src="himmel.js?v=2512258"></script>
-<script src="extra.js?v=2512258"></script>
-<script src="wahl.js?v=2512258"></script>
-<script src="app.js?v=2512258"></script>
+<script src="winter.js?v=2512259"></script>
+<script src="leben.js?v=2512259"></script>
+<script src="schneehaus.js?v=2512259"></script>
+<script src="feuerwerk.js?v=2512259"></script>
+<script src="himmel.js?v=2512259"></script>
+<script src="extra.js?v=2512259"></script>
+<script src="wahl.js?v=2512259"></script>
+<script src="app.js?v=2512259"></script>
 </body>
 </html>
