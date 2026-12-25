@@ -33,10 +33,10 @@ Die App ist eine eigenständige Kopie der Seite in mein-depot. Die wird von hier
 
 ### Nachrichten
 
-- `kurz` ist genau ein Satz. `passiert` und `bedeutet` kommen in der Länge „Normal“ dazu, `hintergrund`, `fest`, `offen` und `quellen` in „Genau“.
+- `kurz` ist genau ein Satz. Es steht auf der Karte. Die Seite zeigt `passiert`, `bedeutet`, die Sätze zu den eigenen Anlagen und `quellen`. Es gibt nur eine Länge.
 - `fuer` nennt je betroffener Anlage einen eigenen Satz: `"a-nvidia": "…"`. Man sieht nur die Sätze zu den eigenen Anlagen, jeder denselben Text.
 - `themen` gilt für alle Anlagen mit diesem Thema: `"chips": "…"`. `g-welt`, `g-zins` und so weiter meint eine ganze Gruppe. So reicht ein Satz für viele Anlagen. Ein eigener Satz unter `fuer` geht vor.
-- `gewicht`: 3 sehr wichtig, 2 wichtig, 1 Randnotiz. `neuAb` ist das Datum, ab dem eine Nachricht in dieser Ausgabe als neu gilt. Ist nichts Neues mit Gewicht 2 oder 3 dabei, steht oben „Heute nichts Wichtiges“.
+- `gewicht`: 3 sehr wichtig, 2 wichtig, 1 Randnotiz. `neuAb` ist das Datum, ab dem eine Nachricht in dieser Ausgabe als neu gilt. Neues zu den eigenen Anlagen lässt die Lampe oben rechts pulsieren und steht dort, bis es gelesen ist. Danach zeigt sie den Fakt des Tages. Ist nichts Neues mit Gewicht 2 oder 3 dabei, steht oben „Heute nichts Wichtiges“.
 
 ### Anlagen und Termine
 
@@ -62,4 +62,4 @@ Vor jedem Veröffentlichen: `python3 werkzeug/pruefen.py <alte inhalt.json>`
 
 ## Vorschau
 
-An die Adresse anhängen: `#bild-morgen-ruhig` (morgen, mittag, abend, nacht und ruhig, bewegt), `#tag-heiligabend`, `#tag-silvester`, `#willkommen`, `#fakt`, `#auswahl`
+An die Adresse anhängen: `#bild-morgen-ruhig` (morgen, mittag, abend, nacht und ruhig, bewegt), `#tag-heiligabend`, `#tag-silvester`, `#willkommen`, `#fakt`, `#neu`, `#auswahl`

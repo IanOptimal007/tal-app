@@ -32,7 +32,7 @@ def texte(x, pfad=''):
         for i, v in enumerate(x): yield from texte(v, f'{pfad}[{i}]')
     elif isinstance(x, str): yield pfad.lstrip('.'), x
 if d:
-    PFLICHT = {'nachrichten': ['id', 'datum', 'gewicht', 'titel', 'kurz', 'passiert', 'bedeutet', 'hintergrund', 'fest', 'offen', 'fuer', 'quellen'],
+    PFLICHT = {'nachrichten': ['id', 'datum', 'gewicht', 'titel', 'kurz', 'passiert', 'bedeutet', 'fuer', 'quellen'],
                'termine': ['id', 'datum', 'titel', 'zeile', 'heute', 'worum', 'gut', 'wenigerGut', 'fuer', 'quellen'],
                'anlagen': ['id', 'gruppe', 'titel', 'bei', 'kurz', 'suche', 'zeile', 'was', 'drin', 'ausschuettung', 'zuletzt', 'schwankt', 'quellen', 'kennungen'], 'tagebuch': ['datum', 'lage', 'satz']}
     for k in ['stand', 'standText', 'neuAb', 'tageslage', 'heute', 'nachrichten', 'termine', 'anlagen', 'wissen']:

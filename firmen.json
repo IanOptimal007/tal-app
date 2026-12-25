@@ -153,7 +153,8 @@
     "a-halbleiter",
     "a-allcap",
     "a-acwiimi"
-   ]
+   ],
+   "aktie": "a-tsmc"
   },
   {
    "name": "Samsung",
@@ -179,7 +180,8 @@
     "a-china",
     "a-allcap",
     "a-acwiimi"
-   ]
+   ],
+   "aktie": "a-tencent"
   },
   {
    "name": "Alibaba",
@@ -357,11 +359,12 @@
     "a-allworld",
     "a-acwi",
     "a-multi",
-    "a-value",
-    "a-aristokraten",
     "a-allcap",
-    "a-acwiimi"
-   ]
+    "a-acwiimi",
+    "a-value",
+    "a-aristokraten"
+   ],
+   "aktie": "a-verizon"
   },
   {
    "name": "BASF",
@@ -626,6 +629,293 @@
     "a-china"
    ],
    "aktie": "a-xiaomi"
+  },
+  {
+   "name": "SpaceX",
+   "was": "Raketen, Internet und KI",
+   "in": [
+    "a-nasdaq"
+   ],
+   "aktie": "a-spacex"
+  },
+  {
+   "name": "Micron",
+   "was": "Speicherchips",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi",
+    "a-momentum",
+    "a-value",
+    "a-tech",
+    "a-halbleiter"
+   ],
+   "aktie": "a-micron"
+  },
+  {
+   "name": "Oracle",
+   "was": "Software und Rechenzentren",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-oracle"
+  },
+  {
+   "name": "Salesforce",
+   "was": "Software für Firmen",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-salesforce"
+  },
+  {
+   "name": "Adobe",
+   "was": "Programme für Bilder und PDF",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-adobe"
+  },
+  {
+   "name": "ServiceNow",
+   "was": "Software für Abläufe in Firmen",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-servicenow"
+  },
+  {
+   "name": "CrowdStrike",
+   "was": "Schutz vor Hackern",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi",
+    "a-cyber"
+   ],
+   "aktie": "a-crowdstrike"
+  },
+  {
+   "name": "Cisco",
+   "was": "Netzwerktechnik",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi",
+    "a-momentum",
+    "a-value",
+    "a-highdiv",
+    "a-tech",
+    "a-cyber"
+   ],
+   "aktie": "a-cisco"
+  },
+  {
+   "name": "IBM",
+   "was": "Software, Beratung und Rechner",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-ibm"
+  },
+  {
+   "name": "JPMorgan Chase",
+   "was": "Großbank aus den USA",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi",
+    "a-highdiv",
+    "a-fidelity"
+   ],
+   "aktie": "a-jpmorgan"
+  },
+  {
+   "name": "BlackRock",
+   "was": "verwaltet Geld, auch iShares-ETFs",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-blackrock"
+  },
+  {
+   "name": "Coinbase",
+   "was": "Handel mit Krypto",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-coinbase"
+  },
+  {
+   "name": "Block",
+   "was": "Bezahlen per App und Kasse",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-block"
+  },
+  {
+   "name": "Starbucks",
+   "was": "Kaffeehäuser",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-starbucks"
+  },
+  {
+   "name": "AT&T",
+   "was": "Telefon und Internet in den USA",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi",
+    "a-value",
+    "a-jgpi"
+   ],
+   "aktie": "a-att"
+  },
+  {
+   "name": "AbbVie",
+   "was": "Medikamente",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi",
+    "a-highdiv",
+    "a-gesundheit"
+   ],
+   "aktie": "a-abbvie"
+  },
+  {
+   "name": "Altria",
+   "was": "Tabak, Marlboro in den USA",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-altria"
+  },
+  {
+   "name": "Plug Power",
+   "was": "Technik für Wasserstoff",
+   "in": [
+    "a-cleanenergy"
+   ],
+   "aktie": "a-plugpower"
+  },
+  {
+   "name": "Solventum",
+   "was": "Technik für Krankenhäuser",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-solventum"
+  },
+  {
+   "name": "Linde",
+   "was": "Gase für Industrie und Medizin",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-linde"
+  },
+  {
+   "name": "Rio Tinto",
+   "was": "Bergbau",
+   "in": [
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi",
+    "a-batterie"
+   ],
+   "aktie": "a-riotinto"
+  },
+  {
+   "name": "Commerzbank",
+   "was": "Bank aus Frankfurt",
+   "in": [
+    "a-dax"
+   ],
+   "aktie": "a-commerzbank"
   },
   {
    "name": "Coca-Cola",
@@ -893,33 +1183,11 @@
    "aktie": "a-mastercard"
   },
   {
-   "name": "Micron",
-   "was": "Speicherchips",
-   "in": [
-    "a-momentum",
-    "a-value",
-    "a-tech",
-    "a-halbleiter",
-    "a-allcap"
-   ]
-  },
-  {
    "name": "ExxonMobil",
    "was": "Öl und Gas",
    "in": [
     "a-momentum",
     "a-highdiv"
-   ]
-  },
-  {
-   "name": "Cisco",
-   "was": "Netzwerktechnik",
-   "in": [
-    "a-momentum",
-    "a-value",
-    "a-highdiv",
-    "a-tech",
-    "a-cyber"
    ]
   },
   {
@@ -939,14 +1207,6 @@
    ]
   },
   {
-   "name": "AT&T",
-   "was": "Telefon und Internet in den USA",
-   "in": [
-    "a-value",
-    "a-jgpi"
-   ]
-  },
-  {
    "name": "Advantest",
    "was": "Prüfgeräte für Chips",
    "in": [
@@ -961,22 +1221,6 @@
     "a-japan",
     "a-uran",
     "a-batterie"
-   ]
-  },
-  {
-   "name": "JPMorgan Chase",
-   "was": "Großbank aus den USA",
-   "in": [
-    "a-highdiv",
-    "a-fidelity"
-   ]
-  },
-  {
-   "name": "AbbVie",
-   "was": "Medikamente",
-   "in": [
-    "a-highdiv",
-    "a-gesundheit"
    ]
   },
   {

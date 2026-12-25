@@ -17,6 +17,7 @@ const merke = {};                       // Scrollposition je Bereich
 const Speicher = {
   notiz: {}, dauerhaft: true,
   lies(k) { try { return JSON.parse(localStorage.getItem('talapp-' + k)) ?? this.notiz[k]; } catch { this.dauerhaft = false; return this.notiz[k]; } },
+  liste(k) { const l = this.lies(k); return Array.isArray(l) ? l.filter(x => typeof x === 'string') : []; },   // auch wenn etwas Unlesbares gespeichert ist
   merke(k, w) { this.notiz[k] = w; try { localStorage.setItem('talapp-' + k, JSON.stringify(w)); } catch { this.dauerhaft = false; } }
 };
 
@@ -43,28 +44,7 @@ const satzFuer = (n, a) => n.fuer?.[a.id] ?? n.themen?.[thema(n, a)] ?? '';   //
 const weite = x => D.anlagen.filter(a => trifft(x, a)).length;                 // wie viele Anlagen betroffen sind: wenige heißt genauer
 const meine = x => { const g = auswahl(); return D.anlagen.filter(a => g.includes(a.id) && trifft(x, a)); };
 const passt = x => meine(x).length > 0;
-const GRUPPEN = { welt: 'Welt und Mischung', region: 'Länder und Regionen', dividende: 'Dividende', thema: 'Branchen und Themen', zins: 'Anleihen und Geldmarkt', rohstoff: 'Gold und Rohstoffe', krypto: 'Krypto', 'aktie-de': 'Aktien aus Deutschland', 'aktie-eu': 'Aktien aus Europa', 'aktie-us': 'Aktien aus den USA', 'aktie-asien': 'Aktien aus Asien' };
-/* Drei Längen für Nachrichten. Auch das bleibt nur auf dem Gerät */
-const LAENGEN = { kurz: ['Kurz', 'Ein Satz und was er für deine Anlagen heißt.'], normal: ['Normal', 'Was passiert ist und was es bedeutet.'], genau: ['Genau', 'Dazu Hintergrund, Unsicheres und Quellen.'] };
-const laenge = () => { const l = Speicher.lies('laenge'); return Object.hasOwn(LAENGEN, l) ? l : 'normal'; };
-const laengeWahl = () => { const l = laenge(); return `<div class="laenge"><div class="stufen" role="radiogroup" aria-label="Länge der Nachrichten" style="--i:${Object.keys(LAENGEN).indexOf(l)}"><i aria-hidden="true"></i>${Object.entries(LAENGEN).map(([k, [n]]) => `<button type="button" role="radio" aria-checked="${k === l}" tabindex="${k === l ? 0 : -1}" data-laenge="${k}">${n}</button>`).join('')}</div><p class="leise">${LAENGEN[l][1]}</p></div>`; };
-function setzeLaenge(l) {
-  Speicher.merke('laenge', l);
-  document.querySelectorAll('.laenge').forEach(e => {
-    e.querySelector('.stufen').style.setProperty('--i', Object.keys(LAENGEN).indexOf(l)); e.querySelector('p').textContent = LAENGEN[l][1];
-    e.querySelectorAll('[data-laenge]').forEach(b => { const an = b.dataset.laenge === l; b.setAttribute('aria-checked', an); b.tabIndex = an ? 0 : -1; });
-  });
-  zeichneNachrichten();
-  const t = $('n-text'), n = t && D.nachrichten.find(x => x.id === offen); if (!n) return;
-  Extra.stopp(); t.innerHTML = nachricht(n);
-  if (!still.matches) for (const [i, e] of [...t.children].entries()) e.animate({ opacity: [0, 1], transform: ['translateY(10px)', 'none'] }, { duration: 340, delay: Math.min(i, 5) * 35, easing: 'ease-out', fill: 'backwards' });
-}
-document.addEventListener('click', e => { const b = e.target.closest('[data-laenge]'); if (b) setzeLaenge(b.dataset.laenge); });
-document.addEventListener('keydown', e => {
-  const b = e.target.closest?.('[data-laenge]'), s = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key]; if (!b || !s) return;
-  e.preventDefault(); e.stopPropagation();
-  const k = Object.keys(LAENGEN), l = k[(k.indexOf(b.dataset.laenge) + s + k.length) % k.length], r = b.closest('.stufen'); setzeLaenge(l); r.querySelector(`[data-laenge=${l}]`).focus();
-}, true);
+const GRUPPEN = { welt: 'Welt und Mischung', region: 'Länder und Regionen', dividende: 'Dividende', thema: 'Branchen und Themen', zins: 'Anleihen und Geldmarkt', rohstoff: 'Gold und Rohstoffe', krypto: 'Krypto', 'aktie-de': 'Aktien aus Deutschland', 'aktie-eu': 'Aktien aus Europa', 'aktie-us': 'Aktien aus den USA', 'aktie-asien': 'Aktien aus Asien und Australien' };
 
 function gewaehlt(ids) {
   Speicher.merke('auswahl', ids);
@@ -195,8 +175,12 @@ function haus(b) {
   }
   if (f.schneemann) $('blase').style.bottom = ((1 - f.schneemann[1]) * 100).toFixed(2) + '%';
 }
-/* Höchstens eine Sache leuchtet: beim Feuerwerk bleibt die Glühbirne ruhig */
-const leuchten = () => $('lampe').classList.toggle('an', !Wetter.feuer && !faktHeute().gelesen);
+/* Die Lampe: Neues zu den eigenen Anlagen lässt sie heller pulsieren, sonst glimmt sie für den Fakt des Tages. Beim Feuerwerk bleibt sie ruhig */
+function leuchten() {
+  const l = $('lampe'), neu = ungelesen().length > 0;
+  l.classList.toggle('neu', !Wetter.feuer && neu); l.classList.toggle('an', !Wetter.feuer && !neu && !faktHeute().gelesen);
+  l.setAttribute('href', neu ? '#neu' : '#fakt'); l.setAttribute('aria-label', neu ? 'Neues zu deinen Anlagen' : 'Fakt des Tages');
+}
 
 /* Schnee zum Anfassen (schneehaus.js) läuft immer zusammen mit Winter */
 function schneeStart() {
@@ -258,30 +242,48 @@ function faktHeute() {
   const sturm = lageJetzt() === 'bewegt', m = Speicher.lies('fakt'), alle = F.fakten;
   const da = m?.tag === tagKey() && alle.find(f => f.id === m.id);
   if (da && (m.gelesen || !sturm || da.sturm)) return { f: da, gelesen: !!m.gelesen };
-  const passend = sturm ? alle.filter(f => f.sturm) : alle, g = Speicher.lies('fakten') || [];
+  const passend = sturm ? alle.filter(f => f.sturm) : alle, g = Speicher.liste('fakten');
   const f = !Speicher.dauerhaft ? passend[Math.abs(Math.round((heute() - tag('2026-12-24')) / 864e5)) % passend.length]
     : passend.find(x => !g.includes(x.id)) || passend.find(x => x.id === g.find(i => passend.some(y => y.id === i))) || passend[0];
   Speicher.merke('fakt', { tag: tagKey(), id: f.id });
   return { f, gelesen: false };
 }
 const quelle = q => /^https:\/\//.test(q?.url) ? `<div class="quellen">Quelle<a href="${esc(q.url)}" target="_blank" rel="noopener noreferrer">${esc(q.name)}</a></div>` : '';
-/* Das Blatt heißt wie seine Adresse (#fakt) */
-function oeffneBlatt() {
+/* Neues seit der letzten Ausgabe zu den eigenen Anlagen. Gelesen ist es, sobald es in der Lampe stand oder geöffnet wurde. Das bleibt auf dem Gerät */
+let zuletztNeu = [];
+const ungelesen = () => { const g = Speicher.liste('gesehen'); return nachrichten().filter(n => n.datum >= D.neuAb && !g.includes(n.id)); };
+function gesehen(liste) {
+  const alt = Speicher.liste('gesehen').filter(i => D.nachrichten.some(n => n.id === i));
+  Speicher.merke('gesehen', [...new Set([...alt, ...liste.map(n => n.id)])]); leuchten();
+}
+function neuesBlatt() {
+  const u = ungelesen(); if (u.length) zuletztNeu = u;
+  const liste = zuletztNeu.filter(passt); if (!liste.length) return '';
+  const mehr = liste.length - ZEIGE;
+  return `<p class="art">Neu zu deinen Anlagen</p><h2 id="bl-titel" tabindex="-1">Das ist neu</h2><div class="liste">${liste.slice(0, ZEIGE).map(newsKarte).join('')}</div>
+    ${mehr > 0 ? `<p class="leise mehrdazu">${mehr === 1 ? 'Eine weitere Nachricht findest' : `${mehr} weitere Nachrichten findest`} du unter „Heute“.</p>` : ''}`;
+}
+/* Das Blatt heißt wie seine Adresse (#neu oder #fakt). Gibt es nichts Neues, kommt der Fakt */
+function oeffneBlatt(art) {
   if (blatt) return;
-  const { f } = faktHeute(), b = $('blatt'); blatt = 'fakt';
+  const neu = art === 'neu' && neuesBlatt(), { f } = faktHeute(), b = $('blatt'); blatt = art;
   b.getAnimations({ subtree: true }).forEach(a => a.cancel());
-  b.innerHTML = `<div class="tafel"><p class="art">Fakt des Tages</p><h2 id="bl-titel" tabindex="-1">${esc(f.titel)}</h2><p>${esc(f.text)}</p>
-    <div class="mit"><h3>Kurz gesagt</h3><p>${esc(f.mitnehmen)}</p></div>${quelle(f.quelle)}${Extra.knopf}<button type="button" class="fertig" id="bl-zu">Schließen</button></div>`;
-  b.hidden = false; hintergrund(true); $('nav').inert = true;
+  b.innerHTML = `<div class="tafel">${neu || `<p class="art">Fakt des Tages</p><h2 id="bl-titel" tabindex="-1">${esc(f.titel)}</h2><p>${esc(f.text)}</p>
+    <div class="mit"><h3>Kurz gesagt</h3><p>${esc(f.mitnehmen)}</p></div>${quelle(f.quelle)}`}${Extra.knopf}<button type="button" class="fertig" id="bl-zu">Schließen</button></div>`;
+  b.hidden = false; b.scrollTop = 0; hintergrund(true); $('nav').inert = true;
   $('bl-zu').onclick = schliessen;
   if (!still.matches) {
     b.animate({ opacity: [0, 1] }, { duration: 260 });
     b.firstChild.animate({ transform: ['translateY(40px) scale(.96)', 'none'] }, { duration: 460, easing: 'cubic-bezier(.22,.8,.24,1)' });
   }
   $('bl-titel').focus({ preventScroll: true });
-  Speicher.merke('fakt', { tag: tagKey(), id: f.id, gelesen: true });
-  Speicher.merke('fakten', [...(Speicher.lies('fakten') || []).filter(i => i !== f.id), f.id]);
-  zeichneFakten(); leuchten(); Wetter.pruefe();
+  if (neu) gesehen(zuletztNeu);
+  else {
+    Speicher.merke('fakt', { tag: tagKey(), id: f.id, gelesen: true });
+    Speicher.merke('fakten', [...Speicher.liste('fakten').filter(i => i !== f.id), f.id]);
+    zeichneFakten(); leuchten();
+  }
+  Wetter.pruefe();
 }
 function blattZu() {
   if (!blatt) return;
@@ -294,7 +296,7 @@ function blattZu() {
 $('blatt').addEventListener('click', e => { if (e.target === $('blatt')) schliessen(); });
 let alleFakten = false;
 function zeichneFakten() {
-  const g = (Speicher.lies('fakten') || []).map(i => F.fakten.find(f => f.id === i)).filter(Boolean).reverse();
+  const g = Speicher.liste('fakten').map(i => F.fakten.find(f => f.id === i)).filter(Boolean).reverse();
   $('fakten').innerHTML = '<h2>Deine Fakten</h2>' + (g.length ? '' : '<p class="leise">Hier sammeln sich die Fakten, die du schon gelesen hast.</p>')
     + g.slice(0, alleFakten ? 99 : 5).map((f, i) => `<div class="begriff"><button type="button" id="k${i}" aria-expanded="false" aria-controls="m${i}">${esc(f.titel)}</button><div class="falte" id="m${i}"><div><p>${esc(f.text)}</p><p><b>Kurz gesagt:</b> ${esc(f.mitnehmen)}</p>${quelle(f.quelle)}</div></div></div>`).join('')
     + (g.length > 5 && !alleFakten ? '<button type="button" class="mehr" id="mehr">Alle zeigen</button>' : '');
@@ -415,7 +417,7 @@ function zeichne() {
   $('heute-karte').innerHTML = !gewaehlt.length ? `<h2 id="heute-titel" tabindex="-1">Welche Anlagen hast du?</h2>${Wahl.html()}${kiHinweis}<p class="schluss" id="schluss" hidden></p>`
     : `<h2 id="heute-titel" class="lagesatz" tabindex="-1">${esc(lageSatz(g))}</h2>${kiHinweis}
     ${dran.map(t => `<a class="karte dunkel heutedran" href="#${esc(t.id)}"><h3>${esc(t.heute)}</h3><p>Tippe hier, dort steht mehr dazu.</p></a>`).join('')}
-    ${laengeWahl()}<section id="news" aria-label="Nachrichten"></section>${stand()}<p class="schluss" id="schluss">${schluss()}</p>`;
+    <section id="news" aria-label="Nachrichten"></section>${stand()}<p class="schluss" id="schluss">${schluss()}</p>`;
   zeichneNachrichten();
   $('gleich').innerHTML = k[0] ? `<a href="#${esc(k[0].id)}"><small>Als Nächstes</small><b>${k[0].ungefaehr ? esc(k[0].ungefaehr) : `${datum(k[0].datum)}, ${inTagen(k[0].datum).replace(/^./, c => c.toLowerCase())}`}</b><span>${esc(k[0].titel)}</span></a>` : '';
 
@@ -440,7 +442,7 @@ function zeichne() {
     ${stand()}
     <p class="nennung">Fuchs: PixelMannen (CC0), Animation: tomkranis (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>), glTF: AsoboStudio und scurest, bearbeitet.</p>`;
   if ($('tb-mehr')) $('tb-mehr').onclick = () => { Extra.alleTage(); zeichne(); };
-  zeichneFakten();
+  zeichneFakten(); leuchten();
 }
 $('v-wissen').addEventListener('click', e => {
   const b = e.target.closest('.begriff > button'); if (!b) return;
@@ -453,14 +455,12 @@ const box = (t, x) => `<div class="block box"><h2>${t}</h2>${x}</div>`;
 const p = x => `<p>${esc(x)}</p>`;
 const quellen = q => q?.length ? `<div class="quellen">${q.length > 1 ? 'Quellen' : 'Quelle'}${q.map(x => /^https:\/\//.test(x.url) ? `<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.name)}</a>` : '').join('')}</div>` : '';
 
-/* Eine Nachricht: gemeinsamer Teil in der gewählten Länge, dazu je eigener Anlage ein Satz */
+/* Eine Nachricht: für alle gleich, dazu je eigener Anlage ein Satz */
 function nachricht(n) {
-  const l = laenge(), m = meine(n);
-  const saetze = m.length ? `<div class="block box meins"><h2>Für deine Anlagen</h2>${m.map(a => `<div><h3>${esc(a.titel)}</h3>${p(satzFuer(n, a))}</div>`).join('')}</div>` : `<div class="block box"><p>Diese Nachricht betrifft keine der Anlagen, die du ausgewählt hast.</p></div>`;
-  if (l === 'kurz') return `<div class="block einsatz">${p(n.kurz)}</div>${saetze}`;
-  const mitte = block('Was ist passiert?', n.passiert) + block('Was bedeutet das?', n.bedeutet) + saetze;
-  return l === 'normal' ? mitte + '<p class="leise mehrdazu">Hintergrund, Unsicheres und Quellen stehen unter „Genau“.</p>'
-    : mitte + box('Hintergrund', p(n.hintergrund)) + box('Was ist sicher?', `<span class="art">Steht fest</span>${p(n.fest)}<span class="art">Noch offen</span>${p(n.offen)}`) + quellen(n.quellen);
+  const m = meine(n);
+  return block('Was ist passiert?', n.passiert) + block('Was bedeutet das?', n.bedeutet)
+    + (m.length ? `<div class="block box meins"><h2>Für deine Anlagen</h2>${m.map(a => `<div><h3>${esc(a.titel)}</h3>${p(satzFuer(n, a))}</div>`).join('')}</div>` : '<div class="block box"><p>Diese Nachricht betrifft keine der Anlagen, die du ausgewählt hast.</p></div>')
+    + quellen(n.quellen);
 }
 const wannText = t => { const d = tag(t.datum); return (t.ungefaehr || `${WOCHENTAGE[d.getDay()]}, ${datumJahr(t.datum)}${t.uhrzeit ? `, ${t.uhrzeit}` : ''}`) + (t.unbestaetigt ? ' (nicht bestätigt)' : ''); };
 function seite(id) {
@@ -468,7 +468,7 @@ function seite(id) {
   if (id === 'doppelt') return ['anlagen', 'Steckt mehrfach drin', Extra.doppeltSeite(auswahl(), D.anlagen) + quellen(Extra.doppeltQuellen())];
   const n = D.nachrichten.find(x => x.id === id), t = D.termine.find(x => x.id === id), a = D.anlagen.find(x => x.id === id);
   const s = D.wissen.sturm, ki = D.wissen.ki;
-  if (n) return ['heute', n.titel, `<div id="n-text">${nachricht(n)}</div>`, `<p class="wann">${datumJahr(n.datum)}</p>`, laengeWahl()];
+  if (n) return ['heute', n.titel, `<div id="n-text">${nachricht(n)}</div>`, `<p class="wann">${datumJahr(n.datum)}</p>`];
   if (t) { const m = meine(t); return ['termine', t.titel,
     (g => g ? box('Das hat sich geändert', `<dl><div class="war"><dt>Vorher</dt><dd>${esc(g.vorher)}</dd></div><div><dt>Jetzt</dt><dd>${esc(g.jetzt)}</dd></div></dl>${p(g.warum)}`) : '')((D.geaendert || []).find(g => g.ziel === id && -abstand(g.datum) <= 90))
     + block('Worum geht es?', t.worum) + box('Wenn es ruhig läuft', p(t.gut)) + box('Wenn es anders kommt', p(t.wenigerGut))
@@ -574,7 +574,7 @@ function weg() {
   const h = location.hash.slice(1), v = h.match(/^bild-(morgen|mittag|abend|nacht)-(ruhig|bewegt)$/);
   if (blatt !== h) blattZu();
   if (h === 'willkommen') { zu(); zeige('heute'); Intro.spiele(); return; }
-  if (h === 'fakt') { zu(); zeige('heute'); oeffneBlatt(); return; }
+  if (h === 'fakt' || h === 'neu') { zu(); zeige('heute'); oeffneBlatt(h); return; }
   const fest = h.startsWith('tag-') && B.tage.find(t => 'tag-' + t.id === h);
   if (fest) { vorschauTag = fest.id; vorschau = fest.feuerwerk ? ['nacht', 'ruhig'] : vorschau; zu(); zeige('heute'); landschaft(); Wetter.pruefe(); return; } // z. B. #tag-silvester
   if (v) { vorschau = [v[1], v[2]]; zu(); zeige('heute'); landschaft(); Wetter.pruefe(); return; } // Vorschau aller Bilder, z. B. #bild-abend-bewegt
@@ -583,7 +583,7 @@ function weg() {
   if (inhalt) {
     if (offen === h) return;
     if (!offen || inhalt[0] !== tab) zeige(inhalt[0]);
-    oeffne(h, inhalt);
+    oeffne(h, inhalt); const n = D.nachrichten.find(x => x.id === h); if (n) gesehen([n]);
   } else { zu(); zeige(TABS.includes(h) ? h : 'heute'); }
 }
 addEventListener('hashchange', weg);
@@ -621,7 +621,7 @@ breitMq.addEventListener('change', () => {
 let zx = 0, zy = 0, ax = 0, ay = 0, schwebt = false;
 function schwebe() { if (!breit()) { schwebt = false; return; } ax += (zx - ax) * .06; ay += (zy - ay) * .06; $('tief').style.transform = `translate3d(${ax.toFixed(2)}px,${ay.toFixed(2)}px,0)`; schwebt = Math.abs(zx - ax) + Math.abs(zy - ay) > .05; if (schwebt) requestAnimationFrame(schwebe); }
 addEventListener('pointermove', e => { if (!breit() || still.matches || e.pointerType !== 'mouse') return; zx = (.5 - e.clientX / innerWidth) * 16; zy = (.5 - e.clientY / innerHeight) * 9; if (!schwebt) { schwebt = true; requestAnimationFrame(schwebe); } });
-addEventListener('keydown', e => { if (!breit() || blatt || Intro.an || e.metaKey || e.ctrlKey || e.altKey || e.target.matches?.('input, [data-laenge]')) return; const n = TABS.indexOf(tab) + ({ ArrowRight: 1, ArrowLeft: -1 }[e.key] || 0); if (n !== TABS.indexOf(tab) && TABS[n]) location.hash = TABS[n]; });
+addEventListener('keydown', e => { if (!breit() || blatt || Intro.an || e.metaKey || e.ctrlKey || e.altKey || e.target.matches?.('input')) return; const n = TABS.indexOf(tab) + ({ ArrowRight: 1, ArrowLeft: -1 }[e.key] || 0); if (n !== TABS.indexOf(tab) && TABS[n]) location.hash = TABS[n]; });
 setInterval(auffrischen, 60000);
 
 const lade = f => fetch(f, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(f); return r.json(); });

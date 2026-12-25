@@ -36,7 +36,7 @@ def sprich(t):
     return t if re.search(r'[.!?:]$', t) else t + '.'
 def texte():
     d = json.load(open(os.path.join(W, 'inhalt.json'), encoding='utf-8')); T = json.load(open(os.path.join(W, 'werkzeug', 'fest.json'), encoding='utf-8'))
-    for n in d['nachrichten']: T += [n[k] for k in ('titel', 'kurz', 'passiert', 'bedeutet', 'hintergrund', 'fest', 'offen')] + list(n['fuer'].values()) + list((n.get('themen') or {}).values()) + [datum_jahr(n['datum'], d['stand'])]
+    for n in d['nachrichten']: T += [n[k] for k in ('titel', 'kurz', 'passiert', 'bedeutet')] + list(n['fuer'].values()) + list((n.get('themen') or {}).values()) + [datum_jahr(n['datum'], d['stand'])]
     for t in d['termine']:
         import datetime as dt
         T += [t[k] for k in ('titel', 'worum', 'gut', 'wenigerGut')]

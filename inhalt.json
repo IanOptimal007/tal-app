@@ -15,9 +15,6 @@
    "kurz": "Trump will ein Gesetz unterschreiben, das starke KI-Chips von China fernhält.",
    "passiert": "Das Parlament der USA hat strengere Regeln für den Verkauf von KI-Chips nach China beschlossen, ohne Gegenstimme. Präsident Trump sagte am 24. Dezember, dass er das Gesetz unterschreiben will. In Kraft ist es noch nicht.",
    "bedeutet": "Firmen, die solche Chips oder Maschinen dafür bauen, könnten weniger nach China verkaufen. China hat Gegenmaßnahmen angekündigt.",
-   "hintergrund": "Das Gesetz teilt Chips in zwei Gruppen. Für die stärksten soll es gar keine Erlaubnis mehr geben, sie an Firmen in China zu liefern. Für ältere bleibt eine Erlaubnis möglich. Hersteller sollen außerdem verfolgen, wo ihre Chips landen. Auch Verbündete wie Japan und die Niederlande sollen ihre Regeln für Chip-Maschinen verschärfen.",
-   "fest": "Beide Kammern des Parlaments haben zugestimmt. Trump hat seine Unterschrift angekündigt.",
-   "offen": "Offen ist, wann er unterschreibt und wie China antwortet. Nach einem Bericht denkt China darüber nach, weniger seltene Erden zu verkaufen. Das sind Rohstoffe, die viele Fabriken brauchen.",
    "fuer": {
     "a-nvidia": "Nvidia ist direkt betroffen. Die stärksten Chips der Firma dürften dann nicht mehr an Firmen in China gehen. Für ältere Modelle bleibt eine Erlaubnis möglich.",
     "a-world": "Nvidia ist im MSCI World eine der größten Firmen, aber nur eine von rund 1.250. Auch andere Chipfirmen stecken darin.",
@@ -66,9 +63,6 @@
    "kurz": "Die USA und China verzichten bis Juli 2027 weiter auf sehr hohe Zölle.",
    "passiert": "Die USA und China verlängern ihre Pause im Handelsstreit. Das wurde am 23. Dezember bekannt. Eigentlich sollte sie am 10. Januar enden. Jetzt gilt sie bis zum 10. Juli 2027.",
    "bedeutet": "Zölle sind Abgaben auf Waren aus anderen Ländern. Für Firmen, die in beiden Ländern verkaufen, bleibt erst einmal alles, wie es ist.",
-   "hintergrund": "Beide Seiten hatten sich gegenseitig mit sehr hohen Abgaben gedroht. Die Pause soll Zeit für Verhandlungen geben. Auch China lockert für diese Zeit weiter seine Regeln für den Verkauf seltener Erden.",
-   "fest": "Das neue Enddatum ist der 10. Juli 2027. China hat die Verlängerung bestätigt.",
-   "offen": "Der Streit ist aufgeschoben und nicht gelöst. Das neue Chip-Gesetz der USA könnte das Verhältnis wieder belasten.",
    "fuer": {
     "a-nvidia": "Für Nvidia zählen vor allem die Regeln für Chips. Die sind von dieser Pause getrennt.",
     "a-apple": "Apple verkauft auch in China und lässt dort Geräte bauen. Neue hohe Zölle hätten die Firma direkt treffen können.",
@@ -114,9 +108,6 @@
    "kurz": "Der Kurs von Nvidia fiel erst um 4,6 Prozent und stieg am nächsten Tag um 4,4 Prozent.",
    "passiert": "Am 22. Dezember fiel Nvidia um 4,6 Prozent, am 23. Dezember stieg die Aktie um 4,4 Prozent. Am 22. Dezember hatte die Prüffirma S&P auch die Kreditnote von Nvidia gesenkt, von AA auf AA-.",
    "bedeutet": "Die Kreditnote sagt, wie sicher eine Firma ihre Schulden zurückzahlen kann. AA- liegt drei Stufen unter der besten Note.",
-   "hintergrund": "Die Prüfer bemängeln die Führung und die internen Kontrollen. Behörden untersuchen, ob Nvidia die Exportregeln eingehalten hat. Bisher wurde laut Bericht kein Verstoß festgestellt.",
-   "fest": "Die Note ist jetzt AA-. Der Ausblick der Prüfer ist negativ.",
-   "offen": "Ob die Note noch einmal sinkt, ist offen. Auch das Ergebnis der Untersuchungen steht noch aus.",
    "fuer": {
     "a-nvidia": "Bei einer einzelnen Aktie hängt alles an einer Firma. Solche Sprünge gleicht hier nichts aus.",
     "a-nasdaq": "Nvidia ist eine der größten Firmen im Nasdaq-100. Ein Sprung von mehreren Prozent bewegt dort den ganzen Index ein Stück.",
@@ -151,9 +142,6 @@
    "kurz": "Deutschland erkennt seit dem 22. Dezember das Assistenzsystem von Tesla an.",
    "passiert": "Das System heißt Tesla Assisted Driving. Bis 130 km/h dürfen die Hände vom Lenkrad. Wer fährt, muss trotzdem auf die Straße schauen, sofort eingreifen können und bleibt verantwortlich.",
    "bedeutet": "Tesla kann das System nun auch hier als Abo verkaufen. Ein selbstfahrendes Auto ist es nicht.",
-   "hintergrund": "Grundlage ist eine vorläufige Genehmigung aus den Niederlanden vom April. Am 15. Dezember stimmten genug EU-Länder für eine Anerkennung in der ganzen EU. Deutschland wartet den letzten Schritt der EU nicht ab. Nötig ist ein neuerer Bordcomputer, ältere Autos sind ausgeschlossen.",
-   "fest": "Die Anerkennung in Deutschland gilt. Die Freischaltung kommt nach und nach als Software-Update.",
-   "offen": "Wie viele Menschen das Abo nehmen, ist nicht bekannt. Auch der letzte Schritt für die ganze EU stand Mitte Dezember noch aus.",
    "fuer": {
     "a-tesla": "Für Tesla kommt mit Deutschland ein großer Automarkt dazu. Was das im Geschäft ausmacht, zeigen erst spätere Zahlen."
    },
@@ -176,9 +164,6 @@
    "kurz": "SAP verhandelt über den Kauf von Pigment, einer Firma für Planungsprogramme aus Frankreich.",
    "passiert": "SAP und Pigment haben am 22. Dezember bekannt gegeben, dass sie nur noch miteinander verhandeln. Mit dem Programm von Pigment planen Firmen zum Beispiel ihre Ausgaben und ihr Personal. Es nutzt künstliche Intelligenz.",
    "bedeutet": "Noch ist nichts unterschrieben. Klappt es, will SAP das Programm in die eigenen Angebote einbauen.",
-   "hintergrund": "Pigment gibt es seit 2019. Im Oktober bekam die Firma frisches Geld von Investoren und wurde dabei mit 2,3 Milliarden Dollar bewertet.",
-   "fest": "Beide Firmen bestätigen die Gespräche. Der Abschluss ist für die erste Hälfte 2027 geplant.",
-   "offen": "SAP nennt keinen Preis. In Zeitungsberichten stehen rund 3 Milliarden, bestätigt ist das nicht. Behörden müssen noch zustimmen, und der Betriebsrat von Pigment wird noch angehört.",
    "fuer": {
     "a-sap": "Für SAP wäre es ein weiterer Schritt zu Programmen mit künstlicher Intelligenz. Ob sich der Kauf auszahlt, weiß man erst Jahre später.",
     "a-dax": "SAP ist eine der größten Firmen im DAX. Nachrichten von dort bewegen den Index oft ein Stück mit.",
@@ -207,9 +192,6 @@
    "kurz": "Google hat am 18. Dezember seine neue künstliche Intelligenz Gemini Helium vorgestellt.",
    "passiert": "Helium ist das neue KI-Modell von Google. In einem unabhängigen Test schnitt es ähnlich ab wie ein teureres Modell eines Konkurrenten. Die Aktie von Alphabet stieg vom 15. bis 21. Dezember um 10,5 Prozent.",
    "bedeutet": "Alphabet ist die Firma hinter Google. Sie steht bei künstlicher Intelligenz im Wettbewerb mit vielen anderen.",
-   "hintergrund": "Der größte Teil des Anstiegs kam schon vor der Vorstellung, als fast alle Technikfirmen zulegten. Zugleich gibt Alphabet sehr viel Geld für Rechenzentren aus. Zuletzt war das mehr, als im laufenden Geschäft hereinkam.",
-   "fest": "Das Modell ist auf dem Markt.",
-   "offen": "Offen ist, ob sich die hohen Ausgaben für künstliche Intelligenz später auszahlen. Schon am 21. Dezember kam auch ein neues Modell der Konkurrenz heraus.",
    "fuer": {
     "a-alphabet": "Trotz des Anstiegs lag die Aktie am 21. Dezember noch rund 28 Prozent unter ihrem höchsten Stand vom Mai.",
     "a-nasdaq": "Alphabet gehört zu den größten Firmen im Nasdaq-100. Starke Tage dort sind auch im Index zu spüren."
@@ -233,9 +215,6 @@
    "kurz": "Am 13. Dezember fiel ein Teil der Microsoft-Cloud weltweit rund elf Stunden aus.",
    "passiert": "In der Cloud speichern Firmen ihre Daten und lassen Programme laufen. Am 13. Dezember kamen viele nicht mehr daran. Eine Fluglinie in Indien strich mehr als 260 Flüge. Am 14. Dezember gab es eine zweite Störung, vor allem in Europa.",
    "bedeutet": "Die Cloud ist für Microsoft ein sehr wichtiges Geschäft. Kunden erwarten, dass sie immer läuft.",
-   "hintergrund": "Microsoft fand keine Hinweise auf einen Angriff. Nach einer ersten Prüfung hat ein eigener Sicherheitstest der Firma die Störung ausgelöst. Am 14. Dezember fiel die Aktie um 2,7 Prozent. An diesem Tag gab auch der ganze US-Markt nach.",
-   "fest": "Beide Störungen sind behoben.",
-   "offen": "Ob Kunden deshalb Verträge ändern, ist nicht bekannt.",
    "fuer": {
     "a-microsoft": "Seitdem hat sich der Kurs wieder erholt. Am 24. Dezember stieg er um 1,4 Prozent."
    },
@@ -262,9 +241,6 @@
    "kurz": "Amazon hat sich am 21. Dezember Strom aus einem Atomkraftwerk in den USA gesichert.",
    "passiert": "Der Vertrag mit dem Stromkonzern Vistra läuft über 20 Jahre. Das Kraftwerk Beaver Valley steht im Bundesstaat Pennsylvania. Am selben Tag gab Amazon bekannt, dass der KI-Helfer Instinct künftig Produkte von Amazon vorschlagen darf.",
    "bedeutet": "Rechenzentren für künstliche Intelligenz brauchen sehr viel Strom. Große Technikfirmen sichern ihn sich deshalb oft für viele Jahre.",
-   "hintergrund": "Neben dem Vertrag prüfen die Firmen einen Neubau mit kleineren Reaktoren am selben Ort. Beim KI-Helfer bleibt das Bezahlen bei Amazon. Einen ähnlichen Helfer von Meta hatte Amazon im September noch gesperrt.",
-   "fest": "Der Stromvertrag ist geschlossen. Die Zusammenarbeit mit Instinct gilt zunächst in den USA.",
-   "offen": "Ob der Neubau kommt, ist noch nicht entschieden. Was Amazon für die Zusammenarbeit zahlt oder bekommt, ist nicht bekannt.",
    "fuer": {
     "a-amazon": "Amazon gibt gerade sehr viel Geld für Rechenzentren aus. Der Strom dafür ist nun ein Stück weiter gesichert."
    },
@@ -291,9 +267,6 @@
    "kurz": "Apple hat am 21. Dezember ein wichtiges Update für iPhone und iPad veröffentlicht.",
    "passiert": "Das Update heißt iOS 27.3.1. Es schließt eine Lücke bei der Datensicherung. Apple sagt, sie könnte bei sehr gezielten Angriffen auf einzelne Personen ausgenutzt worden sein.",
    "bedeutet": "Solche Updates gehören bei Apple dazu. Für das Geschäft der Firma ist eine einzelne Lücke meist nicht entscheidend.",
-   "hintergrund": "Es ist die dritte Lücke dieser Art, die Apple in diesem Jahr schließt. Gefunden haben sie Fachleute von OpenAI und von einer Forschungsgruppe in Kanada.",
-   "fest": "Das Update ist da. Es gilt für das iPhone 11 und alle neueren Modelle.",
-   "offen": "Wer angegriffen wurde und von wem, sagt Apple nicht.",
    "fuer": {
     "a-apple": "Der Kurs reagierte kaum. Für das Geschäft schauen viele gerade eher auf die Preise für Speicherchips, weil sie iPhones in der Herstellung teurer machen."
    },
@@ -316,9 +289,6 @@
    "kurz": "Seit dem 21. Dezember hat der Nasdaq-100 fünf neue Mitglieder.",
    "passiert": "Neu dabei sind Anthropic, General Motors, Hilton, Kimberly-Clark und Medline. Dafür gehen Alnylam, CoreWeave, DexCom, Microchip und Old Dominion.",
    "bedeutet": "Einmal im Jahr wird die Liste nach festen Regeln neu sortiert. ETFs auf den Index passen sich von selbst an.",
-   "hintergrund": "Entscheidend ist vor allem, wie viel eine Firma an der Börse wert ist. Stichtag war der 30. November. Ein Hinweis in eigener Sache: Die Texte dieser App schreibt eine KI von Anthropic.",
-   "fest": "Der Wechsel gilt seit dem 21. Dezember.",
-   "offen": "Wie sich die neuen Firmen entwickeln, weiß niemand.",
    "fuer": {
     "a-nasdaq": "Fünf von 100 Firmen sind neu. Die größten Firmen im Index sind dieselben geblieben."
    },
@@ -341,9 +311,6 @@
    "kurz": "Gold kostete an Heiligabend rund 16 Prozent weniger als zu Jahresbeginn.",
    "passiert": "Eine Feinunze, das sind rund 31 Gramm, kostete am 24. Dezember etwa 3.645 Dollar. Ende Januar lag der Preis noch bei über 5.500 Dollar. So hoch war er nie zuvor.",
    "bedeutet": "Gold bringt keine Zinsen. Steigen die Zinsen, wirken andere Anlagen im Vergleich attraktiver. Das drückt oft auf den Goldpreis.",
-   "hintergrund": "Die US-Notenbank hat am 9. Dezember ihre Zinsen erhöht. Auch der Dollar ist stark, dadurch wird Gold für Käufer außerhalb der USA teurer. Gleichzeitig kaufen Notenbanken weiter Gold. Von Juli bis September waren es unter dem Strich 321 Tonnen.",
-   "fest": "Die Zahlen gelten für den Preis in Dollar am 24. Dezember.",
-   "offen": "Wie es mit dem Preis weitergeht, weiß niemand. Viel hängt an den Zinsen in den USA.",
    "fuer": {
     "a-gold": "In Euro kann die Entwicklung anders aussehen als in Dollar, weil sich auch der Wechselkurs bewegt.",
     "a-goldminen": "Goldminen verkaufen ihr Gold zum aktuellen Preis. Ein niedrigerer Goldpreis drückt deshalb oft auf ihren Gewinn."
@@ -371,13 +338,11 @@
    "kurz": "Erst ging es in Taiwan um 3,6 Prozent abwärts, am Tag darauf um 2,1 Prozent aufwärts.",
    "passiert": "Am 23. Dezember fielen Chipfirmen in Taiwan deutlich, auch der große Hersteller TSMC. Grund war das neue Chip-Gesetz der USA. Am 24. Dezember erholten sich die Kurse zu einem guten Teil.",
    "bedeutet": "Taiwan lebt stark von Computerchips. Nachrichten dazu bewegen die Börse dort besonders.",
-   "hintergrund": "Am 24. Dezember half auch, dass der Handelsfrieden zwischen den USA und China verlängert wurde. Die Börse in Südkorea stieg an beiden Tagen.",
-   "fest": "Die beiden Tagesbewegungen stehen fest.",
-   "offen": "Nach diesen Kursen sagte Trump, dass er das Gesetz unterschreiben will. Wie Asiens Börsen darauf reagieren, ist noch offen.",
    "fuer": {
     "a-em": "Taiwan ist das Land mit dem größten Gewicht in diesem ETF. Deshalb spürt man solche Tage hier deutlich.",
     "a-allworld": "Taiwan gehört auch zum FTSE All-World, hat dort aber viel weniger Gewicht als in einem reinen Schwellenländer-ETF.",
-    "a-acwi": "Taiwan gehört auch zum MSCI ACWI, hat dort aber viel weniger Gewicht als in einem reinen Schwellenländer-ETF."
+    "a-acwi": "Taiwan gehört auch zum MSCI ACWI, hat dort aber viel weniger Gewicht als in einem reinen Schwellenländer-ETF.",
+    "a-tsmc": "TSMC ist die größte Firma an Taiwans Börse. Auch diese Aktie fiel am 23. Dezember deutlich."
    },
    "quellen": [
     {
@@ -401,9 +366,6 @@
    "kurz": "Seit dem 23. Dezember gilt im Euroraum ein höherer Leitzins von 2,75 Prozent.",
    "passiert": "Die Europäische Zentralbank, kurz EZB, hat am 17. Dezember ihren Einlagenzins von 2,5 auf 2,75 Prozent erhöht. Das gilt seit dem 23. Dezember.",
    "bedeutet": "Höhere Zinsen sollen den Anstieg der Preise bremsen. Kredite werden teurer, Sparen bringt mehr.",
-   "hintergrund": "Im November waren die Preise im Euroraum 3,7 Prozent höher als ein Jahr davor. Das Ziel der EZB sind 2 Prozent. Auch der Zins, zu dem sich Banken über Nacht Geld leihen, stieg auf rund 2,7 Prozent.",
-   "fest": "Am 4. Februar 2027 entscheidet die EZB wieder.",
-   "offen": "Wie es mit den Zinsen weitergeht, ist nicht entschieden. Fachleute sind sich nicht einig.",
    "fuer": {
     "a-overnight": "Dieser ETF folgt dem Zins über Nacht. Steigt der Zins, steigt auch sein laufender Ertrag. Fällt der Zins, sinkt er wieder.",
     "a-multi": "Ein Teil dieser Mischung sind Anleihen. Steigen die Zinsen, fallen meist die Kurse von Anleihen, die es schon gibt.",
@@ -443,9 +405,6 @@
    "kurz": "Die Preise in den USA steigen schneller, als die Notenbank will.",
    "passiert": "Im November waren die Preise in den USA 3,7 Prozent höher als ein Jahr davor. Ein zweites Maß, auf das die Notenbank besonders schaut, lag bei 3,8 Prozent. Es kam am 23. Dezember heraus.",
    "bedeutet": "Das Ziel der Notenbank sind 2 Prozent. Steigen die Preise schneller, erhöht sie oft die Zinsen. Das bremst manchmal auch die Börse.",
-   "hintergrund": "Am 9. Dezember hat die US-Notenbank ihre Zinsen schon erhöht, auf 4 bis 4,25 Prozent.",
-   "fest": "Am 13. Januar kommen neue Zahlen zu den Preisen. Am 27. Januar entscheidet die Notenbank wieder.",
-   "offen": "Viele an der Börse rechnen im Januar mit einer weiteren Erhöhung. Entschieden ist nichts.",
    "fuer": {
     "a-sp500": "Höhere Zinsen machen Kredite für US-Firmen teurer. Im S&P 500 stecken nur solche Firmen.",
     "a-nasdaq": "Aktien von Technikfirmen reagieren oft besonders stark auf Zinsen, weil bei ihnen viel Hoffnung auf spätere Gewinne im Kurs steckt.",
@@ -487,9 +446,6 @@
    "kurz": "Am kurzen Handelstag vor Weihnachten legten die US-Börsen etwas zu.",
    "passiert": "Der S&P 500 stieg am 24. Dezember um 0,7 Prozent, der Nasdaq-100 um 0,5 Prozent. Zugelegt haben vor allem große Technikfirmen.",
    "bedeutet": "Rund um die Feiertage wird weniger gehandelt. Einzelne Tage sagen dann noch weniger aus als sonst.",
-   "hintergrund": "Eine Stunde vor Schluss gab der Nasdaq-100 einen Teil seiner Gewinne ab. Da hatte Trump angekündigt, das Chip-Gesetz zu unterschreiben.",
-   "fest": "Am 25. Dezember ist die US-Börse geschlossen. Am 28. Dezember geht es weiter.",
-   "offen": "Wie das neue Jahr beginnt, weiß niemand.",
    "fuer": {
     "a-sp500": "Der S&P 500 legte damit den zweiten Tag in Folge zu.",
     "a-nasdaq": "Der Nasdaq-100 stieg etwas weniger als der breite US-Markt.",
@@ -518,9 +474,6 @@
    "kurz": "Am letzten vollen Handelstag vor Weihnachten stiegen die Kurse in Europa.",
    "passiert": "Der DAX stieg am 23. Dezember um 1,4 Prozent. Es war sein fünfter Gewinntag in Folge. Auch in anderen Ländern Europas ging es an diesem Tag aufwärts.",
    "bedeutet": "Öl wurde billiger. Das hilft vielen Firmen, weil Energie für sie weniger kostet. Firmen, die Öl verkaufen, hatten es schwerer.",
-   "hintergrund": "Der Ölpreis fiel, nachdem Trump gesagt hatte, es gebe keinen konkreten Plan für neue Angriffe auf den Iran. Vor allem Banken und Autofirmen legten zu.",
-   "fest": "Die Frankfurter Börse öffnet wieder am 28. Dezember. Der 30. Dezember ist der letzte Handelstag des Jahres.",
-   "offen": "Fünf gute Tage sagen nichts darüber, wie es weitergeht.",
    "fuer": {
     "a-dax": "Der DAX war an diesem Tag stärker als viele andere Börsen in Europa.",
     "a-europa": "Der STOXX Europe 600 umfasst viele Länder. Gute Tage in einem Land gleichen dort schlechte in einem anderen aus. Diesmal ging es fast überall aufwärts.",
@@ -545,9 +498,6 @@
    "kurz": "Die USA haben ein neues Mittel zum Abnehmen von Novo Nordisk zugelassen.",
    "passiert": "Am 17. Dezember ließ die US-Behörde für Medikamente Glemway zu. Das ist eine Spritze gegen starkes Übergewicht, die man einmal in der Woche nimmt. Verkauft werden soll sie in den USA ab Anfang Januar 2027.",
    "bedeutet": "Novo Nordisk bekommt ein weiteres Mittel in einem Markt mit starker Konkurrenz. Wie viele Menschen es nutzen, zeigt sich erst später.",
-   "hintergrund": "Glemway verbindet zwei Wirkstoffe in einer Spritze. In einer Studie über 68 Wochen nahmen Menschen mit der höchsten Dosis im Schnitt gut 22 Prozent ab. In einem anderen Vergleich schnitt ein Mittel der Konkurrenz Eli Lilly besser ab.",
-   "fest": "Das Mittel ist in den USA zugelassen. Der Start ist für Anfang Januar 2027 geplant.",
-   "offen": "Offen ist, wie viel die Krankenkassen in den USA zahlen. Ob das Mittel auch Herzinfarkte verhindert, ist nicht belegt.",
    "fuer": {
     "a-novo": "Mittel zum Abnehmen sind für Novo Nordisk sehr wichtig. Deshalb zählen Zulassungen und Studien hier besonders viel."
    },
@@ -566,9 +516,6 @@
    "kurz": "Nike hat im Herbst 11 Prozent weniger umgesetzt als ein Jahr davor.",
    "passiert": "Nike zeigte am 17. Dezember seine Zahlen für September bis November. Der Umsatz sank um 11 Prozent. In China und den Nachbarmärkten waren es 29 Prozent weniger.",
    "bedeutet": "Umsatz ist das Geld, das eine Firma mit ihren Verkäufen einnimmt. Nike baut gerade den Verkauf im Internet um, vor allem in China.",
-   "hintergrund": "Händler in Nordamerika hatten noch viel Ware im Lager. Zölle und volle Häfen machten Lieferungen teurer. Zum Jahreswechsel endet in China der Onlineverkauf über fremde Händler.",
-   "fest": "Die Zahlen sind veröffentlicht. Nike blieb bei dem, was es für sein ganzes Geschäftsjahr erwartet hatte: weniger Umsatz als im Jahr davor.",
-   "offen": "Offen ist, wie schnell der Umbau wirkt und wie viel die Menschen im neuen Jahr kaufen.",
    "fuer": {
     "a-nike": "Das ist die wichtigste Nachricht zu Nike in diesem Monat. Die nächsten Zahlen kommen im Frühjahr.",
     "a-adidas": "adidas verkauft ähnliche Waren, ist aber eine eigene Firma. Die Zahlen von Nike sagen nichts Sicheres über adidas."
@@ -588,9 +535,6 @@
    "kurz": "Die Bundeswehr bestellt Munition für mehr als eine Milliarde Euro.",
    "passiert": "Am 17. Dezember rief die Bundeswehr Munition bei Rheinmetall ab. Der Auftrag ist über eine Milliarde Euro wert. Geliefert wird bis 2029.",
    "bedeutet": "Rüstungsfirmen leben vor allem von Aufträgen der Staaten. Ein Auftrag bringt nicht sofort Geld, sondern über mehrere Jahre.",
-   "hintergrund": "Einen Tag vorher bestellte ein Kunde aus dem Ausland ein System gegen Drohnen und Flugzeuge. Am 23. Dezember stieg die Aktie um 3,56 Prozent. Einen neuen Auslöser aus der Firma gab es an dem Tag nicht.",
-   "fest": "Der Abruf ist bekannt gemacht. Die Lieferungen laufen bis 2029.",
-   "offen": "Offen ist, wie viel Staaten in den nächsten Jahren für Verteidigung ausgeben. Nachrichten über Krieg oder Frieden ändern die Erwartungen schnell.",
    "fuer": {
     "a-rheinmetall": "Die Bundeswehr ist ein wichtiger Kunde von Rheinmetall. Der Auftrag verteilt sich auf mehrere Jahre.",
     "a-hensoldt": "Hensoldt verkauft auch an Armeen, bekommt diesen Auftrag aber nicht. Direkt betroffen ist die Firma nicht.",
@@ -611,9 +555,6 @@
    "kurz": "Volkswagen zieht Sparziele aus späteren Jahren auf 2027 vor.",
    "passiert": "Der Vorstand schrieb den Beschäftigten einen Brief. Darin kündigt er für 2027 ein Sprintprogramm an. Es soll Kosten senken, zum Beispiel bei Material, Entwicklung, Vertrieb und Personal.",
    "bedeutet": "Sparen kostet am Anfang oft selbst Geld. Volkswagen rechnet dafür noch 2026 mit rund 3,5 Milliarden Euro.",
-   "hintergrund": "Wer freiwillig geht und bis Ende Februar unterschreibt, kann eine Prämie bekommen. Gleichzeitig laufen Gespräche über Löhne. In der zweiten Runde gab es keine Einigung.",
-   "fest": "Der Brief und die zehn Bereiche, in denen gespart werden soll, sind bekannt.",
-   "offen": "Offen ist, wie viel genau gespart werden soll. Auch ob Standorte betroffen sind, sagt der Brief nicht klar.",
    "fuer": {
     "a-vw": "Das Programm betrifft die ganze Firma. Ob es wirkt, zeigen erst die Zahlen der nächsten Jahre."
    },
@@ -632,9 +573,6 @@
    "kurz": "Der Preis für Öl der Sorte Brent fiel am 23. Dezember um rund 3,5 Prozent.",
    "passiert": "Am 23. Dezember fiel der Ölpreis deutlich. Kurz davor wurde bekannt, dass die USA keine neuen Angriffe auf den Iran planen. Damit sank die Sorge, dass Öl knapp wird.",
    "bedeutet": "Öl steckt in Benzin, Heizöl und Kerosin. Fällt der Preis, sinken für viele Firmen die Kosten. Ölfirmen verdienen dann oft weniger.",
-   "hintergrund": "In der Region ist es weiter unruhig. Im Süden des Irak trafen Drohnen drei Tanker. Außerdem lag in den Lagern der USA etwas mehr Rohöl als in der Woche davor.",
-   "fest": "Der Preis fiel am 23. Dezember um 3,46 Prozent.",
-   "offen": "Offen ist, wie es zwischen den USA und dem Iran weitergeht. Schon einzelne Meldungen können den Preis stark bewegen.",
    "fuer": {
     "a-rohstoffe": "Energie ist ein Teil dieses Korbs. Andere Rohstoffe können sich zur selben Zeit ganz anders bewegen.",
     "a-lufthansa": "Kerosin gehört für Fluglinien zu den großen Kosten. Fällt der Ölpreis länger, wird Fliegen für die Firma billiger."
@@ -657,9 +595,6 @@
    "kurz": "Beide Kryptowährungen legten rund um Heiligabend deutlich zu.",
    "passiert": "Bitcoin stand am 24. Dezember rund 6 Prozent höher als eine Woche davor. Ether stieg binnen 24 Stunden um rund 6 Prozent. Ende November war Bitcoin aber noch deutlich teurer.",
    "bedeutet": "Kryptowährungen werden auch an Feiertagen gehandelt. Sprünge von mehreren Prozent an einem Tag sind hier normal, nach oben und nach unten.",
-   "hintergrund": "Der Preis beruht nur darauf, was andere dafür zahlen. Es gibt keine Firma mit Gewinnen und keine Zinsen dahinter.",
-   "fest": "Die Preise vom 24. Dezember sind bekannt.",
-   "offen": "Einen einzelnen sicheren Grund für den Anstieg gibt es nicht. Berichte nennen auch die längere Pause im Handelsstreit zwischen den USA und China.",
    "fuer": {
     "a-bitcoin": "Bitcoin lag am 24. Dezember rund 6 Prozent höher als eine Woche davor.",
     "a-ethereum": "Ether stieg am 24. Dezember binnen 24 Stunden um rund 6 Prozent."
@@ -1819,6 +1754,125 @@
    "ungefaehr": "Februar"
   },
   {
+   "id": "t-spacex",
+   "datum": "2027-02-09",
+   "titel": "SpaceX zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "Heute werden die Zahlen von SpaceX erwartet.",
+   "worum": "SpaceX berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-spacex"
+   ],
+   "quellen": [
+    {
+     "name": "CME Group Elite, Termin (Englisch)",
+     "url": "https://www.cmelitegroup.com/knowledge-hub/spacex-earnings-date/"
+    }
+   ],
+   "unbestaetigt": true
+  },
+  {
+   "id": "t-att",
+   "datum": "2027-01-27",
+   "titel": "AT&T zeigt seine Zahlen",
+   "zeile": "Das ganze Jahr 2026 im Überblick.",
+   "heute": "Heute zeigt AT&T neue Zahlen.",
+   "worum": "AT&T berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-att"
+   ],
+   "quellen": [
+    {
+     "name": "AT&T (Englisch)",
+     "url": "https://about.att.com/story/2026/3q-earnings.html"
+    }
+   ]
+  },
+  {
+   "id": "t-nel",
+   "datum": "2027-02-19",
+   "titel": "Nel zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "Heute werden die Zahlen von Nel erwartet.",
+   "worum": "Nel berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-nel"
+   ],
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/NO0010081235"
+    }
+   ],
+   "unbestaetigt": true
+  },
+  {
+   "id": "t-commerzbank",
+   "datum": "2027-02-11",
+   "titel": "Commerzbank zeigt ihre Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "Heute werden die Zahlen von der Commerzbank erwartet.",
+   "worum": "Die Commerzbank berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-commerzbank"
+   ],
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/DE000CBK1001"
+    }
+   ],
+   "unbestaetigt": true
+  },
+  {
+   "id": "t-fresenius",
+   "datum": "2027-02-24",
+   "titel": "Fresenius zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "Heute werden die Zahlen von Fresenius erwartet.",
+   "worum": "Fresenius berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-fresenius"
+   ],
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/DE000FRE5EN2"
+    }
+   ],
+   "unbestaetigt": true
+  },
+  {
+   "id": "t-renk",
+   "datum": "2027-03-03",
+   "titel": "RENK zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "Heute werden die Zahlen von RENK erwartet.",
+   "worum": "RENK berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-renk"
+   ],
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/DE000RENK730"
+    }
+   ],
+   "unbestaetigt": true
+  },
+  {
    "id": "t-cocacola",
    "datum": "2027-02-09",
    "titel": "Coca-Cola zeigt seine Zahlen",
@@ -2413,7 +2467,7 @@
     },
     {
      "titel": "Woher kommen die Zahlen?",
-     "text": "Die KI sucht sie in öffentlichen Quellen, zum Beispiel bei Firmen, Behörden und Zeitungen. Die Quellen stehen am Ende jeder Seite. Bei Nachrichten siehst du sie in der Länge „Genau“. Fehlt eine Quelle, soll die Zahl wegbleiben."
+     "text": "Die KI sucht sie in öffentlichen Quellen, zum Beispiel bei Firmen, Behörden und Zeitungen. Die Quellen stehen am Ende jeder Seite. Fehlt eine Quelle, soll die Zahl wegbleiben."
     },
     {
      "titel": "Kann etwas falsch sein?",
@@ -3082,6 +3136,21 @@
     }
    ]
   },
+  "a-commerzbank": {
+   "zeile": "Vier Vorstände bieten an, die Bank früher zu verlassen.",
+   "zuletzt": "Der Bank UniCredit aus Italien gehört fast die Hälfte der Commerzbank. Am 21. Dezember boten vier Mitglieder des Vorstands an, früher zu gehen. Am 4. Februar treffen sich die Aktionäre.",
+   "vielLos": true
+  },
+  "a-daimlertruck": {
+   "zeile": "Im Sommerquartal mehr Umsatz und mehr Gewinn.",
+   "zuletzt": "Anfang November meldete Daimler Truck für das Sommerquartal 20 Prozent mehr Umsatz im Fahrzeuggeschäft. In Nordamerika wurden viel mehr Lastwagen verkauft.",
+   "quellen": [
+    {
+     "name": "MBpassion, Quartalszahlen",
+     "url": "https://mbpassion.de/2026/11/daimler-truck-verbessert-im-dritten-quartal-ergebnis-und-cashflow-deutlich/"
+    }
+   ]
+  },
   "a-deutschebank": {
    "zeile": "Rekordgewinn im Herbst, dann Vorwürfe in mehreren Medien.",
    "zuletzt": "Am 28. Oktober meldete die Bank für das dritte Quartal 1,9 Milliarden Euro Gewinn. Am 17. November fiel die Aktie um 6 Prozent. Medien erhoben Vorwürfe. Gerichtlich festgestellt ist davon nichts.",
@@ -3131,6 +3200,16 @@
   "a-eon": {
    "zeile": "Ruhig. Die nächsten Zahlen werden Ende Februar erwartet.",
    "zuletzt": "Bis Ende September stieg der Gewinn ohne Sondereffekte um 4 Prozent. Stand 14. Dezember hat die Netzbehörde ihre Entscheidung zu den Erträgen aus Gasnetzen auf 2027 verschoben."
+  },
+  "a-fresenius": {
+   "zeile": "Am 24. Februar kommen die Zahlen für das Jahr 2026.",
+   "zuletzt": "Am 4. November meldete Fresenius für das Sommerquartal 5 Prozent mehr Umsatz aus eigener Kraft. Für den Gewinn im ganzen Jahr ist die Firma etwas zuversichtlicher als vorher.",
+   "quellen": [
+    {
+     "name": "Fresenius, Quartalszahlen",
+     "url": "https://live.deutsche-boerse.com/nachrichten/EQS-News-Fresenius-Q3-2026-5d378104-cff8-4f77-92f5-3423153664f2"
+    }
+   ]
   },
   "a-hensoldt": {
    "zeile": "Im November hob die Firma ihre Ziele an.",
@@ -3187,6 +3266,36 @@
   "a-munichre": {
    "zeile": "Am 10. Dezember nannte die Firma ihr Gewinnziel für 2027.",
    "zuletzt": "Am 10. Dezember nannte die Firma ihr Gewinnziel für 2027. Es liegt etwas unter dem Ziel für 2026, das sie im Lauf des Jahres angehoben hatte."
+  },
+  "a-porscheag": {
+   "zeile": "Weniger Autos verkauft, aber mehr Gewinn als im Vorjahr.",
+   "zuletzt": "Am 27. Oktober meldete Porsche für neun Monate 5,9 Prozent weniger Umsatz und 16 Prozent weniger ausgelieferte Autos. Der Gewinn aus dem Geschäft war aber viel höher als im schwachen Jahr davor.",
+   "quellen": [
+    {
+     "name": "Porsche, Quartalszahlen",
+     "url": "https://newsroom.porsche.com/de/2026/unternehmen/porsche-finanzen-q3-2026-43486.html"
+    }
+   ]
+  },
+  "a-porschese": {
+   "zeile": "Am 8. Dezember hob die Firma ihr Gewinnziel an.",
+   "zuletzt": "Am 8. Dezember hob sie ihr Gewinnziel für 2026 an. Grund ist, dass die Firma Everllence zum größten Teil verkauft werden soll. Klappt das erst 2027, sinkt das Ziel wieder.",
+   "quellen": [
+    {
+     "name": "boerse-express, Prognose",
+     "url": "https://www.boerse-express.com/news/articles/porsche-se-aktie-prognose-nach-oben-970117"
+    }
+   ]
+  },
+  "a-renk": {
+   "zeile": "Am 3. März kommen die Zahlen für das Jahr 2026.",
+   "zuletzt": "Am 5. November meldete RENK für neun Monate 5,8 Prozent mehr Umsatz und ein Drittel mehr Aufträge. Der Gewinn unterm Strich sank. Grund war vor allem ein Projekt für Kriegsschiffe.",
+   "quellen": [
+    {
+     "name": "MS Aktuell, Quartalszahlen",
+     "url": "https://ms-aktuell.de/welt/renk-aktie-quartalszahlen-05-11-2026/"
+    }
+   ]
   },
   "a-rheinmetall": {
    "zeile": "Im Dezember neue Aufträge, unter anderem von der Bundeswehr.",
@@ -3307,6 +3416,20 @@
     }
    ]
   },
+  "a-magnum": {
+   "zeile": "Ruhig. Die letzten Zahlen kamen im Oktober.",
+   "zuletzt": "Am 29. Oktober meldete die Firma für das Sommerquartal 9,6 Prozent mehr Umsatz aus eigener Kraft. Sie rechnet für 2026 nun mit mehr Wachstum als vorher."
+  },
+  "a-nel": {
+   "zeile": "Im Sommerquartal deutlich weniger Umsatz.",
+   "zuletzt": "Am 15. Oktober meldete Nel für Juli bis September 63 Prozent weniger Umsatz mit Kunden. Der Verlust wurde größer. Bei der neueren Bauart stieg der Umsatz.",
+   "quellen": [
+    {
+     "name": "Nel, Quartalszahlen (Englisch)",
+     "url": "https://www.inderes.dk/en/releases/nel-asa-third-quarter-2026-financial-results-1"
+    }
+   ]
+  },
   "a-nestle": {
    "zeile": "Im Sommerquartal gewachsen. Jahreszahlen folgen im Februar.",
    "zuletzt": "Am 22. Oktober meldete Nestlé für Juli bis September 4,0 Prozent Wachstum. Gemeint ist das Plus ohne Wechselkurse, Zukäufe und Verkäufe."
@@ -3325,6 +3448,10 @@
      "url": "https://aktiencheck.de/artikel/novo-nordisk-aktie-die-abnehmpille-kommt-an-heiligabend-reicht-das-fuer-die"
     }
    ]
+  },
+  "a-riotinto": {
+   "zeile": "Ruhig. Der letzte Bericht kam im Oktober.",
+   "zuletzt": "Am 14. Oktober zeigte Rio Tinto, wie viel es im Sommerquartal abgebaut hat. Beim Eisenerz waren es 2 Prozent mehr als im Jahr davor. Beim Kupfer blieb es gleich."
   },
   "a-shell": {
    "zeile": "Im Dezember Verkauf einer Solar-Beteiligung vereinbart.",
@@ -3354,6 +3481,20 @@
     }
    ]
   },
+  "a-abbvie": {
+   "zeile": "Ruhig. Die letzten Zahlen kamen im Oktober.",
+   "zuletzt": "Am 30. Oktober meldete AbbVie 10,3 Prozent mehr Umsatz. Skyrizi wuchs stark, der Umsatz mit Humira sank um rund ein Drittel.",
+   "quellen": [
+    {
+     "name": "AbbVie, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001551152/000155115226000033/abbv-20260930xexhibit991.htm"
+    }
+   ]
+  },
+  "a-adobe": {
+   "zeile": "Am 9. Dezember kamen die Zahlen für das Geschäftsjahr.",
+   "zuletzt": "Am 9. Dezember meldete Adobe die Zahlen für das Geschäftsjahr 2026. Der Umsatz stieg um 12 Prozent. Im letzten Quartal waren es 11 Prozent."
+  },
   "a-alphabet": {
    "zeile": "In vier Tagen um 10,5 Prozent gestiegen, bis 21. Dezember.",
    "zuletzt": "Am 18. Dezember kam die neue KI Gemini Helium heraus. Von Juli bis September hat sich der Umsatz mit der Cloud gegenüber dem Vorjahr etwa verdoppelt. Gleichzeitig waren die Ausgaben für Rechenzentren sehr hoch.",
@@ -3370,6 +3511,21 @@
     {
      "name": "Kalkine (Englisch)",
      "url": "https://kalkine.com/news/general-news/gemini-helium-launch-and-a-holiday-rebound-frame-mega-cap-tech-apple-nasdaqaapl-alphabet-nasdaqgoogl-close-higher"
+    }
+   ]
+  },
+  "a-altria": {
+   "zeile": "Altria will Imperial Brands mit einem Partner kaufen.",
+   "zuletzt": "Altria und Japan Tobacco wollen Imperial Brands aus Großbritannien kaufen. Imperial lehnte mehrere Angebote ab. Vor Weihnachten kam ein letztes, höheres Angebot. Wie es ausging, wissen wir noch nicht.",
+   "vielLos": true,
+   "quellen": [
+    {
+     "name": "cash.ch, Übernahme",
+     "url": "https://www.cash.ch/news/imperial-lehnt-auch-dritte-ubernahmeofferte-von-altria-und-japan-tobacco-ab-993543"
+    },
+    {
+     "name": "24/7 Wall St., letztes Angebot (Englisch)",
+     "url": "https://247wallst.com/investing/2026/12/24/altria-makes-its-best-and-final-38-billion-bid-for-imperial-brands/"
     }
    ]
   },
@@ -3423,6 +3579,16 @@
     }
    ]
   },
+  "a-att": {
+   "zeile": "Am 27. Januar kommen die Zahlen für das Jahr 2026.",
+   "zuletzt": "Am 21. Oktober meldete AT&T für Juli bis September 5,3 Prozent mehr Umsatz. Ein Teil davon kam durch einen Zukauf bei der Glasfaser.",
+   "quellen": [
+    {
+     "name": "AT&T, Quartalszahlen (Englisch)",
+     "url": "https://about.att.com/story/2026/3q-earnings.html"
+    }
+   ]
+  },
   "a-berkshire": {
    "zeile": "Warren Buffett, der frühere Chef, ist am 1. Dezember gestorben.",
    "zuletzt": "Am 1. Dezember meldete die Firma den Tod von Warren Buffett. Chef ist seit Januar Greg Abel. Am 7. November meldete sie weniger Gewinn aus dem laufenden Geschäft. Die Versicherungen verdienten weniger.",
@@ -3442,6 +3608,26 @@
     }
    ]
   },
+  "a-blackrock": {
+   "zeile": "Ruhig. Die letzten Zahlen kamen im Oktober.",
+   "zuletzt": "Am 14. Oktober wurde bekannt: Der Umsatz stieg im Sommerquartal um 19 Prozent. Kunden legten viel neues Geld an.",
+   "quellen": [
+    {
+     "name": "Pulse 2.0, Quartalszahlen (Englisch)",
+     "url": "https://pulse2.com/blackrock-q3-2026-results"
+    }
+   ]
+  },
+  "a-block": {
+   "zeile": "Ruhig. Die letzten Zahlen kamen im November.",
+   "zuletzt": "Anfang November meldete Block für das Sommerquartal 22 Prozent mehr Rohgewinn. Das ist der Umsatz ohne die direkten Kosten. Die Cash App hatte 60 Millionen aktive Konten.",
+   "quellen": [
+    {
+     "name": "Pulse 2.0, Quartalszahlen (Englisch)",
+     "url": "https://pulse2.com/block-reports-3-24-billion-in-third-quarter-2026-gross-profit-up-22-as-cash-app-reaches-60-million-active-users/"
+    }
+   ]
+  },
   "a-broadcom": {
    "zeile": "Am 9. Dezember kamen die letzten Quartalszahlen.",
    "zuletzt": "Am 9. Dezember meldete Broadcom 97 Prozent mehr Umsatz für das Quartal bis Anfang November. Der Umsatz mit KI-Chips wuchs besonders stark. Die Dividende wurde erhöht.",
@@ -3449,6 +3635,16 @@
     {
      "name": "Broadcom, Quartalszahlen (Englisch)",
      "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+    }
+   ]
+  },
+  "a-cisco": {
+   "zeile": "Im November kamen Zahlen mit deutlich mehr Umsatz.",
+   "zuletzt": "Am 12. November meldete Cisco für August bis Oktober 24 Prozent mehr Umsatz. Vor allem Technik für Netzwerke war gefragt, auch für KI-Rechenzentren.",
+   "quellen": [
+    {
+     "name": "Cisco, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000858877/000085887726000170/exhibit991pressrelease-q1f.htm"
     }
    ]
   },
@@ -3467,6 +3663,56 @@
     {
      "name": "Coca-Cola, Mitteilungen (Englisch)",
      "url": "https://investors.coca-colacompany.com/news-events/press-releases?page=1&year=2026"
+    }
+   ]
+  },
+  "a-coinbase": {
+   "zeile": "Im Sommerquartal deutlich weniger Umsatz.",
+   "zuletzt": "Ende Oktober meldete Coinbase für das Sommerquartal 35 Prozent weniger Umsatz. Der Gewinn stieg trotzdem, weil eigene Kryptowährungen mehr wert waren.",
+   "quellen": [
+    {
+     "name": "BTC-ECHO, Quartalszahlen",
+     "url": "https://www.btc-echo.de/news/coinbase-aktie-tief-im-minus-so-liefen-die-geschaefte-im-dritten-quartal-240180/"
+    }
+   ]
+  },
+  "a-crowdstrike": {
+   "zeile": "Die Firma will den Konkurrenten Zscaler kaufen.",
+   "zuletzt": "Am 23. November meldete CrowdStrike 28 Prozent mehr Umsatz. Am selben Tag wurde bekannt: Die Firma will Zscaler kaufen und mit eigenen Aktien bezahlen.",
+   "quellen": [
+    {
+     "name": "CrowdStrike, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm"
+    }
+   ]
+  },
+  "a-dwave": {
+   "zeile": "Ruhig. Die letzten Zahlen kamen im November.",
+   "zuletzt": "Am 10. November meldete D-Wave für das Sommerquartal 21 Prozent mehr Umsatz. Es waren 4,5 Millionen Dollar. Der Verlust war mit 48 Millionen Dollar viel größer.",
+   "quellen": [
+    {
+     "name": "D-Wave, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000180/qbts-20261110xexx991.htm"
+    }
+   ]
+  },
+  "a-hims": {
+   "zeile": "Im Sommerquartal mehr Umsatz, aber ein Verlust.",
+   "zuletzt": "Am 9. November meldete die Firma 49 Prozent mehr Umsatz für das Sommerquartal. Unterm Strich stand ein Verlust. Im Jahr davor war es ein Gewinn.",
+   "quellen": [
+    {
+     "name": "Hims & Hers, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001773751/000177375126000242/hims-20260930x8xkearningsr.htm"
+    }
+   ]
+  },
+  "a-ibm": {
+   "zeile": "Ruhig. Die letzten Zahlen kamen im Oktober.",
+   "zuletzt": "Am 21. Oktober meldete IBM für Juli bis September 5 Prozent mehr Umsatz. Software wuchs um 8 Prozent, die Beratung blieb gleich.",
+   "quellen": [
+    {
+     "name": "IBM, Quartalszahlen (Englisch)",
+     "url": "https://www.morningstar.com/news/pr-newswire/20261021ny77930/ibm-releases-third-quarter-results"
     }
    ]
   },
@@ -3495,6 +3741,36 @@
     {
      "name": "J&J bei Morningstar (Englisch)",
      "url": "https://www.morningstar.com/news/business-wire/20261214605714/johnson-johnson-announces-executive-committee-retirements-and-appointments"
+    }
+   ]
+  },
+  "a-jpmorgan": {
+   "zeile": "Ruhig. Die letzten Zahlen kamen im Oktober.",
+   "zuletzt": "Am 13. Oktober meldete die Bank für Juli bis September 8 Prozent mehr Einnahmen und einen Gewinn von gut 15 Milliarden Dollar.",
+   "quellen": [
+    {
+     "name": "Pulse 2.0, Quartalszahlen (Englisch)",
+     "url": "https://pulse2.com/jpmorgan-chase-q3-2026-results"
+    }
+   ]
+  },
+  "a-linde": {
+   "zeile": "Ruhig. Die letzten Zahlen kamen im Oktober.",
+   "zuletzt": "Am 29. Oktober meldete Linde für Juli bis September 9 Prozent mehr Umsatz.",
+   "quellen": [
+    {
+     "name": "Linde, Dividende (Englisch)",
+     "url": "https://www.investegate.co.uk/announcement/eqs/linde--0m2b/eqs-news-linde-declares-dividend-in-third-qu-/9692145"
+    }
+   ]
+  },
+  "a-mainstreet": {
+   "zeile": "Ruhig. Die letzten Zahlen kamen im November.",
+   "zuletzt": "Am 5. November meldete Main Street für Juli bis September 2 Prozent mehr Erträge.",
+   "quellen": [
+    {
+     "name": "Main Street, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001396440/000139644026000156/main-q32026xearningsreleas.htm"
     }
    ]
   },
@@ -3545,6 +3821,17 @@
     {
      "name": "Jorgai, Nasdaq-100 (Englisch)",
      "url": "https://jorgai.com/blog/nasdaq-100-changes-december-2026"
+    }
+   ]
+  },
+  "a-micron": {
+   "zeile": "Am 17. Dezember kamen Zahlen mit sehr viel mehr Umsatz.",
+   "zuletzt": "Am 17. Dezember meldete Micron für das Quartal bis Anfang Dezember mehr als vier Mal so viel Umsatz wie im Jahr davor. Als Grund nannte die Firma die Nachfrage durch KI.",
+   "vielLos": true,
+   "quellen": [
+    {
+     "name": "Micron, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
     }
    ]
   },
@@ -3608,6 +3895,16 @@
     {
      "name": "infranken.de",
      "url": "https://www.infranken.de/ueberregional/newsticker-national/netzwelt/bei-nvidia-notfallteam-statt-fixer-nachfolgeregelung-geplant-art-6420626"
+    }
+   ]
+  },
+  "a-oracle": {
+   "zeile": "Am 14. Dezember kamen die letzten Quartalszahlen.",
+   "zuletzt": "Am 14. Dezember meldete Oracle 38 Prozent mehr Umsatz. Das Geschäft mit der Cloud wuchs um 80 Prozent. Neue Verträge gibt es unter anderem mit Google und Meta.",
+   "quellen": [
+    {
+     "name": "Oracle, Quartalszahlen (Englisch)",
+     "url": "https://oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14"
     }
    ]
   },
@@ -3683,6 +3980,10 @@
     }
    ]
   },
+  "a-plugpower": {
+   "zeile": "Ruhig. Die letzten Zahlen kamen im November.",
+   "zuletzt": "Am 9. November meldete Plug Power für das Sommerquartal rund 13 Prozent mehr Umsatz. Ein Gewinn entstand vor allem durch Buchungen, bei denen kein Geld floss."
+  },
   "a-pg": {
    "zeile": "Ruhig. Die nächsten Zahlen kommen am 22. Januar.",
    "zuletzt": "Am 22. Oktober meldete die Firma 4 Prozent mehr Umsatz für Juli bis September. Am 18. Dezember nannte sie den 22. Januar 2027 als Termin für die nächsten Zahlen.",
@@ -3715,6 +4016,55 @@
     }
    ]
   },
+  "a-salesforce": {
+   "zeile": "Am 2. Dezember kamen die letzten Quartalszahlen.",
+   "zuletzt": "Am 2. Dezember meldete Salesforce für August bis Oktober 13 Prozent mehr Umsatz."
+  },
+  "a-servicenow": {
+   "zeile": "Ruhig. Die letzten Zahlen kamen im Oktober.",
+   "zuletzt": "Am 28. Oktober meldete ServiceNow für Juli bis September 20,5 Prozent mehr Umsatz."
+  },
+  "a-solventum": {
+   "zeile": "Ruhig. Die letzten Zahlen kamen im November.",
+   "zuletzt": "Am 5. November meldete Solventum für das Sommerquartal 7 Prozent weniger Umsatz. Viele Kunden hatten schon vorher bestellt, weil die Firma ihre Software umstellte.",
+   "quellen": [
+    {
+     "name": "Solventum, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001964738/000196473826000055/q32026-8kerexx991.htm"
+    }
+   ]
+  },
+  "a-spacex": {
+   "zeile": "Starship: Erstmals kamen beide Raketenstufen heil zurück.",
+   "zuletzt": "Bei einem Testflug kurz vor Weihnachten wurden erstmals beide Stufen der Rakete Starship wieder aufgefangen. Am 20. Oktober meldete SpaceX für das Sommerquartal deutlich mehr Umsatz und einen Gewinn.",
+   "vielLos": true,
+   "quellen": [
+    {
+     "name": "Axios, Quartalszahlen (Englisch)",
+     "url": "https://axios.com/2026/10/20/spacex-earnings-ai-elon-musk"
+    }
+   ]
+  },
+  "a-starbucks": {
+   "zeile": "Ruhig. Die letzten Zahlen kamen im Oktober.",
+   "zuletzt": "Am 29. Oktober meldete Starbucks 4 Prozent weniger Umsatz. Das lag vor allem daran, dass die Filialen in China nun mit einem Partner laufen. In bestehenden Filialen stieg der Umsatz um 7,2 Prozent.",
+   "quellen": [
+    {
+     "name": "Starbucks, Jahreszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000829224/000082922426000154/sbux-09272026xearningsrele.htm"
+    }
+   ]
+  },
+  "a-strategy": {
+   "zeile": "Der Kurs hängt stark am Bitcoin.",
+   "zuletzt": "Am 29. Oktober meldete Strategy die Zahlen für das Sommerquartal. Die Firma besaß da rund 848.500 Bitcoin. Der Umsatz mit Software und Diensten sank um 3 Prozent.",
+   "quellen": [
+    {
+     "name": "Strategy, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000105044626000047/mstr-20261029x8kxex9912.htm"
+    }
+   ]
+  },
   "a-tesla": {
    "zeile": "Der Fahrassistent ist jetzt in Deutschland anerkannt.",
    "zuletzt": "Deutschland erkennt den Fahrassistenten seit dem 22. Dezember an. Von Juli bis September lieferte Tesla 486.532 Autos aus, etwas weniger als ein Jahr davor.",
@@ -3736,6 +4086,16 @@
     {
      "name": "UnitedHealth, Quartalszahlen (Englisch)",
      "url": "https://www.sec.gov/Archives/edgar/data/0000731766/000073176626000255/earningsrelease3q26unh.htm"
+    }
+   ]
+  },
+  "a-verizon": {
+   "zeile": "Ruhig. Die letzten Zahlen kamen im Oktober.",
+   "zuletzt": "Am 26. Oktober meldete Verizon für Juli bis September 1,5 Prozent mehr Umsatz. Es kamen mehr Verträge für Handy und Internet dazu.",
+   "quellen": [
+    {
+     "name": "Verizon, Quartalszahlen (Englisch)",
+     "url": "https://verizon.com/about/news/verizon-delivers-another-record-breaking-quarter"
     }
    ]
   },
@@ -3776,6 +4136,30 @@
   "a-byd": {
    "zeile": "Im November rund 500.000 Fahrzeuge verkauft.",
    "zuletzt": "Im November verkaufte BYD 500.170 Fahrzeuge mit Elektro- oder Hybridantrieb, 4,2 Prozent mehr als ein Jahr davor. Die Exporte stiegen um 31 Prozent. Das wurde Anfang Dezember bekannt."
+  },
+  "a-droneshield": {
+   "zeile": "Ende November neue Aufträge aus den USA.",
+   "zuletzt": "Am 30. November meldete DroneShield neue Aufträge aus den USA. Bestellt wurde über einen Marktplatz des US-Verteidigungsministeriums für Drohnenabwehr.",
+   "quellen": [
+    {
+     "name": "Kalkine, Aufträge (Englisch)",
+     "url": "https://kalkine.com.au/news/technology/why-droneshield-asxdro-is-in-the-spotlight-after-new-us-counter-drone-orders-through-a-pentagon-marketplace"
+    }
+   ]
+  },
+  "a-tencent": {
+   "zeile": "Im Sommerquartal mehr Umsatz, etwas weniger Gewinn.",
+   "zuletzt": "Am 18. November wurde bekannt: Der Umsatz stieg im Sommerquartal um 8 Prozent. Der bereinigte Gewinn sank um 6 Prozent. Tencent gibt sehr viel Geld für KI aus."
+  },
+  "a-tsmc": {
+   "zeile": "Im November deutlich mehr Umsatz als im Jahr davor.",
+   "zuletzt": "Am 10. Dezember meldete TSMC für November 63,5 Prozent mehr Umsatz als im Jahr davor. Gegenüber Oktober waren es 4,3 Prozent weniger.",
+   "quellen": [
+    {
+     "name": "TSMC, Umsatz im November (Englisch)",
+     "url": "https://pr.tsmc.com/english/news/3361"
+    }
+   ]
   },
   "a-xiaomi": {
    "zeile": "Im Sommerquartal weniger Umsatz und deutlich weniger Gewinn.",

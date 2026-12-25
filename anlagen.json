@@ -3268,6 +3268,73 @@
    ]
   },
   {
+   "id": "a-commerzbank",
+   "gruppe": "aktie-de",
+   "titel": "Commerzbank",
+   "bei": "bei der Commerzbank",
+   "kurz": "Einzelne Aktie, Bank aus Frankfurt",
+   "suche": "commerzbank cbk coba bank frankfurt comdirect unicredit",
+   "themen": [
+    "banken"
+   ],
+   "kennungen": [
+    {
+     "name": "Commerzbank",
+     "isin": "DE000CBK1001",
+     "wkn": "CBK100",
+     "kuerzel": [
+      "CBK"
+     ]
+    }
+   ],
+   "was": "Die Commerzbank ist eine große deutsche Bank aus Frankfurt. Zu ihr gehört auch die Marke comdirect.",
+   "drin": "Geld kommt aus Konten, Krediten und Gebühren. Kunden sind Privatleute und viele deutsche Firmen.",
+   "ausschuettung": "Die Commerzbank zahlte zuletzt eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Zinsen und Kreditausfälle wirken direkt auf den Gewinn. Dazu kommt der Streit um die Übernahme. Du hast damit nur eine Firma. Läuft es dort schlecht, gleicht das keine andere aus.",
+   "quellen": [
+    {
+     "name": "t-online, Commerzbank",
+     "url": "https://www.t-online.de/finanzen/aktuelles/id_101588782/commerzbank-vorstaende-geben-unicredit-druck-nach.html"
+    },
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/DE000CBK1001"
+    }
+   ]
+  },
+  {
+   "id": "a-daimlertruck",
+   "gruppe": "aktie-de",
+   "titel": "Daimler Truck",
+   "bei": "bei Daimler Truck",
+   "kurz": "Einzelne Aktie, Lastwagen und Busse",
+   "suche": "daimler truck dtg lkw lastwagen bus mercedes freightliner nutzfahrzeuge",
+   "themen": [
+    "auto",
+    "industrie"
+   ],
+   "kennungen": [
+    {
+     "name": "Daimler Truck",
+     "isin": "DE000DTR0CK8",
+     "wkn": "DTR0CK",
+     "kuerzel": [
+      "DTG"
+     ]
+    }
+   ],
+   "was": "Daimler Truck baut Lastwagen und Busse, zum Beispiel von Mercedes-Benz. Früher gehörte die Firma zum Daimler-Konzern.",
+   "drin": "Das Geld kommt aus dem Verkauf von Lastwagen und Bussen. Nordamerika ist besonders wichtig. Dazu kommen Kredite für Kunden.",
+   "ausschuettung": "Daimler Truck zahlte zuletzt eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Speditionen kaufen Lastwagen vor allem, wenn die Wirtschaft läuft. Auch Zölle sind wichtig. Es ist eine einzelne Aktie, also hängt alles an dieser Firma.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/DE000DTR0CK8"
+    }
+   ]
+  },
+  {
    "id": "a-deutschebank",
    "gruppe": "aktie-de",
    "titel": "Deutsche Bank",
@@ -3393,6 +3460,38 @@
     {
      "name": "aktiencheck, Dividende",
      "url": "https://aktiencheck.de/artikel/eon-dividende-2027"
+    }
+   ]
+  },
+  {
+   "id": "a-fresenius",
+   "gruppe": "aktie-de",
+   "titel": "Fresenius",
+   "bei": "bei Fresenius",
+   "kurz": "Einzelne Aktie, Kliniken und Medikamente",
+   "suche": "fresenius fre helios kabi krankenhaus klinik medizin pharma",
+   "themen": [
+    "gesundheit",
+    "pharma"
+   ],
+   "kennungen": [
+    {
+     "name": "Fresenius",
+     "isin": "DE000FRE5EN2",
+     "wkn": "FRE5EN",
+     "kuerzel": [
+      "FRE"
+     ]
+    }
+   ],
+   "was": "Fresenius ist ein Gesundheitskonzern aus Deutschland. Zu ihm gehören die Helios-Kliniken und die Medizinfirma Kabi.",
+   "drin": "Das Geld kommt aus Krankenhäusern und aus Medikamenten, Infusionen und Geräten für Kliniken.",
+   "ausschuettung": "Fresenius zahlte zuletzt eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Was Kliniken bekommen, regelt oft die Politik. Auch Löhne und Preise für Medikamente wirken stark. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/DE000FRE5EN2"
     }
    ]
   },
@@ -3564,6 +3663,101 @@
     {
      "name": "aktiencheck, 10. Dezember",
      "url": "https://aktiencheck.de/artikel/munich-re-aktie-gewinnziel-2027-ausblick-bericht-2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "a-porscheag",
+   "gruppe": "aktie-de",
+   "titel": "Porsche AG",
+   "bei": "bei der Porsche AG",
+   "kurz": "Einzelne Aktie, Sportwagen",
+   "suche": "porsche ag p911 911 sportwagen auto taycan cayenne stuttgart volkswagen vz vorzug",
+   "themen": [
+    "auto",
+    "luxus"
+   ],
+   "kennungen": [
+    {
+     "name": "Porsche AG",
+     "isin": "DE000PAG9113",
+     "wkn": "PAG911",
+     "kuerzel": [
+      "P911"
+     ]
+    }
+   ],
+   "was": "Die Porsche AG baut Sportwagen und Geländewagen, zum Beispiel den 911. Sie gehört zum größten Teil Volkswagen.",
+   "drin": "Das Geld kommt vor allem aus dem Verkauf der Autos. Dazu kommen Reparaturen, Teile und Kredite für Kunden.",
+   "ausschuettung": "Die Porsche AG zahlte zuletzt eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Teure Autos verkaufen sich nicht immer gleich gut. Auch China und Zölle in den USA wirken stark. Verwechsle die Aktie nicht mit der Porsche SE. Du hast damit nur eine Firma. Läuft es dort schlecht, gleicht das keine andere aus.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/DE000PAG9113"
+    }
+   ]
+  },
+  {
+   "id": "a-porschese",
+   "gruppe": "aktie-de",
+   "titel": "Porsche SE",
+   "bei": "bei der Porsche SE",
+   "kurz": "Einzelne Aktie, großer Eigentümer von Volkswagen",
+   "suche": "porsche se holding automobil pah3 beteiligung stuttgart",
+   "themen": [
+    "auto"
+   ],
+   "kennungen": [
+    {
+     "name": "Porsche SE",
+     "isin": "DE000PAH0038",
+     "wkn": "PAH003",
+     "kuerzel": [
+      "PAH3"
+     ]
+    }
+   ],
+   "was": "Die Porsche SE heißt genau Porsche Automobil Holding SE. Sie baut selbst keine Autos. Ihr gehört ein großer Teil von Volkswagen.",
+   "drin": "Was die Firma verdient, hängt vor allem von Volkswagen ab. Dort hält sie knapp ein Drittel.",
+   "ausschuettung": "Die Porsche SE zahlte zuletzt eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Geht es Volkswagen schlecht, trifft das auch diese Aktie. Verwechsle sie nicht mit der Porsche AG, die Sportwagen baut. Es ist eine einzelne Aktie, also hängt alles an dieser Firma.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/DE000PAH0038"
+    }
+   ]
+  },
+  {
+   "id": "a-renk",
+   "gruppe": "aktie-de",
+   "titel": "RENK",
+   "bei": "bei RENK",
+   "kurz": "Einzelne Aktie, Getriebe für Panzer und Schiffe",
+   "suche": "renk group r3nk ruestung getriebe panzer augsburg verteidigung",
+   "themen": [
+    "ruestung",
+    "industrie"
+   ],
+   "kennungen": [
+    {
+     "name": "RENK",
+     "isin": "DE000RENK730",
+     "wkn": "RENK73",
+     "kuerzel": [
+      "R3NK"
+     ]
+    }
+   ],
+   "was": "RENK kommt aus Augsburg und baut Getriebe und Antriebe, zum Beispiel für Panzer und Schiffe.",
+   "drin": "Das meiste Geld kommt aus Aufträgen von Armeen. Dazu kommt Technik für die Industrie.",
+   "ausschuettung": "RENK zahlte zuletzt eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Aufträge hängen an der Politik und kommen in großen Schritten. Nachrichten über Krieg und Frieden bewegen den Kurs. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/DE000RENK730"
     }
    ]
   },
@@ -3964,6 +4158,73 @@
    ]
   },
   {
+   "id": "a-magnum",
+   "gruppe": "aktie-eu",
+   "titel": "Magnum Ice Cream",
+   "bei": "bei Magnum",
+   "kurz": "Einzelne Aktie, Eis von Magnum bis Cornetto",
+   "suche": "magnum ice cream micc 7rm tmicc eis langnese ben jerrys cornetto unilever",
+   "themen": [
+    "konsum"
+   ],
+   "kennungen": [
+    {
+     "name": "Magnum Ice Cream",
+     "isin": "NL0015002MS2",
+     "wkn": "A41NML",
+     "kuerzel": [
+      "MICC",
+      "7RM"
+     ]
+    }
+   ],
+   "was": "Die Magnum Ice Cream Company verkauft Eis. Früher gehörte sie zu Unilever. Heute ist sie eine eigene Firma.",
+   "drin": "Bekannte Marken sind Magnum, Cornetto und Ben & Jerry’s. Dazu kommen viele regionale Marken.",
+   "ausschuettung": "Zur Dividende, also zur Auszahlung vom Gewinn, haben wir keine klare Angabe gefunden.",
+   "schwankt": "Ein warmer Sommer hilft, ein kühler schadet. Auch die Preise für Milch und Kakao sind wichtig. Es ist eine einzelne Aktie, also hängt alles an dieser Firma.",
+   "quellen": [
+    {
+     "name": "Magnum, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0002071668/000117184326006949/f6k_102926.htm"
+    },
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/NL0015002MS2"
+    }
+   ]
+  },
+  {
+   "id": "a-nel",
+   "gruppe": "aktie-eu",
+   "titel": "Nel ASA",
+   "bei": "bei Nel",
+   "kurz": "Einzelne Aktie, Technik für Wasserstoff",
+   "suche": "nel asa d7g wasserstoff elektrolyse norwegen energie",
+   "themen": [
+    "energie"
+   ],
+   "kennungen": [
+    {
+     "name": "Nel ASA",
+     "isin": "NO0010081235",
+     "wkn": "A0B733",
+     "kuerzel": [
+      "D7G"
+     ]
+    }
+   ],
+   "was": "Nel kommt aus Norwegen und baut Elektrolyseure. Das sind Anlagen, die mit Strom Wasserstoff aus Wasser gewinnen.",
+   "drin": "Das Geld kommt aus dem Verkauf dieser Anlagen. Es gibt zwei Bauarten: eine ältere und eine neuere.",
+   "ausschuettung": "Nel zahlt derzeit keine Dividende, also keinen Teil vom Gewinn an die Aktionäre. Das kann sich ändern.",
+   "schwankt": "Große Aufträge kommen selten und werden oft verschoben. Die Firma macht Verlust, deshalb schwankt der Kurs stark. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/NO0010081235"
+    }
+   ]
+  },
+  {
    "id": "a-nestle",
    "gruppe": "aktie-eu",
    "titel": "Nestlé",
@@ -4029,6 +4290,39 @@
     {
      "name": "StockAnalysis (Englisch)",
      "url": "https://stockanalysis.com/quote/cph/NOVO.B/dividend"
+    }
+   ]
+  },
+  {
+   "id": "a-riotinto",
+   "gruppe": "aktie-eu",
+   "titel": "Rio Tinto",
+   "bei": "bei Rio Tinto",
+   "kurz": "Einzelne Aktie, Bergbau, vor allem Eisenerz",
+   "suche": "rio tinto rio1 bergbau eisenerz kupfer aluminium rohstoffe australien grossbritannien",
+   "kennungen": [
+    {
+     "name": "Rio Tinto",
+     "isin": "GB0007188757",
+     "wkn": "852147",
+     "kuerzel": [
+      "RIO",
+      "RIO1"
+     ]
+    }
+   ],
+   "was": "Rio Tinto ist einer der größten Bergbaukonzerne der Welt. Er baut Rohstoffe ab, vor allem in Australien.",
+   "drin": "Am wichtigsten ist Eisenerz, daraus wird Stahl. Dazu kommen Kupfer, Aluminium und Lithium.",
+   "ausschuettung": "Rio Tinto zahlte zuletzt eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Der Gewinn hängt an den Preisen für Rohstoffe. Baut China weniger, sinkt oft der Preis für Eisenerz. Du hast damit nur eine Firma. Läuft es dort schlecht, gleicht das keine andere aus.",
+   "quellen": [
+    {
+     "name": "Rio Tinto, Bericht (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000863064/000086306426000041/ex1prodresults.htm"
+    },
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/GB0007188757"
     }
    ]
   },
@@ -4129,6 +4423,75 @@
    ]
   },
   {
+   "id": "a-abbvie",
+   "gruppe": "aktie-us",
+   "titel": "AbbVie",
+   "bei": "bei AbbVie",
+   "kurz": "Einzelne Aktie, Medikamente",
+   "suche": "abbvie abbv 4ab pharma humira skyrizi rinvoq botox medikamente usa",
+   "themen": [
+    "pharma",
+    "gesundheit"
+   ],
+   "kennungen": [
+    {
+     "name": "AbbVie",
+     "isin": "US00287Y1091",
+     "wkn": "A1J84E",
+     "kuerzel": [
+      "ABBV",
+      "4AB"
+     ]
+    }
+   ],
+   "was": "AbbVie ist eine Pharmafirma aus den USA. Sie stellt Medikamente her, zum Beispiel gegen Entzündungen und Krebs.",
+   "drin": "Am meisten Geld bringt Skyrizi, ein Mittel gegen Entzündungen. Das ältere Mittel Humira verliert an Bedeutung.",
+   "ausschuettung": "AbbVie zahlt vier Mal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Läuft der Schutz für ein Medikament aus, dürfen andere es nachbauen. Auch Studien und Preisregeln bewegen den Kurs. Es ist eine einzelne Aktie, also hängt alles an dieser Firma.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US00287Y1091"
+    }
+   ]
+  },
+  {
+   "id": "a-adobe",
+   "gruppe": "aktie-us",
+   "titel": "Adobe",
+   "bei": "bei Adobe",
+   "kurz": "Einzelne Aktie, Programme für Bilder und PDF",
+   "suche": "adobe adbe adb photoshop pdf acrobat illustrator software bilder design usa",
+   "themen": [
+    "software"
+   ],
+   "kennungen": [
+    {
+     "name": "Adobe",
+     "isin": "US00724F1012",
+     "wkn": "871981",
+     "kuerzel": [
+      "ADBE",
+      "ADB"
+     ]
+    }
+   ],
+   "was": "Adobe ist eine Softwarefirma aus den USA. Bekannt sind Photoshop für Bilder und Acrobat für PDF-Dateien.",
+   "drin": "Das Geld kommt vor allem aus Abos. Kunden sind Menschen in kreativen Berufen, Büros und große Firmen.",
+   "ausschuettung": "Adobe zahlt derzeit keine Dividende, also keinen Teil vom Gewinn an die Aktionäre. Das kann sich ändern.",
+   "schwankt": "Künstliche Intelligenz kann Bilder und Texte erzeugen. Ob das Adobe nützt oder schadet, wird viel diskutiert und bewegt den Kurs. Du hast damit nur eine Firma. Läuft es dort schlecht, gleicht das keine andere aus.",
+   "quellen": [
+    {
+     "name": "Adobe, Jahreszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm"
+    },
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US00724F1012"
+    }
+   ]
+  },
+  {
    "id": "a-alphabet",
    "gruppe": "aktie-us",
    "titel": "Alphabet",
@@ -4161,6 +4524,38 @@
     {
      "name": "FourWeekMBA (Englisch)",
      "url": "https://fourweekmba.com/ai-which-ai-stocks-pay-dividends-13-of-20-ibm-yields-2-4/"
+    }
+   ]
+  },
+  {
+   "id": "a-altria",
+   "gruppe": "aktie-us",
+   "titel": "Altria",
+   "bei": "bei Altria",
+   "kurz": "Einzelne Aktie, Tabak, Marlboro in den USA",
+   "suche": "altria mo phm7 marlboro tabak zigaretten rauchen philip morris usa",
+   "themen": [
+    "konsum"
+   ],
+   "kennungen": [
+    {
+     "name": "Altria",
+     "isin": "US02209S1033",
+     "wkn": "200417",
+     "kuerzel": [
+      "MO",
+      "PHM7"
+     ]
+    }
+   ],
+   "was": "Altria ist eine Tabakfirma aus den USA. Dort verkauft sie die Zigaretten der Marke Marlboro.",
+   "drin": "Das Geld kommt vor allem aus Zigaretten. Dazu kommen Produkte ohne Rauch.",
+   "ausschuettung": "Altria zahlt vier Mal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Immer weniger Menschen in den USA rauchen Zigaretten. Steuern, Verbote und große Käufe bewegen den Kurs. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US02209S1033"
     }
    ]
   },
@@ -4258,6 +4653,38 @@
    ]
   },
   {
+   "id": "a-att",
+   "gruppe": "aktie-us",
+   "titel": "AT&T",
+   "bei": "bei AT&T",
+   "kurz": "Einzelne Aktie, Telefon und Internet in den USA",
+   "suche": "at&t att at und t soba telefon handy internet glasfaser telekom usa",
+   "themen": [
+    "telekom"
+   ],
+   "kennungen": [
+    {
+     "name": "AT&T",
+     "isin": "US00206R1023",
+     "wkn": "A0HL9Z",
+     "kuerzel": [
+      "T",
+      "SOBA"
+     ]
+    }
+   ],
+   "was": "AT&T ist eine Telefonfirma aus den USA. Sie bietet Mobilfunk und Internet an.",
+   "drin": "Das Geld kommt aus Handyverträgen, Internet über Glasfaser und dem Verkauf von Geräten.",
+   "ausschuettung": "AT&T zahlt vier Mal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Netze kosten viel Geld, oft auf Kredit. Deshalb wirken auch die Zinsen. Der Kampf um Kunden ist hart. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US00206R1023"
+    }
+   ]
+  },
+  {
    "id": "a-berkshire",
    "gruppe": "aktie-us",
    "titel": "Berkshire Hathaway",
@@ -4287,6 +4714,67 @@
     {
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US0846707026"
+    }
+   ]
+  },
+  {
+   "id": "a-blackrock",
+   "gruppe": "aktie-us",
+   "titel": "BlackRock",
+   "bei": "bei BlackRock",
+   "kurz": "Einzelne Aktie, verwaltet Geld, auch iShares-ETFs",
+   "suche": "blackrock black rock blk uu2 ishares etf vermoegensverwalter fonds usa",
+   "kennungen": [
+    {
+     "name": "BlackRock",
+     "isin": "US09290D1019",
+     "wkn": "A40PW4",
+     "kuerzel": [
+      "BLK",
+      "UU2"
+     ]
+    }
+   ],
+   "was": "BlackRock kommt aus den USA und verwaltet Geld für andere. Zur Firma gehören auch die ETFs mit dem Namen iShares.",
+   "drin": "Das Geld kommt vor allem aus Gebühren. Je mehr Geld die Firma verwaltet, desto mehr nimmt sie ein.",
+   "ausschuettung": "BlackRock zahlte zuletzt eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Fallen die Börsen, sinkt auch der Wert des verwalteten Geldes. Dann gibt es weniger Gebühren. Die Aktie ist etwas anderes als ein ETF von iShares. Du hast damit nur eine Firma. Läuft es dort schlecht, gleicht das keine andere aus.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US09290D1019"
+    }
+   ]
+  },
+  {
+   "id": "a-block",
+   "gruppe": "aktie-us",
+   "titel": "Block",
+   "bei": "bei Block",
+   "kurz": "Einzelne Aktie, Bezahlen per App und Kasse",
+   "suche": "block square xyz sq3 cash app bezahlen zahlung tidal usa",
+   "themen": [
+    "zahlung"
+   ],
+   "kennungen": [
+    {
+     "name": "Block",
+     "isin": "US8522341036",
+     "wkn": "A143D6",
+     "kuerzel": [
+      "XYZ",
+      "SQ3"
+     ]
+    }
+   ],
+   "was": "Block hieß früher Square und kommt aus den USA. Zur Firma gehören Kassen für Läden und die Bezahl-App Cash App.",
+   "drin": "Geld kommt aus Gebühren beim Bezahlen und aus Diensten rund um die Cash App.",
+   "ausschuettung": "Block zahlt derzeit keine Dividende, also keinen Teil vom Gewinn an die Aktionäre. Das kann sich ändern.",
+   "schwankt": "Wie viel Menschen ausgeben, wirkt direkt auf die Einnahmen. Es gibt viele andere Bezahldienste. Du hast damit nur eine Firma. Läuft es dort schlecht, gleicht das keine andere aus.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US8522341036"
     }
    ]
   },
@@ -4325,6 +4813,38 @@
    ]
   },
   {
+   "id": "a-cisco",
+   "gruppe": "aktie-us",
+   "titel": "Cisco",
+   "bei": "bei Cisco",
+   "kurz": "Einzelne Aktie, Technik für Netzwerke",
+   "suche": "cisco systems csco cis netzwerk router webex internet technik usa",
+   "themen": [
+    "tech"
+   ],
+   "kennungen": [
+    {
+     "name": "Cisco",
+     "isin": "US17275R1023",
+     "wkn": "878841",
+     "kuerzel": [
+      "CSCO",
+      "CIS"
+     ]
+    }
+   ],
+   "was": "Cisco ist eine Technikfirma aus den USA. Ihre Geräte verbinden Computer in Firmen und Rechenzentren zu Netzwerken.",
+   "drin": "Das meiste Geld kommt aus Geräten für Netzwerke. Dazu kommen Software für Sicherheit und Dienste.",
+   "ausschuettung": "Cisco zahlt vier Mal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Wenn Firmen weniger in Technik stecken, spürt Cisco das schnell. Du hast damit nur eine Firma. Läuft es dort schlecht, gleicht das keine andere aus.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US17275R1023"
+    }
+   ]
+  },
+  {
    "id": "a-cocacola",
    "gruppe": "aktie-us",
    "titel": "Coca-Cola",
@@ -4357,6 +4877,166 @@
     {
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/Coca-Cola-Aktie-US1912161007"
+    }
+   ]
+  },
+  {
+   "id": "a-coinbase",
+   "gruppe": "aktie-us",
+   "titel": "Coinbase",
+   "bei": "bei Coinbase",
+   "kurz": "Einzelne Aktie, Handelsplatz für Kryptowährungen",
+   "suche": "coinbase coin 1qz krypto bitcoin boerse handelsplatz ethereum usa",
+   "themen": [
+    "krypto"
+   ],
+   "kennungen": [
+    {
+     "name": "Coinbase",
+     "isin": "US19260Q1076",
+     "wkn": "A2QP7J",
+     "kuerzel": [
+      "COIN",
+      "1QZ"
+     ]
+    }
+   ],
+   "was": "Coinbase ist eine Firma aus den USA. Auf ihrer Plattform handeln Menschen und Firmen mit Bitcoin und anderen Kryptowährungen.",
+   "drin": "Das Geld kommt aus Gebühren für den Handel und aus Diensten rund um digitale Münzen, die dem Dollar folgen.",
+   "ausschuettung": "Coinbase zahlt derzeit keine Dividende, also keinen Teil vom Gewinn an die Aktionäre. Das kann sich ändern.",
+   "schwankt": "Steigen oder fallen Bitcoin und Co. stark, ändert sich auch der Handel. Dazu kommen neue Gesetze. Es ist eine einzelne Aktie, also hängt alles an dieser Firma.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US19260Q1076"
+    }
+   ]
+  },
+  {
+   "id": "a-crowdstrike",
+   "gruppe": "aktie-us",
+   "titel": "CrowdStrike",
+   "bei": "bei CrowdStrike",
+   "kurz": "Einzelne Aktie, Schutz vor Hackern",
+   "suche": "crowdstrike crwd 45c crowd strike sicherheit cyber hacker falcon software zscaler usa",
+   "themen": [
+    "software"
+   ],
+   "kennungen": [
+    {
+     "name": "CrowdStrike",
+     "isin": "US22788C1053",
+     "wkn": "A2PK2R",
+     "kuerzel": [
+      "CRWD",
+      "45C"
+     ]
+    }
+   ],
+   "was": "CrowdStrike ist eine Firma aus den USA. Ihre Software schützt Computer und Daten von Firmen vor Angriffen aus dem Netz.",
+   "drin": "Das Geld kommt fast ganz aus Abos für die Schutzsoftware Falcon.",
+   "ausschuettung": "CrowdStrike zahlt derzeit keine Dividende, also keinen Teil vom Gewinn an die Aktionäre. Das kann sich ändern.",
+   "schwankt": "Neue Angriffe, eigene Pannen und große Käufe können den Kurs stark bewegen. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US22788C1053"
+    }
+   ]
+  },
+  {
+   "id": "a-dwave",
+   "gruppe": "aktie-us",
+   "titel": "D-Wave Quantum",
+   "bei": "bei D-Wave",
+   "kurz": "Einzelne Aktie, Quantencomputer",
+   "suche": "d-wave dwave d wave quantum qbts rq0 quantencomputer quanten technik",
+   "themen": [
+    "tech"
+   ],
+   "kennungen": [
+    {
+     "name": "D-Wave Quantum",
+     "isin": "US26740W1099",
+     "wkn": "A3DSV9",
+     "kuerzel": [
+      "QBTS",
+      "RQ0"
+     ]
+    }
+   ],
+   "was": "D-Wave baut Quantencomputer. Diese Rechner arbeiten anders als normale Computer und sollen besondere Aufgaben lösen.",
+   "drin": "Geld kommt aus dem Verkauf der Rechner, aus dem Zugang über das Internet und aus Diensten. Noch ist der Umsatz klein.",
+   "ausschuettung": "D-Wave zahlt derzeit keine Dividende, also keinen Teil vom Gewinn an die Aktionäre. Das kann sich ändern.",
+   "schwankt": "Die Technik ist jung, und die Firma macht Verlust. Der Kurs lebt stark von Erwartungen. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US26740W1099"
+    }
+   ]
+  },
+  {
+   "id": "a-hims",
+   "gruppe": "aktie-us",
+   "titel": "Hims & Hers",
+   "bei": "bei Hims & Hers",
+   "kurz": "Einzelne Aktie, Arzt und Medikamente online",
+   "suche": "hims hers hims & hers him 82w gesundheit abnehmen online apotheke telemedizin usa",
+   "themen": [
+    "gesundheit"
+   ],
+   "kennungen": [
+    {
+     "name": "Hims & Hers",
+     "isin": "US4330001060",
+     "wkn": "A2QMYY",
+     "kuerzel": [
+      "HIMS",
+      "82W"
+     ]
+    }
+   ],
+   "was": "Hims & Hers kommt aus den USA. Über das Internet bekommt man dort Beratung und Mittel für die Gesundheit.",
+   "drin": "Das Geld kommt vor allem aus Abos für Mittel und Behandlungen.",
+   "ausschuettung": "Hims & Hers zahlt derzeit keine Dividende, also keinen Teil vom Gewinn an die Aktionäre. Das kann sich ändern.",
+   "schwankt": "Regeln für Medikamente und der Wettbewerb im Netz bewegen den Kurs stark. Du hast damit nur eine Firma. Läuft es dort schlecht, gleicht das keine andere aus.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US4330001060"
+    }
+   ]
+  },
+  {
+   "id": "a-ibm",
+   "gruppe": "aktie-us",
+   "titel": "IBM",
+   "bei": "bei IBM",
+   "kurz": "Einzelne Aktie, Software, Beratung und Rechner",
+   "suche": "ibm international business machines software beratung grossrechner quanten red hat usa",
+   "themen": [
+    "software",
+    "tech"
+   ],
+   "kennungen": [
+    {
+     "name": "IBM",
+     "isin": "US4592001014",
+     "wkn": "851399",
+     "kuerzel": [
+      "IBM"
+     ]
+    }
+   ],
+   "was": "IBM ist eine der ältesten Technikfirmen der USA. Heute bietet sie vor allem Software und Beratung für Firmen an.",
+   "drin": "Am meisten Geld bringt Software. Danach folgen Beratung und große Rechner für Firmen.",
+   "ausschuettung": "IBM zahlt vier Mal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Große Kunden verschieben Aufträge, wenn die Wirtschaft schwächelt. Auch Wechselkurse spielen mit. Es ist eine einzelne Aktie, also hängt alles an dieser Firma.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US4592001014"
     }
    ]
   },
@@ -4423,6 +5103,100 @@
     {
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US4781601046"
+    }
+   ]
+  },
+  {
+   "id": "a-jpmorgan",
+   "gruppe": "aktie-us",
+   "titel": "JPMorgan Chase",
+   "bei": "bei JPMorgan",
+   "kurz": "Einzelne Aktie, Großbank aus den USA",
+   "suche": "jpmorgan jp morgan chase jpm cmc bank usa grossbank",
+   "kennungen": [
+    {
+     "name": "JPMorgan Chase",
+     "isin": "US46625H1005",
+     "wkn": "850628",
+     "kuerzel": [
+      "JPM",
+      "CMC"
+     ]
+    }
+   ],
+   "was": "JPMorgan Chase ist eine Großbank aus den USA. Sie arbeitet für Privatkunden, Firmen und Staaten.",
+   "drin": "Geld kommt aus Konten und Krediten, aus Geschäften für große Firmen und aus der Verwaltung von Vermögen.",
+   "ausschuettung": "JPMorgan zahlt vier Mal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Zinsen, Kreditausfälle und die Stimmung an den Börsen wirken direkt auf den Gewinn. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US46625H1005"
+    }
+   ]
+  },
+  {
+   "id": "a-linde",
+   "gruppe": "aktie-us",
+   "titel": "Linde",
+   "bei": "bei Linde",
+   "kurz": "Einzelne Aktie, Gase für Industrie und Medizin",
+   "suche": "linde lin gase sauerstoff wasserstoff industrie chemie praxair",
+   "themen": [
+    "chemie",
+    "industrie"
+   ],
+   "kennungen": [
+    {
+     "name": "Linde",
+     "isin": "IE000S9YS762",
+     "wkn": "A3D7VW",
+     "kuerzel": [
+      "LIN"
+     ]
+    }
+   ],
+   "was": "Linde ist einer der größten Hersteller von Gasen für Industrie und Medizin, zum Beispiel Sauerstoff. Früher stand die Aktie im DAX.",
+   "drin": "Das meiste Geld kommt aus dem Verkauf von Gasen. Dazu baut Linde Anlagen für andere Firmen.",
+   "ausschuettung": "Linde zahlt vier Mal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Läuft die Industrie schlecht, braucht sie weniger Gase. Auch Energiepreise und Wechselkurse spielen mit. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "Linde, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001707925/000165495426009199/lin_ex991.htm"
+    },
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/IE000S9YS762"
+    }
+   ]
+  },
+  {
+   "id": "a-mainstreet",
+   "gruppe": "aktie-us",
+   "titel": "Main Street Capital",
+   "bei": "bei Main Street Capital",
+   "kurz": "Einzelne Aktie, Geld für kleinere Firmen",
+   "suche": "main street capital main 13m bdc monatliche dividende kredite usa",
+   "kennungen": [
+    {
+     "name": "Main Street Capital",
+     "isin": "US56035L1044",
+     "wkn": "A0X8Y3",
+     "kuerzel": [
+      "MAIN",
+      "13M"
+     ]
+    }
+   ],
+   "was": "Main Street Capital kommt aus den USA. Die Firma gibt kleineren und mittleren Firmen Kredite und beteiligt sich an ihnen.",
+   "drin": "Das Geld kommt vor allem aus Zinsen für die Kredite und aus Erträgen der Beteiligungen.",
+   "ausschuettung": "Main Street zahlt jeden Monat eine Dividende, also einen Teil vom Gewinn. Zuletzt gab es zusätzliche Zahlungen je Quartal. Das kann sich ändern.",
+   "schwankt": "Können Firmen ihre Kredite nicht zurückzahlen, fehlt Geld. Auch die Höhe der Zinsen ist wichtig. Du hast damit nur eine Firma. Läuft es dort schlecht, gleicht das keine andere aus.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US56035L1044"
     }
    ]
   },
@@ -4521,6 +5295,39 @@
     {
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US30303M1027"
+    }
+   ]
+  },
+  {
+   "id": "a-micron",
+   "gruppe": "aktie-us",
+   "titel": "Micron",
+   "bei": "bei Micron",
+   "kurz": "Einzelne Aktie, Speicherchips",
+   "suche": "micron technology mu mte speicher chips halbleiter dram ki arbeitsspeicher usa",
+   "themen": [
+    "chips",
+    "tech"
+   ],
+   "kennungen": [
+    {
+     "name": "Micron",
+     "isin": "US5951121038",
+     "wkn": "869020",
+     "kuerzel": [
+      "MU",
+      "MTE"
+     ]
+    }
+   ],
+   "was": "Micron ist eine Firma aus den USA. Sie stellt Speicherchips her. Darin merken sich Computer und Handys ihre Daten.",
+   "drin": "Das Geld kommt aus dem Verkauf von Speicherchips. Viele davon stecken in Rechenzentren für künstliche Intelligenz, kurz KI.",
+   "ausschuettung": "Micron zahlt vier Mal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Die Preise für Speicherchips steigen und fallen oft stark. Das wirkt direkt auf Umsatz und Gewinn. Du hast damit nur eine Firma. Läuft es dort schlecht, gleicht das keine andere aus.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US5951121038"
     }
    ]
   },
@@ -4657,6 +5464,39 @@
    ]
   },
   {
+   "id": "a-oracle",
+   "gruppe": "aktie-us",
+   "titel": "Oracle",
+   "bei": "bei Oracle",
+   "kurz": "Einzelne Aktie, Software und Rechenzentren",
+   "suche": "oracle orcl orc datenbank cloud software ki rechenzentrum java usa",
+   "themen": [
+    "cloud",
+    "software"
+   ],
+   "kennungen": [
+    {
+     "name": "Oracle",
+     "isin": "US68389X1054",
+     "wkn": "871460",
+     "kuerzel": [
+      "ORCL",
+      "ORC"
+     ]
+    }
+   ],
+   "was": "Oracle ist eine Softwarefirma aus den USA. Bekannt ist sie für Datenbanken, in denen Firmen ihre Daten ordnen und speichern.",
+   "drin": "Inzwischen kommt mehr als die Hälfte vom Umsatz aus der Cloud. Firmen mieten dabei Programme und Rechner über das Internet.",
+   "ausschuettung": "Oracle zahlt vier Mal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Oracle baut große Rechenzentren, und das kostet viel Geld. Ob genug Aufträge kommen, bewegt den Kurs. Es ist eine einzelne Aktie, also hängt alles an dieser Firma.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US68389X1054"
+    }
+   ]
+  },
+  {
    "id": "a-palantir",
    "gruppe": "aktie-us",
    "titel": "Palantir",
@@ -4785,6 +5625,42 @@
    ]
   },
   {
+   "id": "a-plugpower",
+   "gruppe": "aktie-us",
+   "titel": "Plug Power",
+   "bei": "bei Plug Power",
+   "kurz": "Einzelne Aktie, Technik für Wasserstoff",
+   "suche": "plug power plug plun wasserstoff brennstoffzelle energie usa",
+   "themen": [
+    "energie"
+   ],
+   "kennungen": [
+    {
+     "name": "Plug Power",
+     "isin": "US72919P2020",
+     "wkn": "A1JA81",
+     "kuerzel": [
+      "PLUG",
+      "PLUN"
+     ]
+    }
+   ],
+   "was": "Plug Power kommt aus den USA und baut Technik für Wasserstoff. Damit fahren zum Beispiel Gabelstapler in großen Lagern.",
+   "drin": "Das Geld kommt aus Brennstoffzellen, aus Anlagen zur Herstellung von Wasserstoff und aus dem Wasserstoff selbst.",
+   "ausschuettung": "Plug Power zahlt derzeit keine Dividende, also keinen Teil vom Gewinn an die Aktionäre. Das kann sich ändern.",
+   "schwankt": "In den ersten neun Monaten 2026 machte die Firma Verlust. Fördergeld und neue Aufträge bewegen den Kurs stark. Es ist eine einzelne Aktie, also hängt alles an dieser Firma.",
+   "quellen": [
+    {
+     "name": "Plug Power, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001093691/000110465926124487/tm2629363d1_ex99-1.htm"
+    },
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US72919P2020"
+    }
+   ]
+  },
+  {
    "id": "a-pg",
    "gruppe": "aktie-us",
    "titel": "Procter & Gamble",
@@ -4849,6 +5725,211 @@
    ]
   },
   {
+   "id": "a-salesforce",
+   "gruppe": "aktie-us",
+   "titel": "Salesforce",
+   "bei": "bei Salesforce",
+   "kurz": "Einzelne Aktie, Software für Firmen",
+   "suche": "salesforce crm foo slack software cloud kunden verwaltung usa",
+   "themen": [
+    "cloud",
+    "software"
+   ],
+   "kennungen": [
+    {
+     "name": "Salesforce",
+     "isin": "US79466L3024",
+     "wkn": "A0B87V",
+     "kuerzel": [
+      "CRM",
+      "FOO"
+     ]
+    }
+   ],
+   "was": "Salesforce ist eine Softwarefirma aus den USA. Mit ihren Programmen verwalten Firmen ihre Kunden und ihren Verkauf.",
+   "drin": "Das Geld kommt vor allem aus Abos für Software, die über das Internet läuft. Auch KI-Helfer gehören zum Angebot.",
+   "ausschuettung": "Salesforce zahlt vier Mal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Firmen sparen in schlechten Zeiten oft bei Software. Auch die Frage, was KI verändert, bewegt den Kurs. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "Salesforce, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+    },
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US79466L3024"
+    }
+   ]
+  },
+  {
+   "id": "a-servicenow",
+   "gruppe": "aktie-us",
+   "titel": "ServiceNow",
+   "bei": "bei ServiceNow",
+   "kurz": "Einzelne Aktie, Software für Abläufe in Firmen",
+   "suche": "servicenow service now 4s0 software cloud it ki usa",
+   "themen": [
+    "cloud",
+    "software"
+   ],
+   "kennungen": [
+    {
+     "name": "ServiceNow",
+     "isin": "US81762P1021",
+     "wkn": "A1JX4P",
+     "kuerzel": [
+      "NOW",
+      "4S0"
+     ]
+    }
+   ],
+   "was": "ServiceNow ist eine Softwarefirma aus den USA. Ihre Programme ordnen Abläufe in großen Firmen, zum Beispiel Anfragen an die IT.",
+   "drin": "Fast das ganze Geld kommt aus Abos für Software, die über das Internet läuft.",
+   "ausschuettung": "ServiceNow zahlt derzeit keine Dividende, also keinen Teil vom Gewinn an die Aktionäre. Das kann sich ändern.",
+   "schwankt": "Der Kurs hängt stark daran, wie schnell die Firma weiter wächst. Auch neue KI-Programme anderer Firmen spielen mit. Es ist eine einzelne Aktie, also hängt alles an dieser Firma.",
+   "quellen": [
+    {
+     "name": "ServiceNow, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001373715/000137371526000092/erq3fy26.htm"
+    },
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US81762P1021"
+    }
+   ]
+  },
+  {
+   "id": "a-solventum",
+   "gruppe": "aktie-us",
+   "titel": "Solventum",
+   "bei": "bei Solventum",
+   "kurz": "Einzelne Aktie, Technik für Krankenhäuser",
+   "suche": "solventum solv kb7 3m abspaltung medizin wunden zahn krankenhaus usa",
+   "themen": [
+    "gesundheit"
+   ],
+   "kennungen": [
+    {
+     "name": "Solventum",
+     "isin": "US83444M1018",
+     "wkn": "A407ZE",
+     "kuerzel": [
+      "SOLV",
+      "KB7"
+     ]
+    }
+   ],
+   "was": "Solventum ist eine Medizinfirma aus den USA. Früher gehörte sie zu 3M. Seit 2024 ist sie eine eigene Firma.",
+   "drin": "Geld kommt aus Produkten für Operationen und Wunden, für Zahnärzte und aus Software für Krankenhäuser.",
+   "ausschuettung": "Solventum zahlt derzeit keine Dividende, also keinen Teil vom Gewinn an die Aktionäre. Das kann sich ändern.",
+   "schwankt": "Krankenhäuser müssen sparen, und Material wird teurer. Beides wirkt auf den Gewinn. Es ist eine einzelne Aktie, also hängt alles an dieser Firma.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US83444M1018"
+    }
+   ]
+  },
+  {
+   "id": "a-spacex",
+   "gruppe": "aktie-us",
+   "titel": "SpaceX",
+   "bei": "bei SpaceX",
+   "kurz": "Einzelne Aktie, Raketen, Internet und KI",
+   "suche": "spacex space x spcx spx raumfahrt rakete starship starlink ki satelliten internet usa",
+   "themen": [
+    "tech"
+   ],
+   "kennungen": [
+    {
+     "name": "SpaceX",
+     "isin": "US84615Q1031",
+     "wkn": "A42D4F",
+     "kuerzel": [
+      "SPCX"
+     ]
+    }
+   ],
+   "was": "SpaceX ist eine Raumfahrtfirma aus den USA. Sie baut Raketen und betreibt Starlink, also Internet über Satelliten. Seit 2026 ist sie an der Börse.",
+   "drin": "Das meiste Geld kommt inzwischen aus dem Geschäft mit künstlicher Intelligenz, kurz KI. Danach folgen das Internet über Satelliten und die Raketen.",
+   "ausschuettung": "SpaceX zahlt derzeit keine Dividende, also keinen Teil vom Gewinn an die Aktionäre. Das kann sich ändern.",
+   "schwankt": "Raketen und KI kosten sehr viel Geld. Ein geglückter oder missglückter Flug kann den Kurs bewegen. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "t-online, Starship",
+     "url": "https://www.t-online.de/digital/aktuelles/id_101589772/bei-starship-test-erstmals-beide-raketenstufen-aufgefangen.html"
+    },
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US84615Q1031"
+    }
+   ]
+  },
+  {
+   "id": "a-starbucks",
+   "gruppe": "aktie-us",
+   "titel": "Starbucks",
+   "bei": "bei Starbucks",
+   "kurz": "Einzelne Aktie, Kaffeehäuser",
+   "suche": "starbucks sbux srb kaffee cafe coffee usa",
+   "themen": [
+    "konsum"
+   ],
+   "kennungen": [
+    {
+     "name": "Starbucks",
+     "isin": "US8552441094",
+     "wkn": "884437",
+     "kuerzel": [
+      "SBUX",
+      "SRB"
+     ]
+    }
+   ],
+   "was": "Starbucks ist eine Kette von Kaffeehäusern aus den USA. Weltweit gibt es mehr als 41.000 davon.",
+   "drin": "Das meiste Geld kommt aus dem Verkauf von Getränken und Essen. Dazu kommen Gebühren von Partnern, die Filialen betreiben.",
+   "ausschuettung": "Starbucks zahlte zuletzt eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Kaffeepreise, Löhne und die Laune der Gäste wirken auf den Gewinn. Es ist eine einzelne Aktie, also hängt alles an dieser Firma.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US8552441094"
+    }
+   ]
+  },
+  {
+   "id": "a-strategy",
+   "gruppe": "aktie-us",
+   "titel": "Strategy",
+   "bei": "bei Strategy",
+   "kurz": "Einzelne Aktie, hält sehr viele Bitcoin",
+   "suche": "strategy microstrategy mstr miga micro strategy bitcoin krypto software usa",
+   "themen": [
+    "krypto"
+   ],
+   "kennungen": [
+    {
+     "name": "Strategy",
+     "isin": "US5949724083",
+     "wkn": "722713",
+     "kuerzel": [
+      "MSTR",
+      "MIGA"
+     ]
+    }
+   ],
+   "was": "Strategy hieß früher MicroStrategy und kommt aus den USA. Die Firma hat sehr viele Bitcoin gekauft und verkauft auch Software.",
+   "drin": "Gewinn und Verlust hängen fast ganz am Preis von Bitcoin. Die Software bringt im Vergleich nur wenig Geld.",
+   "ausschuettung": "Auf die normale Aktie zahlt Strategy keine Dividende, also keinen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Bitcoin schwankt sehr stark, und diese Aktie oft noch mehr. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US5949724083"
+    }
+   ]
+  },
+  {
    "id": "a-tesla",
    "gruppe": "aktie-us",
    "titel": "Tesla",
@@ -4908,6 +5989,38 @@
     {
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US91324P1021"
+    }
+   ]
+  },
+  {
+   "id": "a-verizon",
+   "gruppe": "aktie-us",
+   "titel": "Verizon",
+   "bei": "bei Verizon",
+   "kurz": "Einzelne Aktie, Telefon und Internet in den USA",
+   "suche": "verizon vz bac telefon handy internet telekom usa",
+   "themen": [
+    "telekom"
+   ],
+   "kennungen": [
+    {
+     "name": "Verizon",
+     "isin": "US92343V1044",
+     "wkn": "868402",
+     "kuerzel": [
+      "VZ",
+      "BAC"
+     ]
+    }
+   ],
+   "was": "Verizon ist eine Telefonfirma aus den USA. Sie bietet Mobilfunk und Internet an.",
+   "drin": "Das Geld kommt vor allem aus Handyverträgen und Internetanschlüssen. Dazu kommt der Verkauf von Geräten.",
+   "ausschuettung": "Verizon zahlt vier Mal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Netze kosten viel Geld, oft auf Kredit. Deshalb wirken auch die Zinsen. Andere Anbieter werben um dieselben Kunden. Du hast damit nur eine Firma. Läuft es dort schlecht, gleicht das keine andere aus.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US92343V1044"
     }
    ]
   },
@@ -5035,6 +6148,108 @@
     {
      "name": "marketscreener, Termine",
      "url": "https://ch.marketscreener.com/kurs/aktie/BYD-COMPANY-LIMITED-5640763/termine/"
+    }
+   ]
+  },
+  {
+   "id": "a-droneshield",
+   "gruppe": "aktie-asien",
+   "titel": "DroneShield",
+   "bei": "bei DroneShield",
+   "kurz": "Einzelne Aktie, Abwehr von Drohnen",
+   "suche": "droneshield drone shield dro drh drohnen abwehr ruestung australien",
+   "themen": [
+    "ruestung"
+   ],
+   "kennungen": [
+    {
+     "name": "DroneShield",
+     "isin": "AU000000DRO2",
+     "wkn": "A2DMAA",
+     "kuerzel": [
+      "DRO",
+      "DRH"
+     ]
+    }
+   ],
+   "was": "DroneShield kommt aus Sydney in Australien. Die Firma baut Geräte, die Drohnen erkennen und abwehren.",
+   "drin": "Das Geld kommt aus Geräten und Software. Kunden sind vor allem Armeen und Behörden.",
+   "ausschuettung": "DroneShield zahlt derzeit keine Dividende, also keinen Teil vom Gewinn an die Aktionäre. Das kann sich ändern.",
+   "schwankt": "Die Firma ist klein, und einzelne große Aufträge machen viel aus. Darum schwankt der Kurs stark. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/AU000000DRO2"
+    }
+   ]
+  },
+  {
+   "id": "a-tencent",
+   "gruppe": "aktie-asien",
+   "titel": "Tencent",
+   "bei": "bei Tencent",
+   "kurz": "Einzelne Aktie, WeChat und Computerspiele",
+   "suche": "tencent 700 nnnd wechat spiele games china internet ki",
+   "themen": [
+    "china",
+    "spiele"
+   ],
+   "kennungen": [
+    {
+     "name": "Tencent",
+     "isin": "KYG875721634",
+     "wkn": "A1138D",
+     "kuerzel": [
+      "700",
+      "NNND"
+     ]
+    }
+   ],
+   "was": "Tencent ist eine Internetfirma aus China. Ihr gehört die App WeChat, mit der viele Menschen dort schreiben und bezahlen.",
+   "drin": "Das Geld kommt aus Computerspielen, Werbung, Bezahldiensten und der Cloud, also gemieteten Rechnern.",
+   "ausschuettung": "Tencent zahlte zuletzt eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Regeln der chinesischen Regierung und der Streit mit den USA um Chips bewegen den Kurs. Du hast damit nur eine Firma. Läuft es dort schlecht, gleicht das keine andere aus.",
+   "quellen": [
+    {
+     "name": "South China Morning Post (Englisch)",
+     "url": "https://www.scmp.com/tech/big-tech/article/3374902/tencent-profit-dips-sixfold-increase-ai-infrastructure-spending-sacrifices-margin"
+    },
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/KYG875721634"
+    }
+   ]
+  },
+  {
+   "id": "a-tsmc",
+   "gruppe": "aktie-asien",
+   "titel": "TSMC",
+   "bei": "bei TSMC",
+   "kurz": "Einzelne Aktie, baut Chips für andere Firmen",
+   "suche": "tsmc taiwan semiconductor manufacturing tsm tsfa chips halbleiter nvidia apple ki",
+   "themen": [
+    "chips",
+    "tech"
+   ],
+   "kennungen": [
+    {
+     "name": "TSMC",
+     "isin": "US8740391003",
+     "wkn": "909800",
+     "kuerzel": [
+      "TSM",
+      "TSFA"
+     ]
+    }
+   ],
+   "was": "TSMC kommt aus Taiwan und stellt Chips her. Entworfen werden sie von anderen Firmen, zum Beispiel Nvidia und Apple.",
+   "drin": "Das Geld kommt aus der Herstellung von Chips für Handys, Computer und Rechenzentren.",
+   "ausschuettung": "TSMC zahlt vier Mal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Wenige große Kunden bestellen sehr viel. Auch der Streit zwischen China und Taiwan bewegt den Kurs. Es ist eine einzelne Aktie, also hängt alles an dieser Firma.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US8740391003"
     }
    ]
   },
