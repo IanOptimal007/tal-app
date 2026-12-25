@@ -1,0 +1,3458 @@
+{
+ "hinweis": "Feste Seiten der Anlagen. Aendert sich selten. Was taeglich neu ist, steht in inhalt.json unter lage",
+ "anlagen": [
+  {
+   "id": "a-allworld",
+   "gruppe": "welt",
+   "titel": "FTSE All-World",
+   "bei": "beim FTSE All-World",
+   "kurz": "ETF mit Firmen aus Industrie- und Schwellenländern",
+   "suche": "vanguard vwce welt weltweit ftse all world invesco",
+   "kennungen": [
+    {
+     "name": "Vanguard FTSE All-World UCITS ETF (USD) Accumulating",
+     "isin": "IE00BK5BQT80",
+     "wkn": "A2PKXG",
+     "kuerzel": [
+      "VWCE"
+     ]
+    },
+    {
+     "name": "Vanguard FTSE All-World UCITS ETF (USD) Distributing",
+     "isin": "IE00B3RBWM25",
+     "wkn": "A1JX52",
+     "kuerzel": [
+      "VGWL"
+     ]
+    },
+    {
+     "name": "Invesco FTSE All-World UCITS ETF Acc",
+     "isin": "IE000716YHJ7",
+     "wkn": "A3D7QX",
+     "kuerzel": [
+      "FWIA"
+     ]
+    },
+    {
+     "name": "Invesco FTSE All-World UCITS ETF Dist",
+     "isin": "IE0000QLH0G6"
+    },
+    {
+     "name": "Xtrackers FTSE All-World UCITS ETF 1C",
+     "isin": "IE000L6ZMMC4"
+    },
+    {
+     "name": "iShares FTSE All-World UCITS ETF USD (Acc)",
+     "isin": "IE00097WZHZ9"
+    },
+    {
+     "name": "iShares FTSE All-World UCITS ETF USD (Dist)",
+     "isin": "IE000OL3XN92"
+    }
+   ],
+   "was": "Der FTSE All-World ist eine Liste mit großen und mittleren Firmen aus der ganzen Welt. Auch Schwellenländer wie China und Indien gehören dazu.",
+   "drin": "Mehrere Tausend Firmen. Mehr als die Hälfte vom Gewicht liegt in den USA, danach folgt Japan. Am größten sind Apple, Microsoft, Nvidia, Amazon und Alphabet.",
+   "kosten": "ETFs auf diesen Index kosten laufend zwischen 0,07 und 0,15 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+   "schwankt": "So viele Firmen gleichen vieles aus. Fällt aber der ganze Markt, fällt auch dieser ETF. Außerdem haben wenige große US-Firmen viel Gewicht, und der Wechselkurs zum Dollar spielt mit.",
+   "quellen": [
+    {
+     "name": "Vanguard",
+     "url": "https://global.vanguard.com/de-de/investment-products/etf/equities/9679/ftse-all-world-ucits-etf-usd-accumulating"
+    },
+    {
+     "name": "justETF, Welt-ETFs",
+     "url": "https://www.justetf.com/de/how-to/invest-worldwide.html"
+    }
+   ]
+  },
+  {
+   "id": "a-allcap",
+   "gruppe": "welt",
+   "titel": "FTSE Global All Cap",
+   "bei": "beim FTSE Global All Cap",
+   "kurz": "ETF mit großen und kleinen Firmen weltweit",
+   "suche": "vanguard ftse global all cap all-cap vall vgla vgld welt weltweit schwellenländer nebenwerte small caps allcap",
+   "themen": [
+    "schwellenlaender"
+   ],
+   "kennungen": [
+    {
+     "name": "Vanguard FTSE Global All-Cap UCITS ETF (Acc)",
+     "isin": "IE000VAHT5T0",
+     "wkn": "A42B1M",
+     "kuerzel": [
+      "VGLA"
+     ]
+    },
+    {
+     "name": "Vanguard FTSE Global All-Cap UCITS ETF (Dist)",
+     "isin": "IE000CVUM3N6",
+     "wkn": "A42B1N",
+     "kuerzel": [
+      "VGLD"
+     ]
+    }
+   ],
+   "was": "Eine Börsenliste mit rund 10.000 Firmen aus Industrieländern und Schwellenländern, also aufstrebenden Staaten. Neben großen und mittleren Firmen sind auch kleine dabei.",
+   "drin": "Am meisten Gewicht haben Firmen aus den USA, dann folgt Japan. Am größten sind Nvidia, Apple, Microsoft, Amazon und Alphabet. Die vielen kleinen Firmen haben zusammen nur wenig Gewicht.",
+   "kosten": "Die ETFs von Vanguard auf diesen Index kosten laufend 0,07 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Der ETF mit „Dist“ zahlt vier Mal im Jahr aus. Der mit „Acc“ legt die Dividenden, also Gewinnanteile der Firmen, automatisch wieder an.",
+   "schwankt": "So viele Firmen gleichen vieles aus. Fällt aber der ganze Markt, fällt auch dieser ETF. US-Firmen haben viel Gewicht, und der Wechselkurs zum Dollar spielt mit.",
+   "quellen": [
+    {
+     "name": "Finanzfluss",
+     "url": "https://www.finanzfluss.de/informer/etf/ie000vaht5t0/"
+    },
+    {
+     "name": "extraETF",
+     "url": "https://extraetf.com/de/etf-profile/IE000VAHT5T0"
+    }
+   ]
+  },
+  {
+   "id": "a-acwi",
+   "gruppe": "welt",
+   "titel": "MSCI ACWI",
+   "bei": "beim MSCI ACWI",
+   "kurz": "ETF mit Firmen aus Industrie- und Schwellenländern",
+   "suche": "all country world spdr ishares welt weltweit msci acwi scalable",
+   "kennungen": [
+    {
+     "name": "iShares MSCI All Country World UCITS ETF USD (Acc)",
+     "isin": "IE00B6R52259",
+     "wkn": "A1JMDF",
+     "kuerzel": [
+      "IUSQ"
+     ]
+    },
+    {
+     "name": "State Street SPDR MSCI All Country World UCITS ETF USD Unhedged (Acc)",
+     "isin": "IE00B44Z5B48",
+     "wkn": "A1JJTC"
+    },
+    {
+     "name": "Amundi MSCI All Country World Swap UCITS ETF EUR Acc",
+     "isin": "LU1829220216",
+     "wkn": "LYX00C"
+    },
+    {
+     "name": "Scalable MSCI AC World Xtrackers UCITS ETF 1C",
+     "isin": "LU2903252349",
+     "wkn": "DBX1SC"
+    },
+    {
+     "name": "Amundi MSCI All Country World Swap UCITS ETF USD Acc",
+     "isin": "LU1829220133",
+     "wkn": "LYX00B"
+    },
+    {
+     "name": "BNP Paribas Easy MSCI ACWI UCITS ETF EUR (Acc)",
+     "isin": "LU3243907741",
+     "wkn": "A41XQA"
+    },
+    {
+     "name": "BNP Paribas Easy MSCI ACWI UCITS ETF (Acc)",
+     "isin": "LU3086265710",
+     "wkn": "A41GDL"
+    }
+   ],
+   "was": "ACWI steht für „All Country World Index“, also ein Index für alle Länder. Er enthält große und mittlere Firmen aus 23 Industrieländern und 24 Schwellenländern.",
+   "drin": "Rund 2.400 Firmen. Alles aus dem MSCI World steckt auch hier drin, dazu kommen Schwellenländer. Am größten sind Apple, Nvidia, Microsoft, Amazon und Alphabet. Auch TSMC aus Taiwan ist weit vorn.",
+   "kosten": "ETFs auf diesen Index kosten laufend zwischen 0 und 0,45 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+   "schwankt": "So viele Firmen gleichen vieles aus. Fällt aber der ganze Markt, fällt auch dieser ETF. Mehr als die Hälfte vom Gewicht liegt in den USA, und der Wechselkurs zum Dollar spielt mit.",
+   "quellen": [
+    {
+     "name": "MSCI (Englisch, PDF)",
+     "url": "https://www.msci.com/documents/10199/255599/msci-acwi-net.pdf"
+    },
+    {
+     "name": "justETF, MSCI ACWI",
+     "url": "https://www.justetf.com/de/how-to/msci-acwi-etfs.html"
+    }
+   ]
+  },
+  {
+   "id": "a-acwiimi",
+   "gruppe": "welt",
+   "titel": "MSCI ACWI IMI",
+   "bei": "beim MSCI ACWI IMI",
+   "kurz": "ETF mit großen und kleinen Firmen weltweit",
+   "suche": "spdr state street msci acwi imi spyi all country world investable market welt weltweit schwellenländer nebenwerte",
+   "themen": [
+    "schwellenlaender"
+   ],
+   "kennungen": [
+    {
+     "name": "State Street SPDR MSCI All Country World Investable Market UCITS ETF (Acc)",
+     "isin": "IE00B3YLTY66",
+     "wkn": "A1JJTD",
+     "kuerzel": [
+      "SPYI"
+     ]
+    },
+    {
+     "name": "State Street SPDR MSCI All Country World Investable Market UCITS ETF (Dist)",
+     "isin": "IE000DD75KQ5"
+    }
+   ],
+   "was": "Eine Börsenliste mit rund 8.000 Firmen aus Industrieländern und Schwellenländern, also aufstrebenden Staaten. Neben großen und mittleren Firmen sind auch kleine dabei.",
+   "drin": "Am meisten Gewicht haben Firmen aus den USA, dann folgen Japan, Großbritannien und Taiwan. Am größten sind Apple, Nvidia, Microsoft und Amazon. Technik hat am meisten Gewicht.",
+   "kosten": "Die ETFs von SPDR auf diesen Index kosten laufend 0,17 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Der ETF mit „Dist“ zahlt die Dividenden, also Gewinnanteile der Firmen, an dich aus. Der mit „Acc“ legt sie automatisch wieder an.",
+   "schwankt": "So viele Firmen gleichen vieles aus. Fällt aber der ganze Markt, fällt auch dieser ETF. US-Firmen und Technik haben viel Gewicht, und der Wechselkurs zum Dollar spielt mit.",
+   "quellen": [
+    {
+     "name": "justETF, Vergleich",
+     "url": "https://www.justetf.com/at/how-to/msci-acwi-imi-etfs.html"
+    },
+    {
+     "name": "justETF, SPDR ETF",
+     "url": "https://www.justetf.com/de/etf-profile.html?isin=IE00B3YLTY66"
+    }
+   ]
+  },
+  {
+   "id": "a-world",
+   "gruppe": "welt",
+   "titel": "MSCI World",
+   "bei": "beim MSCI World",
+   "kurz": "ETF mit Firmen aus 23 Industrieländern",
+   "suche": "ishares core msci world iwda eunl welt xtrackers",
+   "kennungen": [
+    {
+     "name": "iShares Core MSCI World UCITS ETF USD (Acc)",
+     "isin": "IE00B4L5Y983",
+     "wkn": "A0RPWH",
+     "kuerzel": [
+      "EUNL"
+     ]
+    },
+    {
+     "name": "Xtrackers MSCI World UCITS ETF 1C",
+     "isin": "IE00BJ0KDQ92",
+     "wkn": "A1XB5U"
+    },
+    {
+     "name": "State Street SPDR MSCI World UCITS ETF USD Unhedged (Acc)",
+     "isin": "IE00BFY0GT14",
+     "wkn": "A2N6CW"
+    },
+    {
+     "name": "Amundi Core MSCI World UCITS ETF Acc",
+     "isin": "IE000BI8OT95",
+     "wkn": "ETF146"
+    },
+    {
+     "name": "HSBC MSCI World UCITS ETF USD",
+     "isin": "IE00B4X9L533",
+     "wkn": "A1C9KK"
+    },
+    {
+     "name": "UBS Core MSCI World UCITS ETF USD acc",
+     "isin": "IE00BD4TXV59",
+     "wkn": "A2PK5J"
+    },
+    {
+     "name": "Invesco MSCI World UCITS ETF Acc",
+     "isin": "IE00B60SX394",
+     "wkn": "A0RGCS"
+    },
+    {
+     "name": "iShares MSCI World UCITS ETF (Dist)",
+     "isin": "IE00B0M62Q58",
+     "wkn": "A0HGV0"
+    },
+    {
+     "name": "Xtrackers MSCI World UCITS ETF 1D",
+     "isin": "IE00BK1PV551",
+     "wkn": "A1XEY2"
+    },
+    {
+     "name": "Deka MSCI World UCITS ETF",
+     "isin": "DE000ETFL508",
+     "wkn": "ETFL50"
+    }
+   ],
+   "was": "Der MSCI World ist eine Liste mit rund 1.250 großen und mittleren Firmen aus 23 Industrieländern. Schwellenländer wie China oder Indien fehlen, auch wenn der Name nach der ganzen Welt klingt.",
+   "drin": "Der größte Teil liegt in den USA. Danach folgen Japan, Großbritannien und Kanada. Am größten sind Apple, Nvidia, Microsoft, Amazon und Alphabet.",
+   "kosten": "ETFs auf diesen Index kosten laufend zwischen 0,05 und 0,50 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+   "schwankt": "So viele Firmen gleichen vieles aus. Fällt aber der ganze Markt, fällt auch dieser ETF. Große US-Technikfirmen haben viel Gewicht, und der Wechselkurs zum Dollar spielt mit.",
+   "quellen": [
+    {
+     "name": "MSCI (Englisch, PDF)",
+     "url": "https://www.msci.com/documents/10199/255599/msci-world-index.pdf"
+    },
+    {
+     "name": "justETF, MSCI World",
+     "url": "https://www.justetf.com/de/how-to/msci-world-etfs.html"
+    }
+   ]
+  },
+  {
+   "id": "a-exusa",
+   "gruppe": "welt",
+   "titel": "MSCI World ex USA",
+   "bei": "beim MSCI World ex USA",
+   "kurz": "ETF mit Industrieländern ohne die USA",
+   "suche": "msci world ex usa ohne amerika xtrackers ishares amundi ubs bnp paribas welt industrieländer exus",
+   "kennungen": [
+    {
+     "name": "Xtrackers MSCI World ex USA UCITS ETF 1C",
+     "isin": "IE0006WW1TQ4",
+     "wkn": "DBX0VH",
+     "kuerzel": [
+      "EXUS"
+     ]
+    },
+    {
+     "name": "iShares MSCI World ex-USA UCITS ETF USD (Acc)",
+     "isin": "IE000R4ZNTN3",
+     "wkn": "A40X3Z"
+    },
+    {
+     "name": "Amundi MSCI World Ex USA UCITS ETF Acc",
+     "isin": "IE00085PWS28",
+     "wkn": "ETF192"
+    },
+    {
+     "name": "UBS MSCI World ex USA UCITS ETF USD acc",
+     "isin": "LU2807512947",
+     "wkn": "A40X48"
+    },
+    {
+     "name": "Xtrackers MSCI World ex USA UCITS ETF 1D",
+     "isin": "IE000Z0FC0G5",
+     "wkn": "DBX0WJ"
+    },
+    {
+     "name": "Amundi MSCI World Ex USA UCITS ETF Dist",
+     "isin": "IE0009BI8Z04",
+     "wkn": "ETF246"
+    },
+    {
+     "name": "BNP Paribas Easy MSCI World ex USA UCITS ETF Acc",
+     "isin": "LU3215527659",
+     "wkn": "A42A6R"
+    }
+   ],
+   "was": "Eine Börsenliste mit Firmen aus 22 Industrieländern, also wirtschaftlich weit entwickelten Staaten. Es ist der bekannte MSCI World, nur ohne die Firmen aus den USA.",
+   "drin": "Japan hat am meisten Gewicht, dahinter Kanada und Großbritannien. Banken und Versicherer sind besonders stark vertreten. Zu den größten Firmen gehören ASML, HSBC, Roche, Novartis, Shell und Nestlé.",
+   "kosten": "ETFs auf diesen Index kosten laufend zwischen 0,07 und 0,15 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden, also Gewinnanteile der Firmen, aus. Andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+   "schwankt": "Fällt der Markt in vielen Ländern, fällt auch dieser ETF. Zinsen und Ölpreis spielen mit. Auch Wechselkurse bewegen den Wert, weil viele Firmen nicht in Euro gehandelt werden.",
+   "quellen": [
+    {
+     "name": "justETF, ex USA",
+     "url": "https://www.justetf.com/de/how-to/msci-world-ex-usa-etfs.html"
+    },
+    {
+     "name": "justETF, Xtrackers",
+     "url": "https://www.justetf.com/de/etf-profile.html?isin=IE0006WW1TQ4"
+    }
+   ]
+  },
+  {
+   "id": "a-worldsri",
+   "gruppe": "welt",
+   "titel": "MSCI World SRI",
+   "bei": "beim MSCI World SRI",
+   "kurz": "ETF mit nachhaltig ausgewählten Firmen",
+   "suche": "msci world sri nachhaltig esg sozial klima ishares amundi bnp paribas welt paris aligned",
+   "kennungen": [
+    {
+     "name": "iShares MSCI World SRI UCITS ETF EUR (Acc)",
+     "isin": "IE00BYX2JD69"
+    },
+    {
+     "name": "iShares MSCI World SRI UCITS ETF USD (Dist)",
+     "isin": "IE00BDZZTM54"
+    },
+    {
+     "name": "Amundi MSCI World SRI Climate Paris Aligned UCITS ETF Acc",
+     "isin": "IE000Y77LGG9"
+    },
+    {
+     "name": "Amundi MSCI World SRI Climate Paris Aligned UCITS ETF Dist",
+     "isin": "IE000004V778"
+    },
+    {
+     "name": "BNP Paribas Easy MSCI World SRI PAB UCITS ETF EUR Acc",
+     "isin": "LU1615092217"
+    },
+    {
+     "name": "BNP Paribas Easy MSCI World SRI PAB UCITS ETF USD Acc",
+     "isin": "LU1291108642"
+    }
+   ],
+   "was": "Eine Auswahl aus dem MSCI World, einer Liste von Firmen aus Industrieländern. SRI heißt sozial verantwortlich anlegen. Nur Firmen mit sehr guten Noten für Umwelt und Verhalten kommen hinein.",
+   "drin": "Ausgeschlossen sind unter anderem Waffen, Alkohol, Tabak, Glücksspiel, Kernkraft und Kohlestrom. Aus jeder Branche soll nur ungefähr ein Viertel dabei sein. Große Firmen haben mehr Gewicht.",
+   "kosten": "ETFs auf Varianten dieses Index kosten laufend zwischen 0,18 und 0,25 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden, also Gewinnanteile der Firmen, aus. Andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+   "schwankt": "Fällt der ganze Aktienmarkt, fällt auch dieser ETF. Weil viele Firmen fehlen, kann er sich anders entwickeln als der MSCI World. Auch Wechselkurse spielen mit.",
+   "quellen": [
+    {
+     "name": "justETF, Nachhaltigkeit",
+     "url": "https://www.justetf.com/de/how-to/invest-in-social-responsibility-world.html"
+    },
+    {
+     "name": "justETF, ex USA",
+     "url": "https://www.justetf.com/de/how-to/msci-world-ex-usa-etfs.html"
+    }
+   ]
+  },
+  {
+   "id": "a-multi",
+   "gruppe": "welt",
+   "titel": "Multi-Asset",
+   "bei": "beim Multi-Asset-ETF",
+   "kurz": "ETF von Amundi mit Aktien, Anleihen und Rohstoffen",
+   "suche": "amundi vermögensaufbau multi asset portfolio mischung",
+   "kennungen": [
+    {
+     "name": "Amundi Multi-Asset Portfolio UCITS ETF Dist",
+     "isin": "DE000ETF7011",
+     "wkn": "ETF701",
+     "kuerzel": [
+      "F701"
+     ]
+    }
+   ],
+   "was": "Der Amundi Multi-Asset Portfolio ist eine fertige Mischung aus mehreren ETFs. Er verbindet Aktien, Anleihen und Rohstoffe. Eine Anleihe ist Geld, das man einem Staat oder einer Firma leiht.",
+   "drin": "Geplant sind 60 Teile Aktien, 30 Teile Anleihen und 10 Teile Rohstoffe. Die Aktien kommen aus Europa, den USA, Asien und Schwellenländern. Die Anleihen sind Staatsanleihen und deutsche Pfandbriefe.",
+   "kosten": "Er kostet laufend 0,41 Prozent im Jahr. Darin sind die Kosten der enthaltenen ETFs schon enthalten.",
+   "ausschuettung": "Er zahlt Erträge aus und legt sie nicht wieder an.",
+   "schwankt": "Die drei Teile bewegen sich oft verschieden und gleichen sich manchmal aus. Es gibt aber auch Zeiten, in denen Aktien und Anleihen zusammen fallen. Einmal im Jahr wird die Mischung wieder geradegerückt.",
+   "quellen": [
+    {
+     "name": "EZB, Leitzinsen (Englisch)",
+     "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    }
+   ]
+  },
+  {
+   "id": "a-dax",
+   "gruppe": "region",
+   "titel": "DAX",
+   "bei": "beim DAX",
+   "kurz": "ETF mit 40 großen deutschen Firmen",
+   "suche": "deutschland ishares core dax xtrackers",
+   "kennungen": [
+    {
+     "name": "iShares Core DAX UCITS ETF (DE) EUR (Acc)",
+     "isin": "DE0005933931",
+     "wkn": "593393",
+     "kuerzel": [
+      "EXS1"
+     ]
+    },
+    {
+     "name": "Xtrackers DAX UCITS ETF 1C",
+     "isin": "LU0274211480",
+     "wkn": "DBX1DA"
+    },
+    {
+     "name": "Deka DAX UCITS ETF",
+     "isin": "DE000ETFL011",
+     "wkn": "ETFL01"
+    },
+    {
+     "name": "Amundi Core DAX UCITS ETF Dist",
+     "isin": "LU2611732046",
+     "wkn": "ETF200"
+    },
+    {
+     "name": "Amundi ETF DAX UCITS ETF DR",
+     "isin": "FR0010655712",
+     "wkn": "A0REJQ"
+    },
+    {
+     "name": "Amundi DAX II UCITS ETF Acc",
+     "isin": "LU0252633754",
+     "wkn": "LYX0AC"
+    },
+    {
+     "name": "Deka DAX (ausschüttend) UCITS ETF",
+     "isin": "DE000ETFL060",
+     "wkn": "ETFL06"
+    },
+    {
+     "name": "Xtrackers DAX UCITS ETF 1D",
+     "isin": "LU1349386927",
+     "wkn": "DBX0QB"
+    },
+    {
+     "name": "iShares Core DAX UCITS ETF (DE) EUR (Dist)",
+     "isin": "DE000A2QP331",
+     "wkn": "A2QP33"
+    }
+   ],
+   "was": "Der DAX ist eine Liste mit 40 großen deutschen Firmen an der Börse. So eine Liste heißt Index. Ein ETF auf den DAX bildet sie nach.",
+   "drin": "Zu den größten gehören SAP, Siemens, die Allianz und Airbus. Dazu kommen Autofirmen, Banken und Chemie. Wenige große Firmen haben viel Gewicht.",
+   "kosten": "ETFs auf diesen Index kosten laufend zwischen 0,08 und 0,16 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+   "schwankt": "Der DAX hat nur 40 Firmen aus einem Land. Viele davon verkaufen in die ganze Welt. Streit um Zölle, teure Energie und Zinsen wirken deshalb schnell.",
+   "quellen": [
+    {
+     "name": "justETF, DAX",
+     "url": "https://www.justetf.com/de/how-to/dax-etfs.html"
+    }
+   ]
+  },
+  {
+   "id": "a-eurostoxx",
+   "gruppe": "region",
+   "titel": "EURO STOXX 50",
+   "bei": "beim EURO STOXX 50",
+   "kurz": "ETF mit 50 großen Firmen aus dem Euro-Raum",
+   "suche": "euro stoxx 50 eurostoxx sx5e europa eurozone ishares xtrackers amundi exw1 sxrt",
+   "kennungen": [
+    {
+     "name": "iShares EURO STOXX 50 UCITS ETF (DE)",
+     "isin": "DE0005933956",
+     "wkn": "593395",
+     "kuerzel": [
+      "EXW1"
+     ]
+    },
+    {
+     "name": "iShares Core EURO STOXX 50 UCITS ETF EUR (Acc)",
+     "isin": "IE00B53L3W79",
+     "wkn": "A0YEDJ",
+     "kuerzel": [
+      "SXRT"
+     ]
+    },
+    {
+     "name": "Xtrackers EURO STOXX 50 UCITS ETF 1C",
+     "isin": "LU0380865021",
+     "wkn": "DBX1ET",
+     "kuerzel": [
+      "XESC"
+     ]
+    },
+    {
+     "name": "Xtrackers EURO STOXX 50 UCITS ETF 1D",
+     "isin": "LU0274211217",
+     "wkn": "DBX1EU",
+     "kuerzel": [
+      "XESX"
+     ]
+    }
+   ],
+   "was": "Der EURO STOXX 50 ist eine Liste mit 50 großen Firmen aus Ländern, die mit dem Euro zahlen. Ein ETF darauf ist ein Fonds, der diese Liste nachbildet und den du an der Börse kaufen kannst.",
+   "drin": "Am meisten Gewicht haben Deutschland und Frankreich. Banken und Versicherer, Industrie und Technik sind stark vertreten. Ganz vorn stehen ASML, Siemens und SAP.",
+   "kosten": "ETFs auf diesen Index kosten laufend zwischen 0,05 und 0,20 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+   "schwankt": "Es sind nur 50 Firmen aus wenigen Ländern. Läuft es in Europas Wirtschaft schlecht oder ändern sich Zinsen, trifft das viele gleichzeitig. Die größten Firmen bewegen den Index besonders stark.",
+   "quellen": [
+    {
+     "name": "justETF, Vergleich (Englisch)",
+     "url": "https://justetf.com/en/how-to/euro-stoxx-50-etfs.html"
+    },
+    {
+     "name": "justETF, iShares-ETF",
+     "url": "https://www.justetf.com/de/etf-profile.html?isin=DE0005933956"
+    }
+   ]
+  },
+  {
+   "id": "a-nasdaq",
+   "gruppe": "region",
+   "titel": "Nasdaq-100",
+   "bei": "beim Nasdaq-100",
+   "kurz": "ETF mit 100 großen Firmen der US-Börse Nasdaq",
+   "suche": "nasdaq 100 invesco eqqq ishares technologie tech qqq",
+   "kennungen": [
+    {
+     "name": "iShares Nasdaq 100 UCITS ETF (Acc)",
+     "isin": "IE00B53SZB19",
+     "wkn": "A0YEDL",
+     "kuerzel": [
+      "SXRV"
+     ]
+    },
+    {
+     "name": "Invesco EQQQ Nasdaq-100 UCITS ETF",
+     "isin": "IE0032077012",
+     "wkn": "801498"
+    },
+    {
+     "name": "Amundi Core Nasdaq-100 Swap UCITS ETF Acc",
+     "isin": "LU1829221024",
+     "wkn": "LYX00F"
+    },
+    {
+     "name": "iShares Nasdaq 100 UCITS ETF (DE)",
+     "isin": "DE000A0F5UF5",
+     "wkn": "A0F5UF"
+    },
+    {
+     "name": "Invesco EQQQ Nasdaq-100 UCITS ETF Acc",
+     "isin": "IE00BFZXGZ54",
+     "wkn": "A2N6RV"
+    },
+    {
+     "name": "Xtrackers Nasdaq 100 UCITS ETF 1C",
+     "isin": "IE00BMFKG444",
+     "wkn": "A2QJU3"
+    },
+    {
+     "name": "Amundi Core Nasdaq-100 Swap UCITS ETF Dist",
+     "isin": "LU2197908721",
+     "wkn": "LYX05V"
+    },
+    {
+     "name": "Deka Nasdaq-100 UCITS ETF",
+     "isin": "DE000ETFL623",
+     "wkn": "ETFL62"
+    }
+   ],
+   "was": "Der Nasdaq-100 ist eine Liste mit 100 großen Firmen, die an der US-Börse Nasdaq gehandelt werden. Fast alle kommen aus den USA.",
+   "drin": "Sehr viel Technik: Apple, Nvidia, Microsoft, Amazon, Alphabet, Meta, Broadcom und Tesla. Es gibt aber auch andere, seit Dezember zum Beispiel die Hotelkette Hilton und den Autobauer General Motors.",
+   "kosten": "ETFs auf diesen Index kosten laufend zwischen 0,13 und 0,30 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+   "schwankt": "Wenige große Technikfirmen haben sehr viel Gewicht. Nachrichten über Chips, künstliche Intelligenz oder Zinsen wirken deshalb stärker als in einem weltweiten ETF.",
+   "quellen": [
+    {
+     "name": "justETF, Nasdaq-100",
+     "url": "https://www.justetf.com/ch/how-to/nasdaq-100-etfs.html"
+    }
+   ]
+  },
+  {
+   "id": "a-sp500",
+   "gruppe": "region",
+   "titel": "S&P 500",
+   "bei": "beim S&P 500",
+   "kurz": "ETF mit 500 großen US-Firmen",
+   "suche": "s&p500 sp500 usa amerika vanguard ishares core",
+   "kennungen": [
+    {
+     "name": "iShares Core S&P 500 UCITS ETF USD (Acc)",
+     "isin": "IE00B5BMR087",
+     "wkn": "A0YEDG",
+     "kuerzel": [
+      "SXR8"
+     ]
+    },
+    {
+     "name": "Vanguard S&P 500 UCITS ETF (USD) Distributing",
+     "isin": "IE00B3XXRP09",
+     "wkn": "A1JX53"
+    },
+    {
+     "name": "Invesco S&P 500 UCITS ETF Acc",
+     "isin": "IE00B3YCGJ38",
+     "wkn": "A1CYW7"
+    },
+    {
+     "name": "Vanguard S&P 500 UCITS ETF (USD) Accumulating",
+     "isin": "IE00BFMXXD54",
+     "wkn": "A2PFN2"
+    },
+    {
+     "name": "iShares Core S&P 500 UCITS ETF USD (Dist)",
+     "isin": "IE0031442068",
+     "wkn": "622391"
+    },
+    {
+     "name": "State Street SPDR S&P 500 UCITS ETF USD Unhedged (Dist)",
+     "isin": "IE00B6YX5C33",
+     "wkn": "A1JULM"
+    },
+    {
+     "name": "State Street SPDR S&P 500 UCITS ETF USD Unhedged (Acc)",
+     "isin": "IE000XZSV718",
+     "wkn": "A3EUC1"
+    },
+    {
+     "name": "Amundi Core S&P 500 Swap UCITS ETF Acc",
+     "isin": "LU1135865084",
+     "wkn": "LYX0Q9"
+    },
+    {
+     "name": "Invesco S&P 500 UCITS ETF Dist",
+     "isin": "IE00BYML9W36",
+     "wkn": "A1405W"
+    },
+    {
+     "name": "HSBC S&P 500 UCITS ETF USD",
+     "isin": "IE00B5KQNG97",
+     "wkn": "A1C19C"
+    }
+   ],
+   "was": "Der S&P 500 ist eine Liste mit rund 500 führenden Firmen aus den USA. Ein ETF darauf bildet sie nach.",
+   "drin": "Firmen aus allen Branchen, von Banken bis Medikamente. Technik hat das größte Gewicht. Vorn liegen Apple, Nvidia, Microsoft, Alphabet und Amazon.",
+   "kosten": "ETFs auf diesen Index kosten laufend zwischen 0,03 und 0,17 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+   "schwankt": "Alle Firmen kommen aus einem Land. Zinsen und Politik in den USA wirken deshalb direkt. Für Anleger im Euroraum kommt der Wechselkurs zum Dollar dazu.",
+   "quellen": [
+    {
+     "name": "PennyCalc (Englisch)",
+     "url": "https://pennycalc.com/sp500-concentration/"
+    },
+    {
+     "name": "justETF, S&P 500",
+     "url": "https://justetf.com/de/how-to/sp-500-etfs.html"
+    }
+   ]
+  },
+  {
+   "id": "a-em",
+   "gruppe": "region",
+   "titel": "Schwellenländer",
+   "bei": "beim Schwellenländer-ETF",
+   "kurz": "ETF auf den MSCI Emerging Markets",
+   "suche": "emerging markets msci em eimi china indien taiwan",
+   "kennungen": [
+    {
+     "name": "Xtrackers MSCI Emerging Markets UCITS ETF 1C",
+     "isin": "IE00BTJRMP35",
+     "wkn": "A12GVR"
+    },
+    {
+     "name": "iShares MSCI EM UCITS ETF (Acc)",
+     "isin": "IE00B4L5YC18",
+     "wkn": "A0RPWJ"
+    },
+    {
+     "name": "iShares MSCI EM UCITS ETF (Dist)",
+     "isin": "IE00B0M63177",
+     "wkn": "A0HGWC"
+    },
+    {
+     "name": "Amundi Core MSCI Emerging Markets Swap UCITS ETF Dist",
+     "isin": "LU2573966905"
+    },
+    {
+     "name": "Amundi Core MSCI Emerging Markets Swap UCITS ETF Acc",
+     "isin": "LU2573967036"
+    },
+    {
+     "name": "Amundi MSCI Emerging Markets Swap UCITS ETF EUR Acc",
+     "isin": "LU1681045370",
+     "wkn": "A2H58J"
+    },
+    {
+     "name": "HSBC MSCI Emerging Markets UCITS ETF USD",
+     "isin": "IE00B5SSQT16",
+     "wkn": "A1JCMZ"
+    },
+    {
+     "name": "UBS Core MSCI EM UCITS ETF USD dis",
+     "isin": "LU0480132876",
+     "wkn": "UB42AA"
+    },
+    {
+     "name": "State Street SPDR MSCI Emerging Markets UCITS ETF USD",
+     "isin": "IE00B469F816",
+     "wkn": "A1JJTE"
+    },
+    {
+     "name": "iShares Core MSCI Emerging Markets IMI UCITS ETF (Acc), mit kleineren Firmen",
+     "isin": "IE00BKM4GZ66",
+     "wkn": "A111X9",
+     "kuerzel": [
+      "IS3N"
+     ]
+    }
+   ],
+   "was": "Schwellenländer sind Länder, deren Wirtschaft noch aufholt. Der Index MSCI Emerging Markets sammelt rund 1.170 große und mittlere Firmen aus 24 solchen Ländern.",
+   "drin": "Am meisten Gewicht haben Taiwan, China, Südkorea und Indien. Die größte Firma ist der Chiphersteller TSMC. Danach folgen Samsung, SK Hynix, Tencent und Alibaba.",
+   "kosten": "ETFs auf diesen Index kosten laufend zwischen 0,09 und 0,55 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+   "schwankt": "Politik, Währungen und Handelsstreit wirken hier oft stärker als in Industrieländern. Dazu kommt, dass wenige Chipfirmen aus Asien viel Gewicht haben.",
+   "quellen": [
+    {
+     "name": "MSCI (Englisch, PDF)",
+     "url": "https://www.msci.com/documents/10199/c0db0a48-01f2-4ba9-ad01-226fd5678111"
+    },
+    {
+     "name": "justETF, Emerging Markets",
+     "url": "https://www.justetf.com/de/how-to/msci-emerging-markets-etfs.html"
+    }
+   ]
+  },
+  {
+   "id": "a-europa",
+   "gruppe": "region",
+   "titel": "STOXX Europe 600",
+   "bei": "beim STOXX Europe 600",
+   "kurz": "ETF mit 600 Firmen aus Europa",
+   "suche": "europa stoxx europe 600 ishares msci europe",
+   "kennungen": [
+    {
+     "name": "Amundi Core Stoxx Europe 600 UCITS ETF Acc",
+     "isin": "LU0908500753"
+    },
+    {
+     "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
+     "isin": "DE0002635307",
+     "wkn": "263530",
+     "kuerzel": [
+      "EXSA"
+     ]
+    },
+    {
+     "name": "Xtrackers STOXX Europe 600 UCITS ETF 1C",
+     "isin": "LU0328475792"
+    },
+    {
+     "name": "Xtrackers Stoxx Europe 600 UCITS ETF 1D",
+     "isin": "LU2581375156"
+    },
+    {
+     "name": "BNP Paribas Easy STOXX Europe 600 UCITS ETF",
+     "isin": "FR0011550193"
+    },
+    {
+     "name": "iShares STOXX Europe 600 UCITS ETF (DE) EUR (Acc)",
+     "isin": "DE000A2QP4B6"
+    },
+    {
+     "name": "Invesco STOXX Europe 600 UCITS ETF",
+     "isin": "IE00B60SWW18"
+    },
+    {
+     "name": "BNP Paribas Easy STOXX Europe 600 UCITS ETF",
+     "isin": "FR0011550672"
+    }
+   ],
+   "was": "Der STOXX Europe 600 ist eine Liste mit 600 großen, mittleren und kleineren Firmen aus Europa. Auch Länder ohne Euro gehören dazu, zum Beispiel Großbritannien und die Schweiz.",
+   "drin": "Viele Branchen: Medikamente, Banken, Energie, Industrie und Lebensmittel. Zu den größten gehören ASML, Roche, Novartis, HSBC, AstraZeneca und Nestlé. Auch SAP, Siemens und die Allianz sind dabei.",
+   "kosten": "ETFs auf diesen Index kosten laufend zwischen 0,05 und 0,20 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+   "schwankt": "Viele Länder und Branchen gleichen sich zum Teil aus. Zinsen, Energiepreise und der Welthandel wirken aber auf fast alle.",
+   "quellen": [
+    {
+     "name": "Stock Analysis (Englisch)",
+     "url": "https://stockanalysis.com/quote/swx/STT6/holdings/"
+    },
+    {
+     "name": "justETF, STOXX Europe 600 (Französisch)",
+     "url": "https://www.justetf.com/fr/how-to/stoxx-europe-600-etfs.html"
+    },
+    {
+     "name": "EZB, Leitzinsen (Englisch)",
+     "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    }
+   ]
+  },
+  {
+   "id": "a-dividende",
+   "gruppe": "dividende",
+   "titel": "Dividenden-ETF",
+   "bei": "beim Dividenden-ETF",
+   "kurz": "VanEck Developed Markets Dividend Leaders",
+   "suche": "vaneck morningstar developed markets dividend leaders tdiv",
+   "kennungen": [
+    {
+     "name": "VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF",
+     "isin": "NL0011683594",
+     "wkn": "A2JAHJ",
+     "kuerzel": [
+      "VDIV"
+     ]
+    }
+   ],
+   "was": "Ein ETF von VanEck mit 100 Firmen aus Industrieländern, die viel Dividende zahlen. Dividende ist der Teil vom Gewinn, den eine Firma an ihre Besitzer auszahlt.",
+   "drin": "Banken, Energie, Versicherungen und Pharma haben viel Gewicht. Bekannte Namen sind Nestlé, HSBC, Shell, Pfizer und Verizon. Große Technikfirmen spielen kaum eine Rolle.",
+   "kosten": "Er kostet laufend 0,38 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht.",
+   "ausschuettung": "Er zahlt vier Mal im Jahr aus, im März, Juni, September und Dezember.",
+   "schwankt": "Wenige Branchen bestimmen viel. Zinsen bewegen Banken und Versicherungen, der Ölpreis bewegt die Energiefirmen. Dividenden sind nicht garantiert, Firmen können sie kürzen.",
+   "quellen": [
+    {
+     "name": "Finanzfluss",
+     "url": "https://www.finanzfluss.de/informer/etf/nl0011683594/"
+    },
+    {
+     "name": "Stock-World",
+     "url": "https://www.stock-world.de/vaneck-dividend-leaders-etf-ex-tag-heute-zahlung-am-9-dezember/"
+    },
+    {
+     "name": "Dividendenknecht",
+     "url": "https://dividendenknecht.de/etf-analysen/vaneck-morningstar-developed-markets-dividend-leaders-etf/"
+    }
+   ]
+  },
+  {
+   "id": "a-cyber",
+   "gruppe": "thema",
+   "titel": "Cybersicherheit-ETF",
+   "bei": "beim Cybersicherheit-ETF",
+   "kurz": "ETF mit Firmen, die Computer vor Angriffen schützen",
+   "suche": "cybersicherheit cyber security cybersecurity it sicherheit hacker l&g uspy ishares digital security crowdstrike fortinet",
+   "themen": [
+    "software",
+    "tech"
+   ],
+   "kennungen": [
+    {
+     "name": "L&G Cyber Security UCITS ETF",
+     "isin": "IE00BYPLS672",
+     "wkn": "A14WU5",
+     "kuerzel": [
+      "USPY"
+     ]
+    },
+    {
+     "name": "iShares Digital Security UCITS ETF USD (Acc)",
+     "isin": "IE00BG0J4C88",
+     "wkn": "A2JMGE"
+    },
+    {
+     "name": "iShares Digital Security UCITS ETF USD (Dist)",
+     "isin": "IE00BG0J4841",
+     "wkn": "A2JNYG"
+    },
+    {
+     "name": "First Trust Nasdaq Cybersecurity UCITS ETF Acc",
+     "isin": "IE00BF16M727",
+     "wkn": "A2P4HV"
+    },
+    {
+     "name": "WisdomTree Cybersecurity UCITS ETF USD Acc",
+     "isin": "IE00BLPK3577",
+     "wkn": "A2QGAH"
+    }
+   ],
+   "was": "Diese ETFs bündeln Firmen, die Computer, Netze und Daten vor Angriffen schützen. Das nennt man Cybersicherheit. Die ETFs folgen verschiedenen Indizes, also Firmenlisten.",
+   "drin": "Sie unterscheiden sich. Der größte, von L&G, hält nur 37 Firmen, meist aus den USA, dazu aus Israel, Japan und Kanada. Beispiele: Check Point, Fortinet, Cisco und CrowdStrike.",
+   "kosten": "ETFs zu diesem Thema kosten laufend zwischen 0,40 und 0,69 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+   "schwankt": "Es geht um eine kleine Branche mit wenigen Dutzend Firmen. Große Angriffe, neue Regeln oder neue KI-Werkzeuge ändern die Erwartungen schnell. Dann bewegen sich viele Aktien gemeinsam.",
+   "quellen": [
+    {
+     "name": "justETF, Cyber-ETFs",
+     "url": "https://www.justetf.com/at/how-to/invest-in-cyber-security.html"
+    },
+    {
+     "name": "justETF, L&G Cyber",
+     "url": "https://www.justetf.com/de/etf-profile.html?isin=IE00BYPLS672"
+    }
+   ]
+  },
+  {
+   "id": "a-gesundheit",
+   "gruppe": "thema",
+   "titel": "Gesundheit",
+   "bei": "beim Gesundheits-ETF",
+   "kurz": "ETF mit Pharma- und Medizinfirmen",
+   "suche": "gesundheit health care healthcare pharma medizin biotech msci world health care xdwh xtrackers amundi ishares spdr",
+   "themen": [
+    "gesundheit",
+    "pharma"
+   ],
+   "kennungen": [
+    {
+     "name": "Xtrackers MSCI World Health Care UCITS ETF 1C",
+     "isin": "IE00BM67HK77",
+     "wkn": "A113FD",
+     "kuerzel": [
+      "XDWH"
+     ]
+    },
+    {
+     "name": "Amundi MSCI World Health Care UCITS ETF EUR Acc",
+     "isin": "LU0533033238",
+     "wkn": "LYX0GM",
+     "kuerzel": [
+      "LYPE"
+     ]
+    },
+    {
+     "name": "State Street SPDR MSCI World Health Care UCITS ETF",
+     "isin": "IE00BYTRRB94",
+     "wkn": "A2AE58",
+     "kuerzel": [
+      "SPFS"
+     ]
+    },
+    {
+     "name": "iShares MSCI World Health Care Sector Advanced UCITS ETF USD (Dist)",
+     "isin": "IE00BJ5JNZ06",
+     "wkn": "A2PHCD",
+     "kuerzel": [
+      "CBUF"
+     ]
+    }
+   ],
+   "was": "Ein Themen-ETF bündelt Aktien rund um Gesundheit: Medikamente, Medizintechnik und Biotechnik. Am verbreitetsten ist der MSCI World Health Care. Das sind die Gesundheitsfirmen aus 23 Industrieländern.",
+   "drin": "Der größte Teil liegt in den USA. Bekannte Namen sind Eli Lilly, Johnson & Johnson, AbbVie, Merck, Roche und Novartis. Nicht jeder ETF folgt genau diesem Index, manche filtern Firmen aus.",
+   "kosten": "Die hier genannten ETFs kosten laufend zwischen 0,18 und 0,30 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+   "schwankt": "Alles hängt an einer Branche. Studien, Zulassungen, auslaufende Patente und staatliche Regeln für Medikamentenpreise bewegen die Kurse. Ein Patent schützt ein Medikament eine Zeit lang vor Nachahmern.",
+   "quellen": [
+    {
+     "name": "MSCI (Englisch, PDF)",
+     "url": "https://www.msci.com/documents/10199/255599/msci-world-health-care-index-usd-net.pdf"
+    },
+    {
+     "name": "justETF, Gesundheit",
+     "url": "https://www.justetf.com/de/how-to/invest-in-health-care.html"
+    },
+    {
+     "name": "justETF, Xtrackers",
+     "url": "https://www.justetf.com/de/etf-profile.html?isin=IE00BM67HK77"
+    }
+   ]
+  },
+  {
+   "id": "a-halbleiter",
+   "gruppe": "thema",
+   "titel": "Halbleiter-ETF",
+   "bei": "beim Halbleiter-ETF",
+   "kurz": "ETF mit Chipfirmen aus aller Welt",
+   "suche": "halbleiter chips semiconductor vaneck ishares amundi vvsm sec0 lsmc nvidia tsmc broadcom asml speicherchips",
+   "themen": [
+    "chips",
+    "tech",
+    "ki"
+   ],
+   "kennungen": [
+    {
+     "name": "VanEck Semiconductor UCITS ETF",
+     "isin": "IE00BMC38736",
+     "wkn": "A2QC5J",
+     "kuerzel": [
+      "VVSM"
+     ]
+    },
+    {
+     "name": "iShares MSCI Global Semiconductors UCITS ETF USD (Acc)",
+     "isin": "IE000I8KRLL9",
+     "wkn": "A3CVRA",
+     "kuerzel": [
+      "SEC0"
+     ]
+    },
+    {
+     "name": "Amundi MSCI Semiconductors UCITS ETF Acc",
+     "isin": "LU1900066033",
+     "wkn": "LYX018",
+     "kuerzel": [
+      "LSMC"
+     ]
+    },
+    {
+     "name": "Amundi MSCI Semiconductors UCITS ETF Dist",
+     "isin": "LU2090063327"
+    }
+   ],
+   "was": "Halbleiter sind Computerchips. Diese ETFs bündeln Firmen, die Chips entwerfen, herstellen oder die Maschinen dafür bauen. Sie folgen verschiedenen Indizes, also festen Firmenlisten.",
+   "drin": "Sie unterscheiden sich deutlich: Manche halten nur etwa 25 Aktien, andere über 200. US-Firmen haben das meiste Gewicht. Bekannte Namen sind Nvidia, TSMC aus Taiwan, Broadcom und ASML aus den Niederlanden.",
+   "kosten": "Die hier genannten ETFs kosten laufend 0,35 Prozent im Jahr, andere mehr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+   "schwankt": "Die Chipbranche läuft in Wellen: Mal reißen sich Kunden um Chips, mal bleiben Lager voll. Alles hängt an einer Branche. Handelsregeln zwischen den USA und China können die Kurse schnell bewegen.",
+   "quellen": [
+    {
+     "name": "justETF, Halbleiter-ETFs",
+     "url": "https://www.justetf.com/de/how-to/invest-in-semiconductors.html"
+    },
+    {
+     "name": "justETF, iShares Chips",
+     "url": "https://www.justetf.com/de/etf-profile.html?isin=IE000I8KRLL9"
+    },
+    {
+     "name": "Finanzfluss, VanEck",
+     "url": "https://www.finanzfluss.de/informer/etf/ie00bmc38736/"
+    }
+   ]
+  },
+  {
+   "id": "a-kietf",
+   "gruppe": "thema",
+   "titel": "KI-ETF",
+   "bei": "beim KI-ETF",
+   "kurz": "ETF mit Firmen rund um künstliche Intelligenz",
+   "suche": "ki künstliche intelligenz ai artificial intelligence big data xtrackers xaix l&g ishares infrastructure nvidia microsoft",
+   "themen": [
+    "ki",
+    "tech",
+    "chips",
+    "software"
+   ],
+   "kennungen": [
+    {
+     "name": "Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C",
+     "isin": "IE00BGV5VN51",
+     "wkn": "A2N6LC",
+     "kuerzel": [
+      "XAIX"
+     ]
+    },
+    {
+     "name": "L&G Artificial Intelligence UCITS ETF",
+     "isin": "IE00BK5BCD43",
+     "wkn": "A2PM50",
+     "kuerzel": [
+      "XMLD"
+     ]
+    },
+    {
+     "name": "iShares AI Infrastructure UCITS ETF USD (Acc)",
+     "isin": "IE000X59ZHE2"
+    }
+   ],
+   "was": "Diese ETFs bündeln Firmen, die mit künstlicher Intelligenz zu tun haben, also mit lernenden Computerprogrammen. Jeder wählt nach eigenen Regeln aus, deshalb unterscheiden sie sich.",
+   "drin": "Beim größten, von Xtrackers, sind es 100 Firmen, meist aus den USA. Vorn stehen Microsoft, Apple, Meta, Nvidia und Amazon. Auch Walmart ist weit oben. Andere KI-ETFs sind anders gemischt.",
+   "kosten": "ETFs zu diesem Thema kosten laufend zwischen 0,35 und 0,49 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+   "schwankt": "Die Kurse hängen stark daran, was Anleger von künstlicher Intelligenz erwarten. Ändern sich die Erwartungen, kann es schnell gehen. Viele enthaltene Firmen sind Technikfirmen und bewegen sich oft gemeinsam.",
+   "quellen": [
+    {
+     "name": "justETF, KI-ETFs (Englisch)",
+     "url": "https://www.justetf.com/en/how-to/invest-in-artificial-intelligence.html"
+    },
+    {
+     "name": "justETF, Xtrackers KI",
+     "url": "https://www.justetf.com/de/etf-profile.html?isin=IE00BGV5VN51"
+    },
+    {
+     "name": "justETF, L&G KI",
+     "url": "https://www.justetf.com/de/etf-profile.html?isin=IE00BK5BCD43"
+    }
+   ]
+  },
+  {
+   "id": "a-robotik",
+   "gruppe": "thema",
+   "titel": "Robotik-ETF",
+   "bei": "beim Robotik-ETF",
+   "kurz": "ETF mit Firmen für Roboter und Automatisierung",
+   "suche": "robotik roboter automation robotics automatisierung ishares 2b76 l&g robo global industrie japan",
+   "kennungen": [
+    {
+     "name": "iShares Automation & Robotics UCITS ETF (Acc)",
+     "isin": "IE00BYZK4552",
+     "wkn": "A2ANH0",
+     "kuerzel": [
+      "2B76"
+     ]
+    },
+    {
+     "name": "iShares Automation & Robotics UCITS ETF (Dist)",
+     "isin": "IE00BYWZ0333",
+     "wkn": "A2H5ES"
+    },
+    {
+     "name": "L&G ROBO Global Robotics and Automation UCITS ETF",
+     "isin": "IE00BMW3QX54",
+     "wkn": "A12DB1"
+    }
+   ],
+   "was": "Diese ETFs bündeln Firmen, die Roboter und automatische Abläufe möglich machen. Also Technik, mit der Maschinen Arbeit selbst erledigen. Die ETFs folgen verschiedenen Indizes, also Firmenlisten.",
+   "drin": "Sie unterscheiden sich. Der größte, von iShares, hält rund 160 Firmen, vor allem Technik und Industrie. Die meisten kommen aus den USA, dann Japan und Deutschland. Beispiele: Advantest, SAP, Keyence.",
+   "kosten": "ETFs zu diesem Thema kosten laufend zwischen 0,40 und 0,80 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+   "schwankt": "Viele Firmen darin verkaufen an Fabriken und Technikkunden. Sparen diese, sinken die Aufträge. Erwartungen an künstliche Intelligenz und Wechselkurse bewegen die Kurse zusätzlich.",
+   "quellen": [
+    {
+     "name": "justETF, Robotik-ETFs",
+     "url": "https://www.justetf.com/de/how-to/invest-in-robotics.html"
+    },
+    {
+     "name": "justETF, iShares Robotics",
+     "url": "https://www.justetf.com/de/etf-profile.html?isin=IE00BYZK4552"
+    }
+   ]
+  },
+  {
+   "id": "a-ruestung",
+   "gruppe": "thema",
+   "titel": "Rüstungs-ETF",
+   "bei": "beim Rüstungs-ETF",
+   "kurz": "ETF mit Firmen der Verteidigungsbranche",
+   "suche": "rüstung verteidigung defense defence waffen militär vaneck dfen wisdomtree hanetf ishares rheinmetall thales saab",
+   "themen": [
+    "ruestung",
+    "luftfahrt",
+    "industrie"
+   ],
+   "kennungen": [
+    {
+     "name": "VanEck Defense UCITS ETF A",
+     "isin": "IE000YYE6WK5",
+     "wkn": "A3D9M1",
+     "kuerzel": [
+      "DFEN"
+     ]
+    },
+    {
+     "name": "WisdomTree Europe Defence UCITS ETF EUR Unhedged Acc",
+     "isin": "IE0002Y8CX98",
+     "wkn": "A40Y9K"
+    },
+    {
+     "name": "HANetf Future of Defence UCITS ETF",
+     "isin": "IE000OJ5TQP4",
+     "wkn": "A3EB9T"
+    },
+    {
+     "name": "iShares Global Aerospace & Defence UCITS ETF USD (Acc)",
+     "isin": "IE000U9ODG19",
+     "wkn": "A3E1JS"
+    },
+    {
+     "name": "Amundi Stoxx Europe Defense UCITS ETF Acc",
+     "isin": "LU3038520774",
+     "wkn": "ETF264"
+    }
+   ],
+   "was": "Diese ETFs bündeln Firmen, die an Militär und Verteidigung verdienen. Sie folgen verschiedenen Indizes, also Firmenlisten. Manche nehmen auch zivile Luftfahrt oder Cybersicherheit dazu.",
+   "drin": "Sie unterscheiden sich: weltweit oder nur Europa. Der größte, von VanEck, hält 44 Firmen. Fast die Hälfte des Gewichts liegt in den USA. Beispiele: Palantir, RTX, Thales aus Frankreich und Saab aus Schweden.",
+   "kosten": "ETFs zu diesem Thema kosten laufend zwischen 0,35 und 0,55 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Die hier genannten ETFs legen Erträge automatisch wieder an, sie sind „Acc“. Es gibt auch wenige, die auszahlen. Die erkennst du oft an „Dist“ im Namen.",
+   "schwankt": "Die Aufträge kommen vor allem von Staaten. Haushalte, Politik sowie Nachrichten über Krieg oder Frieden ändern die Erwartungen schnell. Es geht nur um eine Branche.",
+   "quellen": [
+    {
+     "name": "justETF, Rüstungs-ETFs",
+     "url": "https://www.justetf.com/de/how-to/invest-in-defense.html"
+    },
+    {
+     "name": "justETF, VanEck Defense",
+     "url": "https://www.justetf.com/de/etf-profile.html?isin=IE000YYE6WK5"
+    }
+   ]
+  },
+  {
+   "id": "a-cleanenergy",
+   "gruppe": "thema",
+   "titel": "Saubere-Energie-ETF",
+   "bei": "beim Saubere-Energie-ETF",
+   "kurz": "ETF mit Firmen für erneuerbare Energie",
+   "suche": "saubere energie clean energy erneuerbare solar wind strom ishares global clean energy transition iqqh amundi new energy l&g",
+   "themen": [
+    "energie",
+    "strom",
+    "industrie"
+   ],
+   "kennungen": [
+    {
+     "name": "iShares Global Clean Energy Transition UCITS ETF USD (Dist)",
+     "isin": "IE00B1XNHC34",
+     "wkn": "A0MW0M",
+     "kuerzel": [
+      "IQQH"
+     ]
+    },
+    {
+     "name": "iShares Global Clean Energy Transition UCITS ETF USD (Acc)",
+     "isin": "IE000U58J0M1",
+     "wkn": "A3DENG"
+    },
+    {
+     "name": "Amundi MSCI New Energy UCITS ETF Dist",
+     "isin": "FR0010524777",
+     "wkn": "LYX0CB"
+    },
+    {
+     "name": "L&G Clean Energy UCITS ETF",
+     "isin": "IE00BK5BCH80",
+     "wkn": "A2QFEN"
+    }
+   ],
+   "was": "Diese ETFs bündeln Firmen rund um saubere Energie, zum Beispiel aus Sonne und Wind. Sie folgen verschiedenen Indizes, also festen Firmenlisten, und unterscheiden sich deshalb.",
+   "drin": "Der größte, von iShares, hält rund 100 Firmen, vor allem Industrie und Stromversorger. Am meisten Gewicht haben die USA, dann China. Beispiele: First Solar, China Yangtze Power, Bloom Energy, Vestas.",
+   "kosten": "ETFs zu diesem Thema kosten laufend zwischen 0,49 und 0,65 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+   "schwankt": "Steigen die Zinsen, sind künftige Erträge aus Wind- und Solarparks weniger wert. Auch Förderregeln der Staaten ändern sich. Alles hängt an einem einzigen Thema.",
+   "quellen": [
+    {
+     "name": "justETF, Clean-Energy-ETFs",
+     "url": "https://www.justetf.com/at/how-to/invest-in-clean-energy.html"
+    },
+    {
+     "name": "justETF, iShares",
+     "url": "https://www.justetf.com/de/etf-profile.html?isin=IE00B1XNHC34"
+    }
+   ]
+  },
+  {
+   "id": "a-tech",
+   "gruppe": "thema",
+   "titel": "Technologie-ETF",
+   "bei": "beim Technologie-ETF",
+   "kurz": "ETF mit Technikfirmen, etwa Software und Chips",
+   "suche": "technologie technik information technology it sector s&p 500 msci world qdve xdwt software chips apple nvidia microsoft usa",
+   "themen": [
+    "tech",
+    "chips"
+   ],
+   "kennungen": [
+    {
+     "name": "iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc)",
+     "isin": "IE00B3WJKG14",
+     "wkn": "A142N1",
+     "kuerzel": [
+      "QDVE"
+     ]
+    },
+    {
+     "name": "Xtrackers MSCI World Information Technology UCITS ETF 1C",
+     "isin": "IE00BM67HT60",
+     "wkn": "A113FM",
+     "kuerzel": [
+      "XDWT"
+     ]
+    },
+    {
+     "name": "Amundi MSCI World Information Technology UCITS ETF EUR Acc",
+     "isin": "LU0533033667",
+     "wkn": "LYX0GP",
+     "kuerzel": [
+      "LYPG"
+     ]
+    }
+   ],
+   "was": "Diese ETFs bündeln Technikfirmen: Software, IT-Dienste, Chips, Computer und Handys. Sie folgen verschiedenen Indizes. Ein Index ist eine feste Liste von Firmen.",
+   "drin": "Sie unterscheiden sich: Manche halten nur US-Firmen, andere Firmen aus vielen Industrieländern. Auch dort haben US-Firmen das meiste Gewicht. Ganz vorn stehen Nvidia, Apple und Microsoft.",
+   "kosten": "ETFs zu diesem Thema kosten laufend zwischen 0,15 und 0,30 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+   "schwankt": "Es geht nur um eine Branche, und wenige Riesen haben sehr viel Gewicht. Erwartungen an künstliche Intelligenz und Regeln für den Chiphandel bewegen die Kurse. Auch der Wechselkurs zum Dollar spielt mit.",
+   "quellen": [
+    {
+     "name": "justETF, Technologie-ETFs",
+     "url": "https://www.justetf.com/de/how-to/invest-in-information-technology.html"
+    },
+    {
+     "name": "justETF, iShares IT",
+     "url": "https://www.justetf.com/de/etf-profile.html?isin=IE00B3WJKG14"
+    },
+    {
+     "name": "justETF, Xtrackers IT",
+     "url": "https://www.justetf.com/de/etf-profile.html?isin=IE00BM67HT60"
+    }
+   ]
+  },
+  {
+   "id": "a-globalagg",
+   "gruppe": "zins",
+   "titel": "Anleihen weltweit",
+   "bei": "bei den Weltanleihen",
+   "kurz": "ETF auf Anleihen weltweit, in Euro abgesichert",
+   "suche": "global aggregate bond anleihen weltweit eur hedged ishares vanguard euna vagf vage",
+   "themen": [
+    "anleihen"
+   ],
+   "kennungen": [
+    {
+     "name": "iShares Core Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
+     "isin": "IE00BDBRDM35",
+     "wkn": "A2H6ZT",
+     "kuerzel": [
+      "EUNA"
+     ]
+    },
+    {
+     "name": "Vanguard Global Aggregate Bond UCITS ETF EUR Hedged Accumulating",
+     "isin": "IE00BG47KH54",
+     "wkn": "A2PJZJ",
+     "kuerzel": [
+      "VAGF"
+     ]
+    },
+    {
+     "name": "Vanguard Global Aggregate Bond UCITS ETF EUR Hedged Distributing",
+     "isin": "IE00BG47KB92",
+     "wkn": "A2N9W4",
+     "kuerzel": [
+      "VAGE"
+     ]
+    }
+   ],
+   "was": "Ein ETF mit sehr vielen Anleihen aus aller Welt. Eine Anleihe ist ein Kredit an einen Staat oder eine Firma. Wechselkurse werden zum Euro weitgehend abgesichert.",
+   "drin": "Vor allem Staatsanleihen, dazu Anleihen von Firmen und Banken mit guter Kreditnote. Am meisten Gewicht haben die USA, dahinter folgen China und Japan.",
+   "kosten": "ETFs auf diesen Index kosten laufend zwischen 0,08 und 0,10 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Manche ETFs zahlen die Zinsen aus, zum Beispiel jeden Monat. Andere legen sie wieder an. Das steht im Namen oft als „Distributing“ oder „Accumulating“.",
+   "schwankt": "Steigen die Zinsen, fallen die Kurse der Anleihen. Sinken sie, steigen die Kurse. Außerdem kann ein Staat oder eine Firma Schwierigkeiten beim Zurückzahlen bekommen.",
+   "quellen": [
+    {
+     "name": "justETF, iShares-ETF",
+     "url": "https://www.justetf.com/de/etf-profile.html?isin=IE00BDBRDM35"
+    }
+   ]
+  },
+  {
+   "id": "a-eurofirmen",
+   "gruppe": "zins",
+   "titel": "Euro-Firmenanleihen",
+   "bei": "bei den Firmenanleihen",
+   "kurz": "ETF auf Anleihen von Firmen in Euro",
+   "suche": "unternehmensanleihen firmenanleihen corporate bond euro ishares eun5 xtrackers d5bg vanguard veca",
+   "themen": [
+    "anleihen"
+   ],
+   "kennungen": [
+    {
+     "name": "iShares Core EUR Corporate Bond UCITS ETF (Dist)",
+     "isin": "IE00B3F81R35",
+     "kuerzel": [
+      "EUN5"
+     ]
+    },
+    {
+     "name": "Xtrackers II EUR Corporate Bond UCITS ETF 1C",
+     "isin": "LU0478205379",
+     "wkn": "DBX0EY",
+     "kuerzel": [
+      "D5BG"
+     ]
+    },
+    {
+     "name": "Vanguard EUR Corporate Bond UCITS ETF Accumulating",
+     "isin": "IE00BGYWT403",
+     "kuerzel": [
+      "VECA"
+     ]
+    }
+   ],
+   "was": "Ein ETF mit vielen Anleihen von Firmen, ausgegeben in Euro. Eine Anleihe ist ein Kredit: Du leihst über den ETF Firmen Geld und bekommst Zinsen.",
+   "drin": "Anleihen von Firmen mit guter Kreditnote. Banken und andere Finanzfirmen haben viel Gewicht. Viele Firmen kommen aus den USA, Frankreich und Deutschland.",
+   "kosten": "Große ETFs auf Euro-Firmenanleihen kosten laufend zwischen 0,07 und 0,09 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht.",
+   "ausschuettung": "Es gibt beides. Manche ETFs zahlen die Zinsen aus, etwa zweimal im Jahr. Andere legen sie wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+   "schwankt": "Steigen die Zinsen, fallen die Kurse. Geht es der Wirtschaft schlecht, wächst die Sorge, dass Firmen nicht zurückzahlen. Dann können die Kurse ebenfalls fallen.",
+   "quellen": [
+    {
+     "name": "justETF, iShares-ETF (Englisch)",
+     "url": "https://www.justetf.com/en/etf-profile.html?isin=IE00B3F81R35"
+    },
+    {
+     "name": "Finanzfluss, Xtrackers-ETF",
+     "url": "https://www.finanzfluss.de/informer/etf/lu0478205379/"
+    }
+   ]
+  },
+  {
+   "id": "a-eurostaat",
+   "gruppe": "zins",
+   "titel": "Euro-Staatsanleihen",
+   "bei": "bei den Euro-Staatsanleihen",
+   "kurz": "ETF auf Anleihen von Staaten im Euroraum",
+   "suche": "staatsanleihen euro eurozone government bond bundesanleihen vanguard vgea ishares eunh xtrackers xgle",
+   "themen": [
+    "anleihen"
+   ],
+   "kennungen": [
+    {
+     "name": "iShares Core Euro Government Bond UCITS ETF (Dist)",
+     "isin": "IE00B4WXJJ64",
+     "kuerzel": [
+      "EUNH"
+     ]
+    },
+    {
+     "name": "Vanguard EUR Eurozone Government Bond UCITS ETF Accumulating",
+     "isin": "IE00BH04GL39",
+     "wkn": "A2PA8D",
+     "kuerzel": [
+      "VGEA"
+     ]
+    },
+    {
+     "name": "Xtrackers II Eurozone Government Bond UCITS ETF 1C",
+     "isin": "LU0290355717",
+     "kuerzel": [
+      "XGLE"
+     ]
+    }
+   ],
+   "was": "Ein ETF mit vielen Anleihen von Ländern, die mit dem Euro zahlen. Eine Staatsanleihe ist ein Kredit an einen Staat. Er zahlt dafür Zinsen und am Ende das Geld zurück.",
+   "drin": "Anleihen mit kurzen und langen Laufzeiten. Am meisten Gewicht haben Frankreich, Italien, Deutschland und Spanien.",
+   "kosten": "Große ETFs auf Euro-Staatsanleihen kosten laufend etwa 0,07 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Manche ETFs zahlen die Zinsen aus, andere legen sie wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+   "schwankt": "Steigen die Zinsen, fallen die Kurse. Bei langen Laufzeiten ist das stärker als bei kurzen. Zweifel, ob ein Staat seine Schulden gut tragen kann, bewegen die Kurse ebenfalls.",
+   "quellen": [
+    {
+     "name": "Finanzfluss, Vanguard-ETF",
+     "url": "https://www.finanzfluss.de/informer/etf/ie00bh04gl39/"
+    },
+    {
+     "name": "Finanzfluss, iShares-ETF",
+     "url": "https://www.finanzfluss.de/informer/etf/ie00b4wxjj64/"
+    }
+   ]
+  },
+  {
+   "id": "a-geldmarkt",
+   "gruppe": "zins",
+   "titel": "Geldmarkt-ETF",
+   "bei": "beim Geldmarkt-ETF",
+   "kurz": "ETF auf den Tageszins im Euroraum (€STR)",
+   "suche": "geldmarkt tagesgeld etf estr €str eonia overnight rate swap xtrackers xeon ubs bnp zinsen cash estr tagesgeld zins",
+   "themen": [
+    "geldmarkt"
+   ],
+   "kennungen": [
+    {
+     "name": "Xtrackers II EUR Overnight Rate Swap UCITS ETF 1C",
+     "isin": "LU0290358497",
+     "wkn": "DBX0AN",
+     "kuerzel": [
+      "XEON"
+     ]
+    },
+    {
+     "name": "Xtrackers II EUR Overnight Rate Swap UCITS ETF 1D",
+     "isin": "LU0335044896",
+     "wkn": "DBX0A2",
+     "kuerzel": [
+      "XEOD"
+     ]
+    },
+    {
+     "name": "UBS EUR Overnight Rate SF UCITS ETF EUR acc",
+     "isin": "IE0006BDZN36",
+     "wkn": "A411BY",
+     "kuerzel": [
+      "BCFQ"
+     ]
+    },
+    {
+     "name": "BNP Paribas Easy EUR Overnight UCITS ETF Acc",
+     "isin": "LU3025345516",
+     "wkn": "A41BTT",
+     "kuerzel": [
+      "EDEG"
+     ]
+    }
+   ],
+   "was": "Ein ETF, der ungefähr den Zins bringt, zu dem sich Banken Geld für eine Nacht leihen. Dieser Zins heißt im Euroraum €STR. Er liegt nah am Zins der Europäischen Zentralbank (EZB).",
+   "drin": "Meist steckt ein Tauschgeschäft dahinter, ein Swap. Der ETF hält Wertpapiere und eine Bank zahlt ihm dafür den Tageszins. Es ist kein Bankkonto und hat keine Einlagensicherung.",
+   "kosten": "ETFs auf diesen Zins kosten laufend zwischen 0,05 und 0,10 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Manche ETFs zahlen die Erträge aus, andere legen sie automatisch wieder an. Das steht im Namen oft als „1D“ oder „Dist“ und „1C“ oder „Acc“.",
+   "schwankt": "Der Kurs bewegt sich meist nur sehr wenig. Sinkt der Zins, kommt weniger dazu. Nach Kosten kann der Ertrag sogar unter null liegen. Auch die Bank im Tauschgeschäft könnte ausfallen.",
+   "quellen": [
+    {
+     "name": "Finanzfluss, Geldmarkt-ETFs",
+     "url": "https://www.finanzfluss.de/geldanlage/geldmarkt-etfs/"
+    },
+    {
+     "name": "justETF, Geldmarkt-ETFs",
+     "url": "https://www.justetf.com/de/how-to/invest-in-moneymarket.html"
+    }
+   ]
+  },
+  {
+   "id": "a-inflation",
+   "gruppe": "zins",
+   "titel": "Inflations-Anleihen",
+   "bei": "bei den Inflations-Anleihen",
+   "kurz": "ETF auf Euro-Staatsanleihen mit Inflationsschutz",
+   "suche": "inflation inflationsgeschützt inflationsindexiert linker staatsanleihen euro ishares ibci amundi lyq7 lyxor",
+   "themen": [
+    "anleihen"
+   ],
+   "kennungen": [
+    {
+     "name": "iShares Euro Inflation Linked Government Bond UCITS ETF",
+     "isin": "IE00B0M62X26",
+     "wkn": "A0HGV1",
+     "kuerzel": [
+      "IBCI"
+     ]
+    },
+    {
+     "name": "Amundi Euro Government Inflation-Linked Bond UCITS ETF Acc",
+     "isin": "LU1650491282",
+     "wkn": "LYX0XL",
+     "kuerzel": [
+      "LYQ7"
+     ]
+    }
+   ],
+   "was": "Ein ETF mit Anleihen von Euro-Staaten, deren Zahlungen mit der Inflation mitgehen. Inflation heißt: Die Preise steigen. Eine Anleihe ist ein Kredit an den Staat.",
+   "drin": "Am meisten Gewicht haben Frankreich und Italien, dahinter folgen Spanien und Deutschland.",
+   "kosten": "Große ETFs auf diese Anleihen kosten laufend etwa 0,09 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Die beiden hier genannten ETFs zahlen nichts aus. Sie legen die Zinsen im Fonds wieder an.",
+   "schwankt": "Auch hier gilt: Steigen die Zinsen, kann der Kurs fallen, trotz Schutz vor Inflation. Wichtig ist auch, welche Inflation der Markt erwartet.",
+   "quellen": [
+    {
+     "name": "Finanzfluss, iShares-ETF",
+     "url": "https://www.finanzfluss.de/informer/etf/ie00b0m62x26/"
+    },
+    {
+     "name": "Finanzfluss, Amundi-ETF",
+     "url": "https://www.finanzfluss.de/informer/etf/lu1650491282/"
+    }
+   ]
+  },
+  {
+   "id": "a-laufzeit",
+   "gruppe": "zins",
+   "titel": "Laufzeit-ETF",
+   "bei": "beim Laufzeit-ETF",
+   "kurz": "ETF auf Anleihen mit festem Enddatum",
+   "suche": "laufzeit etf ibonds ishares xtrackers target maturity fälligkeit anleihen unternehmensanleihen 2027 2028 2029 2030",
+   "themen": [
+    "anleihen"
+   ],
+   "kennungen": [
+    {
+     "name": "iShares iBonds Dec 2027 Term EUR Corporate (Acc)",
+     "isin": "IE000ZOI8OK5"
+    },
+    {
+     "name": "iShares iBonds Dec 2028 Term EUR Corporate (Dist)",
+     "isin": "IE000264WWY0"
+    },
+    {
+     "name": "iShares iBonds Dec 2028 Term EUR Corporate (Acc)",
+     "isin": "IE0008UEVOE0"
+    },
+    {
+     "name": "iShares iBonds Dec 2029 Term EUR Corporate (Acc)",
+     "isin": "IE000SNLFDR7"
+    },
+    {
+     "name": "iShares iBonds Dec 2030 Term EUR Corporate (Dist)",
+     "isin": "IE000LX17BP9"
+    },
+    {
+     "name": "iShares iBonds Dec 2030 Term EUR Corporate (Acc)",
+     "isin": "IE000Y2BJVK9"
+    }
+   ],
+   "was": "Ein ETF mit vielen Anleihen, die alle etwa zur selben Zeit fällig werden. Eine Anleihe ist ein Kredit an einen Staat oder eine Firma. Zum Enddatum wird der ETF aufgelöst.",
+   "drin": "Anleihen mehrerer Firmen oder Staaten mit ähnlichem Enddatum. Das Jahr steht meist im Namen, etwa 2028. Die hier genannten iBonds enthalten Anleihen von Unternehmen in Euro.",
+   "kosten": "Laufzeit-ETFs mit Euro-Anleihen von Staaten oder Firmen mit guter Kreditnote kosten laufend etwa zwischen 0,09 und 0,12 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht.",
+   "ausschuettung": "Es gibt beides. Manche zahlen die Zinsen aus, andere legen sie wieder an. Das steht im Namen oft als „Dist“ oder „Acc“. Am Ende bekommst du dein Geld aus dem Fonds zurück.",
+   "schwankt": "Steigen die Zinsen, fällt der Kurs. Je näher das Enddatum rückt, desto weniger wirkt das meist. Kann eine Firma nicht zurückzahlen, verliert der ETF. Ein fester Betrag am Ende ist nicht garantiert.",
+   "quellen": [
+    {
+     "name": "justETF, Laufzeit-ETFs (Englisch)",
+     "url": "https://www.justetf.com/en/how-to/invest-in-maturity-bonds.html"
+    }
+   ]
+  },
+  {
+   "id": "a-overnight",
+   "gruppe": "zins",
+   "titel": "Overnight Return",
+   "bei": "beim Overnight Return",
+   "kurz": "ETF von Amundi, folgt dem Zins über Nacht",
+   "suche": "amundi geldmarkt estr €str tagesgeld overnight smart",
+   "kennungen": [
+    {
+     "name": "Amundi EUR Overnight Return UCITS ETF Acc",
+     "isin": "FR0010510800",
+     "wkn": "LYX0B6",
+     "kuerzel": [
+      "L8I3"
+     ]
+    },
+    {
+     "name": "Amundi Smart Overnight Return UCITS ETF Acc",
+     "isin": "LU1190417599",
+     "wkn": "LYX0WM",
+     "kuerzel": [
+      "LYOR"
+     ]
+    }
+   ],
+   "was": "Dieser ETF folgt dem €STR. Das ist der Zins, zu dem sich Banken im Euroraum über Nacht Geld leihen.",
+   "drin": "Hier stecken keine Firmen drin, auf deren Kurs es ankommt. Der ETF tauscht mit einer Bank Erträge und bekommt dafür den Zins über Nacht. So ein Tausch heißt Swap.",
+   "kosten": "Er kostet laufend 0,10 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht.",
+   "ausschuettung": "Er zahlt nichts aus. Die Zinsen bleiben im ETF und erhöhen seinen Kurs.",
+   "schwankt": "Er schwankt kaum. Sein Ertrag steigt und fällt mit dem Zins. Er ist aber kein Bankkonto und hat keine Einlagensicherung.",
+   "quellen": [
+    {
+     "name": "extraETF",
+     "url": "https://extraetf.com/de/etf-profile/LU1190417599"
+    },
+    {
+     "name": "Finanztip",
+     "url": "https://www.finanztip.de/investmentfonds/geldmarktfonds/"
+    },
+    {
+     "name": "EZB, Leitzinsen (Englisch)",
+     "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+     "name": "US-Notenbank St. Louis, €STR (Englisch)",
+     "url": "https://fred.stlouisfed.org/series/ECBESTRVOLWGTTRMDMNRT"
+    }
+   ]
+  },
+  {
+   "id": "a-ustreasury",
+   "gruppe": "zins",
+   "titel": "US-Staatsanleihen lang",
+   "bei": "bei langen US-Anleihen",
+   "kurz": "ETF auf US-Staatsanleihen ab 20 Jahren Laufzeit",
+   "suche": "us treasury staatsanleihen usa amerika 20 jahre lang ishares is04 iusv dollar",
+   "themen": [
+    "anleihen-usa"
+   ],
+   "kennungen": [
+    {
+     "name": "iShares USD Treasury Bond 20+yr UCITS ETF USD (Acc)",
+     "isin": "IE00BFM6TC58"
+    },
+    {
+     "name": "iShares USD Treasury Bond 20+yr UCITS ETF USD (Dist)",
+     "isin": "IE00BSKRJZ44",
+     "kuerzel": [
+      "IS04"
+     ]
+    },
+    {
+     "name": "iShares USD Treasury Bond 20+yr UCITS ETF EUR Hedged (Dist)",
+     "isin": "IE00BD8PGZ49",
+     "wkn": "A2DXN8",
+     "kuerzel": [
+      "IUSV"
+     ]
+    }
+   ],
+   "was": "Ein ETF mit Anleihen des US-Staates, die noch mindestens 20 Jahre laufen. Du leihst über den ETF den USA Geld und bekommst Zinsen.",
+   "drin": "Nur Staatsanleihen der USA mit sehr langer Laufzeit. Sie lauten auf Dollar. Manche ETFs sichern den Wechselkurs zum Euro ab, dann steht „EUR Hedged“ im Namen.",
+   "kosten": "ETFs auf diesen Index kosten laufend zwischen 0,07 und 0,10 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Es gibt beides. Manche ETFs zahlen die Zinsen zweimal im Jahr aus, andere legen sie wieder an. Das steht im Namen oft als „Dist“ oder „Acc“.",
+   "schwankt": "Wegen der langen Laufzeit wirken Zinsänderungen sehr stark: Steigen die Zinsen, fällt der Kurs deutlich. Ohne Absicherung bewegt auch der Dollar deinen Wert in Euro.",
+   "quellen": [
+    {
+     "name": "justETF, iShares-ETF (Englisch)",
+     "url": "https://www.justetf.com/en-de/etf-profile.html?isin=IE00BD8PGZ49"
+    }
+   ]
+  },
+  {
+   "id": "a-gold",
+   "gruppe": "rohstoff",
+   "titel": "Gold",
+   "bei": "bei Gold",
+   "kurz": "Gold-ETC, zum Beispiel Xetra-Gold oder EUWAX Gold",
+   "suche": "xetra gold euwax etc edelmetall rohstoff barren",
+   "themen": [
+    "gold",
+    "rohstoffe"
+   ],
+   "kennungen": [
+    {
+     "name": "Xetra-Gold",
+     "isin": "DE000A0S9GB0",
+     "wkn": "A0S9GB"
+    },
+    {
+     "name": "EUWAX Gold II",
+     "isin": "DE000EWG2LD7",
+     "wkn": "EWG2LD"
+    },
+    {
+     "name": "EUWAX Gold",
+     "isin": "DE000EWG0LD1",
+     "wkn": "EWG0LD"
+    },
+    {
+     "name": "iShares Physical Gold ETC",
+     "isin": "IE00B4ND3602",
+     "wkn": "A1KWPQ",
+     "kuerzel": [
+      "PPFB"
+     ]
+    },
+    {
+     "name": "Invesco Physical Gold A",
+     "isin": "IE00B579F325"
+    },
+    {
+     "name": "WisdomTree Physical Gold",
+     "isin": "JE00B1VS3770"
+    },
+    {
+     "name": "Amundi Physical Gold ETC (C)",
+     "isin": "FR0013416716"
+    },
+    {
+     "name": "Xtrackers IE Physical Gold ETC",
+     "isin": "DE000A2T0VU5",
+     "wkn": "A2T0VU"
+    }
+   ],
+   "was": "Gold ist ein Rohstoff und keine Firma. An der Börse gibt es dafür meist ETCs. Das sind Wertpapiere, die dem Goldpreis folgen. Reine Gold-ETFs sind in Deutschland nicht zugelassen.",
+   "drin": "Bei vielen ETCs liegt echtes Gold in einem Tresor. Rechtlich ist ein ETC eine Schuldverschreibung. Man leiht dem Anbieter also Geld. Anders als ein ETF ist er kein geschütztes Sondervermögen.",
+   "kosten": "Je nach Anbieter fallen laufend bis rund 0,4 Prozent im Jahr an. Bei einigen gibt es keine laufende Gebühr, dafür können Bank oder Handel etwas kosten.",
+   "ausschuettung": "Gold bringt keine Zinsen und keine Dividende.",
+   "schwankt": "Gold verdient nichts und zahlt keine Zinsen. Sein Preis hängt nur daran, was andere dafür zahlen. Zinsen, der Dollar, Krisen und Käufe von Notenbanken bewegen ihn.",
+   "quellen": [
+    {
+     "name": "onvista, Gold-ETCs",
+     "url": "https://www.onvista.de/ratgeber/gold-anlegen/gold-etf-etc"
+    },
+    {
+     "name": "Finanzfluss, Gold",
+     "url": "https://www.finanzfluss.de/etf/thema/gold/"
+    }
+   ]
+  },
+  {
+   "id": "a-kupfer",
+   "gruppe": "rohstoff",
+   "titel": "Kupfer",
+   "bei": "bei Kupfer",
+   "kurz": "Kupfer-ETC, ein Börsenpapier auf den Kupferpreis",
+   "suche": "kupfer copper etc metall industriemetall rohstoff wisdomtree bnp",
+   "themen": [
+    "rohstoffe"
+   ],
+   "kennungen": [
+    {
+     "name": "WisdomTree Copper",
+     "isin": "GB00B15KXQ89"
+    },
+    {
+     "name": "WisdomTree Copper - EUR Daily Hedged",
+     "isin": "JE00B4PDKD43"
+    },
+    {
+     "name": "BNPP Kupfer (TR) ETC",
+     "isin": "DE000PB8C0P8"
+    }
+   ],
+   "was": "Kupfer ist ein Metall, das vor allem die Technik braucht, etwa für Stromleitungen. An der Börse gibt es dafür ETCs. Das sind Wertpapiere, die dem Kupferpreis folgen.",
+   "drin": "Meist liegt kein Kupfer im Lager. Der ETC folgt Terminkontrakten, also Verträgen über Kupfer zu einem späteren Zeitpunkt. Rechtlich leihst du dem Anbieter Geld. Ein ETC ist eine Schuldverschreibung.",
+   "kosten": "ETCs auf Kupfer kosten laufend zwischen 0,49 und 1,20 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETC kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Kupfer bringt keine Zinsen und keine Dividende.",
+   "schwankt": "Stromnetze und Rechenzentren brauchen viel Kupfer. Sorgen um die Wirtschaft können den Preis drücken, Ausfälle von Minen heben. Der Wechselkurs zum Dollar spielt mit.",
+   "quellen": [
+    {
+     "name": "justETF, Kupfer (Englisch)",
+     "url": "https://www.justetf.com/en/how-to/invest-in-copper.html"
+    },
+    {
+     "name": "boerse.de, Contango",
+     "url": "https://www.boerse.de/boersenlexikon/Contango"
+    }
+   ]
+  },
+  {
+   "id": "a-rohstoffe",
+   "gruppe": "rohstoff",
+   "titel": "Rohstoff-Korb",
+   "bei": "beim Rohstoff-Korb",
+   "kurz": "ETF auf viele Rohstoffe zugleich",
+   "suche": "rohstoffe commodity commodities bloomberg rohstoffkorb etf invesco ishares xtrackers ubs",
+   "themen": [
+    "rohstoffe"
+   ],
+   "kennungen": [
+    {
+     "name": "Invesco Bloomberg Commodity UCITS ETF Acc",
+     "isin": "IE00BD6FTQ80"
+    },
+    {
+     "name": "iShares Diversified Commodity Swap UCITS ETF",
+     "isin": "IE00BDFL4P12"
+    },
+    {
+     "name": "Xtrackers Bloomberg Commodity Swap UCITS ETF 1C",
+     "isin": "LU2278080713"
+    },
+    {
+     "name": "UBS BBG Commodity Index SF UCITS ETF USD acc",
+     "isin": "IE00B5B3W843"
+    }
+   ],
+   "was": "Ein ETF, der viele Rohstoffe auf einmal abbildet. Bekannt ist der Bloomberg Commodity Index. Ein Index ist eine feste Liste mit Regeln, der der ETF folgt.",
+   "drin": "Energie, Edelmetalle, andere Metalle, Ernten und Vieh. Der Index folgt Terminkontrakten, also Verträgen für später. Die ETFs bilden ihn meist über ein Tauschgeschäft mit einer Bank nach.",
+   "kosten": "Breite Rohstoff-ETFs kosten laufend zwischen 0,12 und 0,60 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Rohstoffe zahlen keine Zinsen oder Dividenden. Fast alle dieser ETFs zahlen nichts aus, sondern legen Erträge im Fonds wieder an.",
+   "schwankt": "Wetter, Kriege, Wirtschaft und der Dollar bewegen Rohstoffpreise. Beim Tausch auslaufender Verträge in neue können Kosten entstehen, sogenannte Rollverluste.",
+   "quellen": [
+    {
+     "name": "justETF, Rohstoffe (Englisch)",
+     "url": "https://www.justetf.com/en/how-to/invest-in-commodities.html"
+    },
+    {
+     "name": "Finanzfluss, Rohstoffe",
+     "url": "https://www.finanzfluss.de/etf/thema/rohstoffe/"
+    },
+    {
+     "name": "boerse.de, Contango",
+     "url": "https://www.boerse.de/boersenlexikon/Contango"
+    }
+   ]
+  },
+  {
+   "id": "a-silber",
+   "gruppe": "rohstoff",
+   "titel": "Silber",
+   "bei": "bei Silber",
+   "kurz": "Silber-ETC, ein Börsenpapier auf den Silberpreis",
+   "suche": "silber silver etc edelmetall rohstoff ishares wisdomtree invesco xtrackers physical",
+   "themen": [
+    "silber",
+    "rohstoffe"
+   ],
+   "kennungen": [
+    {
+     "name": "iShares Physical Silver ETC",
+     "isin": "IE00B4NCWG09"
+    },
+    {
+     "name": "WisdomTree Physical Silver",
+     "isin": "JE00B1VS3333"
+    },
+    {
+     "name": "Invesco Physical Silver",
+     "isin": "IE00B43VDT70"
+    },
+    {
+     "name": "WisdomTree Core Physical Silver",
+     "isin": "JE00BQRFDY49"
+    },
+    {
+     "name": "Xtrackers Physical Silver ETC (EUR)",
+     "isin": "DE000A1E0HS6"
+    }
+   ],
+   "was": "Silber ist ein Edelmetall und keine Firma. Es wird auch in der Industrie gebraucht. An der Börse gibt es dafür meist ETCs. Das sind Wertpapiere, die dem Silberpreis folgen.",
+   "drin": "Bei den großen ETCs ist echtes Silber hinterlegt. Rechtlich ist ein ETC aber eine Schuldverschreibung: Du leihst dem Anbieter Geld. Ein ETF nur auf Silber ist nach den EU-Fondsregeln nicht erlaubt.",
+   "kosten": "ETCs auf Silber kosten laufend zwischen 0,18 und 0,75 Prozent im Jahr. Teurer sind oft die mit Schutz vor Wechselkursen. Was dein ETC kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Silber bringt keine Zinsen und keine Dividende.",
+   "schwankt": "Silber zahlt keine Zinsen. Sein Preis hängt daran, was andere dafür zahlen. Die Nachfrage der Industrie, die Zinsen und der Dollar bewegen ihn, teils sehr stark.",
+   "quellen": [
+    {
+     "name": "justETF, Silber (Englisch)",
+     "url": "https://www.justetf.com/en/how-to/silver-etfs.html"
+    }
+   ]
+  },
+  {
+   "id": "a-oel",
+   "gruppe": "rohstoff",
+   "titel": "Öl",
+   "bei": "bei Öl",
+   "kurz": "Öl-ETC, ein Börsenpapier auf den Ölpreis",
+   "suche": "öl oel oil rohöl brent wti etc wisdomtree bnp rohstoff energie",
+   "themen": [
+    "oel",
+    "rohstoffe",
+    "energie"
+   ],
+   "kennungen": [
+    {
+     "name": "WisdomTree Brent Crude Oil",
+     "isin": "JE00B78CGV99"
+    },
+    {
+     "name": "WisdomTree WTI Crude Oil",
+     "isin": "GB00B15KXV33"
+    },
+    {
+     "name": "WisdomTree WTI Crude Oil - EUR Daily Hedged",
+     "isin": "JE00B44F1611"
+    },
+    {
+     "name": "WisdomTree Brent Crude Oil - EUR Daily Hedged",
+     "isin": "JE00B7305Z55"
+    }
+   ],
+   "was": "Ein Öl-ETC ist ein Wertpapier, das dem Ölpreis folgt. Brent ist Öl aus der Nordsee, WTI aus den USA. Du kaufst damit keine Fässer.",
+   "drin": "Dahinter stehen Terminkontrakte: Verträge über Öl zu einem späteren Datum. Vor Ablauf wird in den nächsten getauscht. Ist der teurer, kostet das Ertrag. Das heißt Rollverlust.",
+   "kosten": "ETCs auf Öl kosten laufend zwischen 0,25 und 1,20 Prozent im Jahr. Dazu können Rollverluste kommen. Deshalb kann dein ETC anders laufen als der Ölpreis in den Nachrichten.",
+   "ausschuettung": "Ein Öl-ETC zahlt in der Regel nichts aus, denn Öl bringt keine Zinsen und keine Dividende.",
+   "schwankt": "Kriege, Angriffe auf Förderanlagen und die Fördermenge der Ölländer bewegen den Preis stark. Auch die Lagerbestände spielen mit. Rechtlich leihst du zudem dem Anbieter des ETC Geld.",
+   "quellen": [
+    {
+     "name": "justETF, Öl (Englisch)",
+     "url": "https://www.justetf.com/en/how-to/invest-in-oil.html"
+    },
+    {
+     "name": "boerse.de, Contango",
+     "url": "https://www.boerse.de/boersenlexikon/Contango"
+    }
+   ]
+  },
+  {
+   "id": "a-bitcoin",
+   "gruppe": "krypto",
+   "titel": "Bitcoin",
+   "bei": "bei Bitcoin",
+   "kurz": "Digitale Währung ohne Bank und Firma",
+   "suche": "bitcoin btc krypto kryptowährung coin etp etn coinshares wisdomtree ishares bitwise 21shares vaneck",
+   "themen": [
+    "krypto"
+   ],
+   "kennungen": [
+    {
+     "name": "CoinShares Physical Bitcoin",
+     "isin": "GB00BLD4ZL17"
+    },
+    {
+     "name": "WisdomTree Physical Bitcoin",
+     "isin": "GB00BJYDH287"
+    },
+    {
+     "name": "iShares Bitcoin ETP",
+     "isin": "XS2940466316"
+    },
+    {
+     "name": "Bitwise Physical Bitcoin ETP",
+     "isin": "DE000A27Z304"
+    },
+    {
+     "name": "21shares Bitcoin ETP",
+     "isin": "CH0454664001"
+    },
+    {
+     "name": "VanEck Bitcoin ETN",
+     "isin": "DE000A28M8D0"
+    }
+   ],
+   "was": "Bitcoin ist eine digitale Währung, die nur in Computernetzen besteht. Keine Bank und keine Firma führt sie. Ihr Preis beruht darauf, dass andere ihr vertrauen.",
+   "drin": "Du kannst Bitcoin direkt halten. Oder über ein Börsenpapier, etwa ein ETP oder ETN. Das ist rechtlich eine Schuldverschreibung: Du leihst dem Anbieter Geld.",
+   "kosten": "Bitcoin-ETPs kosten laufend zwischen 0,05 und 2,00 Prozent im Jahr. Beim direkten Kauf fallen eigene Gebühren an. Was dein Papier kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Bitcoin bringt von allein keine Zinsen und keine Dividende.",
+   "schwankt": "Der Preis schwankt sehr stark, auch ein Totalverlust ist möglich. Es gibt keine Einlagensicherung. Wer selbst verwahrt und sein Passwort verliert, kommt nicht mehr an sein Geld.",
+   "quellen": [
+    {
+     "name": "Verbraucherzentrale, Risiken",
+     "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354"
+    },
+    {
+     "name": "Verbraucherzentrale, Grundlagen",
+     "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptowaehrungen-hohe-rendite-oder-nur-gluecksspiel-104161"
+    },
+    {
+     "name": "justETF, Bitcoin (Englisch)",
+     "url": "https://www.justetf.com/en/how-to/invest-in-bitcoin.html"
+    }
+   ]
+  },
+  {
+   "id": "a-ethereum",
+   "gruppe": "krypto",
+   "titel": "Ethereum",
+   "bei": "bei Ethereum",
+   "kurz": "Digitales Netzwerk mit der Kryptowährung Ether",
+   "suche": "ethereum eth ether krypto kryptowährung coin etp etn staking coinshares 21shares wisdomtree bitwise vaneck",
+   "themen": [
+    "krypto"
+   ],
+   "kennungen": [
+    {
+     "name": "CoinShares Physical Staked Ethereum",
+     "isin": "GB00BLD4ZM24"
+    },
+    {
+     "name": "21shares Ethereum Staking ETP",
+     "isin": "CH0454664027"
+    },
+    {
+     "name": "WisdomTree Physical Ethereum",
+     "isin": "GB00BJYDH394"
+    },
+    {
+     "name": "Bitwise Ethereum Staking ETP",
+     "isin": "DE000A3G90G9"
+    },
+    {
+     "name": "VanEck Ethereum ETN",
+     "isin": "DE000A3GPSP7"
+    }
+   ],
+   "was": "Ethereum ist ein Netzwerk aus vielen Computern. Seine digitale Währung heißt Ether. Keine Bank führt sie. Ihr Preis beruht darauf, dass andere ihr vertrauen.",
+   "drin": "Du kannst Ether direkt halten. Oder über ein Börsenpapier, etwa ein ETP oder ETN. Das ist rechtlich eine Schuldverschreibung: Du leihst dem Anbieter Geld.",
+   "kosten": "Ethereum-ETPs kosten laufend bis rund 1,50 Prozent im Jahr, manche verlangen keine laufende Gebühr. Was dein Papier kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "Ether zahlt von allein keine Zinsen. Manche Börsenpapiere nutzen Staking: Die Coins werden für den Betrieb des Netzes eingesetzt, dafür gibt es eine Vergütung.",
+   "schwankt": "Der Preis schwankt sehr stark, auch ein Totalverlust ist möglich. Es gibt keine Einlagensicherung. Wer selbst verwahrt und sein Passwort verliert, kommt nicht mehr an sein Geld.",
+   "quellen": [
+    {
+     "name": "Verbraucherzentrale, Risiken",
+     "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354"
+    },
+    {
+     "name": "Verbraucherzentrale, Grundlagen",
+     "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptowaehrungen-hohe-rendite-oder-nur-gluecksspiel-104161"
+    },
+    {
+     "name": "justETF, Ethereum (Englisch)",
+     "url": "https://www.justetf.com/en/how-to/invest-in-ethereum.html"
+    }
+   ]
+  },
+  {
+   "id": "a-adidas",
+   "gruppe": "aktie-de",
+   "titel": "adidas",
+   "bei": "bei adidas",
+   "kurz": "Einzelne Aktie, Sportkleidung",
+   "suche": "adidas ads addidas adias sportschuhe sneaker trikot originals sport mode deutschland",
+   "themen": [
+    "konsum"
+   ],
+   "kennungen": [
+    {
+     "name": "adidas",
+     "isin": "DE000A1EWWW0",
+     "wkn": "A1EWWW",
+     "kuerzel": [
+      "ADS"
+     ]
+    }
+   ],
+   "was": "adidas ist ein Sportartikelhersteller aus Deutschland. Bekannt sind vor allem seine Sportschuhe und Sportkleidung.",
+   "drin": "Das Geld kommt aus dem Verkauf von Sportartikeln unter der Marke adidas. Dazu gehört auch die Freizeitmode der Linie Originals.",
+   "ausschuettung": "adidas hat für 2025 eine Dividende gezahlt, also einen Anteil an die Aktionäre. Darüber wird einmal im Jahr entschieden. Das kann sich ändern.",
+   "schwankt": "Es kommt darauf an, was gerade in Mode ist und wie viel Menschen ausgeben. Zölle und Wechselkurse wirken auch. Wer die Aktie hat, setzt auf eine einzige Firma ohne Ausgleich.",
+   "quellen": [
+    {
+     "name": "finanzen.net, Termine",
+     "url": "https://www.finanzen.net/termine/adidas"
+    }
+   ]
+  },
+  {
+   "id": "a-allianz",
+   "gruppe": "aktie-de",
+   "titel": "Allianz",
+   "bei": "bei der Allianz",
+   "kurz": "Einzelne Aktie, Versicherungen",
+   "suche": "versicherung pimco alv",
+   "kennungen": [
+    {
+     "name": "Allianz",
+     "isin": "DE0008404005",
+     "wkn": "840400",
+     "kuerzel": [
+      "ALV"
+     ]
+    }
+   ],
+   "was": "Die Allianz ist einer der größten Versicherer der Welt und kommt aus München.",
+   "drin": "Drei Geschäfte: Versicherungen für Schäden und Unfälle, Versicherungen für Leben und Gesundheit und das Verwalten von Geld für andere. Dazu gehört die Firma Pimco in den USA.",
+   "ausschuettung": "Die Allianz zahlt einmal im Jahr, meist im Mai. Die Höhe steht erst nach der Hauptversammlung fest und kann auch sinken.",
+   "schwankt": "Große Unwetter kosten Versicherer viel Geld. Auch Zinsen sind wichtig, weil die Allianz sehr viel Geld anlegt. Und es bleibt eine einzelne Firma: Läuft es dort schlecht, gleicht das keine andere aus.",
+   "quellen": [
+    {
+     "name": "Allianz, Finanzkalender",
+     "url": "https://www.allianz.com/de/investor_relations/konferenzen-praesentationen/finanzkalender.html"
+    }
+   ]
+  },
+  {
+   "id": "a-basf",
+   "gruppe": "aktie-de",
+   "titel": "BASF",
+   "bei": "bei BASF",
+   "kurz": "Einzelne Aktie, Chemie aus Deutschland",
+   "suche": "basf bas chemie kunststoffe pflanzenschutz ludwigshafen deutschland badische anilin",
+   "themen": [
+    "chemie"
+   ],
+   "kennungen": [
+    {
+     "name": "BASF SE",
+     "isin": "DE000BASF111",
+     "wkn": "BASF11",
+     "kuerzel": [
+      "BAS"
+     ]
+    }
+   ],
+   "was": "BASF ist eine Chemiefirma aus Deutschland. Sie stellt Stoffe her, die vor allem andere Firmen weiterverarbeiten.",
+   "drin": "Geld kommt aus Grundchemikalien, Kunststoffen, Zusätzen für die Industrie und Stoffen für Pflege und Ernährung. Dazu kommen Autokatalysatoren, Batteriestoffe, Saatgut und Pflanzenschutz.",
+   "ausschuettung": "BASF zahlt einmal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Chemie hängt stark daran, wie viel die Industrie bestellt und was Stoffe kosten. Es ist nur eine Firma. Läuft es bei BASF schlecht, fängt das in dieser Aktie nichts auf.",
+   "quellen": [
+    {
+     "name": "BASF, Aktie und Dividende",
+     "url": "https://www.basf.com/global/de/investors/calendar-and-publications/service-for-shareholders/faq/share-and-dividend"
+    },
+    {
+     "name": "BASF, Geschäftsbereiche",
+     "url": "https://www.basf.com/global/de/who-we-are/organization/business-segments.html"
+    },
+    {
+     "name": "BASF, Termine",
+     "url": "https://www.basf.com/global/de/investors/calendar-and-publications/calendar"
+    }
+   ]
+  },
+  {
+   "id": "a-bayer",
+   "gruppe": "aktie-de",
+   "titel": "Bayer",
+   "bei": "bei Bayer",
+   "kurz": "Einzelne Aktie, Medikamente und Pflanzenschutz",
+   "suche": "bayer bayn pharma medikamente aspirin pflanzenschutz saatgut glyphosat roundup monsanto leverkusen deutschland",
+   "themen": [
+    "pharma",
+    "gesundheit",
+    "chemie"
+   ],
+   "kennungen": [
+    {
+     "name": "Bayer AG",
+     "isin": "DE000BAY0017",
+     "wkn": "BAY001",
+     "kuerzel": [
+      "BAYN"
+     ]
+    }
+   ],
+   "was": "Bayer ist eine Firma aus Deutschland für Gesundheit und Landwirtschaft. Sie stellt Medikamente, frei verkäufliche Mittel, Saatgut und Pflanzenschutz her.",
+   "drin": "Geld kommt aus drei Bereichen: Medikamente auf Rezept, Mittel aus Apotheke und Drogerie sowie Saatgut und Pflanzenschutz.",
+   "ausschuettung": "Bayer zahlt einmal im Jahr eine Dividende, also einen Teil vom Gewinn. Sie wurde vor einigen Jahren stark gekürzt. Das kann sich ändern.",
+   "schwankt": "Gerichtsverfahren in den USA, Erfolge oder Rückschläge bei Medikamenten und auslaufende Patente bewegen den Kurs. Ein Patent ist der Schutz vor Nachahmern. Alles hängt an dieser einen Firma.",
+   "quellen": [
+    {
+     "name": "boerse-online, 23. November",
+     "url": "https://www.boerse-online.de/dpa-afx/roundup-bayers-glyphosat-sammelvergleich-von-richter-genehmigt-567959.html"
+    }
+   ]
+  },
+  {
+   "id": "a-biontech",
+   "gruppe": "aktie-de",
+   "titel": "BioNTech",
+   "bei": "bei BioNTech",
+   "kurz": "Einzelne Aktie, Biotechnik aus Mainz",
+   "suche": "biontech bio n tech biontec bntx 22ua mrna impfstoff corona comirnaty krebs biotech mainz deutschland",
+   "themen": [
+    "pharma",
+    "gesundheit"
+   ],
+   "kennungen": [
+    {
+     "name": "BioNTech SE (ADR)",
+     "isin": "US09075V1026",
+     "wkn": "A2PSR2",
+     "kuerzel": [
+      "BNTX",
+      "22UA"
+     ]
+    }
+   ],
+   "was": "BioNTech ist eine Biotechfirma aus Deutschland. Biotech heißt: Medikamente mit Hilfe der Biologie entwickeln. Bekannt wurde sie durch einen Corona-Impfstoff.",
+   "drin": "Viel Geld kam bisher aus dem Corona-Impfstoff, doch die Nachfrage sinkt. Die Firma forscht vor allem an Mitteln gegen Krebs. Etliche davon werden noch in Studien geprüft.",
+   "ausschuettung": "BioNTech zahlt zurzeit keine regelmäßige Dividende, also keinen Teil vom Gewinn. 2022 gab es einmal eine Zahlung. Das kann sich ändern.",
+   "schwankt": "Ob eine Studie gelingt oder scheitert, kann den Kurs stark bewegen. Auch die Impfstoffnachfrage und der Dollar spielen mit. Hier steht alles auf einer Firma, ohne Ausgleich durch andere.",
+   "quellen": [
+    {
+     "name": "onvista, Profil",
+     "url": "https://www.onvista.de/aktien/unternehmensprofil/BIONTECH-SE-Aktie-US09075V1026"
+    },
+    {
+     "name": "StockAnalysis (Englisch)",
+     "url": "https://stockanalysis.com/stocks/bntx/dividend/"
+    }
+   ]
+  },
+  {
+   "id": "a-bmw",
+   "gruppe": "aktie-de",
+   "titel": "BMW",
+   "bei": "bei BMW",
+   "kurz": "Einzelne Aktie, Autos und Motorräder",
+   "suche": "bmw bayerische motoren werke mini rolls-royce bmw motorrad auto elektroauto neue klasse deutschland",
+   "themen": [
+    "auto"
+   ],
+   "kennungen": [
+    {
+     "name": "BMW Stammaktie",
+     "isin": "DE0005190003",
+     "wkn": "519000",
+     "kuerzel": [
+      "BMW"
+     ]
+    }
+   ],
+   "was": "BMW baut Autos und Motorräder und kommt aus München. Früher gab es zwei Sorten Aktien. Seit Sommer 2026 gibt es nur noch eine, die Stammaktie.",
+   "drin": "Zum Konzern gehören die Marken BMW, MINI, Rolls-Royce und BMW Motorrad. Das Geld kommt vor allem aus dem Verkauf von Fahrzeugen.",
+   "ausschuettung": "BMW zahlt einmal im Jahr eine Dividende, also einen Anteil an die Aktionäre. Das kann sich ändern.",
+   "schwankt": "Autos verkaufen sich je nach Wirtschaftslage mal gut, mal schlecht. China, Zölle und der Umstieg auf Elektroautos wirken stark. Alles hängt an einem Unternehmen, andere federn das nicht ab.",
+   "quellen": [
+    {
+     "name": "BMW, Aktie",
+     "url": "https://www.bmwgroup.com/de/investor-relations/aktie.html"
+    }
+   ]
+  },
+  {
+   "id": "a-deutschebank",
+   "gruppe": "aktie-de",
+   "titel": "Deutsche Bank",
+   "bei": "bei der Deutschen Bank",
+   "kurz": "Einzelne Aktie, Großbank",
+   "suche": "deutsche bank dbk bank banken kredite investmentbank dws deutschland frankfurt",
+   "themen": [
+    "banken"
+   ],
+   "kennungen": [
+    {
+     "name": "Deutsche Bank",
+     "isin": "DE0005140008",
+     "wkn": "514000",
+     "kuerzel": [
+      "DBK"
+     ]
+    }
+   ],
+   "was": "Die Deutsche Bank ist eine große Bank aus Deutschland. Sie arbeitet für Privatleute, Firmen und große Anleger.",
+   "drin": "Sie verdient an Krediten, Konten und Gebühren für Privat- und Firmenkunden. Dazu kommt die Investmentbank, die für Firmen und Profis mit Geld und Wertpapieren handelt.",
+   "ausschuettung": "Die Deutsche Bank zahlt eine Dividende, also einen Anteil an die Aktionäre. Sie wird für jedes Geschäftsjahr festgelegt. Das kann sich ändern.",
+   "schwankt": "Banken hängen an Zinsen und Wirtschaft. Können Kunden Kredite nicht zurückzahlen, tut das weh. Auch Vorwürfe und Verfahren wirken. Hier zählt ein einziges Haus, andere Firmen gleichen nichts aus.",
+   "quellen": [
+    {
+     "name": "Deutsche Bank, Termine",
+     "url": "https://investor-relations.db.com/reports-and-events/financial-calendar?language_id=3&kid=ir-de-finanzkalender-htm.redirect-en.shortcut"
+    }
+   ]
+  },
+  {
+   "id": "a-telekom",
+   "gruppe": "aktie-de",
+   "titel": "Deutsche Telekom",
+   "bei": "bei der Telekom",
+   "kurz": "Einzelne Aktie, Mobilfunk und Internet",
+   "suche": "telekom deutsche telekom dte t-mobile magenta t-systems handy mobilfunk glasfaser deutschland telekommunikation",
+   "themen": [
+    "telekom"
+   ],
+   "kennungen": [
+    {
+     "name": "Deutsche Telekom AG",
+     "isin": "DE0005557508",
+     "wkn": "555750",
+     "kuerzel": [
+      "DTE"
+     ]
+    }
+   ],
+   "was": "Die Deutsche Telekom verkauft Mobilfunk, Internet und Fernsehen. Sie ist auch in den USA und in weiteren Ländern Europas tätig.",
+   "drin": "Geld kommt aus Handyverträgen, Internetanschlüssen und Fernsehen. Zum Konzern gehören T-Mobile US in den USA und T-Systems, das Computerdienste für Firmen anbietet.",
+   "ausschuettung": "Die Telekom zahlt einmal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Ein großer Teil des Geschäfts liegt in den USA, deshalb spielt der Dollar mit. Wettbewerb und teurer Netzausbau bewegen den Kurs. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "stock3, Kennnummern",
+     "url": "https://stock3.com/aktien/deutsche-telekom-de0005557508-119234"
+    }
+   ]
+  },
+  {
+   "id": "a-dhl",
+   "gruppe": "aktie-de",
+   "titel": "DHL Group",
+   "bei": "bei DHL",
+   "kurz": "Einzelne Aktie, Post, Pakete und Fracht",
+   "suche": "dhl deutsche post dhl group paket pakete brief porto express fracht logistik lager deutschland bonn",
+   "themen": [
+    "industrie"
+   ],
+   "kennungen": [
+    {
+     "name": "DHL Group",
+     "isin": "DE0005552004",
+     "wkn": "555200",
+     "kuerzel": [
+      "DHL"
+     ]
+    }
+   ],
+   "was": "DHL Group ist ein großer Post- und Logistikkonzern aus Deutschland. Logistik heißt: Waren befördern und lagern.",
+   "drin": "Geld kommt aus eiligen Sendungen weltweit, aus Fracht für Firmen und aus dem Führen von Lagern. Dazu kommen Pakete für den Onlinehandel sowie Briefe und Pakete in Deutschland.",
+   "ausschuettung": "DHL Group zahlt einmal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Läuft der Welthandel schwächer, gibt es weniger zu befördern. Ölpreis, Löhne und Wechselkurse spielen mit. Die Aktie steht für eine Firma allein, niemand sonst gleicht schlechte Zeiten aus.",
+   "quellen": [
+    {
+     "name": "DHL, Termine",
+     "url": "https://group.dhl.com/de/investoren/veranstaltungen/kalender.html"
+    }
+   ]
+  },
+  {
+   "id": "a-eon",
+   "gruppe": "aktie-de",
+   "titel": "E.ON",
+   "bei": "bei E.ON",
+   "kurz": "Einzelne Aktie, Strom- und Gasnetze",
+   "suche": "eon e.on eoan energie strom gas netze stromnetz versorger deutschland",
+   "themen": [
+    "strom",
+    "energie"
+   ],
+   "kennungen": [
+    {
+     "name": "E.ON",
+     "isin": "DE000ENAG999",
+     "wkn": "ENAG99",
+     "kuerzel": [
+      "EOAN"
+     ]
+    }
+   ],
+   "was": "E.ON ist ein Energiekonzern aus Deutschland. Vor allem betreibt er Netze, also die Leitungen für Strom und Gas.",
+   "drin": "Am wichtigsten sind die Netze in Deutschland, Schweden und anderen Ländern Europas. Dort legen Behörden fest, was E.ON verdienen darf. Dazu kommen Energieverkauf und Technik für Kunden.",
+   "ausschuettung": "E.ON zahlt einmal im Jahr eine Dividende, also einen Anteil an die Aktionäre. Das kann sich ändern.",
+   "schwankt": "Behörden bestimmen mit, wie viel die Netze abwerfen. Weil E.ON viel investiert und dafür Geld leiht, wirken Zinsen stark. Und du hängst an genau einem Unternehmen, ohne Ausgleich durch andere.",
+   "quellen": [
+    {
+     "name": "aktiencheck, Analyse",
+     "url": "https://aktiencheck.de/artikel/eon-aktienanalyse-unter-19-euro-vor-der-zinswoche-traegt-der-48-milliarden-plan"
+    },
+    {
+     "name": "aktiencheck, Dividende",
+     "url": "https://aktiencheck.de/artikel/eon-dividende-2027"
+    }
+   ]
+  },
+  {
+   "id": "a-hensoldt",
+   "gruppe": "aktie-de",
+   "titel": "Hensoldt",
+   "bei": "bei Hensoldt",
+   "kurz": "Einzelne Aktie, Rüstung und Radar",
+   "suche": "hensoldt hensold hag ruestung rüstung verteidigung radar sensoren optik sicherheit deutschland",
+   "themen": [
+    "ruestung",
+    "tech"
+   ],
+   "kennungen": [
+    {
+     "name": "Hensoldt",
+     "isin": "DE000HAG0005",
+     "wkn": "HAG000",
+     "kuerzel": [
+      "HAG"
+     ]
+    }
+   ],
+   "was": "Hensoldt ist eine deutsche Rüstungsfirma. Sie baut vor allem Sensoren, also Technik, die etwas erkennt und misst.",
+   "drin": "Das Geld kommt aus Radar, Optik und elektronischer Kampfführung, also dem Stören und Aufspüren von Signalen. Kunden kommen aus dem Bereich Verteidigung und Sicherheit.",
+   "ausschuettung": "Hensoldt zahlt einmal im Jahr eine Dividende, also einen Anteil an die Aktionäre. Gezahlt wird im Jahr nach dem Geschäftsjahr. Das kann sich ändern.",
+   "schwankt": "Viel hängt davon ab, wie viel Staaten für Verteidigung ausgeben. Nachrichten über Krieg, Frieden und neue Aufträge wirken stark. Nur diese eine Firma zählt, nichts anderes gleicht Verluste aus.",
+   "quellen": [
+    {
+     "name": "Hensoldt, Finanzkalender",
+     "url": "https://investors.hensoldt.net/de/financial-calendar"
+    }
+   ]
+  },
+  {
+   "id": "a-infineon",
+   "gruppe": "aktie-de",
+   "titel": "Infineon",
+   "bei": "bei Infineon",
+   "kurz": "Einzelne Aktie, Computerchips",
+   "suche": "infineon technologies ifx infinion chips halbleiter auto strom ki deutschland siemens halbleiter",
+   "themen": [
+    "chips",
+    "tech",
+    "auto"
+   ],
+   "kennungen": [
+    {
+     "name": "Infineon Technologies",
+     "isin": "DE0006231004",
+     "wkn": "623100",
+     "kuerzel": [
+      "IFX"
+     ]
+    }
+   ],
+   "was": "Infineon entwickelt und baut Computerchips. Die Firma sitzt bei München und gehörte früher zu Siemens.",
+   "drin": "Die Chips stecken in Autos, Industrieanlagen, Netzteilen, Rechenzentren, Haushaltsgeräten und Bezahlkarten.",
+   "ausschuettung": "Infineon zahlt einmal im Jahr eine Dividende, also einen Anteil an die Aktionäre. Das kann sich ändern.",
+   "schwankt": "Die Nachfrage nach Chips geht stark auf und ab. Die Autobranche und die Erwartungen rund um künstliche Intelligenz wirken mit. Eine einzelne Firma: Keine zweite gleicht Rückschläge aus.",
+   "quellen": [
+    {
+     "name": "boerse.de",
+     "url": "https://www.boerse.de/aktien/Infineon-Aktie/DE0006231004"
+    }
+   ]
+  },
+  {
+   "id": "a-lufthansa",
+   "gruppe": "aktie-de",
+   "titel": "Lufthansa",
+   "bei": "bei Lufthansa",
+   "kurz": "Einzelne Aktie, Fluglinie",
+   "suche": "deutsche lufthansa lha lufthanza fluglinie airline flugzeug fliegen fracht technik deutschland",
+   "themen": [
+    "luftfahrt"
+   ],
+   "kennungen": [
+    {
+     "name": "Deutsche Lufthansa",
+     "isin": "DE0008232125",
+     "wkn": "823212",
+     "kuerzel": [
+      "LHA"
+     ]
+    }
+   ],
+   "was": "Lufthansa ist eine große Fluggesellschaft aus Deutschland. Sie befördert Menschen und Fracht.",
+   "drin": "Das Geld kommt aus Flugtickets und dem Transport von Waren. Dazu gehört auch Lufthansa Technik, die Flugzeuge wartet und repariert.",
+   "ausschuettung": "Lufthansa hat für die Jahre 2024 und 2025 eine Dividende gezahlt, also einen Anteil an die Aktionäre. Gezahlt wird nach Ende des Jahres. Das kann sich ändern.",
+   "schwankt": "Der Preis für Kerosin, also Flugbenzin, wirkt stark. Auch Streiks, Krisen und die Lust aufs Reisen zählen. Als einzelne Aktie hat sie keine anderen Firmen neben sich, die das auffangen.",
+   "quellen": [
+    {
+     "name": "Lufthansa, Finanzkalender",
+     "url": "https://investor-relations.lufthansagroup.com/de/veranstaltungen/finanzkalender.html"
+    }
+   ]
+  },
+  {
+   "id": "a-mercedes",
+   "gruppe": "aktie-de",
+   "titel": "Mercedes-Benz",
+   "bei": "bei Mercedes",
+   "kurz": "Einzelne Aktie, Autos aus Deutschland",
+   "suche": "mercedes benz mercedes-benz daimler mbg autos transporter vans auto stuttgart deutschland",
+   "themen": [
+    "auto",
+    "luxus"
+   ],
+   "kennungen": [
+    {
+     "name": "Mercedes-Benz Group AG",
+     "isin": "DE0007100000",
+     "wkn": "710000",
+     "kuerzel": [
+      "MBG"
+     ]
+    }
+   ],
+   "was": "Mercedes-Benz ist ein Autobauer aus Deutschland. Die Firma baut Autos und Transporter und bietet dazu Geldgeschäfte wie Finanzierungen an.",
+   "drin": "Geld kommt aus dem Verkauf von Pkw und Transportern. Dazu kommt eine Sparte für Finanzdienste, zum Beispiel Kredite und Leasing. Leasing heißt: Man mietet ein Auto für längere Zeit.",
+   "ausschuettung": "Mercedes-Benz zahlt einmal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Wie viele Autos Kunden kaufen, ändert sich mit der Wirtschaftslage. China, Zölle und Rohstoffpreise spielen mit. Du hängst an einer einzigen Firma, nichts anderes gleicht Verluste aus.",
+   "quellen": [
+    {
+     "name": "Mercedes-Benz, Aktie",
+     "url": "https://group.mercedes-benz.com/investoren/aktie/"
+    },
+    {
+     "name": "boerse.de, Dividende",
+     "url": "https://www.boerse.de/dividenden/Mercedes-Benz-Group-ex-Daimler-Aktie/DE0007100000"
+    }
+   ]
+  },
+  {
+   "id": "a-munichre",
+   "gruppe": "aktie-de",
+   "titel": "Münchener Rück",
+   "bei": "bei der Münchener Rück",
+   "kurz": "Einzelne Aktie, Versicherung aus München",
+   "suche": "münchener rück muenchener rueck munich re muv2 ergo meag rückversicherung versicherung deutschland münchen",
+   "themen": [
+    "versicherung"
+   ],
+   "kennungen": [
+    {
+     "name": "Münchener Rückversicherungs-Gesellschaft AG",
+     "isin": "DE0008430026",
+     "wkn": "843002",
+     "kuerzel": [
+      "MUV2"
+     ]
+    }
+   ],
+   "was": "Die Münchener Rück, auch Munich Re, ist vor allem ein Rückversicherer. Das ist eine Versicherung für Versicherungen. Zum Konzern gehört auch der Versicherer ERGO.",
+   "drin": "Versicherungsfirmen zahlen Beiträge, damit Munich Re einen Teil großer Schäden übernimmt. Dazu kommt ERGO, das Privatleute und Firmen direkt versichert. Außerdem legt der Konzern Geld an.",
+   "ausschuettung": "Die Münchener Rück zahlt einmal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Große Stürme, Brände oder Erdbeben können sehr teuer werden. Auch Zinsen und Wechselkurse spielen mit. Alles hängt an diesem einen Konzern, keine zweite Aktie federt Rückschläge ab.",
+   "quellen": [
+    {
+     "name": "Munich Re, Ziel 2027 (Englisch)",
+     "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-12-10.html"
+    },
+    {
+     "name": "Munich Re, Dividende",
+     "url": "https://www.munichre.com/de/unternehmen/media-relations/medieninformationen-und-unternehmensnachrichten/medieninformationen/2026/medieninformation-2025-04-30.en.html"
+    },
+    {
+     "name": "aktiencheck, 10. Dezember",
+     "url": "https://aktiencheck.de/artikel/munich-re-aktie-gewinnziel-2027-ausblick-bericht-2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "a-rheinmetall",
+   "gruppe": "aktie-de",
+   "titel": "Rheinmetall",
+   "bei": "bei Rheinmetall",
+   "kurz": "Einzelne Aktie, Rüstung aus Deutschland",
+   "suche": "rheinmetall rhm rüstung ruestung verteidigung munition panzer flugabwehr waffen marine deutschland düsseldorf",
+   "themen": [
+    "ruestung",
+    "industrie"
+   ],
+   "kennungen": [
+    {
+     "name": "Rheinmetall AG",
+     "isin": "DE0007030009",
+     "wkn": "703000",
+     "kuerzel": [
+      "RHM"
+     ]
+    }
+   ],
+   "was": "Rheinmetall ist eine Rüstungsfirma aus Deutschland. Sie stellt Waffen, Munition, Militärfahrzeuge und Technik für Armeen her.",
+   "drin": "Geld kommt aus Fahrzeugen, Waffen und Munition, Flugabwehr, Elektronik und Schiffen. Ein wichtiger Kunde ist die Bundeswehr, dazu kommen Nato-Staaten und die Ukraine.",
+   "ausschuettung": "Rheinmetall zahlt einmal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Der Kurs hängt stark an Verteidigungsausgaben, großen Aufträgen und Nachrichten über Krieg oder Frieden. Er steht für nur eine Firma. Geht dort etwas schief, gleicht das keine andere aus.",
+   "quellen": [
+    {
+     "name": "Rheinmetall, 3. Quartal 2026",
+     "url": "https://www.rheinmetall.com/de/media/news-watch/news/2026/11/2026-11-05-rheinmetall-pressemitteilung-quartalsmitteilung-q3"
+    },
+    {
+     "name": "aktiencheck, 23. Dezember",
+     "url": "https://aktiencheck.de/artikel/rheinmetall-aktienanalyse-dax-spitze-auftragsbestand-bewertung-23-12-2026"
+    }
+   ]
+  },
+  {
+   "id": "a-rwe",
+   "gruppe": "aktie-de",
+   "titel": "RWE",
+   "bei": "bei RWE",
+   "kurz": "Einzelne Aktie, Stromerzeuger",
+   "suche": "rwe energie strom windkraft solar batterien gaskraftwerk braunkohle versorger deutschland essen",
+   "themen": [
+    "strom",
+    "energie"
+   ],
+   "kennungen": [
+    {
+     "name": "RWE",
+     "isin": "DE0007037129",
+     "wkn": "703712",
+     "kuerzel": [
+      "RWE"
+     ]
+    }
+   ],
+   "was": "RWE ist ein Energiekonzern aus Deutschland. Er erzeugt Strom, unter anderem mit Wind, Sonne, Wasser und Gas.",
+   "drin": "Das Geld kommt aus Windparks an Land und im Meer, Solaranlagen, Batterien und Kraftwerken. Dazu handelt RWE mit Energie. Braunkohle und Atomkraft werden abgebaut.",
+   "ausschuettung": "RWE zahlt einmal im Jahr eine Dividende, also einen Anteil an die Aktionäre. Das kann sich ändern.",
+   "schwankt": "Strom- und Gaspreise, Wetter und Wind verändern die Gewinne. Auch Politik, Zinsen und Gerichtsverfahren zählen. Es steht nur eine Firma dahinter, niemand sonst fängt Probleme ab.",
+   "quellen": [
+    {
+     "name": "RWE, Zwischenmitteilung",
+     "url": "https://www.rwe.com/-/media/RWE/documents/05-investor-relations/finanzkalendar-und-veroeffentlichungen/2026-Q3/rwe-zwischenmitteilung-q1-q3-2026.pdf"
+    },
+    {
+     "name": "aktiencheck, 22. Dezember",
+     "url": "https://aktiencheck.de/artikel/rwe-aktienanalyse-nahe-jahreshoch-offshore-wind-gaskraftwerke-22-12-2026"
+    }
+   ]
+  },
+  {
+   "id": "a-sap",
+   "gruppe": "aktie-de",
+   "titel": "SAP",
+   "bei": "bei SAP",
+   "kurz": "Einzelne Aktie, Programme für Firmen",
+   "suche": "software walldorf",
+   "kennungen": [
+    {
+     "name": "SAP",
+     "isin": "DE0007164600",
+     "wkn": "716460",
+     "kuerzel": [
+      "SAP"
+     ]
+    }
+   ],
+   "was": "SAP macht Programme, mit denen Firmen ihre Buchhaltung, ihr Personal und ihre Lager steuern. SAP kommt aus Walldorf in Deutschland.",
+   "drin": "Früher kauften Kunden die Programme einmal. Heute mieten viele sie über das Internet. Dieser Teil heißt Cloud und bringt inzwischen den größten Teil vom Umsatz.",
+   "ausschuettung": "SAP zahlt einmal im Jahr. Für 2027 ist der 11. Mai geplant. Die Höhe steht erst nach der Hauptversammlung fest.",
+   "schwankt": "Der Kurs reagiert stark darauf, wie schnell die Cloud wächst. Viele fragen sich auch, wie künstliche Intelligenz das Geschäft mit Programmen verändert. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "SAP, Finanzkalender",
+     "url": "https://www.sap.com/investors/de/financial-documents-and-events/events.html"
+    }
+   ]
+  },
+  {
+   "id": "a-siemens",
+   "gruppe": "aktie-de",
+   "titel": "Siemens",
+   "bei": "bei Siemens",
+   "kurz": "Einzelne Aktie, Technik für Industrie und Züge",
+   "suche": "siemens sie industrie automatisierung software züge zuege gebäudetechnik stromnetze healthineers deutschland münchen",
+   "themen": [
+    "industrie",
+    "software"
+   ],
+   "kennungen": [
+    {
+     "name": "Siemens AG",
+     "isin": "DE0007236101",
+     "wkn": "723610",
+     "kuerzel": [
+      "SIE"
+     ]
+    }
+   ],
+   "was": "Siemens ist ein großer Technikkonzern aus Deutschland. Er liefert vor allem Technik für Fabriken, Gebäude, Stromnetze und den Bahnverkehr.",
+   "drin": "Geld kommt aus Fabrikautomatisierung samt Software, aus Technik für Gebäude und Energie und aus der Bahntechnik. Dazu gehört noch die Medizintechnikfirma Siemens Healthineers.",
+   "ausschuettung": "Siemens zahlt einmal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Wenn Firmen weniger in Fabriken und Gebäude stecken, spürt Siemens das. Wechselkurse und der Umbau des Konzerns spielen mit. Trotz vieler Bereiche ist es eine Firma, keine fremde gleicht Verluste aus.",
+   "quellen": [
+    {
+     "name": "cio.de, Jahreszahlen",
+     "url": "https://www.cio.de/article/4247747/siemens-liefert-rekordzahlen-und-forciert-industrie-ki.html"
+    },
+    {
+     "name": "Siemens, Bereiche (Englisch)",
+     "url": "https://www.siemens.com/en-us/company/about/businesses/"
+    }
+   ]
+  },
+  {
+   "id": "a-siemensenergy",
+   "gruppe": "aktie-de",
+   "titel": "Siemens Energy",
+   "bei": "bei Siemens Energy",
+   "kurz": "Einzelne Aktie, Energietechnik",
+   "suche": "siemens energy omterra siemens gamesa enr gasturbinen windkraft stromnetze energie deutschland",
+   "themen": [
+    "energie",
+    "strom",
+    "industrie"
+   ],
+   "kennungen": [
+    {
+     "name": "Siemens Energy",
+     "isin": "DE000ENER6Y0",
+     "wkn": "ENER6Y",
+     "kuerzel": [
+      "ENR"
+     ]
+    }
+   ],
+   "was": "Siemens Energy baut Technik, mit der Strom erzeugt und verteilt wird. Die Firma kommt aus Deutschland. Sie tritt jetzt unter dem neuen Markennamen Omterra auf.",
+   "drin": "Sie verdient Geld mit Gasturbinen, also Maschinen, die aus Gas Strom machen. Dazu kommen Technik für Stromnetze, Anlagen für die Industrie und Windräder.",
+   "ausschuettung": "Für das Geschäftsjahr 2026 ist eine Dividende vorgeschlagen, also ein Anteil vom Gewinn. Sie wird einmal im Jahr beschlossen. Das kann sich ändern.",
+   "schwankt": "Es kommt darauf an, wie viel neue Kraftwerke und Stromnetze bestellt werden. Große Aufträge und Probleme mit Technik wirken stark. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "Börsen-Zeitung, Name",
+     "url": "https://www.boersen-zeitung.de/unternehmen-branchen/aus-siemens-energy-wird-omterra"
+    }
+   ]
+  },
+  {
+   "id": "a-vw",
+   "gruppe": "aktie-de",
+   "titel": "Volkswagen",
+   "bei": "bei Volkswagen",
+   "kurz": "Einzelne Aktie, Autos aus Wolfsburg",
+   "suche": "volkswagen vw vow3 vow vorzüge stammaktie audi porsche skoda škoda seat cupra man scania traton autos auto wolfsburg deutschland",
+   "themen": [
+    "auto"
+   ],
+   "kennungen": [
+    {
+     "name": "Volkswagen AG Vorzugsaktie",
+     "isin": "DE0007664039",
+     "wkn": "766403",
+     "kuerzel": [
+      "VOW3"
+     ]
+    },
+    {
+     "name": "Volkswagen AG Stammaktie",
+     "isin": "DE0007664005",
+     "wkn": "766400"
+    }
+   ],
+   "was": "Volkswagen ist ein großer Autokonzern aus Deutschland. Es gibt zwei Aktien. Stammaktien haben Stimmrecht. Vorzüge meist nicht, dafür werden sie bei der Dividende bevorzugt.",
+   "drin": "Geld kommt aus Autos von Marken wie VW, Audi, Škoda, Seat und Porsche. Dazu kommen Lastwagen von MAN und Scania sowie Geldgeschäfte rund ums Auto.",
+   "ausschuettung": "Volkswagen zahlt einmal im Jahr eine Dividende, also einen Teil vom Gewinn. Die Vorzugsaktien werden dabei bevorzugt. Das kann sich ändern.",
+   "schwankt": "Autokäufe hängen an der Wirtschaft. Zölle, Konkurrenz und Streit ums Sparen bewegen den Kurs. Obwohl viele Marken dazugehören, bleibt es ein Konzern. Andere Firmen gleichen hier nichts aus.",
+   "quellen": [
+    {
+     "name": "Volkswagen, Basisdaten",
+     "url": "https://www.volkswagen-group.com/de/basisdaten-16024"
+    },
+    {
+     "name": "Produktion, Marken",
+     "url": "https://www.produktion.de/wirtschaft/diese-marken-gehoeren-zum-vw-konzern-125.html"
+    },
+    {
+     "name": "ING, Vorzugsaktien",
+     "url": "https://www.ing.de/ueber-uns/wissenswert/vorzugsaktien"
+    }
+   ]
+  },
+  {
+   "id": "a-vonovia",
+   "gruppe": "aktie-de",
+   "titel": "Vonovia",
+   "bei": "bei Vonovia",
+   "kurz": "Einzelne Aktie, Mietwohnungen",
+   "suche": "vonovia vna deutsche wohnen buwog deutsche annington wohnungen miete immobilien deutschland",
+   "themen": [
+    "immobilien"
+   ],
+   "kennungen": [
+    {
+     "name": "Vonovia",
+     "isin": "DE000A1ML7J1",
+     "wkn": "A1ML7J",
+     "kuerzel": [
+      "VNA"
+     ]
+    }
+   ],
+   "was": "Vonovia ist eine große Wohnungsfirma aus Deutschland. Ihr gehören mehr als 500.000 Wohnungen in Deutschland, Schweden und Österreich.",
+   "drin": "Das Geld kommt vor allem aus der Miete. Außerdem entwickelt die Firma neue Wohnungen und macht Häuser sparsamer beim Energieverbrauch.",
+   "ausschuettung": "Vonovia zahlt in der Regel einmal im Jahr eine Dividende, also einen Anteil an die Aktionäre. Das kann sich ändern.",
+   "schwankt": "Wohnungsfirmen arbeiten mit viel geliehenem Geld. Deshalb wirken Zinsen stark. Auch Mietregeln und politische Debatten zählen. Und es ist nur eine Firma, ein Ausgleich durch andere fehlt.",
+   "quellen": [
+    {
+     "name": "extraETF",
+     "url": "https://extraetf.com/de/stock-profile/DE000A1ML7J1"
+    }
+   ]
+  },
+  {
+   "id": "a-asml",
+   "gruppe": "aktie-eu",
+   "titel": "ASML",
+   "bei": "bei ASML",
+   "kurz": "Einzelne Aktie, Maschinen für Computerchips",
+   "suche": "asml asme lithographie lithografie euv chipmaschinen halbleiter chips ki niederlande holland veldhoven",
+   "themen": [
+    "chips",
+    "tech",
+    "ki"
+   ],
+   "kennungen": [
+    {
+     "name": "ASML Holding",
+     "isin": "NL0010273215",
+     "wkn": "A1J4U4",
+     "kuerzel": [
+      "ASML",
+      "ASME"
+     ]
+    }
+   ],
+   "was": "ASML ist eine Firma aus den Niederlanden. Sie baut Maschinen, mit denen andere Firmen Computerchips herstellen.",
+   "drin": "Die Firma verkauft und wartet Maschinen für Chipfabriken. Besonders wichtig ist die Lithographie. Dabei werden mit Licht feinste Muster auf die Chips gebracht.",
+   "ausschuettung": "Die Firma zahlt vier Mal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "ASML hängt davon ab, wie viel Chipfirmen in neue Fabriken stecken. Regeln für Lieferungen nach China können sich ändern. Und als einzelne Firma hat sie nichts, was Rückschläge ausgleicht.",
+   "quellen": [
+    {
+     "name": "justETF, ASML",
+     "url": "https://www.justetf.com/de/stock-profiles/NL0010273215"
+    },
+    {
+     "name": "StockAnalysis (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/ASME/dividend"
+    }
+   ]
+  },
+  {
+   "id": "a-novo",
+   "gruppe": "aktie-eu",
+   "titel": "Novo Nordisk",
+   "bei": "bei Novo Nordisk",
+   "kurz": "Einzelne Aktie, Medikamente aus Dänemark",
+   "suche": "novo nordisk novonordisk nordisc wegovy ozempic glemway abnehmspritze abnehmpille insulin diabetes pharma daenemark dänemark",
+   "themen": [
+    "pharma",
+    "gesundheit"
+   ],
+   "kennungen": [
+    {
+     "name": "Novo Nordisk B",
+     "isin": "DK0062498333",
+     "wkn": "A3EU6F",
+     "kuerzel": [
+      "NOVO B",
+      "NOV"
+     ]
+    }
+   ],
+   "was": "Novo Nordisk ist eine Firma aus Dänemark, die Medikamente herstellt. Bekannt ist sie für Mittel gegen Diabetes, also die Zuckerkrankheit, und gegen starkes Übergewicht.",
+   "drin": "Die Firma verdient ihr Geld mit Medikamenten. Dazu gehören Insulin, andere Mittel gegen Diabetes und Mittel zum Abnehmen wie Wegovy.",
+   "ausschuettung": "Die Firma zahlt zwei Mal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Viel hängt an Mitteln gegen Diabetes und Übergewicht. Zulassungen, Studien und Konkurrenz wie die Firma Eli Lilly bewegen den Kurs. Es ist eine einzelne Firma, nichts gleicht das aus.",
+   "quellen": [
+    {
+     "name": "boerse.de, Firmenprofil",
+     "url": "https://www.boerse.de/unternehmensprofil/Novo-Nordisk-Aktie/DK0062498333"
+    },
+    {
+     "name": "StockAnalysis (Englisch)",
+     "url": "https://stockanalysis.com/quote/cph/NOVO.B/dividend"
+    }
+   ]
+  },
+  {
+   "id": "a-alphabet",
+   "gruppe": "aktie-us",
+   "titel": "Alphabet",
+   "bei": "bei Alphabet",
+   "kurz": "Einzelne Aktie, die Firma hinter Google",
+   "suche": "google youtube gemini goog googl",
+   "kennungen": [
+    {
+     "name": "Alphabet A",
+     "isin": "US02079K3059",
+     "wkn": "A14Y6F",
+     "kuerzel": [
+      "GOOGL"
+     ]
+    },
+    {
+     "name": "Alphabet C",
+     "isin": "US02079K1079",
+     "wkn": "A14Y6H",
+     "kuerzel": [
+      "GOOG"
+     ]
+    }
+   ],
+   "was": "Alphabet ist die Firma hinter Google. Dazu gehören auch YouTube und das Handy-System Android.",
+   "drin": "Viel Geld kommt aus Werbung, zum Beispiel in der Google-Suche und bei YouTube. Stark gewachsen ist zuletzt die Cloud. Das heißt: Google vermietet Rechenleistung an andere Firmen.",
+   "ausschuettung": "Alphabet zahlt vier Mal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Der Kurs hängt stark an den Erwartungen bei künstlicher Intelligenz und Werbung. Auch Verfahren von Behörden können ihn bewegen. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "FourWeekMBA (Englisch)",
+     "url": "https://fourweekmba.com/ai-which-ai-stocks-pay-dividends-13-of-20-ibm-yields-2-4/"
+    }
+   ]
+  },
+  {
+   "id": "a-amazon",
+   "gruppe": "aktie-us",
+   "titel": "Amazon",
+   "bei": "bei Amazon",
+   "kurz": "Einzelne Aktie, Onlinehandel und Cloud",
+   "suche": "aws prime amzn",
+   "kennungen": [
+    {
+     "name": "Amazon",
+     "isin": "US0231351067",
+     "wkn": "906866",
+     "kuerzel": [
+      "AMZN"
+     ]
+    }
+   ],
+   "was": "Amazon ist der bekannte Onlinehändler aus den USA. Die Firma vermietet außerdem Rechenleistung an andere Firmen.",
+   "drin": "Der Onlinehandel ist am bekanntesten. Sehr wichtig ist auch die Cloud mit dem Namen AWS. Dazu kommen Werbung und Prime mit Filmen und Serien.",
+   "ausschuettung": "Amazon zahlt zurzeit keine Dividende, also keinen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Der Kurs reagiert auf die Kauflust der Menschen, auf das Wachstum der Cloud und auf die hohen Ausgaben. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "FourWeekMBA (Englisch)",
+     "url": "https://fourweekmba.com/ai-which-ai-stocks-pay-dividends-13-of-20-ibm-yields-2-4/"
+    }
+   ]
+  },
+  {
+   "id": "a-amd",
+   "gruppe": "aktie-us",
+   "titel": "AMD",
+   "bei": "bei AMD",
+   "kurz": "Einzelne Aktie, Computerchips",
+   "suche": "amd advanced micro devices ryzen epyc instinct radeon threadripper chips prozessoren grafikkarten halbleiter ki usa",
+   "themen": [
+    "chips",
+    "ki",
+    "tech"
+   ],
+   "kennungen": [
+    {
+     "name": "AMD (Advanced Micro Devices)",
+     "isin": "US0079031078",
+     "wkn": "863186",
+     "kuerzel": [
+      "AMD"
+     ]
+    }
+   ],
+   "was": "AMD ist eine Firma aus den USA, die Computerchips entwickelt. Chips sind die kleinen Rechenbausteine in Computern und anderen Geräten.",
+   "drin": "AMD verkauft Chips für Rechenzentren, also große Hallen voller Computer. Dazu kommen Chips für PCs, Spiele und Geräte mit fest eingebauter Elektronik. Das Rechenzentrum ist der größte Bereich.",
+   "ausschuettung": "AMD zahlt derzeit keine Dividende, also keinen Teil vom Gewinn an die Aktionäre. Das kann sich ändern.",
+   "schwankt": "Vom Ausbau der KI wird viel erwartet, und diese Erwartungen können sich schnell ändern. Andere Chipfirmen konkurrieren hart. Als einzelne Aktie hängt sie allein an diesem einen Geschäft.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US0079031078"
+    }
+   ]
+  },
+  {
+   "id": "a-apple",
+   "gruppe": "aktie-us",
+   "titel": "Apple",
+   "bei": "bei Apple",
+   "kurz": "Einzelne Aktie, iPhones und Computer",
+   "suche": "iphone mac aapl",
+   "kennungen": [
+    {
+     "name": "Apple",
+     "isin": "US0378331005",
+     "wkn": "865985",
+     "kuerzel": [
+      "AAPL"
+     ]
+    }
+   ],
+   "was": "Apple baut iPhones, iPads und Computer und kommt aus den USA.",
+   "drin": "Das iPhone ist das wichtigste Produkt. Dazu kommen Dienste wie der App Store, Musik und Speicherplatz. Sie bringen jedes Jahr mehr ein.",
+   "ausschuettung": "Apple zahlt vier Mal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Viel hängt daran, wie gut sich das neueste iPhone verkauft. Auch teure Bauteile, Zölle und der Verkauf in China bewegen den Kurs. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "CM Elite Group (Englisch)",
+     "url": "https://www.cmelitegroup.com/knowledge-hub/apple-earnings-date/"
+    },
+    {
+     "name": "FourWeekMBA (Englisch)",
+     "url": "https://fourweekmba.com/ai-which-ai-stocks-pay-dividends-13-of-20-ibm-yields-2-4/"
+    }
+   ]
+  },
+  {
+   "id": "a-berkshire",
+   "gruppe": "aktie-us",
+   "titel": "Berkshire Hathaway",
+   "bei": "bei Berkshire Hathaway",
+   "kurz": "Einzelne Aktie, Firmensammlung aus den USA",
+   "suche": "berkshire hathaway brk.b bryn geico bnsf see's candy buffett holding versicherung eisenbahn usa warren buffett",
+   "themen": [
+    "versicherung",
+    "industrie",
+    "energie"
+   ],
+   "kennungen": [
+    {
+     "name": "Berkshire Hathaway B",
+     "isin": "US0846707026",
+     "wkn": "A0YJQ2",
+     "kuerzel": [
+      "BRK.B",
+      "BRYN"
+     ]
+    }
+   ],
+   "was": "Berkshire Hathaway ist ein Konzern aus den USA, dem viele ganz verschiedene Firmen gehören. Er wurde durch den Investor Warren Buffett bekannt.",
+   "drin": "Dazu gehören große Versicherungen wie Geico, Stromversorger, die Güterbahn BNSF und Firmen aus Industrie und Handel. Die Süßwarenfirma See's Candy ist auch dabei.",
+   "ausschuettung": "Berkshire zahlt keine Dividende, also keinen Teil vom Gewinn an die Aktionäre. Das kann sich ändern.",
+   "schwankt": "Schäden bei den Versicherungen, die Wirtschaft in den USA und der Wert der Aktien, die Berkshire selbst besitzt, bewegen den Kurs. Trotz vieler Töchter bleibt es eine einzelne Firma mit einer Führung.",
+   "quellen": [
+    {
+     "name": "Berliner Zeitung",
+     "url": "https://www.berliner-zeitung.de/article/warren-buffett-ist-tot-das-orakel-von-omaha-stirbt-mit-96-jahren-10656981"
+    },
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US0846707026"
+    }
+   ]
+  },
+  {
+   "id": "a-cocacola",
+   "gruppe": "aktie-us",
+   "titel": "Coca-Cola",
+   "bei": "bei Coca-Cola",
+   "kurz": "Einzelne Aktie, Getränke",
+   "suche": "coca cola cocacola coke ko ccc3 fanta sprite minute maid fairlife powerade costa coffee getränke limonade konsum usa",
+   "themen": [
+    "konsum"
+   ],
+   "kennungen": [
+    {
+     "name": "Coca-Cola",
+     "isin": "US1912161007",
+     "wkn": "850663",
+     "kuerzel": [
+      "KO",
+      "CCC3"
+     ]
+    }
+   ],
+   "was": "Coca-Cola ist ein Getränkekonzern aus den USA. Seine Getränke gibt es in mehr als 200 Ländern.",
+   "drin": "Die Firma stellt vor allem Konzentrat und Sirup her. Abfüllbetriebe, oft fremde Firmen, machen daraus die fertigen Getränke. Marken sind Coca-Cola, Fanta, Sprite und Minute Maid.",
+   "ausschuettung": "Coca-Cola zahlt vier Mal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Preise für Zutaten, Wechselkurse und die Kauflaune bewegen das Geschäft. Du hältst hier nur eine einzige Firma. Läuft es bei ihr schlecht, gleicht das keine andere aus.",
+   "quellen": [
+    {
+     "name": "Coca-Cola, Aufbau (Englisch)",
+     "url": "https://www.coca-colacompany.com/about-us/coca-cola-system"
+    },
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/Coca-Cola-Aktie-US1912161007"
+    }
+   ]
+  },
+  {
+   "id": "a-mcdonalds",
+   "gruppe": "aktie-us",
+   "titel": "McDonald's",
+   "bei": "bei McDonald's",
+   "kurz": "Einzelne Aktie, Schnellrestaurants",
+   "suche": "mcdonalds mc donalds mcd mdo mäcces mekkes big mac burger fastfood restaurant konsum usa",
+   "themen": [
+    "konsum"
+   ],
+   "kennungen": [
+    {
+     "name": "McDonald's",
+     "isin": "US5801351017",
+     "wkn": "856958",
+     "kuerzel": [
+      "MCD",
+      "MDO"
+     ]
+    }
+   ],
+   "was": "McDonald's ist eine Kette von Schnellrestaurants aus den USA. Es gibt sie in mehr als 100 Ländern.",
+   "drin": "Die allermeisten Restaurants führen selbstständige Betreiber. Das nennt man Franchise. Sie zahlen McDonald's vor allem Miete und einen Anteil vom Umsatz. Einige Restaurants betreibt die Firma selbst.",
+   "ausschuettung": "McDonald's zahlt eine Dividende pro Quartal, also alle drei Monate. Das ist ein Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Kauflaune, Kosten für Essen und Löhne sowie Wechselkurse bewegen das Geschäft. Du hängst an einer einzigen Firma. Geht es ihr schlechter, federt das keine zweite ab.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US5801351017"
+    }
+   ]
+  },
+  {
+   "id": "a-meta",
+   "gruppe": "aktie-us",
+   "titel": "Meta",
+   "bei": "bei Meta",
+   "kurz": "Einzelne Aktie, Facebook und Instagram",
+   "suche": "meta platforms facebook instagram whatsapp messenger fb fb2a soziale netzwerke werbung ki tech usa",
+   "themen": [
+    "ki",
+    "tech",
+    "medien"
+   ],
+   "kennungen": [
+    {
+     "name": "Meta Platforms",
+     "isin": "US30303M1027",
+     "wkn": "A1JWVX",
+     "kuerzel": [
+      "META",
+      "FB2A"
+     ]
+    }
+   ],
+   "was": "Meta ist ein Technikkonzern aus den USA. Ihm gehören Facebook, Instagram, WhatsApp und der Messenger.",
+   "drin": "Fast das ganze Geld kommt aus Werbung in den eigenen Apps. Außerdem baut die Firma stark auf künstliche Intelligenz, also Programme, die lernen und selbst Inhalte erzeugen können.",
+   "ausschuettung": "Meta zahlt eine Dividende pro Quartal, also alle drei Monate. Das ist ein Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Die Werbeeinnahmen hängen an der Wirtschaft. Gerichte, neue Gesetze und hohe Ausgaben für KI bewegen den Kurs. Es bleibt eine einzelne Firma, keine andere gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US30303M1027"
+    }
+   ]
+  },
+  {
+   "id": "a-microsoft",
+   "gruppe": "aktie-us",
+   "titel": "Microsoft",
+   "bei": "bei Microsoft",
+   "kurz": "Einzelne Aktie, Windows, Office und Cloud",
+   "suche": "windows office azure msft copilot xbox",
+   "kennungen": [
+    {
+     "name": "Microsoft",
+     "isin": "US5949181045",
+     "wkn": "870747",
+     "kuerzel": [
+      "MSFT"
+     ]
+    }
+   ],
+   "was": "Microsoft macht Programme wie Windows, Word und Excel und kommt aus den USA.",
+   "drin": "Drei große Bereiche: Büroprogramme, Windows mit Spielen und die Cloud mit dem Namen Azure. In der Cloud mieten andere Firmen Rechenleistung. Dieser Teil wächst am schnellsten.",
+   "ausschuettung": "Microsoft zahlt vier Mal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Der Kurs hängt stark daran, ob sich die hohen Ausgaben für künstliche Intelligenz auszahlen. Auch Störungen und Angriffe auf Programme spielen eine Rolle. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "FourWeekMBA (Englisch)",
+     "url": "https://fourweekmba.com/ai-which-ai-stocks-pay-dividends-13-of-20-ibm-yields-2-4/"
+    }
+   ]
+  },
+  {
+   "id": "a-nike",
+   "gruppe": "aktie-us",
+   "titel": "Nike",
+   "bei": "bei Nike",
+   "kurz": "Einzelne Aktie, Sportschuhe und Sportkleidung",
+   "suche": "nike nke naik niki converse jordan sneaker turnschuhe sportartikel kleidung konsum usa",
+   "themen": [
+    "konsum"
+   ],
+   "kennungen": [
+    {
+     "name": "Nike",
+     "isin": "US6541061031",
+     "wkn": "866993",
+     "kuerzel": [
+      "NKE"
+     ]
+    }
+   ],
+   "was": "Nike ist eine Firma aus den USA für Sportschuhe und Sportkleidung. Auch die Marke Converse gehört dazu.",
+   "drin": "Nike verdient sein Geld mit dem Verkauf von Schuhen, Kleidung und Sportausrüstung. Verkauft wird in vielen Ländern, auch in China.",
+   "ausschuettung": "Nike zahlt eine Dividende pro Quartal, also alle drei Monate. Das ist ein Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Mode und Kauflaune ändern sich, und andere Sportmarken werben um dieselben Kunden. Es ist eine einzelne Firma. Kein anderer Wert gleicht ein schwaches Jahr aus.",
+   "quellen": [
+    {
+     "name": "Quartz, Quartalszahlen (Englisch)",
+     "url": "https://qz.com/nike-revenue-falls-11-misses-estimates-china-sales-121726"
+    },
+    {
+     "name": "SGI Europe, Zahlen nach Sparten (Englisch)",
+     "url": "https://www.sgieurope.com/financial-results/nike-q2-hill-marketplace-cleanup-is-the-starting-point/124808.article"
+    },
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/Nike-Aktie-US6541061031"
+    }
+   ]
+  },
+  {
+   "id": "a-nvidia",
+   "gruppe": "aktie-us",
+   "titel": "Nvidia",
+   "bei": "bei Nvidia",
+   "kurz": "Einzelne Aktie, Computerchips",
+   "suche": "nvda chips ki",
+   "themen": [
+    "chips",
+    "ki"
+   ],
+   "kennungen": [
+    {
+     "name": "Nvidia",
+     "isin": "US67066G1040",
+     "wkn": "918422",
+     "kuerzel": [
+      "NVDA"
+     ]
+    }
+   ],
+   "was": "Nvidia entwickelt Computerchips, vor allem für künstliche Intelligenz. Die Firma kommt aus den USA.",
+   "drin": "Das meiste Geld kommt von großen Rechenzentren. Dort stehen die Chips, mit denen künstliche Intelligenz läuft. Bekannt wurde Nvidia mit Grafikkarten für Computerspiele.",
+   "ausschuettung": "Nvidia zahlt vier Mal im Jahr eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Wenige große Kunden kaufen sehr viel. Regeln für den Verkauf nach China können sich schnell ändern. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "FourWeekMBA (Englisch)",
+     "url": "https://fourweekmba.com/ai-which-ai-stocks-pay-dividends-13-of-20-ibm-yields-2-4/"
+    }
+   ]
+  },
+  {
+   "id": "a-palantir",
+   "gruppe": "aktie-us",
+   "titel": "Palantir",
+   "bei": "bei Palantir",
+   "kurz": "Einzelne Aktie, Software zur Datenauswertung",
+   "suche": "palantir pltr ptx palantier palantiir foundry aip maven software daten ki rüstung verteidigung usa",
+   "themen": [
+    "software"
+   ],
+   "kennungen": [
+    {
+     "name": "Palantir Technologies",
+     "isin": "US69608A1088",
+     "wkn": "A2QA4J",
+     "kuerzel": [
+      "PLTR",
+      "PTX"
+     ]
+    }
+   ],
+   "was": "Palantir ist eine Softwarefirma aus den USA. Ihre Programme führen große Datenmengen zusammen und werten sie aus.",
+   "drin": "Das Geld kommt aus Software für Firmen und für Staaten, auch für das Militär. Ein großer Teil stammt aus den USA.",
+   "ausschuettung": "Palantir zahlt derzeit keine Dividende, also keinen Teil vom Gewinn an die Aktionäre. Das kann sich ändern.",
+   "schwankt": "Erwartungen an das Wachstum können sich schnell ändern. Staatsaufträge und Kritik am Umgang mit Daten spielen mit. Es ist eine einzige Firma, kein anderer Wert gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US69608A1088"
+    }
+   ]
+  },
+  {
+   "id": "a-paypal",
+   "gruppe": "aktie-us",
+   "titel": "PayPal",
+   "bei": "bei PayPal",
+   "kurz": "Einzelne Aktie, Bezahlen im Internet",
+   "suche": "paypal pypl 2pp pay pal paipal venmo bezahlen online zahlungsdienst usa",
+   "themen": [
+    "zahlung",
+    "tech"
+   ],
+   "kennungen": [
+    {
+     "name": "PayPal",
+     "isin": "US70450Y1038",
+     "wkn": "A14R7U",
+     "kuerzel": [
+      "PYPL",
+      "2PP"
+     ]
+    }
+   ],
+   "was": "PayPal ist ein Bezahldienst aus den USA. Damit kannst du Geld senden, etwas verkaufen und im Internet einkaufen. Den Dienst gibt es in etwa 200 Märkten.",
+   "drin": "Das meiste Geld kommt aus Gebühren, wenn über PayPal bezahlt wird. Dazu kommen zum Beispiel Zinsen und Gebühren aus Krediten.",
+   "ausschuettung": "PayPal zahlt eine Dividende pro Quartal, also alle drei Monate. Das ist ein Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Viele Anbieter wollen am Bezahlen verdienen. Auch Kauflaune und Wechselkurse spielen mit. Es ist eine einzelne Aktie, also hängt alles an dieser einen Firma.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US70450Y1038"
+    }
+   ]
+  },
+  {
+   "id": "a-pepsi",
+   "gruppe": "aktie-us",
+   "titel": "PepsiCo",
+   "bei": "bei PepsiCo",
+   "kurz": "Einzelne Aktie, Getränke und Knabbersachen",
+   "suche": "pepsi pepsico pep pepsi cola lays doritos cheetos gatorade mountain dew quaker sodastream chips getränke snacks konsum usa",
+   "themen": [
+    "konsum"
+   ],
+   "kennungen": [
+    {
+     "name": "PepsiCo",
+     "isin": "US7134481081",
+     "wkn": "851995",
+     "kuerzel": [
+      "PEP"
+     ]
+    }
+   ],
+   "was": "PepsiCo ist ein Konzern für Getränke und Essen aus den USA. Seine Produkte gibt es in mehr als 200 Ländern und Gebieten.",
+   "drin": "Das Geld kommt aus Getränken und Lebensmitteln. Bekannte Marken sind Pepsi, Lay's, Doritos, Cheetos, Gatorade, Mountain Dew, Quaker und SodaStream.",
+   "ausschuettung": "PepsiCo zahlt eine Dividende pro Quartal, also alle drei Monate. Das ist ein Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Preise für Zutaten, Wechselkurse und die Kauflaune wirken auf den Gewinn. Du hast hier eine einzelne Firma. Eigene Probleme gleicht keine andere Aktie aus.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US7134481081"
+    }
+   ]
+  },
+  {
+   "id": "a-pg",
+   "gruppe": "aktie-us",
+   "titel": "Procter & Gamble",
+   "bei": "bei Procter & Gamble",
+   "kurz": "Einzelne Aktie, Alltagsprodukte für den Haushalt",
+   "suche": "procter gamble p&g pg prg proctor ariel pampers gillette always crest tide windeln waschmittel drogerie konsum usa",
+   "themen": [
+    "konsum"
+   ],
+   "kennungen": [
+    {
+     "name": "Procter & Gamble",
+     "isin": "US7427181091",
+     "wkn": "852062",
+     "kuerzel": [
+      "PG",
+      "PRG"
+     ]
+    }
+   ],
+   "was": "Procter & Gamble ist ein Konzern aus den USA für Dinge des täglichen Bedarfs. Die Firma ist in rund 70 Ländern tätig.",
+   "drin": "Das Geld kommt aus Markenartikeln für Haushalt und Körperpflege. Dazu gehören Ariel, Tide, Pampers, Always, Gillette und Crest.",
+   "ausschuettung": "Procter & Gamble zahlt eine Dividende pro Quartal, also alle drei Monate. Das ist ein Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Rohstoffpreise, Wechselkurse und günstigere Eigenmarken der Händler können den Gewinn drücken. Du hältst nur diese eine Firma. Einen Ausgleich durch andere gibt es bei ihr nicht.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US7427181091"
+    }
+   ]
+  },
+  {
+   "id": "a-realty",
+   "gruppe": "aktie-us",
+   "titel": "Realty Income",
+   "bei": "bei Realty Income",
+   "kurz": "Einzelne Aktie, vermietet Gebäude",
+   "suche": "realty income o ry6 reit monatsdividende the monthly dividend company immobilien vermietung usa",
+   "themen": [
+    "immobilien"
+   ],
+   "kennungen": [
+    {
+     "name": "Realty Income",
+     "isin": "US7561091049",
+     "wkn": "899744",
+     "kuerzel": [
+      "O",
+      "RY6"
+     ]
+    }
+   ],
+   "was": "Realty Income ist eine US-Immobilienfirma. Ihr gehören ganz oder teilweise über 15.500 Gebäude, die sie an andere Firmen vermietet.",
+   "drin": "Das Geld kommt vor allem aus Mieten. Die Mieter stammen aus sehr vielen Branchen. Die Gebäude stehen in den USA, in Großbritannien und in weiteren europäischen Ländern.",
+   "ausschuettung": "Realty Income zahlt jeden Monat eine Dividende, also zwölf Mal im Jahr. Sie nennt sich selbst die Firma der Monatsdividende. Das kann sich ändern.",
+   "schwankt": "Höhere Zinsen verteuern neue Kredite für Käufe. Fallen Mieter aus, fehlt Miete. Du setzt auf eine einzige Firma, keine andere Aktie fängt einen Rückschlag auf.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/REALTY-INCOME-CORP-Aktie-US7561091049"
+    }
+   ]
+  },
+  {
+   "id": "a-tesla",
+   "gruppe": "aktie-us",
+   "titel": "Tesla",
+   "bei": "bei Tesla",
+   "kurz": "Einzelne Aktie, Elektroautos und Speicher",
+   "suche": "elon musk tsla elektroauto",
+   "kennungen": [
+    {
+     "name": "Tesla",
+     "isin": "US88160R1014",
+     "wkn": "A1CX3T",
+     "kuerzel": [
+      "TSLA"
+     ]
+    }
+   ],
+   "was": "Tesla baut Elektroautos und kommt aus den USA. Eine Fabrik steht auch in Grünheide bei Berlin.",
+   "drin": "Das meiste Geld kommt aus dem Verkauf von Autos. Dazu kommen große Batteriespeicher und Programme wie der Fahrassistent. An fahrerlosen Taxis und Robotern arbeitet Tesla noch.",
+   "ausschuettung": "Tesla zahlt zurzeit keine Dividende, also keinen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Im Kurs steckt viel Hoffnung auf Dinge, die es noch nicht fertig gibt. Auch Aussagen von Chef Elon Musk bewegen ihn oft. Es ist eine einzelne Firma, keine andere gleicht etwas aus.",
+   "quellen": [
+    {
+     "name": "Dr. Web",
+     "url": "https://www.drweb.de/tesla-assisted-driving-deutschland-freigabe/"
+    },
+    {
+     "name": "FourWeekMBA (Englisch)",
+     "url": "https://fourweekmba.com/ai-which-ai-stocks-pay-dividends-13-of-20-ibm-yields-2-4/"
+    }
+   ]
+  }
+ ]
+}

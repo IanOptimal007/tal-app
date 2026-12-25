@@ -34,10 +34,16 @@ const kommende = () => D.termine.filter(t => passt(t) && abstand(t.datum) >= 0).
 /* ---------- Auswahl der Anlagen ---------- */
 /* Bleibt nur auf diesem Gerät. Termine nennen unter "fuer" ihre Anlagen als Liste, Nachrichten je Anlage einen eigenen Satz */
 const auswahl = () => { const g = Speicher.lies('auswahl'); return Array.isArray(g) ? g.filter(i => D.anlagen.some(a => a.id === i)) : []; };
-const fuer = x => Array.isArray(x?.fuer) ? x.fuer : Object.keys(x?.fuer || {});
-const meine = x => { const g = auswahl(), f = fuer(x); return D.anlagen.filter(a => g.includes(a.id) && f.includes(a.id)); };
+/* Nachrichten und Termine gelten für einzelne Anlagen (fuer) und für Themen (themen). Themen mit g- meinen eine ganze Gruppe */
+const themenVon = a => [...(a.themen || []), 'g-' + a.gruppe];
+const nennt = (x, id) => Array.isArray(x.fuer) ? x.fuer.includes(id) : Object.hasOwn(x.fuer || {}, id);
+const thema = (x, a) => { const t = Array.isArray(x.themen) ? x.themen : Object.keys(x.themen || {}); return themenVon(a).find(k => t.includes(k)); };
+const trifft = (x, a) => nennt(x, a.id) || !!thema(x, a);
+const satzFuer = (n, a) => n.fuer?.[a.id] ?? n.themen?.[thema(n, a)] ?? '';   // eigener Satz geht vor, sonst der Satz zum Thema
+const weite = x => D.anlagen.filter(a => trifft(x, a)).length;                 // wie viele Anlagen betroffen sind: wenige heißt genauer
+const meine = x => { const g = auswahl(); return D.anlagen.filter(a => g.includes(a.id) && trifft(x, a)); };
 const passt = x => meine(x).length > 0;
-const GRUPPEN = { etf: 'ETFs', gold: 'Gold', aktie: 'Einzelne Aktien' };
+const GRUPPEN = { welt: 'Welt und Mischung', region: 'Länder und Regionen', dividende: 'Dividende', thema: 'Branchen und Themen', zins: 'Anleihen und Geldmarkt', rohstoff: 'Gold und Rohstoffe', krypto: 'Krypto', 'aktie-de': 'Aktien aus Deutschland', 'aktie-eu': 'Aktien aus Europa', 'aktie-us': 'Aktien aus den USA', 'aktie-asien': 'Aktien aus Asien' };
 /* Drei Längen für Nachrichten. Auch das bleibt nur auf dem Gerät */
 const LAENGEN = { kurz: ['Kurz', 'Ein Satz und was er für deine Anlagen heißt.'], normal: ['Normal', 'Was passiert ist und was es bedeutet.'], genau: ['Genau', 'Dazu Hintergrund, Unsicheres und Quellen.'] };
 const laenge = () => { const l = Speicher.lies('laenge'); return Object.hasOwn(LAENGEN, l) ? l : 'normal'; };
@@ -60,32 +66,13 @@ document.addEventListener('keydown', e => {
   const k = Object.keys(LAENGEN), l = k[(k.indexOf(b.dataset.laenge) + s + k.length) % k.length], r = b.closest('.stufen'); setzeLaenge(l); r.querySelector(`[data-laenge=${l}]`).focus();
 }, true);
 
-const waehler = () => { const g = auswahl(); return `<div class="wahl"><p>Tippe an, was du hast. Du siehst dann nur, was dazu passt.</p>
-  <label class="suche"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.500"/><path d="M16 16l4.500 4.500"/></svg><input type="search" placeholder="Suchen, zum Beispiel Gold" aria-label="Anlage suchen" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="done"></label>
-  <p class="fehlt" role="status" hidden></p>
-  ${Object.entries(GRUPPEN).map(([gr, name]) => `<section><h3>${name}</h3><div class="liste">${D.anlagen.filter(a => a.gruppe === gr).map(a => `<button type="button" role="checkbox" aria-checked="${g.includes(a.id)}" data-wahl="${esc(a.id)}"><span><b>${esc(a.titel)}</b><small>${esc(a.kurz)}</small></span><i aria-hidden="true"></i></button>`).join('')}</div></section>`).join('')}
-  <div class="hinweis"><b>Deine Anlage ist nicht dabei?</b><p>Dann kann dir die App dazu noch nichts zeigen. Es gibt bisher diese ${D.anlagen.length}.</p></div>
-  <p class="leise">Deine Auswahl bleibt auf diesem Gerät und lässt sich jederzeit ändern. Die Reihenfolge ist alphabetisch und sagt nichts über Qualität.</p>
-  <button type="button" class="fertig" data-wahl-fertig ${g.length ? '' : 'disabled'}>Fertig</button></div>`; };
-const einfach = t => t.toLowerCase().normalize('NFD').replace(/[^a-z0-9€]/g, '');
-document.addEventListener('input', e => {
-  const w = e.target.closest('.wahl'); if (!w || e.target.type !== 'search') return;
-  const wort = e.target.value.trim(), s = einfach(wort); let da = 0;
-  w.querySelectorAll('[data-wahl]').forEach(b => { const a = D.anlagen.find(x => x.id === b.dataset.wahl), ja = !s || einfach(a.titel + a.kurz).includes(s) || a.suche.split(' ').some(t => einfach(t).startsWith(s)) || einfach(a.suche).includes(s); b.hidden = !ja; da += ja; });
-  w.querySelectorAll('section').forEach(x => { x.hidden = !x.querySelector('[data-wahl]:not([hidden])'); });
-  const f = w.querySelector('.fehlt'); f.hidden = da > 0; f.textContent = da ? '' : `„${wort}“ gibt es hier noch nicht. Dazu kann dir die App noch nichts zeigen.`;
-});
-document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches?.('.suche input')) e.target.blur(); });
-document.addEventListener('click', e => {
-  const k = e.target.closest('[data-wahl]'), w = e.target.closest('.wahl'); if (!w) return;
-  if (k) { k.setAttribute('aria-checked', k.getAttribute('aria-checked') !== 'true'); w.querySelector('[data-wahl-fertig]').disabled = !w.querySelector('[aria-checked=true]'); return; }
-  if (!e.target.closest('[data-wahl-fertig]')) return;
-  Speicher.merke('auswahl', [...w.querySelectorAll('[aria-checked=true]')].map(b => b.dataset.wahl));
+function gewaehlt(ids) {
+  Speicher.merke('auswahl', ids);
   mehrNews = false; zeichne();
   if (offen) { schliessen(); return; }
   if (breit()) $('heute-karte').scrollTop = 0; else scrollTo({ top: 0, behavior: still.matches ? 'auto' : 'smooth' });
   $('heute-titel').focus({ preventScroll: true });
-});
+}
 
 /* ---------- Landschaft ---------- */
 /* Echte Jahreszeit bestimmt Uhrzeiten und Schnee. Fehlen ihre Bilder noch, kommen sie vom Standard. */
@@ -405,7 +392,7 @@ function lageSatz(g) {
 }
 /* Reihenfolge: erst Neues, dann nach Gewicht, bei Gleichstand das, was genau zu einzelnen Anlagen gehört, dann das Datum */
 const neuDrin = n => n.datum >= D.neuAb && n.gewicht > 1;
-const nachrichten = () => D.nachrichten.filter(passt).sort((a, b) => neuDrin(b) - neuDrin(a) || b.gewicht - a.gewicht || fuer(a).length - fuer(b).length || (a.datum < b.datum ? 1 : -1));
+const nachrichten = () => D.nachrichten.filter(passt).sort((a, b) => neuDrin(b) - neuDrin(a) || b.gewicht - a.gewicht || weite(a) - weite(b) || (a.datum < b.datum ? 1 : -1));
 const frisch = () => -abstand(D.stand) <= 1;       // abends geschrieben, am nächsten Tag gelesen
 const ZEIGE = 3;
 let mehrNews = false;
@@ -425,7 +412,7 @@ function zeichneNachrichten() {
 
 function zeichne() {
   const gewaehlt = auswahl(), g = D.anlagen.filter(a => gewaehlt.includes(a.id)), k = kommende(), dran = k.filter(t => abstand(t.datum) === 0 && !t.ungefaehr);
-  $('heute-karte').innerHTML = !gewaehlt.length ? `<h2 id="heute-titel" tabindex="-1">Welche Anlagen hast du?</h2>${waehler()}${kiHinweis}<p class="schluss" id="schluss" hidden></p>`
+  $('heute-karte').innerHTML = !gewaehlt.length ? `<h2 id="heute-titel" tabindex="-1">Welche Anlagen hast du?</h2>${Wahl.html()}${kiHinweis}<p class="schluss" id="schluss" hidden></p>`
     : `<h2 id="heute-titel" class="lagesatz" tabindex="-1">${esc(lageSatz(g))}</h2>${kiHinweis}
     ${dran.map(t => `<a class="karte dunkel heutedran" href="#${esc(t.id)}"><h3>${esc(t.heute)}</h3><p>Tippe hier, dort steht mehr dazu.</p></a>`).join('')}
     ${laengeWahl()}<section id="news" aria-label="Nachrichten"></section>${stand()}<p class="schluss" id="schluss">${schluss()}</p>`;
@@ -469,7 +456,7 @@ const quellen = q => q?.length ? `<div class="quellen">${q.length > 1 ? 'Quellen
 /* Eine Nachricht: gemeinsamer Teil in der gewählten Länge, dazu je eigener Anlage ein Satz */
 function nachricht(n) {
   const l = laenge(), m = meine(n);
-  const saetze = m.length ? `<div class="block box meins"><h2>Für deine Anlagen</h2>${m.map(a => `<div><h3>${esc(a.titel)}</h3>${p(n.fuer[a.id])}</div>`).join('')}</div>` : `<div class="block box"><p>Diese Nachricht betrifft keine der Anlagen, die du ausgewählt hast.</p></div>`;
+  const saetze = m.length ? `<div class="block box meins"><h2>Für deine Anlagen</h2>${m.map(a => `<div><h3>${esc(a.titel)}</h3>${p(satzFuer(n, a))}</div>`).join('')}</div>` : `<div class="block box"><p>Diese Nachricht betrifft keine der Anlagen, die du ausgewählt hast.</p></div>`;
   if (l === 'kurz') return `<div class="block einsatz">${p(n.kurz)}</div>${saetze}`;
   const mitte = block('Was ist passiert?', n.passiert) + block('Was bedeutet das?', n.bedeutet) + saetze;
   return l === 'normal' ? mitte + '<p class="leise mehrdazu">Hintergrund, Unsicheres und Quellen stehen unter „Genau“.</p>'
@@ -477,7 +464,7 @@ function nachricht(n) {
 }
 const wannText = t => { const d = tag(t.datum); return (t.ungefaehr || `${WOCHENTAGE[d.getDay()]}, ${datumJahr(t.datum)}${t.uhrzeit ? `, ${t.uhrzeit}` : ''}`) + (t.unbestaetigt ? ' (nicht bestätigt)' : ''); };
 function seite(id) {
-  if (id === 'auswahl') return ['anlagen', 'Welche Anlagen hast du?', waehler()];
+  if (id === 'auswahl') return ['anlagen', 'Welche Anlagen hast du?', Wahl.html()];
   if (id === 'doppelt') return ['anlagen', 'Steckt mehrfach drin', Extra.doppeltSeite(auswahl(), D.anlagen) + quellen(Extra.doppeltQuellen())];
   const n = D.nachrichten.find(x => x.id === id), t = D.termine.find(x => x.id === id), a = D.anlagen.find(x => x.id === id);
   const s = D.wissen.sturm, ki = D.wissen.ki;
@@ -488,14 +475,14 @@ function seite(id) {
     + (m.length ? box('Das betrifft bei dir', `<div class="chips">${m.map(a => `<span>${esc(a.titel)}</span>`).join('')}</div>`) : '') + quellen(t.quellen),
     `<p class="wann" data-lies="${esc(wannText(t))}">${esc(wannText(t))}${t.ungefaehr ? '' : abstand(t.datum) >= 0 ? `<br>${inTagen(t.datum)}` : '<br>Schon vorbei'}</p>`]; }
   if (a) {
-    const news = D.nachrichten.filter(x => fuer(x).includes(id)).sort((x, y) => fuer(x).length - fuer(y).length || (x.datum < y.datum ? 1 : -1)).slice(0, 3);
-    const termine = D.termine.filter(x => fuer(x).includes(id) && abstand(x.datum) >= 0).sort((x, y) => fuer(x).length - fuer(y).length || (x.datum > y.datum ? 1 : -1)).slice(0, 4).sort((x, y) => x.datum > y.datum ? 1 : -1);
+    const news = D.nachrichten.filter(x => trifft(x, a)).sort((x, y) => weite(x) - weite(y) || (x.datum < y.datum ? 1 : -1)).slice(0, 3);
+    const termine = D.termine.filter(x => trifft(x, a) && abstand(x.datum) >= 0).sort((x, y) => weite(x) - weite(y) || (x.datum > y.datum ? 1 : -1)).slice(0, 4).sort((x, y) => x.datum > y.datum ? 1 : -1);
     const zeile = (x, d) => `<a href="#${esc(x.id)}"><small>${d}</small><b>${esc(x.titel)}</b></a>`;
     return ['anlagen', a.titel, block('Wie ist die Lage?', a.zeile) + box('Was ist das?', p(a.was)) + box('Was steckt drin?', p(a.drin))
       + (a.kosten ? box('Was kostet das im Jahr?', p(a.kosten)) : '') + (a.ausschuettung ? box('Wird etwas ausgezahlt?', p(a.ausschuettung)) : '')
       + box('Was war zuletzt?', p(a.zuletzt) + (news.length ? `<div class="verweise">${news.map(x => zeile(x, datum(x.datum))).join('')}</div>` : ''))
       + `<div class="block box ansteht"><h2>Was steht an?</h2>${termine.length ? `<div class="verweise">${termine.map(x => zeile(x, wann(x) + (x.unbestaetigt && !x.ungefaehr ? ', noch offen' : ''))).join('')}</div>` : '<p>Gerade steht kein Termin fest.</p>'}</div>`
-      + box('Warum schwankt es?', p(a.schwankt)) + Extra.auchIn(id, auswahl(), D.anlagen) + quellen(a.quellen) + `<p class="stand">Stand: ${esc(D.standText)}</p>`];
+      + box('Warum schwankt es?', p(a.schwankt)) + Extra.auchIn(id, auswahl(), D.anlagen) + Wahl.kennungen(a) + quellen(a.quellen) + `<p class="stand">Stand: ${esc(D.standText)}</p>`];
   }
   if (id === ki.id) return ['wissen', ki.titel, ki.teile.map(x => box(esc(x.titel), p(x.text))).join('')];
   if (id === s.id) return ['wissen', s.titel, `<div class="block">${p(s.einleitung)}</div>`
@@ -591,6 +578,7 @@ function weg() {
   const fest = h.startsWith('tag-') && B.tage.find(t => 'tag-' + t.id === h);
   if (fest) { vorschauTag = fest.id; vorschau = fest.feuerwerk ? ['nacht', 'ruhig'] : vorschau; zu(); zeige('heute'); landschaft(); Wetter.pruefe(); return; } // z. B. #tag-silvester
   if (v) { vorschau = [v[1], v[2]]; zu(); zeige('heute'); landschaft(); Wetter.pruefe(); return; } // Vorschau aller Bilder, z. B. #bild-abend-bewegt
+  if (h === 'auswahl' && offen !== h) Wahl.neu();
   const inhalt = seite(h);
   if (inhalt) {
     if (offen === h) return;
@@ -640,8 +628,10 @@ const lade = f => fetch(f, { cache: 'no-cache' }).then(r => { if (!r.ok) throw n
 // Beim allerersten Öffnen sofort dunkel, damit vorher nichts aufblitzt
 const erster = location.hash === '#willkommen' || (!Speicher.lies('willkommen') && ['', '#', '#heute'].includes(location.hash));
 if (erster && !still.matches) Intro.zeige(); else $('zoom').classList.add('heran');
-Promise.all([...['inhalt', 'landschaften', 'fakten', 'tage'].map(f => lade(f + '.json')), lade('firmen.json').catch(() => null)]).then(([d, l, f, b, firmen]) => {
-  Extra.laden(firmen); D = d; L = l; F = f; B = b; auffrischen(); weg();
+Promise.all([...['inhalt', 'landschaften', 'fakten', 'tage', 'anlagen'].map(f => lade(f + '.json')), lade('firmen.json').catch(() => null)]).then(([d, l, f, b, a, firmen]) => {
+  // Feste Seite und tägliche Lage gehören zusammen
+  d.anlagen = a.anlagen.map(x => { const g = d.lage[x.id] || {}; return { ...x, ...g, quellen: [...(g.quellen || []), ...x.quellen] }; });
+  Extra.laden(firmen); D = d; Wahl.laden({ anlagen: d.anlagen, gruppen: GRUPPEN, gewaehlt: auswahl, fertig: gewaehlt }); L = l; F = f; B = b; auffrischen(); weg();
   if (erster && location.hash !== '#willkommen') Intro.spiele();
 }).catch(e => {
   console.error(e); Intro.ende(true);

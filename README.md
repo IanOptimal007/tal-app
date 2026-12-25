@@ -24,7 +24,8 @@ Die App ist eine eigenständige Kopie der Seite in mein-depot. Die wird von hier
 
 | Datei | Wofür |
 | --- | --- |
-| `inhalt.json` | Nachrichten, Termine, Anlagen, Wissen, Tagebuch |
+| `anlagen.json` | Feste Seiten der Anlagen: Erklärung, Kosten, Kennungen, Themen. Ändert sich selten |
+| `inhalt.json` | Was sich täglich ändert: `lage` je Anlage, Nachrichten, Termine, dazu Wissen und Tagebuch |
 | `firmen.json` | Welche bekannten Firmen in mehreren Anlagen stecken, nur Namen und keine Anteile |
 | `fakten.json` | Fakt des Tages |
 | `tage.json` | Besondere Tage und die Sätze des Schneemanns |
@@ -34,12 +35,15 @@ Die App ist eine eigenständige Kopie der Seite in mein-depot. Die wird von hier
 
 - `kurz` ist genau ein Satz. `passiert` und `bedeutet` kommen in der Länge „Normal“ dazu, `hintergrund`, `fest`, `offen` und `quellen` in „Genau“.
 - `fuer` nennt je betroffener Anlage einen eigenen Satz: `"a-nvidia": "…"`. Man sieht nur die Sätze zu den eigenen Anlagen, jeder denselben Text.
+- `themen` gilt für alle Anlagen mit diesem Thema: `"chips": "…"`. `g-welt`, `g-zins` und so weiter meint eine ganze Gruppe. So reicht ein Satz für viele Anlagen. Ein eigener Satz unter `fuer` geht vor.
 - `gewicht`: 3 sehr wichtig, 2 wichtig, 1 Randnotiz. `neuAb` ist das Datum, ab dem eine Nachricht in dieser Ausgabe als neu gilt. Ist nichts Neues mit Gewicht 2 oder 3 dabei, steht oben „Heute nichts Wichtiges“.
 
 ### Anlagen und Termine
 
-- `gruppe`: etf, gold oder aktie, darin nach dem Alphabet. `bei` ist der Name im Satz zur Lage („beim DAX“). `suche` enthält Wörter für das Suchfeld. `vielLos` nur bei wichtigen Nachrichten oder starken Schwankungen.
-- Neue Anlage: Eintrag unter `anlagen`, dazu ein Satz bei passenden Nachrichten, die `id` bei Terminen und in `firmen.json`.
+- `anlagen.json` enthält die festen Felder. `inhalt.json` enthält unter `lage` je Anlage nur `zeile` und `zuletzt`, dazu `vielLos` und `quellen`, wenn nötig. Die App setzt beides zusammen. Bei ruhigen Tagen bleibt `lage` einfach stehen.
+- `gruppe`: welt, region, dividende, thema, zins, rohstoff, krypto, aktie-de, aktie-eu, aktie-us oder aktie-asien, darin nach dem Alphabet. `bei` ist der Name im Satz zur Lage („beim DAX“). `vielLos` nur bei wichtigen Nachrichten oder starken Schwankungen.
+- `suche` enthält weitere Wörter für das Suchfeld. `kennungen` nennt ISIN, WKN und Kürzel. Verschiedene ETFs auf denselben Index stehen bei einer Anlage und führen zur selben Seite. Fehlt WKN oder Kürzel, ist es nicht belegt.
+- Neue Anlage: Eintrag in `anlagen.json` mit `themen`, dazu `lage` in `inhalt.json`. Passende Nachrichten und Termine findet die App über die Themen.
 - Termine ohne festen Tag bekommen `ungefaehr` („Ende Januar“). `datum` dient dann nur zum Sortieren und Ausblenden.
 
 Vor jedem Veröffentlichen: `python3 werkzeug/pruefen.py <alte inhalt.json>`
@@ -51,6 +55,7 @@ Vor jedem Veröffentlichen: `python3 werkzeug/pruefen.py <alte inhalt.json>`
 ## Aufbau
 
 - `app.js`, `app.css`: Seiten, Auswahl und Gestaltung. Ab 960 Pixel Breite gilt die Klasse `breit` (MacBook).
+- `wahl.js`: Auswahl der Anlagen mit Suche, Gruppen und Kennungen
 - `extra.js`: Firmen in mehreren Anlagen, Tagebuch, Vorlesen
 - `winter.js` Schneefall und Rauch, `schneehaus.js` Schnee zum Anfassen, `leben.js` Fensterlicht, Briefkasten, Fuchs, Sternschnuppe, `himmel.js` Polarlicht, Vögel, Schlitten, `feuerwerk.js` Silvester
 - `bilder/winter`: Handybilder 1000 x 1450. `bilder/winter/weit`: Panorama, 2,55 Handybilder breit. Das Handybild liegt darin deckungsgleich ab 0,8 Breiten von links.

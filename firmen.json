@@ -10,7 +10,11 @@
     "a-acwi",
     "a-sp500",
     "a-nasdaq",
-    "a-multi"
+    "a-multi",
+    "a-tech",
+    "a-kietf",
+    "a-allcap",
+    "a-acwiimi"
    ],
    "aktie": "a-apple"
   },
@@ -23,7 +27,13 @@
     "a-acwi",
     "a-sp500",
     "a-nasdaq",
-    "a-multi"
+    "a-multi",
+    "a-tech",
+    "a-halbleiter",
+    "a-kietf",
+    "a-robotik",
+    "a-allcap",
+    "a-acwiimi"
    ],
    "aktie": "a-nvidia"
   },
@@ -36,7 +46,11 @@
     "a-acwi",
     "a-sp500",
     "a-nasdaq",
-    "a-multi"
+    "a-multi",
+    "a-tech",
+    "a-kietf",
+    "a-allcap",
+    "a-acwiimi"
    ],
    "aktie": "a-microsoft"
   },
@@ -49,7 +63,10 @@
     "a-acwi",
     "a-sp500",
     "a-nasdaq",
-    "a-multi"
+    "a-multi",
+    "a-kietf",
+    "a-allcap",
+    "a-acwiimi"
    ],
    "aktie": "a-amazon"
   },
@@ -62,7 +79,10 @@
     "a-acwi",
     "a-sp500",
     "a-nasdaq",
-    "a-multi"
+    "a-multi",
+    "a-kietf",
+    "a-allcap",
+    "a-acwiimi"
    ],
    "aktie": "a-alphabet"
   },
@@ -75,7 +95,11 @@
     "a-acwi",
     "a-sp500",
     "a-nasdaq",
-    "a-multi"
+    "a-multi",
+    "a-tech",
+    "a-halbleiter",
+    "a-allcap",
+    "a-acwiimi"
    ]
   },
   {
@@ -87,8 +111,12 @@
     "a-acwi",
     "a-sp500",
     "a-nasdaq",
-    "a-multi"
-   ]
+    "a-multi",
+    "a-allcap",
+    "a-acwiimi",
+    "a-kietf"
+   ],
+   "aktie": "a-meta"
   },
   {
    "name": "Tesla",
@@ -99,7 +127,9 @@
     "a-acwi",
     "a-sp500",
     "a-nasdaq",
-    "a-multi"
+    "a-multi",
+    "a-acwiimi",
+    "a-allcap"
    ],
    "aktie": "a-tesla"
   },
@@ -110,7 +140,10 @@
     "a-em",
     "a-allworld",
     "a-acwi",
-    "a-multi"
+    "a-multi",
+    "a-halbleiter",
+    "a-allcap",
+    "a-acwiimi"
    ]
   },
   {
@@ -120,7 +153,10 @@
     "a-em",
     "a-allworld",
     "a-acwi",
-    "a-multi"
+    "a-multi",
+    "a-kietf",
+    "a-allcap",
+    "a-acwiimi"
    ]
   },
   {
@@ -130,7 +166,9 @@
     "a-em",
     "a-allworld",
     "a-acwi",
-    "a-multi"
+    "a-multi",
+    "a-allcap",
+    "a-acwiimi"
    ]
   },
   {
@@ -140,7 +178,9 @@
     "a-em",
     "a-allworld",
     "a-acwi",
-    "a-multi"
+    "a-multi",
+    "a-allcap",
+    "a-acwiimi"
    ]
   },
   {
@@ -152,7 +192,11 @@
     "a-world",
     "a-allworld",
     "a-acwi",
-    "a-multi"
+    "a-multi",
+    "a-eurostoxx",
+    "a-robotik",
+    "a-allcap",
+    "a-acwiimi"
    ],
    "aktie": "a-sap"
   },
@@ -165,8 +209,13 @@
     "a-world",
     "a-allworld",
     "a-acwi",
-    "a-multi"
-   ]
+    "a-multi",
+    "a-eurostoxx",
+    "a-allcap",
+    "a-acwiimi",
+    "a-exusa"
+   ],
+   "aktie": "a-siemens"
   },
   {
    "name": "Allianz",
@@ -177,7 +226,10 @@
     "a-world",
     "a-allworld",
     "a-acwi",
-    "a-multi"
+    "a-multi",
+    "a-eurostoxx",
+    "a-allcap",
+    "a-acwiimi"
    ],
    "aktie": "a-allianz"
   },
@@ -190,7 +242,9 @@
     "a-world",
     "a-allworld",
     "a-acwi",
-    "a-multi"
+    "a-multi",
+    "a-allcap",
+    "a-acwiimi"
    ]
   },
   {
@@ -202,8 +256,15 @@
     "a-world",
     "a-allworld",
     "a-acwi",
-    "a-multi"
-   ]
+    "a-multi",
+    "a-eurostoxx",
+    "a-allcap",
+    "a-acwiimi",
+    "a-tech",
+    "a-halbleiter",
+    "a-exusa"
+   ],
+   "aktie": "a-asml"
   },
   {
    "name": "Nestlé",
@@ -214,7 +275,10 @@
     "a-world",
     "a-allworld",
     "a-acwi",
-    "a-multi"
+    "a-multi",
+    "a-exusa",
+    "a-allcap",
+    "a-acwiimi"
    ]
   },
   {
@@ -226,7 +290,10 @@
     "a-world",
     "a-allworld",
     "a-acwi",
-    "a-multi"
+    "a-multi",
+    "a-exusa",
+    "a-allcap",
+    "a-acwiimi"
    ]
   },
   {
@@ -238,7 +305,10 @@
     "a-world",
     "a-allworld",
     "a-acwi",
-    "a-multi"
+    "a-multi",
+    "a-exusa",
+    "a-allcap",
+    "a-acwiimi"
    ]
   },
   {
@@ -250,7 +320,9 @@
     "a-world",
     "a-allworld",
     "a-acwi",
-    "a-multi"
+    "a-multi",
+    "a-allcap",
+    "a-acwiimi"
    ]
   },
   {
@@ -262,7 +334,425 @@
     "a-world",
     "a-allworld",
     "a-acwi",
-    "a-multi"
+    "a-multi",
+    "a-allcap",
+    "a-acwiimi"
+   ]
+  },
+  {
+   "name": "BASF",
+   "was": "Chemie aus Deutschland",
+   "in": [
+    "a-dax",
+    "a-eurostoxx",
+    "a-europa",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-basf"
+  },
+  {
+   "name": "Mercedes-Benz",
+   "was": "Autos aus Deutschland",
+   "in": [
+    "a-dax",
+    "a-eurostoxx",
+    "a-europa",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-mercedes"
+  },
+  {
+   "name": "Deutsche Telekom",
+   "was": "Mobilfunk und Internet",
+   "in": [
+    "a-dax",
+    "a-eurostoxx",
+    "a-europa",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-telekom"
+  },
+  {
+   "name": "Rheinmetall",
+   "was": "Rüstung aus Deutschland",
+   "in": [
+    "a-dax",
+    "a-eurostoxx",
+    "a-europa",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-rheinmetall"
+  },
+  {
+   "name": "Münchener Rück",
+   "was": "Versicherung aus München",
+   "in": [
+    "a-dax",
+    "a-eurostoxx",
+    "a-europa",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-munichre"
+  },
+  {
+   "name": "DHL Group",
+   "was": "Post, Pakete und Fracht",
+   "in": [
+    "a-dax",
+    "a-eurostoxx",
+    "a-europa",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-dhl"
+  },
+  {
+   "name": "Bayer",
+   "was": "Medikamente und Pflanzenschutz",
+   "in": [
+    "a-dax",
+    "a-eurostoxx",
+    "a-europa",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-bayer"
+  },
+  {
+   "name": "Volkswagen",
+   "was": "Autos aus Wolfsburg",
+   "in": [
+    "a-dax",
+    "a-europa"
+   ],
+   "aktie": "a-vw"
+  },
+  {
+   "name": "Siemens Energy",
+   "was": "Energietechnik",
+   "in": [
+    "a-dax",
+    "a-eurostoxx",
+    "a-europa",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-siemensenergy"
+  },
+  {
+   "name": "Vonovia",
+   "was": "Mietwohnungen",
+   "in": [
+    "a-dax"
+   ],
+   "aktie": "a-vonovia"
+  },
+  {
+   "name": "Infineon",
+   "was": "Computerchips",
+   "in": [
+    "a-dax",
+    "a-eurostoxx",
+    "a-europa",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-infineon"
+  },
+  {
+   "name": "BMW",
+   "was": "Autos und Motorräder",
+   "in": [
+    "a-dax",
+    "a-eurostoxx",
+    "a-europa",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-bmw"
+  },
+  {
+   "name": "Deutsche Bank",
+   "was": "Großbank",
+   "in": [
+    "a-dax",
+    "a-eurostoxx",
+    "a-europa",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-deutschebank"
+  },
+  {
+   "name": "E.ON",
+   "was": "Strom- und Gasnetze",
+   "in": [
+    "a-dax"
+   ],
+   "aktie": "a-eon"
+  },
+  {
+   "name": "RWE",
+   "was": "Stromerzeuger",
+   "in": [
+    "a-dax"
+   ],
+   "aktie": "a-rwe"
+  },
+  {
+   "name": "adidas",
+   "was": "Sportkleidung",
+   "in": [
+    "a-dax",
+    "a-eurostoxx",
+    "a-europa",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-adidas"
+  },
+  {
+   "name": "Novo Nordisk",
+   "was": "Medikamente aus Dänemark",
+   "in": [
+    "a-europa",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-novo"
+  },
+  {
+   "name": "Coca-Cola",
+   "was": "Getränke",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-cocacola"
+  },
+  {
+   "name": "PayPal",
+   "was": "Bezahlen im Internet",
+   "in": [
+    "a-sp500",
+    "a-nasdaq",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-paypal"
+  },
+  {
+   "name": "Realty Income",
+   "was": "vermietet Gebäude",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-realty"
+  },
+  {
+   "name": "McDonald's",
+   "was": "Schnellrestaurants",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-mcdonalds"
+  },
+  {
+   "name": "Nike",
+   "was": "Sportschuhe und Sportkleidung",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-nike"
+  },
+  {
+   "name": "Palantir",
+   "was": "Software zur Datenauswertung",
+   "in": [
+    "a-sp500",
+    "a-nasdaq",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi",
+    "a-tech",
+    "a-kietf",
+    "a-ruestung"
+   ],
+   "aktie": "a-palantir"
+  },
+  {
+   "name": "PepsiCo",
+   "was": "Getränke und Knabbersachen",
+   "in": [
+    "a-sp500",
+    "a-nasdaq",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-pepsi"
+  },
+  {
+   "name": "AMD",
+   "was": "Computerchips",
+   "in": [
+    "a-sp500",
+    "a-nasdaq",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi",
+    "a-tech",
+    "a-halbleiter",
+    "a-kietf",
+    "a-robotik"
+   ],
+   "aktie": "a-amd"
+  },
+  {
+   "name": "Procter & Gamble",
+   "was": "Alltagsprodukte für den Haushalt",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-pg"
+  },
+  {
+   "name": "Berkshire Hathaway",
+   "was": "Firmensammlung aus den USA",
+   "in": [
+    "a-sp500",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-berkshire"
+  },
+  {
+   "name": "Micron",
+   "was": "Speicherchips",
+   "in": [
+    "a-tech",
+    "a-halbleiter",
+    "a-allcap"
+   ]
+  },
+  {
+   "name": "Cisco",
+   "was": "Netzwerktechnik",
+   "in": [
+    "a-tech",
+    "a-cyber"
+   ]
+  },
+  {
+   "name": "Intel",
+   "was": "Computerchips",
+   "in": [
+    "a-tech",
+    "a-halbleiter"
+   ]
+  },
+  {
+   "name": "Roche",
+   "was": "Medikamente",
+   "in": [
+    "a-gesundheit",
+    "a-exusa"
+   ]
+  },
+  {
+   "name": "Novartis",
+   "was": "Medikamente",
+   "in": [
+    "a-gesundheit",
+    "a-exusa"
+   ]
+  },
+  {
+   "name": "AstraZeneca",
+   "was": "Medikamente",
+   "in": [
+    "a-gesundheit",
+    "a-exusa"
    ]
   }
  ],
@@ -336,6 +826,83 @@
     "a-europa"
    ],
    "text": "Große DAX-Firmen wie SAP, Siemens und Allianz gehören auch zu den größeren im STOXX Europe 600."
+  },
+  {
+   "von": [
+    "a-allworld",
+    "a-allcap"
+   ],
+   "text": "Der FTSE Global All Cap enthält fast alles aus dem FTSE All-World. Dazu kommen Tausende kleinere Firmen."
+  },
+  {
+   "von": [
+    "a-acwi",
+    "a-acwiimi"
+   ],
+   "text": "Der MSCI ACWI IMI enthält alle Firmen aus dem MSCI ACWI. Dazu kommen Tausende kleinere Firmen."
+  },
+  {
+   "von": [
+    "a-world",
+    "a-exusa"
+   ],
+   "text": "Alle Firmen aus dem MSCI World ex USA stecken auch im MSCI World. Dort kommen die US-Firmen dazu."
+  },
+  {
+   "von": [
+    "a-world",
+    "a-worldsri"
+   ],
+   "text": "Der MSCI World SRI ist eine Auswahl aus dem MSCI World. Alle seine Firmen stecken auch dort."
+  },
+  {
+   "von": [
+    "a-eurostoxx",
+    "a-europa"
+   ],
+   "text": "Alle 50 Firmen aus dem EURO STOXX 50 stecken auch im STOXX Europe 600."
+  },
+  {
+   "von": [
+    "a-tech",
+    "a-nasdaq"
+   ],
+   "text": "Große Technikfirmen wie Nvidia, Apple und Microsoft stecken in beiden ETFs."
+  },
+  {
+   "von": [
+    "a-tech",
+    "a-sp500"
+   ],
+   "text": "Große US-Technikfirmen wie Nvidia, Apple und Microsoft stecken in beiden ETFs."
+  },
+  {
+   "von": [
+    "a-tech",
+    "a-world"
+   ],
+   "text": "Große Technikfirmen wie Nvidia, Apple und Microsoft stecken in beiden ETFs."
+  },
+  {
+   "von": [
+    "a-tech",
+    "a-halbleiter"
+   ],
+   "text": "Große Chipfirmen wie Nvidia und Broadcom stecken in beiden ETFs."
+  },
+  {
+   "von": [
+    "a-geldmarkt",
+    "a-overnight"
+   ],
+   "text": "Beide ETFs folgen dem Zins über Nacht im Euroraum."
+  },
+  {
+   "von": [
+    "a-dax",
+    "a-eurostoxx"
+   ],
+   "text": "Große DAX-Firmen wie Siemens, SAP und Allianz stecken auch im EURO STOXX 50."
   }
  ],
  "quellen": [

@@ -300,8 +300,37 @@ html:not(.breit) #detail>.zurueck{top:12px}
 .suche input{flex:1;height:52px;border:0;background:none;font:inherit;font-size:1.0625rem;color:var(--ink);-webkit-appearance:none;appearance:none}
 .suche input::placeholder{color:#73737a;opacity:1}
 .suche input::-webkit-search-cancel-button{-webkit-appearance:none}
-.wahl section{margin-top:26px}.wahl section h3{font-size:1rem;font-weight:700;color:var(--petrol)}
 .wahl .liste,.page .wahl .liste{gap:10px;margin-top:10px}
+.wahl [hidden]{display:none!important}
+.wahl .treffer{margin-top:5px;font-size:.875rem;color:var(--petrol)}
+.suche{scroll-margin-top:20px}
+.wahl:has(.ergebnis:not([hidden])){min-height:80vh}
+.gruppen{margin-top:18px}
+.gruppe{border-bottom:1px solid #e2e5e9}
+.gruppe h3{font-size:inherit}
+.gruppe h3 button{display:flex;align-items:center;gap:12px;width:100%;min-height:62px;padding:8px 4px;background:none;text-align:left;font-size:1.0625rem;font-weight:600;color:var(--ink)}
+.gruppe h3 span{flex:1}
+.gruppe h3 small{margin:0;font-size:.9375rem;font-weight:500;color:var(--grau)}
+.gruppe h3 button::after{content:"";flex:none;width:9px;height:9px;margin:-4px 8px 0 4px;border:solid var(--petrol);border-width:0 2.2px 2.2px 0;transform:rotate(45deg);transition:transform .35s var(--weich)}
+.gruppe.auf h3 button::after{transform:translateY(4px) rotate(225deg)}
+.gruppe .falte{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .4s var(--weich),visibility .4s}
+.gruppe .falte .liste{min-height:0;overflow:hidden;margin-top:0;padding:0}
+.gruppe.auf .falte{grid-template-rows:1fr;visibility:visible}
+.gruppe.auf .liste{padding:2px 0 18px}
+.deine h3{margin-top:22px;font-size:1rem;font-weight:700;color:var(--petrol)}
+.gewaehlt{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.gewaehlt button{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:6px 10px 6px 16px;border-radius:99px;background:#e9f0f3;color:var(--ink);font-size:1rem;font-weight:500}
+.gewaehlt svg{width:20px;fill:none;stroke:var(--grau);stroke-width:2;stroke-linecap:round}
+.wahl .fuss{margin-top:20px}
+.wahl .fuss:has(.fertig:enabled){position:sticky;bottom:calc(92px + env(safe-area-inset-bottom));z-index:3}
+#detail .wahl .fuss{bottom:calc(16px + env(safe-area-inset-bottom))}
+.breit .wahl .fuss{bottom:16px}
+.wahl .fuss .fertig{margin-top:0;box-shadow:0 8px 24px rgba(20,40,55,.18)}
+.wahl .fuss .fertig:disabled{opacity:1;background:#c9d2d7;color:#4a555b;box-shadow:none}
+.kennungen ul{list-style:none;margin:12px 0 0;padding:0}
+.kennungen li{padding:11px 0;border-top:1px solid #e2e5e9}
+.kennungen li b{display:block;font-weight:600;line-height:1.35}
+.kennungen li span{display:block;margin-top:2px;font-size:.9375rem;color:var(--grau);user-select:text;-webkit-user-select:text}
 .wahl .fehlt{margin-top:18px;color:var(--ink);font-weight:500}
 .wahl .hinweis{margin-top:26px;padding:18px 20px;border-radius:22px;background:var(--flaeche);color:var(--grau)}.wahl .hinweis b{font-size:1.0625rem;color:var(--ink)}.wahl .hinweis p{margin-top:2px;line-height:1.42}
 /* ---------- Heute: Lage, Länge, Nachrichten ---------- */

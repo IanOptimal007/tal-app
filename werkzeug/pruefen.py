@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prueft inhalt.json (und firmen.json, alle Texte) vor dem Veroeffentlichen.
+"""Prueft anlagen.json, inhalt.json (und firmen.json, alle Texte) vor dem Veroeffentlichen.
 Aufruf: python3 werkzeug/pruefen.py /tmp/original.json     Ende mit 0 = in Ordnung, 1 = Fehler"""
 import json, os, re, sys, datetime as dt
 W = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
@@ -10,6 +10,18 @@ def lade(p):
     try: return json.load(open(p, encoding='utf-8'))
     except Exception as e: fehler(f'{os.path.basename(p)}: nicht lesbar ({e})')
 d = lade(os.path.join(W, 'inhalt.json')); alt = lade(sys.argv[1]) if len(sys.argv) > 1 else None
+GRUPPEN = ('welt', 'region', 'dividende', 'thema', 'zins', 'rohstoff', 'krypto', 'aktie-de', 'aktie-eu', 'aktie-us', 'aktie-asien')
+THEMEN = set('welt usa europa deutschland schwellenlaender china japan indien tech chips ki cloud software auto pharma gesundheit konsum luxus energie strom banken versicherung zahlung industrie ruestung luftfahrt chemie immobilien telekom medien spiele dividende nebenwerte anleihen anleihen-usa geldmarkt gold silber rohstoffe oel krypto'.split()) | {'g-' + g for g in GRUPPEN}
+def isin_ok(s):
+    if not re.fullmatch(r'[A-Z]{2}[A-Z0-9]{9}\d', s): return False
+    t = 0
+    for i, c in enumerate(reversed(''.join(str(int(c, 36)) for c in s[:-1]))): n = int(c) * (1 if i % 2 else 2); t += n // 10 + n % 10
+    return (10 - t % 10) % 10 == int(s[-1])
+if d:  # Feste Seite und taegliche Lage zusammensetzen, genau wie in der App
+    A = lade(os.path.join(W, 'anlagen.json')) or {'anlagen': []}; lage = d.get('lage') or {}
+    for i in lage:
+        if i not in {a['id'] for a in A['anlagen']}: fehler(f'lage: "{i}" gibt es nicht in anlagen.json')
+    d['anlagen'] = [{**a, **lage.get(a['id'], {}), 'quellen': (lage.get(a['id'], {}).get('quellen') or []) + a.get('quellen', [])} for a in A['anlagen']]
 def tag(s, wo):
     try: return dt.date.fromisoformat(s)
     except Exception: fehler(f'{wo}: Datum "{s}" ist nicht JJJJ-MM-TT')
@@ -22,7 +34,7 @@ def texte(x, pfad=''):
 if d:
     PFLICHT = {'nachrichten': ['id', 'datum', 'gewicht', 'titel', 'kurz', 'passiert', 'bedeutet', 'hintergrund', 'fest', 'offen', 'fuer', 'quellen'],
                'termine': ['id', 'datum', 'titel', 'zeile', 'heute', 'worum', 'gut', 'wenigerGut', 'fuer', 'quellen'],
-               'anlagen': ['id', 'gruppe', 'titel', 'bei', 'kurz', 'suche', 'zeile', 'was', 'drin', 'zuletzt', 'schwankt', 'quellen'], 'tagebuch': ['datum', 'lage', 'satz']}
+               'anlagen': ['id', 'gruppe', 'titel', 'bei', 'kurz', 'suche', 'zeile', 'was', 'drin', 'ausschuettung', 'zuletzt', 'schwankt', 'quellen', 'kennungen'], 'tagebuch': ['datum', 'lage', 'satz']}
     for k in ['stand', 'standText', 'neuAb', 'tageslage', 'heute', 'nachrichten', 'termine', 'anlagen', 'wissen']:
         if k not in d: fehler(f'Feld "{k}" fehlt')
     ids = []
@@ -45,20 +57,32 @@ if d:
         for i in e.get('fuer') or []:
             if i not in da: fehler(f'{e["id"]}: fuer nennt "{i}", diese Anlage gibt es nicht')
     for g in {a['gruppe'] for a in d['anlagen']}:
-        if g not in ('etf', 'gold', 'aktie'): fehler(f'anlagen: Gruppe "{g}" gibt es nicht')
+        if g not in GRUPPEN: fehler(f'anlagen: Gruppe "{g}" gibt es nicht')
         r = [a['titel'].lower() for a in d['anlagen'] if a['gruppe'] == g]
         if r != sorted(r): fehler(f'anlagen/{g}: Reihenfolge ist nicht alphabetisch')
     for a in d['anlagen']:
-        if a['gruppe'] == 'etf' and not (a.get('kosten') and a.get('ausschuettung')): fehler(f'{a["id"]}: bei ETFs gehoeren kosten und ausschuettung dazu')
-        if not any(a['id'] in t['fuer'] for t in d['termine']): hinweis(f'{a["id"]}: kein Termin')
-        if not any(a['id'] in n['fuer'] for n in d['nachrichten']): hinweis(f'{a["id"]}: keine Nachricht')
-    if not 2 <= len(d['nachrichten']) <= 40: fehler(f'{len(d["nachrichten"])} Nachrichten, erlaubt sind 2 bis 40')
+        if not a['gruppe'].startswith('aktie') and not a.get('kosten'): fehler(f'{a["id"]}: kosten fehlt')
+        meine = set(a.get('themen') or []) | {'g-' + a['gruppe']}
+        if meine - THEMEN: fehler(f'{a["id"]}: unbekanntes Thema {meine - THEMEN}')
+        if a['gruppe'].startswith('aktie') and not any(a['id'] in t['fuer'] for t in d['termine']): hinweis(f'{a["id"]}: kein eigener Termin')
+        for k in a.get('kennungen') or []:
+            if not isin_ok(k['isin']): fehler(f'{a["id"]}: ISIN {k["isin"]} hat eine falsche Pruefziffer')
+            if k.get('wkn') and not re.fullmatch('[A-Z0-9]{6}', k['wkn']): fehler(f'{a["id"]}: WKN {k["wkn"]} ist falsch')
+            if k.get('wkn') and k['isin'].startswith('DE000') and k['isin'][5:11] != k['wkn']: fehler(f'{a["id"]}: WKN {k["wkn"]} passt nicht zu {k["isin"]}')
+        for f, m in (('titel', 24), ('kurz', 54), ('zeile', 80), ('zuletzt', 250)):
+            if len(a.get(f, '')) > m: fehler(f'{a["id"]}: {f} hat {len(a[f])} Zeichen, erlaubt sind {m}')
+    alle = [k['isin'] for a in d['anlagen'] for k in a.get('kennungen') or []]
+    for i in {i for i in alle if alle.count(i) > 1}: fehler(f'ISIN {i} steht bei mehreren Anlagen')
+    for e in d['nachrichten'] + d['termine']:
+        for t in e.get('themen') or []:
+            if t not in THEMEN: fehler(f'{e["id"]}: Thema "{t}" gibt es nicht')
+    if not 2 <= len(d['nachrichten']) <= 60: fehler(f'{len(d["nachrichten"])} Nachrichten, erlaubt sind 2 bis 60')
     for n in d['nachrichten']:
         tag(n['datum'], n['id'])
         if n['datum'] > d['stand']: fehler(f'{n["id"]}: Datum liegt nach dem Stand')
         if n['gewicht'] not in (1, 2, 3): fehler(f'{n["id"]}: gewicht muss 1, 2 oder 3 sein')
         if not isinstance(n['fuer'], dict): fehler(f'{n["id"]}: fuer braucht je Anlage einen eigenen Satz')
-        elif any(not str(x).strip() for x in n['fuer'].values()): fehler(f'{n["id"]}: leerer Satz unter fuer')
+        elif any(not str(x).strip() for x in [*n['fuer'].values(), *(n.get('themen') or {}).values()]): fehler(f'{n["id"]}: leerer Satz unter fuer')
         if len(re.findall(r'[.!?](?:\s|$)', re.sub(r'\d\.', '', n['kurz']))) != 1: fehler(f'{n["id"]}: kurz muss genau ein Satz sein')
     for t in d['termine']: tag(t['datum'], 'termine/' + t['id'])
     if s:
@@ -85,7 +109,7 @@ if d:
             continue
         if re.search(r'€|\b\d[\d.]*\s?(Euro|EUR)\b', t): hinweis(f'{p}: Betrag in Euro? "{t[:70]}"')
         if re.search(r'[—–]', t): hinweis(f'{p}: Gedankenstrich')
-        if re.search(r'\bDE\d{2}\s?\d{4}|\bIBAN\b|Depotnummer|Kontonummer', t): fehler(f'{p}: Kontodaten')
+        if re.search(r'\bDE\d{2}(\s?\d{4}){4}|\bIBAN\b|Depotnummer|Kontonummer', t): fehler(f'{p}: Kontodaten')
         if re.match(r'(nachrichten|anlagen|tagebuch)', p) and re.search(r'\b(gestern|vorgestern|heute früh|am (Montag|Dienstag|Mittwoch|Donnerstag|Freitag))\b', t, re.I): hinweis(f'{p}: lieber ein genaues Datum: "{t[:70]}"')
     if alt:
         def nach(x, g): return {e['id']: e for e in x.get(g, [])}
@@ -98,7 +122,9 @@ if d:
             for k in a:
                 if k not in b: fehler(f'Feld {p}{k} ist verschwunden')
                 elif isinstance(a[k], dict) and isinstance(b[k], dict): felder(a[k], b[k], p + k + '.')
-        felder({k: v for k, v in alt.items() if k != 'heute'}, d)
+        for i in alt.get('lage') or {}:
+            if i not in lage: fehler(f'lage: {i} fehlt')
+        felder({k: v for k, v in alt.items() if k not in ('heute', 'lage')}, d)
 x = lade(os.path.join(W, 'firmen.json'))
 if x and d:
     for e in x['firmen']:
@@ -110,12 +136,12 @@ if x and d:
 # Alles, was jemand liest: nichts Persoenliches, keine Empfehlung
 RAT = r'\b(kaufe?n? jetzt|nicht verkaufen|solltest|sollten Sie|musst du|du musst|empfehl\w*|lohnt sich|am besten|gute Nachricht|Kursziel\w*|dabei ?bleiben|durchhalten|passt zu dir|dein Plan|deinem Plan|geduld\w*|bessere (Wahl|Entscheidung)|guter Weg|günstig bewertet|unterbewertet|überbewertet|Einstiegschance\w*|Kaufgelegenheit\w*|jetzt halten|Analyst\w*|Kurspotenzial\w*)\b'
 PRIVAT = r'\b(Mama|Mutter|Muttertag|Ian|Mein Tal|Mein Depot|zweiter Kauf|Dein Weg)\b'
-for n in ('inhalt.json', 'fakten.json', 'tage.json', 'firmen.json', 'werkzeug/fest.json', 'manifest.json'):
+for n in ('inhalt.json', 'anlagen.json', 'fakten.json', 'tage.json', 'firmen.json', 'werkzeug/fest.json', 'manifest.json'):
     for p, t in texte(lade(os.path.join(W, n)) or {}):
         if p.endswith(('.url', 'hinweis')): continue
         if re.search(PRIVAT, t, re.I): fehler(f'{n} {p}: persoenlich? "{t[:80]}"')
         if re.search(RAT, t, re.I): fehler(f'{n} {p}: klingt nach Rat: "{t[:80]}"')
-for n in ('app.js', 'extra.js', 'index.html'):
+for n in ('app.js', 'wahl.js', 'extra.js', 'index.html'):
     if 'depot-' in open(os.path.join(W, n), encoding='utf-8').read(): fehler(f'{n}: Speicher-Vorsatz "depot-" gehoert einer anderen Seite')
     if 'localStorage.clear' in open(os.path.join(W, n), encoding='utf-8').read(): fehler(f'{n}: nie den ganzen Speicher loeschen')
 for t in F: print('FEHLER  ', t)
