@@ -49,6 +49,8 @@ if d:
     if d['tageslage'] not in ('ruhig', 'bewegt'): fehler('tageslage muss ruhig oder bewegt sein')
     s = tag(d['stand'], 'stand')
     if s and abs((dt.date.today() - s).days) > 1: hinweis(f'stand ist {s}, heute ist {dt.date.today()}')
+    if tag(d['neuAb'], 'neuAb') and d['neuAb'] > d['stand']: fehler('neuAb liegt nach dem Stand')
+    if alt and d['stand'] < alt['stand']: fehler('stand ist aelter als der veroeffentlichte')
     h = d['heute']
     if not h.get('ueberschrift'): fehler('heute.ueberschrift fehlt')
     if len(h.get('ueberschrift', '')) > 28: fehler(f'heute.ueberschrift hat {len(h["ueberschrift"])} Zeichen, erlaubt sind 28')
@@ -80,6 +82,7 @@ if d:
     for n in d['nachrichten']:
         tag(n['datum'], n['id'])
         if n['datum'] > d['stand']: fehler(f'{n["id"]}: Datum liegt nach dem Stand')
+        if 'seit' in n and tag(n['seit'], n['id']) and not n['datum'] <= n['seit'] <= d['stand']: fehler(f'{n["id"]}: seit muss zwischen datum und stand liegen')
         if n['gewicht'] not in (1, 2, 3): fehler(f'{n["id"]}: gewicht muss 1, 2 oder 3 sein')
         if not isinstance(n['fuer'], dict): fehler(f'{n["id"]}: fuer braucht je Anlage einen eigenen Satz')
         elif any(not str(x).strip() for x in [*n['fuer'].values(), *(n.get('themen') or {}).values()]): fehler(f'{n["id"]}: leerer Satz unter fuer')

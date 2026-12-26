@@ -15,7 +15,8 @@ Eine Info-App für Menschen, die gerade anfangen, Geld anzulegen. Man wählt aus
 - Es bleibt gut sichtbar, dass Texte und Stimme mit KI entstehen.
 - Nichts Persönliches. Der Ordner und die Seite sind öffentlich.
 - Alles Gemerkte liegt nur im Browser, mit dem Vorsatz `talapp-`. Unter derselben Adresse laufen andere Seiten, deshalb nie den ganzen Speicher löschen.
-- Es gibt keine Mitteilungen und keine automatische Aktualisierung.
+- Es gibt keine Mitteilungen.
+- Eine geplante Aufgabe erneuert die Nachrichten von Sonntag bis Freitag spät am Abend, siehe „Ausgabe am Abend“. Schlägt die Prüfung fehl, wird nichts veröffentlicht. Der alte Stand bleibt mit seinem Datum stehen.
 
 ## Herkunft
 
@@ -33,25 +34,38 @@ Die App ist eine eigenständige Kopie der Seite in mein-depot. Die wird von hier
 | `tage.json` | Besondere Tage und die Sätze des Schneemanns |
 | `landschaften.json` | Jahreszeiten, Bilder, Farben, Tippflächen |
 
+### Ausgabe am Abend
+
+Dafür gibt es `werkzeug/abend.py`. Niemand muss dabei die ganze `inhalt.json` lesen oder umschreiben.
+
+1. `python3 werkzeug/abend.py lesen` zeigt in Kurzform, was drin steht und was fällig ist: Termine, deren Tag da ist, und Anlagen, deren Lage alt wird. Mit einer zweiten `inhalt.json` dahinter zeigt es auch, was dort schon geprüft wurde.
+2. Nur die Änderungen kommen in eine kleine Datei. Ihr Aufbau steht oben in `abend.py`.
+3. `python3 werkzeug/abend.py einbauen <Datei>` baut sie ein, setzt `stand` und `neuAb`, erneuert den Rückblick und entfernt Vergangenes. Nachrichten bleiben je nach Gewicht 5, 12 oder 21 Tage, „Viel los“ sieben Tage.
+4. Prüfen, einsprechen, veröffentlichen. An ruhigen Abenden reicht eine Datei nur mit `ueberschrift` und `tageslage`.
+
+`seit` an einer Nachricht ist der Abend, an dem sie zum ersten Mal hier stand. `vom` an einer Lage ist der Tag, an dem sie geschrieben wurde. Beides setzt das Werkzeug. Etwas wirklich Neues bekommt immer eine neue Kennung. Bleibt die App im Hintergrund offen, holt sie die neue Ausgabe beim Zurückkommen (`holeNeues` in `app.js`).
+
+`tiefe.json` wird nur nach neuen Quartalszahlen angepasst.
+
 ### Nachrichten
 
 - `kurz` ist genau ein Satz. Es steht auf der Karte. Die Seite zeigt `passiert`, `bedeutet`, die Sätze zu den eigenen Anlagen und `quellen`. Es gibt nur eine Länge.
 - `fuer` nennt je betroffener Anlage einen eigenen Satz: `"a-nvidia": "…"`. Man sieht nur die Sätze zu den eigenen Anlagen, jeder denselben Text.
 - `themen` gilt für alle Anlagen mit diesem Thema: `"chips": "…"`. `g-welt`, `g-zins` und so weiter meint eine ganze Gruppe. So reicht ein Satz für viele Anlagen. Ein eigener Satz unter `fuer` geht vor.
-- `gewicht`: 3 sehr wichtig, 2 wichtig, 1 Randnotiz. `neuAb` ist das Datum, ab dem eine Nachricht in dieser Ausgabe als neu gilt. Neues zu den eigenen Anlagen lässt die Lampe oben rechts pulsieren und steht dort, bis es gelesen ist. Danach zeigt sie den Fakt des Tages.
+- `gewicht`: 3 sehr wichtig, 2 wichtig, 1 Randnotiz. `neuAb` ist das Datum, ab dem eine Nachricht in dieser Ausgabe als neu gilt. Es zählt `seit`, ohne `seit` das `datum`. Neues zu den eigenen Anlagen lässt die Lampe oben rechts pulsieren und steht dort, bis es gelesen ist. Danach zeigt sie den Fakt des Tages.
 
 ### Tagesstatus auf der Startseite
 
 - Ganz oben steht, ob sich das Lesen heute lohnt, passend zu den eigenen Anlagen. Er sagt nie, was man mit seinem Geld tun soll. Keine Ampelfarben, nur ein Zeichen in Petrol.
 - „Heute wichtig“: neue Nachricht mit Gewicht 3 oder ein heutiger Termin mit `wichtig`. „Gut zu wissen“: neue Nachricht mit Gewicht 2 oder ein anderer heutiger Termin. „Heute ist es ruhig“: nichts davon. Die Karte darunter führt direkt hin und steht dann nicht noch einmal in der Liste.
-- Neu ist, was ab `neuAb` datiert ist. Deshalb `stand` und `neuAb` bei jeder Ausgabe anpassen, sonst stimmt der Status nicht.
+- Neu ist, was ab `neuAb` hier steht. Deshalb `stand` und `neuAb` bei jeder Ausgabe anpassen, sonst stimmt der Status nicht.
 - Ist `stand` älter als gestern, steht „Noch nichts Neues“ mit dem Datum da, nie „ruhig“. Heutige Termine mit festem Tag zählen trotzdem.
 - Wer die Karte geöffnet hat, sieht „Das hast du schon gelesen“ (`talapp-gelesen`). Der Code steht in `status()` in `app.js`.
 
 ### Anlagen und Termine
 
 - `anlagen.json` enthält die festen Felder. `inhalt.json` enthält unter `lage` je Anlage nur `zeile` und `zuletzt`, dazu `vielLos` und `quellen`, wenn nötig. Die App setzt beides zusammen. Bei ruhigen Tagen bleibt `lage` einfach stehen.
-- `rueckblick.json` enthält belegte Ereignisse der letzten 60 Tage mit Datum, Satz und Quelle. Die Seite einer Anlage zeigt daraus und aus den Nachrichten höchstens fünf. Abends nach dem Ändern von `inhalt.json` einmal `python3 werkzeug/rueckblick.py` starten: Es übernimmt neue Nachrichten und entfernt Altes. Gibt es kein Ereignis, steht dort `zuletzt`.
+- `rueckblick.json` enthält belegte Ereignisse der letzten 60 Tage mit Datum, Satz und Quelle. Die Seite einer Anlage zeigt daraus und aus den Nachrichten höchstens fünf. `abend.py` erneuert ihn mit. Nach Änderungen von Hand einmal `python3 werkzeug/rueckblick.py` starten: Es übernimmt neue Nachrichten und entfernt Altes. Gibt es kein Ereignis, steht dort `zuletzt`.
 - `gruppe`: welt, region, dividende, thema, zins, rohstoff, krypto, aktie-de, aktie-eu, aktie-us oder aktie-asien, darin nach dem Alphabet. `bei` ist der Name im Satz zur Lage („beim DAX“). `vielLos` nur bei wichtigen Nachrichten oder starken Schwankungen.
 - `suche` enthält weitere Wörter für das Suchfeld. `kennungen` nennt ISIN, WKN und Kürzel. Verschiedene ETFs auf denselben Index stehen bei einer Anlage und führen zur selben Seite. Fehlt WKN oder Kürzel, ist es nicht belegt.
 - Neue Anlage: Eintrag in `anlagen.json` mit `themen`, dazu `lage` in `inhalt.json`. Passende Nachrichten und Termine findet die App über die Themen.

@@ -251,7 +251,9 @@ function faktHeute() {
 const quelle = q => /^https:\/\//.test(q?.url) ? `<div class="quellen">Quelle<a href="${esc(q.url)}" target="_blank" rel="noopener noreferrer">${esc(q.name)}</a></div>` : '';
 /* Neues seit der letzten Ausgabe zu den eigenen Anlagen. Gelesen ist es, sobald es in der Lampe stand oder geöffnet wurde. Das bleibt auf dem Gerät */
 let zuletztNeu = [];
-const ungelesen = () => { const g = Speicher.liste('gesehen'); return nachrichten().filter(n => n.datum >= D.neuAb && !g.includes(n.id)); };
+/* Eine Ausgabe trägt bei jeder neuen Nachricht `seit` ein, den Tag, an dem sie zum ersten Mal hier stand. Das Ereignis kann älter sein */
+const neuHier = n => (n.seit || n.datum) >= D.neuAb;
+const ungelesen = () => { const g = Speicher.liste('gesehen'); return nachrichten().filter(n => neuHier(n) && !g.includes(n.id)); };
 function gesehen(liste) {
   const alt = Speicher.liste('gesehen').filter(i => D.nachrichten.some(n => n.id === i));
   Speicher.merke('gesehen', [...new Set([...alt, ...liste.map(n => n.id)])]); leuchten();
@@ -387,7 +389,7 @@ const karte = (e, extra = '') => `<a class="karte" href="#${esc(e.id)}"><div cla
 const marke = t => `<span class="marke">${t}</span>`;
 
 const kiHinweis = '<a class="ki" href="#w-ki"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l1.700 5.300L19 11l-5.300 1.700L12 18l-1.700-5.300L5 11l5.300-1.700zM18.500 16.500l.7 1.800 1.800.7-1.800.7-.7 1.800-.7-1.800-1.800-.7 1.800-.7z"/></svg><span>Texte und Stimme sind mit KI gemacht</span></a>';
-const stand = () => `<p class="stand">Stand: ${esc(D.standText)}<br>Testversion. Hier wird nur erklärt und nichts empfohlen.</p>`;
+const stand = () => `<p class="stand">Stand: ${esc(D.standText)}<br>Neues kommt von Sonntag bis Freitag spät am Abend, sobald es geprüft ist.<br>Testversion. Hier wird nur erklärt und nichts empfohlen.</p>`;
 const ersteWahl = '<a class="karte" href="#auswahl"><h3>Anlagen auswählen</h3><p>Danach steht hier, was dazu passt.</p></a>';
 const reihe = l => l.length < 2 ? l[0] || '' : l.slice(0, -1).join(', ') + ' und ' + l.at(-1);
 
@@ -400,7 +402,7 @@ function lageSatz(g) {
   return `${gross(reihe(los.map(a => a.bei)))} war zuletzt viel los${los.length < g.length ? ', sonst war es ruhig' : ''}.`;
 }
 /* Reihenfolge: erst Neues, dann nach Gewicht, bei Gleichstand das, was genau zu einzelnen Anlagen gehört, dann das Datum */
-const neuDrin = n => n.datum >= D.neuAb && n.gewicht > 1;
+const neuDrin = n => neuHier(n) && n.gewicht > 1;
 const nachrichten = () => D.nachrichten.filter(passt).sort((a, b) => neuDrin(b) - neuDrin(a) || b.gewicht - a.gewicht || weite(a) - weite(b) || (a.datum < b.datum ? 1 : -1));
 const frisch = () => -abstand(D.stand) <= 1;       // abends geschrieben, am nächsten Tag gelesen
 const ZEIGE = 3;
@@ -445,7 +447,7 @@ function zeichneNachrichten() {
   const z = $('news'); if (!z) return;
   const s = status(), alle = nachrichten().filter(n => n !== s.x), rest = alle.length - ZEIGE;   // was oben im Status steht, kommt hier nicht noch einmal
   z.hidden = !alle.length;
-  const t = !frisch() ? 'Das war zuletzt wichtig' : alle.some(n => n.datum >= D.neuAb) ? 'Mehr zu deinen Anlagen' : 'Das war in den Tagen davor';
+  const t = !frisch() ? 'Das war zuletzt wichtig' : alle.some(neuHier) ? 'Mehr zu deinen Anlagen' : 'Das war in den Tagen davor';
   const x = !frisch() && s.stufe ? `Die Nachrichten sind vom ${datum(D.stand)}. Neue kommen, sobald sie geprüft sind.` : '';
   z.innerHTML = `<h2>${t}</h2>${x ? `<p>${x}</p>` : ''}<div class="liste">${alle.slice(0, mehrNews ? 99 : ZEIGE).map(newsKarte).join('')}</div>${rest > 0 && !mehrNews ? `<button type="button" class="aendern" id="n-mehr">${rest === 1 ? 'Eine weitere Nachricht' : `${rest} weitere Nachrichten`}</button>` : ''}`;
   if ($('n-mehr')) $('n-mehr').onclick = () => {
@@ -666,7 +668,7 @@ function auffrischen() {
   if (gezeichnet !== String(heute())) { gezeichnet = String(heute()); zeichne(); }
   Wetter.pruefe();
 }
-document.addEventListener('visibilitychange', auffrischen);
+document.addEventListener('visibilitychange', () => { auffrischen(); holeNeues(); });
 still.addEventListener('change', () => { if (D) landschaft(); tiefe(); Wetter.pruefe(); });
 addEventListener('resize', () => { if (Winter.laeuft()) Winter.mass(); if (SchneeHaus.laeuft()) SchneeHaus.mass(); if (Leben.laeuft()) Leben.mass(); Feuerwerk.mass(); if (Himmel.laeuft()) Himmel.mass(); });
 /* Fenster wird breit oder schmal: Bilder, Leinwände und Seiten neu ordnen */
@@ -684,15 +686,32 @@ addEventListener('pointermove', e => { if (!breit() || still.matches || e.pointe
 addEventListener('keydown', e => { if (!breit() || blatt || Intro.an || e.metaKey || e.ctrlKey || e.altKey || e.target.matches?.('input')) return; const n = TABS.indexOf(tab) + ({ ArrowRight: 1, ArrowLeft: -1 }[e.key] || 0); if (n !== TABS.indexOf(tab) && TABS[n]) location.hash = TABS[n]; });
 setInterval(auffrischen, 60000);
 
+/* Bleibt die App im Hintergrund offen, holt sie beim Zurückkommen die neue Ausgabe. Nie, während jemand liest oder auswählt */
+let geholt = Date.now(), festeSeiten = [];
+const setze = (d, rueck) => {
+  d.rueckblick = rueck?.ereignisse || [];
+  // Feste Seite und tägliche Lage gehören zusammen
+  d.anlagen = festeSeiten.map(x => { const g = d.lage[x.id] || {}; return { ...x, ...g, quellen: [...(g.quellen || []), ...x.quellen] }; });
+  D = d;
+};
+async function holeNeues() {
+  const darf = () => D && !document.hidden && !offen && !blatt && !document.querySelector('.vorlesen.an') && auswahl().length;
+  if (!darf() || Date.now() - geholt < 6e5) return;
+  geholt = Date.now();
+  try {
+    const [d, r] = await Promise.all([lade('inhalt.json'), lade('rueckblick.json')]);
+    if (d.stand === D.stand || !darf()) return;
+    setze(d, r); Extra.neueAusgabe(); zeichne();
+  } catch { /* Kein Netz: Der alte Stand bleibt mit seinem Datum stehen */ }
+}
+
 const lade = f => fetch(f, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
 // Dieselbe Bedingung steht in index.html: Startbildschirm bei jedem Öffnen der Startseite, nicht bei Links auf eine einzelne Seite
 const auftakt = document.documentElement.classList.contains('start');
 if (auftakt) Intro.zeige(); else $('zoom').classList.add('heran');
 Promise.all([...['inhalt', 'landschaften', 'fakten', 'tage', 'anlagen'].map(f => lade(f + '.json')), lade('firmen.json').catch(() => null), lade('rueckblick.json').catch(() => null), lade('tiefe.json').catch(() => null)]).then(([d, l, f, b, a, firmen, rueck, tief]) => {
-  d.rueckblick = rueck?.ereignisse || [];
-  // Feste Seite und tägliche Lage gehören zusammen
-  d.anlagen = a.anlagen.map(x => { const g = d.lage[x.id] || {}; return { ...x, ...g, quellen: [...(g.quellen || []), ...x.quellen] }; });
-  Extra.laden(firmen); Tiefe.laden(tief, d.anlagen); D = d; Wahl.laden({ anlagen: d.anlagen, gruppen: GRUPPEN, gewaehlt: auswahl, fertig: gewaehlt }); L = l; F = f; B = b; auffrischen(); weg();
+  festeSeiten = a.anlagen; setze(d, rueck);
+  Extra.laden(firmen); Tiefe.laden(tief, d.anlagen); Wahl.laden({ anlagen: d.anlagen, gruppen: GRUPPEN, gewaehlt: auswahl, fertig: gewaehlt }); L = l; F = f; B = b; auffrischen(); weg();
   if (auftakt && location.hash !== '#willkommen') Intro.spiele();
 }).catch(e => {
   console.error(e); Intro.ende(true);

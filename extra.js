@@ -41,7 +41,8 @@ const Extra = (() => {
      Jeder Absatz ist eine Datei. Fehlt eine davon, liest das Gerät die ganze Seite, damit kein Satz verloren geht. Der Name ist die Prüfsumme des Textes, genau wie in werkzeug/stimme.py */
   const kann = 'speechSynthesis' in window, ton = new Audio(); let knopf = null, liste = null, reihe = [], pause = 0;
   ton.preload = 'auto';
-  fetch('stimme/liste.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(l => { if (l) liste = new Set(l.dateien); }).catch(() => {});
+  const holeListe = () => fetch('stimme/liste.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(l => { if (l) liste = new Set(l.dateien); }).catch(() => {});
+  holeListe();
   const glatt = t => t.replace(/[\s\u00ad]+/g, ' ').trim();
   function summe(t) {
     const b = new TextEncoder().encode(glatt(t)); let h = 0x811c9dc5, g = 0x01000193;
@@ -80,6 +81,6 @@ const Extra = (() => {
   });
   addEventListener('pagehide', stopp);
   return {
-    laden(d) { daten = d; }, doppelt, doppeltSeite, doppeltQuellen, auchIn, tagebuch, alleTage() { alle = true; }, knopf: knopfHtml, stopp, absaetze, hatTon: x => !!liste?.has(x)
+    laden(d) { daten = d; }, doppelt, doppeltSeite, doppeltQuellen, auchIn, tagebuch, alleTage() { alle = true; }, knopf: knopfHtml, stopp, absaetze, neueAusgabe: holeListe, hatTon: x => !!liste?.has(x)
   };
 })();
