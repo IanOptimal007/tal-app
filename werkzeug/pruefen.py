@@ -58,6 +58,13 @@ if d:
     for e in d['nachrichten'] + d['termine']:
         for i in e.get('fuer') or []:
             if i not in da: fehler(f'{e["id"]}: fuer nennt "{i}", diese Anlage gibt es nicht')
+        w = e.get('wichtig')
+        if isinstance(w, list):
+            orte = {*(e.get('fuer') or []), *(e.get('themen') or [])}
+            if not w: fehler(f'{e["id"]}: wichtig ist leer. Feld weglassen')
+            for i in w:
+                if i not in orte and not any(t in orte for a in d['anlagen'] if a['id'] == i for t in [*(a.get('themen') or []), 'g-' + a['gruppe']]): fehler(f'{e["id"]}: wichtig nennt "{i}", das steht weder unter fuer noch unter themen')
+        elif w not in (None, True) or (w and 'gewicht' in e): fehler(f'{e["id"]}: wichtig muss eine Liste sein, bei Terminen auch true')
     for g in {a['gruppe'] for a in d['anlagen']}:
         if g not in GRUPPEN: fehler(f'anlagen: Gruppe "{g}" gibt es nicht')
         r = [a['titel'].lower() for a in d['anlagen'] if a['gruppe'] == g]
@@ -89,7 +96,7 @@ if d:
         if len(re.findall(r'[.!?](?:\s|$)', re.sub(r'\d\.', '', n['kurz']))) != 1: fehler(f'{n["id"]}: kurz muss genau ein Satz sein')
         k = n.get('kette') or []; ki = [x.get('id') for x in k]; orte = [i for x in k for i in x.get('fuer') or []]; saetze = {*n['fuer'], *(n.get('themen') or {})}
         hat = lambda i: i in saetze or any(t in saetze for a in d['anlagen'] if a['id'] == i for t in [*(a.get('themen') or []), 'g-' + a['gruppe']])
-        if n['gewicht'] == 3 and not k: hinweis(f'{n["id"]}: Gewicht 3 ohne kette. Richtig nur, wenn es keine echte Kette gibt')
+        if (n['gewicht'] == 3 or n.get('wichtig')) and not k: hinweis(f'{n["id"]}: wichtig, aber ohne kette. Richtig nur, wenn es keine echte Kette gibt')
         if len(set(ki)) != len(ki) or len(set(orte)) != len(orte): fehler(f'{n["id"]}/kette: Schritt oder Anlage kommt doppelt vor')
         for j, x in enumerate(k):
             wo = f'{n["id"]}/kette/{x.get("id")}'; davor = next((y for y in k[:j] if y.get('id') == x.get('nach')), None)

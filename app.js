@@ -44,11 +44,14 @@ const satzFuer = (n, a) => n.fuer?.[a.id] ?? n.themen?.[thema(n, a)] ?? '';   //
 const weite = x => D.anlagen.filter(a => trifft(x, a)).length;                 // wie viele Anlagen betroffen sind: wenige heißt genauer
 const meine = x => { const g = auswahl(); return D.anlagen.filter(a => g.includes(a.id) && trifft(x, a)); };
 const passt = x => meine(x).length > 0;
-const postListe = () => D.anlagen.filter(a => auswahl().includes(a.id)).flatMap(a => [a.id, ...themenVon(a)]);   // damit sw.js auf dem Gerät prüfen kann, ob eine Mitteilung passt
+/* Wie wichtig etwas ist, hängt von der Anlage ab: 3 wichtig, 2 gut zu wissen, 1 Randnotiz. `wichtig` nennt die Anlagen und Themen, für die es wichtig ist,
+   für alle anderen ist es höchstens gut zu wissen. Dieselbe Regel steht für die Mitteilungen in werkzeug/melden.py */
+const stufeBei = (x, a) => Array.isArray(x.wichtig) ? (x.wichtig.some(k => k === a.id || themenVon(a).includes(k)) ? 3 : Math.min(x.gewicht ?? 2, 2)) : x.gewicht ?? (x.wichtig ? 3 : 2);
+const stufe = x => Math.max(0, ...meine(x).map(a => stufeBei(x, a)));
 const GRUPPEN = { welt: 'Welt und Mischung', region: 'Länder und Regionen', dividende: 'Dividende', thema: 'Branchen und Themen', zins: 'Anleihen und Geldmarkt', rohstoff: 'Gold und Rohstoffe', krypto: 'Krypto', 'aktie-de': 'Aktien aus Deutschland', 'aktie-eu': 'Aktien aus Europa', 'aktie-us': 'Aktien aus den USA', 'aktie-asien': 'Aktien aus Asien und Australien' };
 
 function gewaehlt(ids) {
-  Speicher.merke('auswahl', ids); Post.auswahl(postListe());
+  Speicher.merke('auswahl', ids); Post.neueAuswahl();
   mehrNews = false; zeichne();
   if (offen) { schliessen(); return; }
   if (breit()) $('heute-karte').scrollTop = 0; else scrollTo({ top: 0, behavior: still.matches ? 'auto' : 'smooth' });
@@ -403,8 +406,8 @@ function lageSatz(g) {
   return `${gross(reihe(los.map(a => a.bei)))} war zuletzt viel los${los.length < g.length ? ', sonst war es ruhig' : ''}.`;
 }
 /* Reihenfolge: erst Neues, dann nach Gewicht, bei Gleichstand das, was genau zu einzelnen Anlagen gehört, dann das Datum */
-const neuDrin = n => neuHier(n) && n.gewicht > 1;
-const nachrichten = () => D.nachrichten.filter(passt).sort((a, b) => neuDrin(b) - neuDrin(a) || b.gewicht - a.gewicht || weite(a) - weite(b) || (a.datum < b.datum ? 1 : -1));
+const neuDrin = n => neuHier(n) && stufe(n) > 1;
+const nachrichten = () => D.nachrichten.filter(passt).sort((a, b) => neuDrin(b) - neuDrin(a) || stufe(b) - stufe(a) || weite(a) - weite(b) || (a.datum < b.datum ? 1 : -1));
 const frisch = () => -abstand(D.stand) <= 1;       // abends geschrieben, am nächsten Tag gelesen
 const ZEIGE = 3;
 let mehrNews = false;
@@ -422,7 +425,7 @@ function gelesen(x) {
 }
 function status() {
   const g = Speicher.liste('gelesen'), lies = x => g.includes(schluessel(x));
-  const alle = [...heuteDran().map(x => ({ x, termin: true, stufe: x.wichtig ? 3 : 2 })), ...(frisch() ? nachrichten().filter(neuDrin).map(x => ({ x, stufe: x.gewicht })) : [])];
+  const alle = [...heuteDran().map(x => ({ x, termin: true, stufe: stufe(x) })), ...(frisch() ? nachrichten().filter(neuDrin).map(x => ({ x, stufe: stufe(x) })) : [])];
   const hoch = alle.filter(e => e.stufe === 3), e = hoch.find(e => !lies(e.x)) || hoch[0] || alle[0];
   return e ? { ...e, fertig: lies(e.x) } : { stufe: frisch() ? 1 : 0 };
 }
@@ -465,7 +468,7 @@ function zeichne() {
   if (gewaehlt.length) zeichneStatus(); else ueberschrift();
   $('gleich').innerHTML = k[0] ? `<a href="#${esc(k[0].id)}"><small>Als Nächstes</small><b>${k[0].ungefaehr ? esc(k[0].ungefaehr) : `${datum(k[0].datum)}, ${inTagen(k[0].datum).replace(/^./, c => c.toLowerCase())}`}</b><span>${esc(k[0].titel)}</span></a>` : '';
 
-  const gross = k[0], hinweis = t => t.unbestaetigt ? marke('Noch offen') : t.wichtig ? marke('Wichtig') : '';
+  const gross = k[0], hinweis = t => t.unbestaetigt ? marke('Noch offen') : stufe(t) === 3 ? marke('Wichtig') : '';
   const neu = (D.geaendert || []).filter(g => -abstand(g.datum) <= 30 && passt(D.termine.find(t => t.id === g.ziel))).slice(0, 3);
   const anders = neu.length ? `<section class="anders" aria-label="Das hat sich geändert"><h2>Das hat sich geändert</h2>${neu.map(g => `<a class="karte" href="#${esc(g.ziel)}"><h3>${esc(g.titel)}</h3>
     <dl><div class="war"><dt>Vorher</dt><dd>${esc(g.vorher)}</dd></div><div><dt>Jetzt</dt><dd>${esc(g.jetzt)}</dd></div></dl><p>${esc(g.warum)}</p></a>`).join('')}</section>` : '';
@@ -742,7 +745,7 @@ if (auftakt) Intro.zeige(); else $('zoom').classList.add('heran');
 Promise.all([...['inhalt', 'landschaften', 'fakten', 'tage', 'anlagen'].map(f => lade(f + '.json')), lade('firmen.json').catch(() => null), lade('rueckblick.json').catch(() => null), lade('tiefe.json').catch(() => null)]).then(([d, l, f, b, a, firmen, rueck, tief]) => {
   festeSeiten = a.anlagen; setze(d, rueck);
   Extra.laden(firmen); Tiefe.laden(tief, d.anlagen); Wahl.laden({ anlagen: d.anlagen, gruppen: GRUPPEN, gewaehlt: auswahl, fertig: gewaehlt }); L = l; F = f; B = b; auffrischen(); weg();
-  Post.auswahl(postListe()); Post.start({ speicher: Speicher, oeffne: ausMitteilung });
+  Post.start({ speicher: Speicher, auswahl, oeffne: ausMitteilung });
   if (auftakt && location.hash !== '#willkommen') Intro.spiele();
 }).catch(e => {
   console.error(e); Intro.ende(true);

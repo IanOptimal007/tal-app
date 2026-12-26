@@ -14,8 +14,8 @@ Eine Info-App für Menschen, die gerade anfangen, Geld anzulegen. Man wählt aus
 - Keine Kurs- und Indextabellen, keine genauen Anteile der Firmen in ETFs. Die Rechte daran sind nicht geklärt.
 - Es bleibt gut sichtbar, dass Texte und Stimme mit KI entstehen.
 - Nichts Persönliches. Der Ordner und die Seite sind öffentlich.
-- Alles Gemerkte liegt nur im Browser, mit dem Vorsatz `talapp-`. Unter derselben Adresse laufen andere Seiten, deshalb nie den ganzen Speicher löschen.
-- Mitteilungen sind freiwillig und kommen höchstens einmal am Tag. Die Auswahl der Anlagen verlässt dabei nie das Gerät, siehe „Mitteilungen“.
+- Alles Gemerkte liegt nur im Browser (Ausnahme: „Mitteilungen“), mit dem Vorsatz `talapp-`. Unter derselben Adresse laufen andere Seiten, deshalb nie den ganzen Speicher löschen.
+- Mitteilungen sind freiwillig und kommen höchstens einmal am Tag. Nur wer sie einschaltet, dessen Auswahl wird verschlüsselt gespeichert, siehe „Mitteilungen“.
 - Eine geplante Aufgabe erneuert die Nachrichten von Sonntag bis Freitag spät am Abend, siehe „Ausgabe am Abend“. Schlägt die Prüfung fehl, wird nichts veröffentlicht. Der alte Stand bleibt mit seinem Datum stehen.
 
 ## Herkunft
@@ -52,27 +52,28 @@ Dafür gibt es `werkzeug/abend.py`. Niemand muss dabei die ganze `inhalt.json` l
 - `kurz` ist genau ein Satz. Es steht auf der Karte. Die Seite zeigt `passiert`, `bedeutet`, die Sätze zu den eigenen Anlagen und `quellen`. Es gibt nur eine Länge.
 - `fuer` nennt je betroffener Anlage einen eigenen Satz: `"a-nvidia": "…"`. Man sieht nur die Sätze zu den eigenen Anlagen, jeder denselben Text.
 - `themen` gilt für alle Anlagen mit diesem Thema: `"chips": "…"`. `g-welt`, `g-zins` und so weiter meint eine ganze Gruppe. So reicht ein Satz für viele Anlagen. Ein eigener Satz unter `fuer` geht vor.
-- `kette` zeigt bei Gewicht 3, wie eins zum anderen führt, von der Nachricht bis zu den eigenen Anlagen („So hängt es zusammen“). Es ist eine Liste von Schritten: `id`, `nach` (der Schritt davor), `weil` (ein Satz, warum das eine zum anderen führt), `titel` (höchstens 45 Zeichen), `mehr` (zum Aufklappen, darf fehlen) und `fuer` (Anlagen oder Themen, die hier ankommen). Beispiel: `n-chips`.
+- `kette` zeigt bei wichtigen Nachrichten (Gewicht 3 oder `wichtig`), wie eins zum anderen führt, von der Nachricht bis zu den eigenen Anlagen („So hängt es zusammen“). Es ist eine Liste von Schritten: `id`, `nach` (der Schritt davor), `weil` (ein Satz, warum das eine zum anderen führt), `titel` (höchstens 45 Zeichen), `mehr` (zum Aufklappen, darf fehlen) und `fuer` (Anlagen oder Themen, die hier ankommen). Beispiel: `n-chips`.
   - Der erste Schritt hat nur `id` und `titel`. Haben zwei Schritte dasselbe `nach`, teilt sich der Weg. Der wichtigste steht zuerst. Man sieht nur Wege, die zu den eigenen Anlagen führen. Ein letzter Schritt ohne `fuer` schließt den Weg ab („Im ETF kommt nur ein Teil davon an“).
   - Zu jeder Anlage zeigt die Kette ihren Satz aus `fuer` oder `themen`. `weil` und `mehr` sagen deshalb nicht dasselbe noch einmal. Was in keinem Schritt vorkommt, steht darunter.
-  - Nur belegte Schritte, die Quellen stehen bei der Nachricht. Unsicheres mit „könnte“, nie vorhersagen, wohin ein Kurs geht. Gibt es keine echte Kette, lass sie weg. Meist reichen drei bis sechs Schritte, ohne zusätzliche Suche. Jede Nachricht mit Gewicht 3 braucht eine, wenn es eine gibt. Wer eine Nachricht mit derselben `id` erneuert, gibt ihre `kette` angepasst wieder mit, sonst geht sie verloren.
-- `gewicht`: 3 sehr wichtig, 2 wichtig, 1 Randnotiz. `neuAb` ist das Datum, ab dem eine Nachricht in dieser Ausgabe als neu gilt. Es zählt `seit`, ohne `seit` das `datum`. Neues zu den eigenen Anlagen lässt die Lampe oben rechts pulsieren und steht dort, bis es gelesen ist. Danach zeigt sie den Fakt des Tages.
+  - Nur belegte Schritte, die Quellen stehen bei der Nachricht. Unsicheres mit „könnte“, nie vorhersagen, wohin ein Kurs geht. Gibt es keine echte Kette, lass sie weg. Meist reichen drei bis sechs Schritte, ohne zusätzliche Suche. Jede wichtige Nachricht braucht eine, wenn es eine gibt. Wer eine Nachricht mit derselben `id` erneuert, gibt ihre `kette` angepasst wieder mit, sonst geht sie verloren.
+- `gewicht`: 3 wichtig, 2 gut zu wissen, 1 Randnotiz. Ohne `wichtig` gilt es für alle betroffenen Anlagen.
+- `wichtig` nennt die Anlagen und Themen aus `fuer` und `themen`, für die eine Nachricht wichtig ist: `["a-nvidia", "chips"]`. Für alle anderen zählt `gewicht`, höchstens als 2. So kann etwas für Nvidia wichtig und für den MSCI World nur gut zu wissen sein. Maßstab ist die einzelne Anlage: Quartalszahlen, eine geänderte Prognose, ein großer Auftrag oder Rückschlag, ein Chefwechsel, neue Gesetze, ein ungewöhnlich großer Kurssprung. Weder künstlich selten noch zum Auffüllen. `gewicht` 3 ohne `wichtig` nur, wenn es wirklich für jede genannte Anlage wichtig ist.
+- `neuAb` ist das Datum, ab dem eine Nachricht in dieser Ausgabe als neu gilt. Es zählt `seit`, ohne `seit` das `datum`. Neues zu den eigenen Anlagen lässt die Lampe oben rechts pulsieren und steht dort, bis es gelesen ist. Danach zeigt sie den Fakt des Tages.
 
 ### Tagesstatus auf der Startseite
 
 - Ganz oben steht, ob sich das Lesen heute lohnt, passend zu den eigenen Anlagen. Er sagt nie, was man mit seinem Geld tun soll. Keine Ampelfarben, nur ein Zeichen in Petrol.
-- „Heute wichtig“: neue Nachricht mit Gewicht 3 oder ein heutiger Termin mit `wichtig`. „Gut zu wissen“: neue Nachricht mit Gewicht 2 oder ein anderer heutiger Termin. „Heute ist es ruhig“: nichts davon. Die Karte darunter führt direkt hin und steht dann nicht noch einmal in der Liste.
+- „Heute wichtig“: neue Nachricht oder heutiger Termin, der für eine der eigenen Anlagen wichtig ist (Gewicht 3 oder `wichtig`). „Gut zu wissen“: neue Nachricht mit Gewicht 2 oder ein anderer heutiger Termin. „Heute ist es ruhig“: nichts davon. Die Karte darunter führt direkt hin und steht dann nicht noch einmal in der Liste.
 - Neu ist, was ab `neuAb` hier steht. Deshalb `stand` und `neuAb` bei jeder Ausgabe anpassen, sonst stimmt der Status nicht.
 - Ist `stand` älter als gestern, steht „Noch nichts Neues“ mit dem Datum da, nie „ruhig“. Heutige Termine mit festem Tag zählen trotzdem.
 - Wer die Karte geöffnet hat, sieht „Das hast du schon gelesen“ (`talapp-gelesen`). Der Code steht in `status()` in `app.js`.
 
 ### Mitteilungen
 
-Morgens um 8 Uhr, nur wenn „Heute wichtig“ gilt: eine neue Nachricht mit Gewicht 3 oder ein heutiger Termin mit `wichtig`. Jede Nachricht nur einmal. Wer eine Nachricht auf Gewicht 3 setzt, löst also am nächsten Morgen eine Mitteilung aus.
+Morgens um 8 Uhr, passend zu den eigenen Anlagen und nur, wenn für sie „Heute wichtig“ gilt. Sonst kommt nichts. Jede Nachricht nur einmal, höchstens eine Mitteilung am Tag. Die Einstufung ist dieselbe wie beim Tagesstatus.
 
-- `.github/workflows/mitteilungen.yml` startet `werkzeug/melden.py`, ohne KI und ohne Suche. GitHub startet oft verspätet. Der Lauf beginnt deshalb früher und wartet bis 8 Uhr. Nach 11 Uhr geht nichts mehr raus. `python3 werkzeug/melden.py vorschau 2027-01-27` zeigt, was an einem Tag käme.
-- Alle Geräte bekommen dieselbe Nachricht mit der Liste der betroffenen Anlagen und Themen. Erst `sw.js` vergleicht sie auf dem Gerät mit der Auswahl. Passt nichts, steht dort „Nichts Wichtiges für deine Anlagen“. Ganz still bleiben geht nicht, sonst schaltet das iPhone die Mitteilungen ab. Deshalb Gewicht 3 und `wichtig` nur für das, was viele betrifft.
-- `post.js` meldet an und ab. Es legt nur die Adresse des Geräts beim Push-Dienst ab, verschlüsselt, über eine öffentliche Abgabestelle (ntfy). Das Programm holt sie dort ab. Die Kopie der Auswahl für `sw.js` liegt im Browser in der Datenbank `talapp-post`.
+- `.github/workflows/mitteilungen.yml` startet `werkzeug/melden.py`, ohne KI und ohne Suche. GitHub startet oft verspätet. Der Lauf beginnt deshalb früher und wartet bis 8 Uhr. Nach 11 Uhr geht nichts mehr raus. `python3 werkzeug/melden.py vorschau 2027-01-27` zeigt, was an einem Tag käme, mit `a-nvidia` dahinter für genau diese Auswahl.
+- `post.js` meldet an und ab. Es gibt die Adresse des Geräts beim Push-Dienst und die Kennungen der gewählten Anlagen ab, verschlüsselt, über eine öffentliche Abgabestelle (ntfy). Nach einer geänderten Auswahl gibt es sie neu ab, beim Ausschalten wird beides gelöscht. Lesen kann das nur, wer `TALAPP_KEY` hat, also der Lauf bei GitHub. In dessen Ausgabe stehen nur Anzahlen.
 - Der Zweig `mitteilungen` enthält die verschlüsselte Liste, was schon gemeldet wurde und die öffentlichen Schlüssel. Er wird immer durch einen einzigen Commit ersetzt. Nicht von Hand ändern.
 - Einrichten: Secret `TALAPP_KEY` im Repository anlegen (mindestens 32 zufällige Zeichen), „Mitteilungen“ unter Actions einmal starten, `VAPID` und `BOX` aus `schluessel.json` im Zweig `mitteilungen` in `post.js` eintragen, `?v=` erhöhen. Solange sie dort leer sind, sieht man in der App nichts davon.
 - Probe an alle angemeldeten Geräte: „Mitteilungen“ unter Actions mit `probe` starten.
@@ -85,6 +86,7 @@ Morgens um 8 Uhr, nur wenn „Heute wichtig“ gilt: eine neue Nachricht mit Gew
 - `suche` enthält weitere Wörter für das Suchfeld. `kennungen` nennt ISIN, WKN und Kürzel. Verschiedene ETFs auf denselben Index stehen bei einer Anlage und führen zur selben Seite. Fehlt WKN oder Kürzel, ist es nicht belegt.
 - Neue Anlage: Eintrag in `anlagen.json` mit `themen`, dazu `lage` in `inhalt.json`. Passende Nachrichten und Termine findet die App über die Themen.
 - „Wer hängt noch dran?“ auf einer Nachricht zeigt bis zu drei Einzelaktien aus `fuer`, die man nicht ausgewählt hat. Die Reihenfolge in `fuer` zählt. Deshalb Rivalen und Zulieferer mit eigenem Satz nach vorn stellen.
+- `wichtig` bei Terminen ist `true` (für alle betroffenen Anlagen) oder eine Liste wie bei Nachrichten. Quartalszahlen sind für die Firma selbst wichtig: `["a-sap"]`.
 - Termine ohne festen Tag bekommen `ungefaehr` („Ende Januar“). `datum` dient dann nur zum Sortieren und Ausblenden.
 
 ### Mehr Tiefe je Firma

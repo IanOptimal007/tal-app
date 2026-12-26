@@ -11,6 +11,9 @@
    "id": "n-chips",
    "datum": "2026-12-24",
    "gewicht": 3,
+   "wichtig": [
+    "chips"
+   ],
    "titel": "Neues Chip-Gesetz in den USA",
    "kurz": "Trump will ein Gesetz unterschreiben, das starke KI-Chips von China fernhält.",
    "passiert": "Das Parlament der USA hat strengere Regeln für den Verkauf von KI-Chips nach China beschlossen, ohne Gegenstimme. Präsident Trump sagte am 24. Dezember, dass er das Gesetz unterschreiben will. In Kraft ist es noch nicht.",
@@ -1077,7 +1080,10 @@
      "url": "https://aktiencheck.de/artikel/tesla-aktienanalyse-assistenzsystem-deutschland-lieferungen-bewertung-23-12-2026"
     }
    ],
-   "unbestaetigt": true
+   "unbestaetigt": true,
+   "wichtig": [
+    "a-tesla"
+   ]
   },
   {
    "id": "t-microsoft",
@@ -1102,7 +1108,10 @@
      "url": "https://www.fxleaders.com/news/2026/12/23/microsoft-msft-extends-four-day-rally-to-459-as-ai-spending-debate-intensifies/"
     }
    ],
-   "unbestaetigt": true
+   "unbestaetigt": true,
+   "wichtig": [
+    "a-microsoft"
+   ]
   },
   {
    "id": "t-sap",
@@ -1122,6 +1131,9 @@
      "name": "SAP, Finanzkalender",
      "url": "https://www.sap.com/investors/de/financial-documents-and-events/events.html"
     }
+   ],
+   "wichtig": [
+    "a-sap"
    ]
   },
   {
@@ -1144,7 +1156,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Ende Januar"
+   "ungefaehr": "Ende Januar",
+   "wichtig": [
+    "a-apple"
+   ]
   },
   {
    "id": "t-alphabet",
@@ -1165,7 +1180,10 @@
      "url": "https://247wallst.com/investing/2026/12/22/wall-street-is-piling-into-alphabet-stock-up-10-5-in-4-days-on-gemini-helium/"
     }
    ],
-   "unbestaetigt": true
+   "unbestaetigt": true,
+   "wichtig": [
+    "a-alphabet"
+   ]
   },
   {
    "id": "t-amazon",
@@ -1186,7 +1204,10 @@
      "url": "https://www.wallstreethorizon.com/amazon-earnings-calendar"
     }
    ],
-   "unbestaetigt": true
+   "unbestaetigt": true,
+   "wichtig": [
+    "a-amazon"
+   ]
   },
   {
    "id": "t-ezb",
@@ -1254,7 +1275,10 @@
      "url": "https://www.wallstreethorizon.com/nvidia-earnings-calendar"
     }
    ],
-   "firma": "a-nvidia"
+   "firma": "a-nvidia",
+   "wichtig": [
+    "a-nvidia"
+   ]
   },
   {
    "id": "t-allianz",
@@ -1274,6 +1298,9 @@
      "name": "Allianz, Finanzkalender",
      "url": "https://www.allianz.com/de/investor_relations/konferenzen-praesentationen/finanzkalender.html"
     }
+   ],
+   "wichtig": [
+    "a-allianz"
    ]
   },
   {
@@ -1340,6 +1367,9 @@
      "name": "BASF, Termine",
      "url": "https://www.basf.com/global/de/investors/calendar-and-publications/calendar"
     }
+   ],
+   "wichtig": [
+    "a-basf"
    ]
   },
   {
@@ -1361,7 +1391,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Mitte Februar"
+   "ungefaehr": "Mitte Februar",
+   "wichtig": [
+    "a-mercedes"
+   ]
   },
   {
    "id": "t-telekom",
@@ -1382,7 +1415,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Ende Februar"
+   "ungefaehr": "Ende Februar",
+   "wichtig": [
+    "a-telekom"
+   ]
   },
   {
    "id": "t-rheinmetall",
@@ -1403,7 +1439,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Mitte März"
+   "ungefaehr": "Mitte März",
+   "wichtig": [
+    "a-rheinmetall"
+   ]
   },
   {
    "id": "t-munichre",
@@ -1422,6 +1461,9 @@
      "name": "Munich Re (Englisch)",
      "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-12-10.html"
     }
+   ],
+   "wichtig": [
+    "a-munichre"
    ]
   },
   {
@@ -1441,6 +1483,9 @@
      "name": "DHL, Termine",
      "url": "https://group.dhl.com/de/investoren/veranstaltungen/kalender.html"
     }
+   ],
+   "wichtig": [
+    "a-dhl"
    ]
   },
   {
@@ -1462,7 +1507,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Ende Februar"
+   "ungefaehr": "Ende Februar",
+   "wichtig": [
+    "a-bayer"
+   ]
   },
   {
    "id": "t-biontech",
@@ -1481,6 +1529,9 @@
      "name": "BioSpace (Englisch)",
      "url": "https://biospace.com/press-releases/biontech-announces-third-quarter-2026-financial-results-and-corporate-update"
     }
+   ],
+   "wichtig": [
+    "a-biontech"
    ]
   },
   {
@@ -1502,7 +1553,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Anfang März"
+   "ungefaehr": "Anfang März",
+   "wichtig": [
+    "a-vw"
+   ]
   },
   {
    "id": "t-siemens",
@@ -1523,7 +1577,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Mitte Februar"
+   "ungefaehr": "Mitte Februar",
+   "wichtig": [
+    "a-siemens"
+   ]
   },
   {
    "id": "t-siemensenergy",
@@ -1543,7 +1600,10 @@
      "url": "https://www.finanzen.net/termine/siemens_energy_5"
     }
    ],
-   "unbestaetigt": true
+   "unbestaetigt": true,
+   "wichtig": [
+    "a-siemensenergy"
+   ]
   },
   {
    "id": "t-vonovia",
@@ -1562,6 +1622,9 @@
      "name": "Vonovia, Mitteilung",
      "url": "https://www.vonovia.com/content/download/358354/file/9M2026_Vonovia_Operatives_Gesch__ft_robust_im_aktuell_schwierigen_makro__konomischen_Umfeld.pdf"
     }
+   ],
+   "wichtig": [
+    "a-vonovia"
    ]
   },
   {
@@ -1581,6 +1644,9 @@
      "name": "Lufthansa, Finanzkalender",
      "url": "https://investor-relations.lufthansagroup.com/de/veranstaltungen/finanzkalender.html"
     }
+   ],
+   "wichtig": [
+    "a-lufthansa"
    ]
   },
   {
@@ -1600,6 +1666,9 @@
      "name": "onvista, Firmenmitteilung",
      "url": "https://www.onvista.de/news/2026/11-10-eqs-news-infineon-schliesst-gj-2026-mit-rekordquartal-ab-und-erwartet-fuer-gj-2027-starkes-umsatzwachstum-von-mehr-als-20-prozent-und-steigerung-der-profitabilitaet-um-5-prozentpunkte-0-37-26574401"
     }
+   ],
+   "wichtig": [
+    "a-infineon"
    ]
   },
   {
@@ -1620,7 +1689,10 @@
      "url": "https://aktiencheck.de/artikel/bmw-dividende-2027"
     }
    ],
-   "unbestaetigt": true
+   "unbestaetigt": true,
+   "wichtig": [
+    "a-bmw"
+   ]
   },
   {
    "id": "t-deutschebank",
@@ -1639,6 +1711,9 @@
      "name": "Deutsche Bank, Termine",
      "url": "https://investor-relations.db.com/reports-and-events/financial-calendar?language_id=3&kid=ir-de-finanzkalender-htm.redirect-en.shortcut"
     }
+   ],
+   "wichtig": [
+    "a-deutschebank"
    ]
   },
   {
@@ -1659,7 +1734,10 @@
      "url": "https://aktiencheck.de/artikel/eon-dividende-2027"
     }
    ],
-   "unbestaetigt": true
+   "unbestaetigt": true,
+   "wichtig": [
+    "a-eon"
+   ]
   },
   {
    "id": "t-rwe",
@@ -1678,6 +1756,9 @@
      "name": "RWE, Zwischenmitteilung",
      "url": "https://www.rwe.com/-/media/RWE/documents/05-investor-relations/finanzkalendar-und-veroeffentlichungen/2026-Q3/rwe-zwischenmitteilung-q1-q3-2026.pdf"
     }
+   ],
+   "wichtig": [
+    "a-rwe"
    ]
   },
   {
@@ -1698,7 +1779,10 @@
      "url": "https://www.finanzen.net/termine/adidas"
     }
    ],
-   "unbestaetigt": true
+   "unbestaetigt": true,
+   "wichtig": [
+    "a-adidas"
+   ]
   },
   {
    "id": "t-hensoldt",
@@ -1717,6 +1801,9 @@
      "name": "Hensoldt, Finanzkalender",
      "url": "https://investors.hensoldt.net/de/financial-calendar"
     }
+   ],
+   "wichtig": [
+    "a-hensoldt"
    ]
   },
   {
@@ -1738,7 +1825,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Anfang Februar"
+   "ungefaehr": "Anfang Februar",
+   "wichtig": [
+    "a-novo"
+   ]
   },
   {
    "id": "t-asml",
@@ -1759,7 +1849,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Ende Januar"
+   "ungefaehr": "Ende Januar",
+   "wichtig": [
+    "a-asml"
+   ]
   },
   {
    "id": "t-lvmh",
@@ -1780,7 +1873,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Ende Januar"
+   "ungefaehr": "Ende Januar",
+   "wichtig": [
+    "a-lvmh"
+   ]
   },
   {
    "id": "t-bat",
@@ -1801,7 +1897,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Mitte Februar"
+   "ungefaehr": "Mitte Februar",
+   "wichtig": [
+    "a-bat"
+   ]
   },
   {
    "id": "t-shell",
@@ -1820,6 +1919,9 @@
      "name": "Shell, 3. Quartal (Englisch)",
      "url": "https://www.morningstar.com/news/globe-newswire/1001280565/shell-plc-publishes-third-quarter-2026-press-release"
     }
+   ],
+   "wichtig": [
+    "a-shell"
    ]
   },
   {
@@ -1841,7 +1943,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Mitte Februar"
+   "ungefaehr": "Mitte Februar",
+   "wichtig": [
+    "a-unilever"
+   ]
   },
   {
    "id": "t-airbus",
@@ -1862,7 +1967,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Mitte Februar"
+   "ungefaehr": "Mitte Februar",
+   "wichtig": [
+    "a-airbus"
+   ]
   },
   {
    "id": "t-nestle",
@@ -1883,7 +1991,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Mitte Februar"
+   "ungefaehr": "Mitte Februar",
+   "wichtig": [
+    "a-nestle"
+   ]
   },
   {
    "id": "t-byd",
@@ -1904,7 +2015,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Ende März"
+   "ungefaehr": "Ende März",
+   "wichtig": [
+    "a-byd"
+   ]
   },
   {
    "id": "t-xiaomi",
@@ -1925,7 +2039,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Ende März"
+   "ungefaehr": "Ende März",
+   "wichtig": [
+    "a-xiaomi"
+   ]
   },
   {
    "id": "t-alibaba",
@@ -1946,7 +2063,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Februar"
+   "ungefaehr": "Februar",
+   "wichtig": [
+    "a-alibaba"
+   ]
   },
   {
    "id": "t-spacex",
@@ -1966,7 +2086,10 @@
      "url": "https://www.cmelitegroup.com/knowledge-hub/spacex-earnings-date/"
     }
    ],
-   "unbestaetigt": true
+   "unbestaetigt": true,
+   "wichtig": [
+    "a-spacex"
+   ]
   },
   {
    "id": "t-att",
@@ -1985,6 +2108,9 @@
      "name": "AT&T (Englisch)",
      "url": "https://about.att.com/story/2026/3q-earnings.html"
     }
+   ],
+   "wichtig": [
+    "a-att"
    ]
   },
   {
@@ -2005,7 +2131,10 @@
      "url": "https://www.onvista.de/aktien/NO0010081235"
     }
    ],
-   "unbestaetigt": true
+   "unbestaetigt": true,
+   "wichtig": [
+    "a-nel"
+   ]
   },
   {
    "id": "t-commerzbank",
@@ -2025,7 +2154,10 @@
      "url": "https://www.onvista.de/aktien/DE000CBK1001"
     }
    ],
-   "unbestaetigt": true
+   "unbestaetigt": true,
+   "wichtig": [
+    "a-commerzbank"
+   ]
   },
   {
    "id": "t-fresenius",
@@ -2045,7 +2177,10 @@
      "url": "https://www.onvista.de/aktien/DE000FRE5EN2"
     }
    ],
-   "unbestaetigt": true
+   "unbestaetigt": true,
+   "wichtig": [
+    "a-fresenius"
+   ]
   },
   {
    "id": "t-renk",
@@ -2065,7 +2200,10 @@
      "url": "https://www.onvista.de/aktien/DE000RENK730"
     }
    ],
-   "unbestaetigt": true
+   "unbestaetigt": true,
+   "wichtig": [
+    "a-renk"
+   ]
   },
   {
    "id": "t-cocacola",
@@ -2086,7 +2224,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Anfang bis Mitte Februar"
+   "ungefaehr": "Anfang bis Mitte Februar",
+   "wichtig": [
+    "a-cocacola"
+   ]
   },
   {
    "id": "t-paypal",
@@ -2107,7 +2248,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Anfang Februar"
+   "ungefaehr": "Anfang Februar",
+   "wichtig": [
+    "a-paypal"
+   ]
   },
   {
    "id": "t-realty",
@@ -2128,7 +2272,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Ende Februar"
+   "ungefaehr": "Ende Februar",
+   "wichtig": [
+    "a-realty"
+   ]
   },
   {
    "id": "t-meta",
@@ -2149,7 +2296,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Ende Januar"
+   "ungefaehr": "Ende Januar",
+   "wichtig": [
+    "a-meta"
+   ]
   },
   {
    "id": "t-mcdonalds",
@@ -2170,7 +2320,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Anfang bis Mitte Februar"
+   "ungefaehr": "Anfang bis Mitte Februar",
+   "wichtig": [
+    "a-mcdonalds"
+   ]
   },
   {
    "id": "t-nike",
@@ -2191,7 +2344,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Zweite Märzhälfte"
+   "ungefaehr": "Zweite Märzhälfte",
+   "wichtig": [
+    "a-nike"
+   ]
   },
   {
    "id": "t-palantir",
@@ -2212,7 +2368,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Anfang Februar"
+   "ungefaehr": "Anfang Februar",
+   "wichtig": [
+    "a-palantir"
+   ]
   },
   {
    "id": "t-pepsi",
@@ -2233,7 +2392,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Um den 10. Februar"
+   "ungefaehr": "Um den 10. Februar",
+   "wichtig": [
+    "a-pepsi"
+   ]
   },
   {
    "id": "t-amd",
@@ -2255,7 +2417,10 @@
    ],
    "unbestaetigt": true,
    "ungefaehr": "Anfang Februar",
-   "firma": "a-amd"
+   "firma": "a-amd",
+   "wichtig": [
+    "a-amd"
+   ]
   },
   {
    "id": "t-pg",
@@ -2274,6 +2439,9 @@
      "name": "P&G, Termin (Englisch)",
      "url": "https://us.pg.com/newsroom/news-releases/PG-to-Webcast-Discussion-of-Second-Quarter-FY-2627-Earnings-Results-on-January-22/"
     }
+   ],
+   "wichtig": [
+    "a-pg"
    ]
   },
   {
@@ -2295,7 +2463,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Ende Februar"
+   "ungefaehr": "Ende Februar",
+   "wichtig": [
+    "a-berkshire"
+   ]
   },
   {
    "id": "t-netflix",
@@ -2314,6 +2485,9 @@
      "name": "Netflix, Terminmitteilung (Englisch)",
      "url": "https://s22.q4cdn.com/959853165/files/doc_news/Netflix-to-Announce-Fourth-Quarter-2026-Financial-Results-2026.pdf"
     }
+   ],
+   "wichtig": [
+    "a-netflix"
    ]
   },
   {
@@ -2335,7 +2509,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Ende Januar"
+   "ungefaehr": "Ende Januar",
+   "wichtig": [
+    "a-jnj"
+   ]
   },
   {
    "id": "t-visa",
@@ -2356,7 +2533,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Ende Januar"
+   "ungefaehr": "Ende Januar",
+   "wichtig": [
+    "a-visa"
+   ]
   },
   {
    "id": "t-intel",
@@ -2377,7 +2557,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Ende Januar"
+   "ungefaehr": "Ende Januar",
+   "wichtig": [
+    "a-intel"
+   ]
   },
   {
    "id": "t-disney",
@@ -2398,7 +2581,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Anfang Februar"
+   "ungefaehr": "Anfang Februar",
+   "wichtig": [
+    "a-disney"
+   ]
   },
   {
    "id": "t-unitedhealth",
@@ -2419,7 +2605,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Mitte Januar"
+   "ungefaehr": "Mitte Januar",
+   "wichtig": [
+    "a-unitedhealth"
+   ]
   },
   {
    "id": "t-pfizer",
@@ -2440,7 +2629,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Anfang Februar"
+   "ungefaehr": "Anfang Februar",
+   "wichtig": [
+    "a-pfizer"
+   ]
   },
   {
    "id": "t-3m",
@@ -2461,7 +2653,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Ende Januar"
+   "ungefaehr": "Ende Januar",
+   "wichtig": [
+    "a-3m"
+   ]
   },
   {
    "id": "t-broadcom",
@@ -2482,7 +2677,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Anfang März"
+   "ungefaehr": "Anfang März",
+   "wichtig": [
+    "a-broadcom"
+   ]
   },
   {
    "id": "t-mastercard",
@@ -2503,7 +2701,10 @@
     }
    ],
    "unbestaetigt": true,
-   "ungefaehr": "Ende Januar"
+   "ungefaehr": "Ende Januar",
+   "wichtig": [
+    "a-mastercard"
+   ]
   }
  ],
  "geaendert": [
@@ -2671,7 +2872,7 @@
     },
     {
      "titel": "Was die App nicht macht",
-     "text": "Sie sagt dir nicht, was du kaufen oder verkaufen sollst. Alle bekommen zu einer Anlage denselben Text. Deine Auswahl bleibt auf deinem Gerät."
+     "text": "Sie sagt dir nicht, was du kaufen oder verkaufen sollst. Alle bekommen zu einer Anlage denselben Text. Deine Auswahl bleibt auf deinem Gerät, solange du keine Mitteilungen einschaltest."
     }
    ]
   }

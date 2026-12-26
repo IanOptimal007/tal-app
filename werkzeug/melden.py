@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Mitteilungen am Morgen für die Tal-App. Läuft von selbst über .github/workflows/mitteilungen.yml, ohne KI und ohne Suche.
 
-python3 werkzeug/melden.py vorschau [JJJJ-MM-TT]   zeigt, was an diesem Morgen gemeldet würde. Braucht keinen Schlüssel, sendet nichts
+python3 werkzeug/melden.py vorschau [JJJJ-MM-TT [a-nvidia …]]   zeigt, was an diesem Morgen gemeldet würde, auch für eine bestimmte Auswahl. Braucht keinen Schlüssel, sendet nichts
 TALAPP_KEY=… python3 werkzeug/melden.py lauf       neue Anmeldungen abholen. Morgens dazu: bis 8 Uhr warten und, wenn etwas wichtig ist, einmal senden
-TALAPP_KEY=… python3 werkzeug/melden.py probe      schickt sofort eine Probe an alle angemeldeten Geräte
+TALAPP_KEY=… python3 werkzeug/melden.py probe      schickt sofort eine Probe an alle angemeldeten Geräte, mit den Anlagen, die dort gewählt sind
 
-Alle Geräte bekommen dieselbe Nachricht. Ob sie zur eigenen Auswahl passt, entscheidet erst das Gerät (sw.js). Die Auswahl ist hier nicht bekannt.
-Der Zweig `mitteilungen` enthält die Liste der Geräte (verschlüsselt), was schon gemeldet wurde und die öffentlichen Schlüssel. Er besteht immer
+Jedes Gerät bekommt nur, was für seine Anlagen wichtig ist, sonst nichts.
+Der Zweig `mitteilungen` enthält die Liste der Geräte mit ihren Anlagen (verschlüsselt), was schon gemeldet wurde und die öffentlichen Schlüssel. Er besteht immer
 aus einem einzigen Commit, damit Abgemeldete nicht im Verlauf stehen bleiben. TALAPP_KEY ist ein Secret des Repositorys und gehört NIE in eine Datei
 oder Ausgabe. Wird es geändert, müssen sich alle neu anmelden und VAPID und BOX in post.js neu gesetzt werden.
 Braucht: pip install pywebpush requests"""
@@ -16,33 +16,38 @@ W = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SEITE, ZWEIG = 'https://ianoptimal007.github.io/tal-app/', 'mitteilungen'
 KANAELE = [x + '/talapp-3f8b61d0c95e4a27' for x in ('https://ntfy.adminforge.de', 'https://ntfy.hostux.net')]
 UHR, SPAETESTENS = 8, 11      # um 8 Uhr, und wenn GitHub den Lauf verspätet startet, noch bis 11 Uhr
-MAX_GERAETE, MAX_BYTES = 1000, 3800
+MAX_GERAETE = 1000
 DIENSTE = r'https://(web\.push\.apple\.com|fcm\.googleapis\.com|([\w-]+\.)*push\.services\.mozilla\.com|([\w-]+\.)*notify\.windows\.com)/'
 ORDNUNG = 0xffffffff00000000ffffffffffffffffbce6faada7179e84f3b9cac2fc632551
 jetzt = lambda: dt.datetime.now(ZoneInfo('Europe/Berlin'))
 b64 = lambda b: base64.urlsafe_b64encode(b).rstrip(b'=').decode()
 un = lambda s: base64.urlsafe_b64decode(s + '=' * (-len(s) % 4))
 
-# ---- Was ist heute wichtig? Dieselbe Regel wie „Heute wichtig“ in app.js (status) ----
-def wichtiges(d, heute, schon=()):
-    alter = (heute - dt.date.fromisoformat(d['stand'])).days; L = []
-    for t in d['termine']:
-        if t['datum'] == str(heute) and t.get('wichtig') and not t.get('ungefaehr'): L.append((t, t['titel'], t['heute']))
+# ---- Was ist heute für wen wichtig? Dieselben Regeln wie in app.js (stufeBei und status) ----
+def themen(a): return [*(a.get('themen') or []), 'g-' + a['gruppe']]
+def trifft(x, a): return any(k in (x.get('fuer') or []) or k in (x.get('themen') or []) for k in (a['id'], *themen(a)))
+def wichtig_bei(x, a):
+    w = x.get('wichtig')
+    return trifft(x, a) and (any(k in w for k in (a['id'], *themen(a))) if isinstance(w, list) else x['gewicht'] == 3 if 'gewicht' in x else bool(w))
+def wichtiges(d, A, heute, schon=()):
+    """Alles, was heute für mindestens eine Anlage wichtig ist, in der Reihenfolge der App: erst Termine, dann Nachrichten, die genaueren zuerst"""
+    alter = (heute - dt.date.fromisoformat(d['stand'])).days
+    L = [(t, t['heute']) for t in d['termine'] if t['datum'] == str(heute) and not t.get('ungefaehr')]
     if 0 <= alter <= 1:
-        neu = [n for n in d['nachrichten'] if n['gewicht'] == 3 and (n.get('seit') or n['datum']) >= d['neuAb']]
-        L += [(n, n['titel'], n['kurz']) for n in sorted(neu, key=lambda n: n['datum'], reverse=True)]
-    return [{'t': titel, 's': satz, 'z': '#' + x['id'], 'f': [*(x.get('fuer') or []), *(x.get('themen') or [])], 'id': f'{x["id"]} {x["datum"]}'}
-            for x, titel, satz in L if f'{x["id"]} {x["datum"]}' not in schon]
-def nachricht(w):
-    w = [{k: x[k] for k in 'tszf'} for x in w]
-    while True:
-        n = {'title': 'Heute ist etwas wichtig', 'body': 'Schau nach, ob es deine Anlagen betrifft.', 'lang': 'de', 'navigate': SEITE + '#heute', 'icon': SEITE + 'icon-192.png', 'tag': 'tal-app', 'data': {'w': w}}
-        # web_push und mutable: neuere iPhones zeigen notfalls title und body, wenn sw.js nicht antwortet
-        roh = json.dumps({'web_push': 8030, 'mutable': True, 'notification': n}, ensure_ascii=False, separators=(',', ':')).encode()
-        if len(roh) <= MAX_BYTES: return roh
-        lang = [x for x in w if x['s']]
-        if lang: lang[-1]['s'] = ''
-        else: w = []      # viel zu viel auf einmal: dann nur der allgemeine Satz
+        neu = sorted((n for n in d['nachrichten'] if (n.get('seit') or n['datum']) >= d['neuAb']), key=lambda n: n['datum'], reverse=True)
+        L += [(n, n['kurz']) for n in sorted(neu, key=lambda n: sum(trifft(n, a) for a in A.values()))]
+    aus = [{'id': f'{x["id"]} {x["datum"]}', 'satz': satz, 'ziel': '#' + x['id'], 'fuer': [a['id'] for a in A.values() if wichtig_bei(x, a)]} for x, satz in L]
+    return [x for x in aus if x['fuer'] and x['id'] not in schon]
+def fuer_geraet(w, auswahl, A):
+    """Die eine Mitteilung für ein Gerät, oder nichts"""
+    m = [x for x in w if set(x['fuer']) & set(auswahl)]
+    if not m: return None
+    n = [A[i]['titel'] for i in A if i in auswahl and i in m[0]['fuer']]
+    wen = n[0] if len(n) == 1 else f'{n[0]} und {n[1]}' if len(n) == 2 else f'{len(n)} deiner Anlagen'
+    return f'Wichtig für {wen}', m[0]['satz'] + (' In der App steht noch mehr Wichtiges.' if len(m) > 1 else ''), m[0]['ziel']
+def nachricht(titel, satz, ziel):
+    # web_push: neuere iPhones zeigen die Mitteilung damit selbst an, alle anderen Geräte über sw.js
+    return json.dumps({'web_push': 8030, 'app_badge': '1', 'notification': {'title': titel, 'body': satz, 'lang': 'de', 'navigate': SEITE + ziel, 'icon': SEITE + 'icon-192.png', 'tag': 'tal-app'}}, ensure_ascii=False).encode()
 
 # ---- Schlüssel ----
 def schluessel(zweck):
@@ -67,6 +72,7 @@ def oeffne(x):
     if not re.match(DIENSTE, s['endpoint']): raise ValueError('unbekannter Push-Dienst')
     if hashlib.sha256(s['endpoint'].encode()).hexdigest() != x['id']: raise ValueError('id passt nicht')
     if not s.get('weg') and not (len(un(s['keys']['p256dh'])) == 65 and len(un(s['keys']['auth'])) == 16): raise ValueError('Schlüssel des Geräts fehlen')
+    s['am'] = int(s.get('am') or 0); s['a'] = [i for i in s.get('a') or [] if isinstance(i, str)][:300]
     return s
 
 # ---- Ablage im Zweig `mitteilungen` ----
@@ -89,35 +95,44 @@ class Ablage:
 
 def sammeln(a):
     import requests
-    zeilen, gut, neu, weg = [], 0, 0, 0
+    zeilen, gut, neu, anders, weg = [], 0, 0, 0, 0
     for kanal in KANAELE:
         try: r = requests.get(kanal + '/json?poll=1&since=12h', timeout=30); r.raise_for_status(); zeilen += r.text.splitlines(); gut += 1
         except requests.RequestException as e: print('Abgabestelle nicht erreichbar:', kanal.split('/')[2], type(e).__name__)
     post = []
     for z in zeilen:
-        try: m = json.loads(z); x = json.loads(m.get('message') or '{}'); post.append((m.get('time', 0), {f: str(x[f]) for f in ('id', 'k', 'n', 'c')}))
+        try: m = json.loads(z); x = json.loads(m.get('message') or '{}'); post.append({f: str(x[f]) for f in ('id', 'k', 'n', 'c')})
         except (ValueError, KeyError, TypeError, AttributeError): continue
-    da = {x['id']: x for x in a.geraete}; letzte = {}
-    for zeit, x in sorted(post, key=lambda p: p[0]): letzte.setdefault(x['id'], []).append(x)
-    for i, liste in letzte.items():
-        for x in reversed(liste):          # die jüngste echte Meldung eines Geräts zählt, Unlesbares wird übergangen
-            try: s = oeffne(x)
-            except Exception: continue
-            if s.get('weg'): weg += da.pop(i, None) is not None
-            elif i not in da:
-                if len(da) < MAX_GERAETE: da[i] = x; neu += 1
-                else: print('::warning::Liste ist voll')
-            break
-    a.geraete = list(da.values()); print(f'{neu} neu, {weg} abgemeldet, {len(a.geraete)} Geräte'); return gut
+    da, stand = {x['id']: x for x in a.geraete}, {}
+    for x in a.geraete:
+        try: stand[x['id']] = oeffne(x)['am']
+        except Exception: da.pop(x['id'])
+    offen = []
+    for x in post:
+        try: offen.append((oeffne(x), x))
+        except Exception: continue      # Unlesbares wird übergangen
+    for s, x in sorted(offen, key=lambda p: p[0]['am']):      # die jüngste Meldung eines Geräts zählt
+        i = x['id']
+        if s['am'] <= stand.get(i, 0): continue
+        stand[i] = s['am']
+        if s.get('weg'): weg += da.pop(i, None) is not None
+        elif i in da: da[i] = x; anders += 1
+        elif len(da) < MAX_GERAETE: da[i] = x; neu += 1
+        else: print('::warning::Liste ist voll')
+    a.geraete = list(da.values()); print(f'{neu} neu, {anders} geändert, {weg} abgemeldet, {len(a.geraete)} Geräte'); return gut
 
-def senden(a, roh):
+def senden(a, was):
+    """was(auswahl) gibt Titel, Satz und Ziel für ein Gerät zurück oder None, dann bekommt es nichts"""
     import requests
     from pywebpush import webpush, WebPushException
     from py_vapid import Vapid02
-    v = Vapid02(); v.private_key = schluessel(b'vapid'); weg, ok, fehler = set(), 0, {}
+    v = Vapid02(); v.private_key = schluessel(b'vapid'); weg, ok, still, fehler = set(), 0, 0, {}
     for x in a.geraete:
         try: s = oeffne(x)
         except Exception: weg.add(x['id']); continue
+        n = was(s['a'])
+        if not n: still += 1; continue
+        roh = nachricht(*n)
         for versuch in range(3):
             code = 0
             try:
@@ -129,37 +144,39 @@ def senden(a, roh):
             if versuch == 2: fehler[code] = fehler.get(code, 0) + 1
             else: time.sleep(5 * (versuch + 1))
     a.geraete = [x for x in a.geraete if x['id'] not in weg]
-    print(f'Gesendet an {ok}, entfernt {len(weg)}, Fehler {fehler or "keine"}')
+    print(f'Gesendet an {ok}, nichts Wichtiges für {still}, entfernt {len(weg)}, Fehler {fehler or "keine"}')
     if fehler: print(f'::warning::Nicht alle Mitteilungen gingen raus: {fehler}')
 
 def inhalt():
-    with open(os.path.join(W, 'inhalt.json'), encoding='utf-8') as f: return json.load(f)
+    lies = lambda n: json.load(open(os.path.join(W, n), encoding='utf-8'))
+    return lies('inhalt.json'), {a['id']: a for a in lies('anlagen.json')['anlagen']}
 def lauf():
     t = jetzt()
     if 6 <= t.hour < UHR:
         s = (t.replace(hour=UHR, minute=0, second=0, microsecond=0) - t).total_seconds(); print(f'Warte {s / 60:.0f} Minuten bis {UHR} Uhr', flush=True); time.sleep(s + 1)
     a = Ablage(); da = sammeln(a); t = jetzt(); heute = t.date()
     if UHR <= t.hour < SPAETESTENS and a.stand['tag'] != str(heute):
-        w = wichtiges(inhalt(), heute, a.stand['gemeldet']); a.stand['tag'] = str(heute)
+        d, A = inhalt(); w = wichtiges(d, A, heute, a.stand['gemeldet']); a.stand['tag'] = str(heute)
         if w:
             a.stand['gemeldet'] = (a.stand['gemeldet'] + [x['id'] for x in w])[-200:]
             a.sichern()      # erst merken, dann senden: lieber einmal keine Mitteilung als zwei gleiche
-            print('Wichtig heute:', ', '.join(x['id'] for x in w)); senden(a, nachricht(w))
+            print('Wichtig heute:', ', '.join(x['id'] for x in w)); senden(a, lambda auswahl: fuer_geraet(w, auswahl, A))
         else: print('Heute ist nichts wichtig, es geht nichts raus.')
     a.sichern()
     if not da: print('::warning::Keine Abgabestelle erreichbar, neue Anmeldungen kommen beim nächsten Lauf')
 def probe():
-    a = Ablage(); sammeln(a); d = inhalt(); A = [x['id'] for x in json.load(open(os.path.join(W, 'anlagen.json'), encoding='utf-8'))['anlagen']]
-    # Eine echte Nachricht aus der App, als wäre sie heute neu. So prüft die Probe auch die Auswahl auf dem Gerät
-    n = max(d['nachrichten'], key=lambda n: (n['gewicht'], n['datum']))
-    senden(a, nachricht([{'t': n['titel'], 's': 'Probe: ' + n['kurz'], 'z': '#' + n['id'], 'f': [*n['fuer'], *(n.get('themen') or [])]}])); a.sichern()
-def vorschau(tag=None):
-    w = wichtiges(inhalt(), dt.date.fromisoformat(tag) if tag else jetzt().date())
-    print('\n'.join(f'{x["z"]}: {x["t"]} | {x["s"]} | für {", ".join(x["f"])}' for x in w) or 'Nichts wichtig, es ginge nichts raus.')
-    if w: print(len(nachricht(w)), 'Bytes')
+    a = Ablage(); sammeln(a); _, A = inhalt()
+    def text(auswahl):
+        n = [A[i]['titel'] for i in A if i in auswahl]
+        return 'Probe: Die Mitteilungen klappen', 'Du bekommst Bescheid zu: ' + (', '.join(n[:4]) + (f' und {len(n) - 4} mehr' if len(n) > 4 else '') or 'noch keiner Anlage') + '.', '#heute'
+    senden(a, text); a.sichern()
+def vorschau(tag=None, *auswahl):
+    d, A = inhalt(); w = wichtiges(d, A, dt.date.fromisoformat(tag) if tag else jetzt().date())
+    if auswahl: print(' | '.join(fuer_geraet(w, auswahl, A) or ['Es ginge nichts raus.'])); return
+    print('\n'.join(f'{x["ziel"]}: {x["satz"]} | wichtig für {len(x["fuer"])}: {" ".join(x["fuer"][:12])}{" …" if len(x["fuer"]) > 12 else ""}' for x in w) or 'Nichts wichtig, es ginge nichts raus.')
 if __name__ == '__main__':
     b = sys.argv[1] if len(sys.argv) > 1 else ''
-    if b == 'vorschau': vorschau(*sys.argv[2:3])
+    if b == 'vorschau': vorschau(*sys.argv[2:])
     elif b in ('lauf', 'probe'):
         if not os.environ.get('TALAPP_KEY'): print('::notice::TALAPP_KEY ist noch nicht eingerichtet, es passiert nichts.')
         else: (lauf if b == 'lauf' else probe)()

@@ -81,7 +81,7 @@ const Wahl = (() => {
     <div class="deine">${chips()}</div>
     <p class="fehlt" role="status" hidden></p><div class="liste ergebnis" hidden></div>
     <div class="gruppen">${Object.entries(gruppen).filter(([g]) => anlagen.some(a => a.gruppe === g)).map(gruppe).join('')}</div>
-    <p class="leise">Die App kennt bisher ${anlagen.length} Anlagen. Deine Auswahl bleibt auf diesem Gerät und lässt sich jederzeit ändern. Die Reihenfolge ist alphabetisch und sagt nichts über Qualität.</p>
+    <p class="leise">Die App kennt bisher ${anlagen.length} Anlagen. Deine Auswahl bleibt auf diesem Gerät${Post.gibtEs ? ', solange du keine Mitteilungen einschaltest,' : ''} und lässt sich jederzeit ändern. Die Reihenfolge ist alphabetisch und sagt nichts über Qualität.</p>
     <div class="fuss"><button type="button" class="fertig" data-wahl-fertig ${entwurf.size ? '' : 'disabled'}>${knopf()}</button></div></div>`;
   /* Nach jedem Tippen nur das ändern, was sich geändert hat. So bleibt alles an seinem Platz */
   function zeichne(w) {
