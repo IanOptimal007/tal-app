@@ -2,7 +2,8 @@
    Nur wer Mitteilungen einschaltet, gibt dafür die Kennungen seiner Anlagen ab, damit nur Passendes kommt */
 const Post = (() => {
   /* Öffentliche Schlüssel, erzeugt mit `melden.py`. Sind sie leer, ist alles rund um Mitteilungen unsichtbar */
-  const VAPID = '', BOX = '';
+  const VAPID = 'BFulddYh7KZHlQbaQiIGpWM_hrLP-UG2HgZhz98uUDNgD-neY5fdNQhV-qIHDv_POpXt-NaWer-gsKNBnfExblA',
+    BOX = 'BCJIdSXHFhegOyu0kO5zAzb5j4ejjVsClVI5D2KfCgUsrys_Q-snLkSiLMVIssT2ZObYyl31aQ7SUIBtROa8fdM';
   const KANAELE = ['https://ntfy.adminforge.de', 'https://ntfy.hostux.net'].map(x => x + '/talapp-3f8b61d0c95e4a27');
   const e = new TextEncoder();
   const b64 = b => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
