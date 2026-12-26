@@ -495,3 +495,6 @@ section.bescheid div{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}sectio
 .schalter input:checked{background:var(--petrol)}.schalter input:checked::after{transform:translateX(22px)}.schalter input:disabled{opacity:.5}
 .bescheid>p:not(:last-child){margin-bottom:12px}.sagt{font-weight:600;color:var(--petrol)!important}
 .schalter input:focus-visible{outline:3px solid #7fa7b5;outline-offset:3px}
+
+/* Warum man etwas sieht */
+.grund{margin-top:10px;font-weight:600;color:var(--ink)}.grund+.wann{margin-top:4px;font-weight:500;color:var(--grau)}

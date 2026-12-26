@@ -58,6 +58,8 @@ Dafür gibt es `werkzeug/abend.py`. Niemand muss dabei die ganze `inhalt.json` l
   - Nur belegte Schritte, die Quellen stehen bei der Nachricht. Unsicheres mit „könnte“, nie vorhersagen, wohin ein Kurs geht. Gibt es keine echte Kette, lass sie weg. Meist reichen drei bis sechs Schritte, ohne zusätzliche Suche. Jede wichtige Nachricht braucht eine, wenn es eine gibt. Wer eine Nachricht mit derselben `id` erneuert, gibt ihre `kette` angepasst wieder mit, sonst geht sie verloren.
 - `gewicht`: 3 wichtig, 2 gut zu wissen, 1 Randnotiz. Ohne `wichtig` gilt es für alle betroffenen Anlagen.
 - `wichtig` nennt die Anlagen und Themen aus `fuer` und `themen`, für die eine Nachricht wichtig ist: `["a-nvidia", "chips"]`. Für alle anderen zählt `gewicht`, höchstens als 2. So kann etwas für Nvidia wichtig und für den MSCI World nur gut zu wissen sein. Maßstab ist die einzelne Anlage: Quartalszahlen, eine geänderte Prognose, ein großer Auftrag oder Rückschlag, ein Chefwechsel, neue Gesetze, ein ungewöhnlich großer Kurssprung. Weder künstlich selten noch zum Auffüllen. `gewicht` 3 ohne `wichtig` nur, wenn es wirklich für jede genannte Anlage wichtig ist.
+- `ueber` nennt die Firmen, um die es geht, bei Nachrichten und Terminen zu einzelnen Firmen: `["a-sap"]`. Wer die Firma nur über einen ETF hat, sieht das weiter unten als Randnotiz und bekommt keine Mitteilung. Bewegt es wirklich den ganzen ETF, belegt durch eine Quelle, kommt der ETF mit unter `wichtig`. Für andere Einzelaktien (Konkurrenz, Zulieferer) ändert `ueber` nichts.
+- Unter der Überschrift steht immer, warum man etwas sieht: „Betrifft Nvidia“ oder „Betrifft deinen DAX, SAP steckt darin“ (`grund` in `app.js`). Das Zweite steht nur da, wenn die Firma in `firmen.json` bei diesem ETF belegt ist.
 - `neuAb` ist das Datum, ab dem eine Nachricht in dieser Ausgabe als neu gilt. Es zählt `seit`, ohne `seit` das `datum`. Neues zu den eigenen Anlagen lässt die Lampe oben rechts pulsieren und steht dort, bis es gelesen ist. Danach zeigt sie den Fakt des Tages.
 
 ### Tagesstatus auf der Startseite
@@ -86,7 +88,7 @@ Morgens um 8 Uhr, passend zu den eigenen Anlagen und nur, wenn für sie „Heute
 - `suche` enthält weitere Wörter für das Suchfeld. `kennungen` nennt ISIN, WKN und Kürzel. Verschiedene ETFs auf denselben Index stehen bei einer Anlage und führen zur selben Seite. Fehlt WKN oder Kürzel, ist es nicht belegt.
 - Neue Anlage: Eintrag in `anlagen.json` mit `themen`, dazu `lage` in `inhalt.json`. Passende Nachrichten und Termine findet die App über die Themen.
 - „Wer hängt noch dran?“ auf einer Nachricht zeigt bis zu drei Einzelaktien aus `fuer`, die man nicht ausgewählt hat. Die Reihenfolge in `fuer` zählt. Deshalb Rivalen und Zulieferer mit eigenem Satz nach vorn stellen.
-- `wichtig` bei Terminen ist `true` (für alle betroffenen Anlagen) oder eine Liste wie bei Nachrichten. Quartalszahlen sind für die Firma selbst wichtig: `["a-sap"]`.
+- `wichtig` bei Terminen ist `true` (für alle betroffenen Anlagen) oder eine Liste wie bei Nachrichten. Quartalszahlen sind für die Firma selbst wichtig: `"wichtig": ["a-sap"], "ueber": ["a-sap"]`.
 - Termine ohne festen Tag bekommen `ungefaehr` („Ende Januar“). `datum` dient dann nur zum Sortieren und Ausblenden.
 
 ### Mehr Tiefe je Firma

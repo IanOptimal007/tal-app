@@ -58,6 +58,9 @@ if d:
     for e in d['nachrichten'] + d['termine']:
         for i in e.get('fuer') or []:
             if i not in da: fehler(f'{e["id"]}: fuer nennt "{i}", diese Anlage gibt es nicht')
+        for i in e.get('ueber') or []:
+            if i not in e['fuer'] or not any(a['id'] == i and a['gruppe'].startswith('aktie') for a in d['anlagen']): fehler(f'{e["id"]}: ueber nennt "{i}". Erlaubt sind nur Einzelaktien, die auch unter fuer stehen')
+        if 'gewicht' in e and not e.get('ueber') and sum(a['id'] in e['fuer'] for a in d['anlagen'] if a['gruppe'].startswith('aktie')) == 1: hinweis(f'{e["id"]}: Geht es nur um diese eine Firma? Dann fehlt ueber')
         w = e.get('wichtig')
         if isinstance(w, list):
             orte = {*(e.get('fuer') or []), *(e.get('themen') or [])}

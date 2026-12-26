@@ -28,7 +28,10 @@ def themen(a): return [*(a.get('themen') or []), 'g-' + a['gruppe']]
 def trifft(x, a): return any(k in (x.get('fuer') or []) or k in (x.get('themen') or []) for k in (a['id'], *themen(a)))
 def wichtig_bei(x, a):
     w = x.get('wichtig')
-    return trifft(x, a) and (any(k in w for k in (a['id'], *themen(a))) if isinstance(w, list) else x['gewicht'] == 3 if 'gewicht' in x else bool(w))
+    if not trifft(x, a): return False
+    if isinstance(w, list): return any(k in w for k in (a['id'], *themen(a)))
+    if x.get('ueber') and a['id'] not in x['ueber'] and not a['gruppe'].startswith('aktie'): return False      # die Firma steckt nur im ETF
+    return x['gewicht'] == 3 if 'gewicht' in x else bool(w)
 def wichtiges(d, A, heute, schon=()):
     """Alles, was heute für mindestens eine Anlage wichtig ist, in der Reihenfolge der App: erst Termine, dann Nachrichten, die genaueren zuerst"""
     alter = (heute - dt.date.fromisoformat(d['stand'])).days

@@ -45,9 +45,20 @@ const weite = x => D.anlagen.filter(a => trifft(x, a)).length;                 /
 const meine = x => { const g = auswahl(); return D.anlagen.filter(a => g.includes(a.id) && trifft(x, a)); };
 const passt = x => meine(x).length > 0;
 /* Wie wichtig etwas ist, hängt von der Anlage ab: 3 wichtig, 2 gut zu wissen, 1 Randnotiz. `wichtig` nennt die Anlagen und Themen, für die es wichtig ist,
-   für alle anderen ist es höchstens gut zu wissen. Dieselbe Regel steht für die Mitteilungen in werkzeug/melden.py */
-const stufeBei = (x, a) => Array.isArray(x.wichtig) ? (x.wichtig.some(k => k === a.id || themenVon(a).includes(k)) ? 3 : Math.min(x.gewicht ?? 2, 2)) : x.gewicht ?? (x.wichtig ? 3 : 2);
+   für alle anderen ist es höchstens gut zu wissen. `ueber` nennt die Firmen, um die es geht: Wer sie nur über einen ETF hat, für den ist es eine Randnotiz,
+   außer der ETF steht selbst unter `wichtig`. Dieselbe Regel steht für die Mitteilungen in werkzeug/melden.py */
+const nurDrin = (x, a) => !!x.ueber && !x.ueber.includes(a.id) && !a.gruppe.startsWith('aktie');
+const stufeBei = (x, a) => Array.isArray(x.wichtig) && x.wichtig.some(k => k === a.id || themenVon(a).includes(k)) ? 3 : nurDrin(x, a) ? 1 : Array.isArray(x.wichtig) ? Math.min(x.gewicht ?? 2, 2) : x.gewicht ?? (x.wichtig ? 3 : 2);
 const stufe = x => Math.max(0, ...meine(x).map(a => stufeBei(x, a)));
+const amRand = x => { const m = meine(x); return m.length > 0 && m.every(a => nurDrin(x, a) && stufeBei(x, a) < 3); };   // nur über einen ETF dabei
+/* Warum man das sieht: „Betrifft Nvidia“ oder „Betrifft deinen DAX, SAP steckt darin“. Dass die Firma drinsteckt, steht nur da, wenn es in firmen.json belegt ist */
+function grund(x) {
+  const m = meine(x).sort((a, b) => nurDrin(x, a) - nurDrin(x, b)); if (!m.length) return '';
+  const name = a => nurDrin(x, a) && a.bei.startsWith('beim ') ? 'deinen ' + a.bei.slice(5) : a.titel;
+  const firma = m.every(a => nurDrin(x, a)) && D.anlagen.filter(a => x.ueber.includes(a.id) && m.every(e => Extra.stecktIn(a.id, e.id)));
+  const wen = m.length > 3 ? `${m.slice(0, 2).map(name).join(', ')} und ${m.length - 2} weitere` : reihe(m.map(name));
+  return `Betrifft ${wen}${firma?.length ? `, ${reihe(firma.map(a => a.titel))} steck${firma.length > 1 ? 'en' : 't'} darin` : ''}`;
+}
 const GRUPPEN = { welt: 'Welt und Mischung', region: 'Länder und Regionen', dividende: 'Dividende', thema: 'Branchen und Themen', zins: 'Anleihen und Geldmarkt', rohstoff: 'Gold und Rohstoffe', krypto: 'Krypto', 'aktie-de': 'Aktien aus Deutschland', 'aktie-eu': 'Aktien aus Europa', 'aktie-us': 'Aktien aus den USA', 'aktie-asien': 'Aktien aus Asien und Australien' };
 
 function gewaehlt(ids) {
@@ -257,7 +268,7 @@ const quelle = q => /^https:\/\//.test(q?.url) ? `<div class="quellen">Quelle<a 
 let zuletztNeu = [];
 /* Eine Ausgabe trägt bei jeder neuen Nachricht `seit` ein, den Tag, an dem sie zum ersten Mal hier stand. Das Ereignis kann älter sein */
 const neuHier = n => (n.seit || n.datum) >= D.neuAb;
-const ungelesen = () => { const g = Speicher.liste('gesehen'); return nachrichten().filter(n => neuHier(n) && !g.includes(n.id)); };
+const ungelesen = () => { const g = Speicher.liste('gesehen'); return nachrichten().filter(n => neuHier(n) && !amRand(n) && !g.includes(n.id)); };
 function gesehen(liste) {
   const alt = Speicher.liste('gesehen').filter(i => D.nachrichten.some(n => n.id === i));
   Speicher.merke('gesehen', [...new Set([...alt, ...liste.map(n => n.id)])]); leuchten();
@@ -407,11 +418,11 @@ function lageSatz(g) {
 }
 /* Reihenfolge: erst Neues, dann nach Gewicht, bei Gleichstand das, was genau zu einzelnen Anlagen gehört, dann das Datum */
 const neuDrin = n => neuHier(n) && stufe(n) > 1;
-const nachrichten = () => D.nachrichten.filter(passt).sort((a, b) => neuDrin(b) - neuDrin(a) || stufe(b) - stufe(a) || weite(a) - weite(b) || (a.datum < b.datum ? 1 : -1));
+const nachrichten = () => D.nachrichten.filter(passt).sort((a, b) => neuDrin(b) - neuDrin(a) || stufe(b) - stufe(a) || amRand(a) - amRand(b) || weite(a) - weite(b) || (a.datum < b.datum ? 1 : -1));
 const frisch = () => -abstand(D.stand) <= 1;       // abends geschrieben, am nächsten Tag gelesen
 const ZEIGE = 3;
 let mehrNews = false;
-const newsKarte = n => `<a class="karte news" href="#${esc(n.id)}"><small>${datum(n.datum)}</small><h3>${esc(n.titel)}</h3><p>${esc(n.kurz)}</p><span class="trifft">${(m => esc(m.length > 3 ? `${m.slice(0, 2).map(a => a.titel).join(', ')} und ${m.length - 2} weitere` : reihe(m.map(a => a.titel))))(meine(n))}</span></a>`;
+const newsKarte = n => `<a class="karte news" href="#${esc(n.id)}"><small>${datum(n.datum)}</small><h3>${esc(n.titel)}</h3><p>${esc(n.kurz)}</p><span class="trifft">${esc(grund(n))}</span></a>`;
 
 /* ---------- Tagesstatus ---------- */
 /* Sagt nur, ob sich das Lesen heute lohnt, nie, was man mit seinem Geld tun soll.
@@ -425,7 +436,7 @@ function gelesen(x) {
 }
 function status() {
   const g = Speicher.liste('gelesen'), lies = x => g.includes(schluessel(x));
-  const alle = [...heuteDran().map(x => ({ x, termin: true, stufe: stufe(x) })), ...(frisch() ? nachrichten().filter(neuDrin).map(x => ({ x, stufe: stufe(x) })) : [])];
+  const alle = [...heuteDran().map(x => ({ x, termin: true, stufe: stufe(x) })).filter(e => e.stufe > 1), ...(frisch() ? nachrichten().filter(neuDrin).map(x => ({ x, stufe: stufe(x) })) : [])];
   const hoch = alle.filter(e => e.stufe === 3), e = hoch.find(e => !lies(e.x)) || hoch[0] || alle[0];
   return e ? { ...e, fertig: lies(e.x) } : { stufe: frisch() ? 1 : 0 };
 }
@@ -437,9 +448,9 @@ function zeichneStatus() {
   const saetze = s.fertig ? ['Das hast du schon gelesen. Mehr brauchst du heute nicht.'] : { 3: ['Nimm dir heute kurz Zeit zum Lesen.'], 2: ['Lies es, wenn du eine Minute hast.'],
     1: ['Du brauchst heute nichts zu lesen.', lageSatz(g)], 0: [`Der letzte Stand ist vom ${datum(D.stand)}.`, 'Ob heute etwas wichtig ist, steht hier, sobald neue Nachrichten geprüft sind.'] }[s.stufe];
   z.innerHTML = `<div class="stufe"><svg viewBox="0 0 24 24" aria-hidden="true">${ZEICHEN[s.fertig ? 1 : s.stufe]}</svg><h2 id="heute-titel" tabindex="-1">${titel}</h2></div>${saetze.map(p).join('')}
-    ${x ? `<a class="karte dunkel ziel" href="#${esc(x.id)}"><h3>${esc(s.termin ? x.heute : x.titel)}</h3><p>${esc(s.termin ? x.zeile : x.kurz)}</p><span class="mehrlesen">${s.fertig ? 'Noch einmal lesen' : s.termin ? 'Zum Termin' : 'Zur Nachricht'}</span></a>` : ''}
+    ${x ? `<a class="karte dunkel ziel" href="#${esc(x.id)}"><h3>${esc(s.termin ? x.heute : x.titel)}</h3><p>${esc(s.termin ? x.zeile : x.kurz)}</p><p class="trifft">${esc(grund(x))}</p><span class="mehrlesen">${s.fertig ? 'Noch einmal lesen' : s.termin ? 'Zum Termin' : 'Zur Nachricht'}</span></a>` : ''}
     <div class="leistung">${Extra.knopf}<a class="ki klein" href="#w-ki">Mit KI gemacht</a></div>`;
-  $('dran').innerHTML = heuteDran().filter(t => t !== x).map(t => `<a class="karte heutedran" href="#${esc(t.id)}"><h3>${esc(t.heute)}</h3><p>${esc(t.zeile)}</p></a>`).join('');
+  $('dran').innerHTML = heuteDran().filter(t => t !== x).map(t => `<a class="karte heutedran" href="#${esc(t.id)}"><h3>${esc(t.heute)}</h3><p>${esc(t.zeile)}</p><p class="trifft">${esc(grund(t))}</p></a>`).join('');
   ueberschrift(); zeichneNachrichten();
 }
 /* Über dem Tal steht nie etwas von Ruhe, wenn darunter etwas zum Lesen wartet */
@@ -474,7 +485,7 @@ function zeichne() {
     <dl><div class="war"><dt>Vorher</dt><dd>${esc(g.vorher)}</dd></div><div><dt>Jetzt</dt><dd>${esc(g.jetzt)}</dd></div></dl><p>${esc(g.warum)}</p></a>`).join('')}</section>` : '';
   $('v-termine').innerHTML = `${band()}<h1>Was jetzt kommt.</h1><div class="liste">${gross ? `
     <a class="karte dunkel" href="#${esc(gross.id)}"><p class="gross">${wann(gross)}</p><div class="kopf"><h3>${esc(gross.titel)}</h3>${hinweis(gross)}</div><p>${esc(gross.zeile)}</p>${gross.ungefaehr ? '' : `<p class="count">${inTagen(gross.datum)}</p><span class="naehe" aria-hidden="true" style="--n:${naehe(gross.datum)}"><i></i></span>`}</a>
-    ${anders}${k.filter(t => t !== gross).map(t => `<a class="karte" href="#${esc(t.id)}"><div class="kopf"><h3>${wann(t)}</h3>${hinweis(t)}</div><p>${esc(t.titel)}</p></a>`).join('')}`
+    ${anders}${k.filter(t => t !== gross).map(t => `<a class="karte" href="#${esc(t.id)}"><div class="kopf"><h3>${wann(t)}</h3>${hinweis(t)}</div><p>${esc(t.titel)}</p>${amRand(t) ? `<p class="trifft">${esc(grund(t))}</p>` : ''}</a>`).join('')}`
     : gewaehlt.length ? '<p>Gerade steht nichts an.</p>' : ersteWahl}</div>${stand()}`;
 
   const dop = Extra.doppelt(gewaehlt);
@@ -547,17 +558,18 @@ function rueckblick(a) {
     ? `<a href="#${esc(e.id)}" aria-label="Mehr dazu: ${esc(e.titel)}">Mehr dazu</a>` : `<a href="${esc(e.quelle.url)}" target="_blank" rel="noopener noreferrer">Quelle: ${esc(e.quelle.name)}</a>`}</li>`).join('')}</ul>`);
 }
 const wannText = t => { const d = tag(t.datum); return (t.ungefaehr || `${WOCHENTAGE[d.getDay()]}, ${datumJahr(t.datum)}${t.uhrzeit ? `, ${t.uhrzeit}` : ''}`) + (t.unbestaetigt ? ' (nicht bestätigt)' : ''); };
+const grundZeile = x => passt(x) ? `<p class="grund">${esc(grund(x))}</p>` : '';
 function seite(id) {
   if (id === 'auswahl') return ['anlagen', 'Welche Anlagen hast du?', Wahl.html()];
   if (id === 'doppelt') return ['anlagen', 'Steckt mehrfach drin', Extra.doppeltSeite(auswahl(), D.anlagen) + quellen(Extra.doppeltQuellen())];
   const n = D.nachrichten.find(x => x.id === id), t = D.termine.find(x => x.id === id), a = D.anlagen.find(x => x.id === id);
   const s = D.wissen.sturm, ki = D.wissen.ki;
-  if (n) return ['heute', n.titel, `<div id="n-text">${nachricht(n)}</div>`, `<p class="wann">${datumJahr(n.datum)}</p>`];
+  if (n) return ['heute', n.titel, `<div id="n-text">${nachricht(n)}</div>`, `${grundZeile(n)}<p class="wann">${datumJahr(n.datum)}</p>`];
   if (t) { const m = meine(t); return ['termine', t.titel,
     (g => g ? box('Das hat sich geändert', `<dl><div class="war"><dt>Vorher</dt><dd>${esc(g.vorher)}</dd></div><div><dt>Jetzt</dt><dd>${esc(g.jetzt)}</dd></div></dl>${p(g.warum)}`) : '')((D.geaendert || []).find(g => g.ziel === id && -abstand(g.datum) <= 90))
     + block('Worum geht es?', t.worum) + box('Wenn es ruhig läuft', p(t.gut)) + box('Wenn es anders kommt', p(t.wenigerGut)) + Tiefe.termin(t.firma)
     + (m.length ? box('Das betrifft bei dir', `<div class="chips">${m.map(a => `<span>${esc(a.titel)}</span>`).join('')}</div>`) : '') + quellen(t.quellen),
-    `<p class="wann" data-lies="${esc(wannText(t))}">${esc(wannText(t))}${t.ungefaehr ? '' : abstand(t.datum) >= 0 ? `<br>${inTagen(t.datum)}` : '<br>Schon vorbei'}</p>`]; }
+    `${grundZeile(t)}<p class="wann" data-lies="${esc(wannText(t))}">${esc(wannText(t))}${t.ungefaehr ? '' : abstand(t.datum) >= 0 ? `<br>${inTagen(t.datum)}` : '<br>Schon vorbei'}</p>`]; }
   if (a) {
     const termine = D.termine.filter(x => trifft(x, a) && abstand(x.datum) >= 0).sort((x, y) => weite(x) - weite(y) || (x.datum > y.datum ? 1 : -1)).slice(0, 4).sort((x, y) => x.datum > y.datum ? 1 : -1);
     const zeile = (x, d) => `<a href="#${esc(x.id)}"><small>${d}</small><b>${esc(x.titel)}</b></a>`;
