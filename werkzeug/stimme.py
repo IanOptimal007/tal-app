@@ -36,10 +36,11 @@ def sprich(t):
     return t if re.search(r'[.!?:]$', t) else t + '.'
 def texte():
     d = json.load(open(os.path.join(W, 'inhalt.json'), encoding='utf-8')); T = json.load(open(os.path.join(W, 'werkzeug', 'fest.json'), encoding='utf-8'))
+    T.append(f"Der letzte Stand ist vom {datum(d['stand'])[:-5]}.")
     for n in d['nachrichten']: T += [n[k] for k in ('titel', 'kurz', 'passiert', 'bedeutet')] + list(n['fuer'].values()) + list((n.get('themen') or {}).values()) + [datum_jahr(n['datum'], d['stand'])]
     for t in d['termine']:
         import datetime as dt
-        T += [t[k] for k in ('titel', 'worum', 'gut', 'wenigerGut')]
+        T += [t[k] for k in ('titel', 'heute', 'zeile', 'worum', 'gut', 'wenigerGut')]
         for tag in {datum(t['datum']), datum_jahr(t['datum'], t['datum'])}:   # mit und ohne Jahr, je nachdem, wann jemand liest
             T.append((t.get('ungefaehr') or f"{TAGE[dt.date.fromisoformat(t['datum']).weekday()]}, {tag}" + (f", {t['uhrzeit']}" if t.get('uhrzeit') else '')) + (' (nicht bestätigt)' if t.get('unbestaetigt') else ''))
     for g in d.get('geaendert') or []: T += [g['vorher'], g['jetzt'], g['warum']]

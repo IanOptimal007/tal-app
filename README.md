@@ -38,7 +38,15 @@ Die App ist eine eigenständige Kopie der Seite in mein-depot. Die wird von hier
 - `kurz` ist genau ein Satz. Es steht auf der Karte. Die Seite zeigt `passiert`, `bedeutet`, die Sätze zu den eigenen Anlagen und `quellen`. Es gibt nur eine Länge.
 - `fuer` nennt je betroffener Anlage einen eigenen Satz: `"a-nvidia": "…"`. Man sieht nur die Sätze zu den eigenen Anlagen, jeder denselben Text.
 - `themen` gilt für alle Anlagen mit diesem Thema: `"chips": "…"`. `g-welt`, `g-zins` und so weiter meint eine ganze Gruppe. So reicht ein Satz für viele Anlagen. Ein eigener Satz unter `fuer` geht vor.
-- `gewicht`: 3 sehr wichtig, 2 wichtig, 1 Randnotiz. `neuAb` ist das Datum, ab dem eine Nachricht in dieser Ausgabe als neu gilt. Neues zu den eigenen Anlagen lässt die Lampe oben rechts pulsieren und steht dort, bis es gelesen ist. Danach zeigt sie den Fakt des Tages. Ist nichts Neues mit Gewicht 2 oder 3 dabei, steht oben „Heute nichts Wichtiges“.
+- `gewicht`: 3 sehr wichtig, 2 wichtig, 1 Randnotiz. `neuAb` ist das Datum, ab dem eine Nachricht in dieser Ausgabe als neu gilt. Neues zu den eigenen Anlagen lässt die Lampe oben rechts pulsieren und steht dort, bis es gelesen ist. Danach zeigt sie den Fakt des Tages.
+
+### Tagesstatus auf der Startseite
+
+- Ganz oben steht, ob sich das Lesen heute lohnt, passend zu den eigenen Anlagen. Er sagt nie, was man mit seinem Geld tun soll. Keine Ampelfarben, nur ein Zeichen in Petrol.
+- „Heute wichtig“: neue Nachricht mit Gewicht 3 oder ein heutiger Termin mit `wichtig`. „Gut zu wissen“: neue Nachricht mit Gewicht 2 oder ein anderer heutiger Termin. „Heute ist es ruhig“: nichts davon. Die Karte darunter führt direkt hin und steht dann nicht noch einmal in der Liste.
+- Neu ist, was ab `neuAb` datiert ist. Deshalb `stand` und `neuAb` bei jeder Ausgabe anpassen, sonst stimmt der Status nicht.
+- Ist `stand` älter als gestern, steht „Noch nichts Neues“ mit dem Datum da, nie „ruhig“. Heutige Termine mit festem Tag zählen trotzdem.
+- Wer die Karte geöffnet hat, sieht „Das hast du schon gelesen“ (`talapp-gelesen`). Der Code steht in `status()` in `app.js`.
 
 ### Anlagen und Termine
 

@@ -74,7 +74,7 @@ const Extra = (() => {
   document.addEventListener('click', ev => {
     const b = ev.target.closest('.vorlesen'); if (!b) return;
     const war = knopf === b; stopp(); if (war) return;
-    const alle_ = absaetze(b.closest('#detail, .tafel, #heute-karte')), da = liste ? alle_.filter(x => liste.has(x.s)) : [];
+    const alle_ = absaetze(b.closest('#detail, .tafel, #status')), da = liste ? alle_.filter(x => liste.has(x.s)) : [];
     knopf = b; b.classList.add('an'); b.querySelector('span').textContent = 'Stopp';
     if (da.length && da.length === alle_.length) { reihe = da; weiter(); } else geraet(b, alle_);
   });

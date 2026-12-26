@@ -291,8 +291,8 @@ dl{margin:10px 0 12px;display:grid;gap:4px}dl div{display:grid;grid-template-col
 @keyframes drehen{0%,18%{transform:rotate(90deg)}52%,86%{transform:none}100%{transform:rotate(90deg)}}
 @media (prefers-reduced-motion:reduce){#quer svg{animation:none}}
 /* ---------- Vorlesen: der gelesene Absatz ist leicht hervorgehoben ---------- */
-#detail p,#detail li,#detail h1,#detail h2,.tafel p,.tafel h2,.tafel h3{transition:opacity .4s}
-#detail:has(.liest) :is(p,li>b,li>span,h2,dd,dt):not(.liest),.tafel:has(.liest) :is(p,h3):not(.liest,.art){opacity:.5}
+#detail p,#detail li,#detail h1,#detail h2,.tafel p,.tafel h2,.tafel h3,#status :is(h2,p,h3){transition:opacity .4s}
+#detail:has(.liest) :is(p,li>b,li>span,h2,dd,dt):not(.liest),.tafel:has(.liest) :is(p,h3):not(.liest,.art),#status:has(.liest) :is(h2,p,h3):not(.liest){opacity:.5}
 #detail:has(.liest) .liest,.tafel:has(.liest) .liest{opacity:1}
 /* ---------- Geöffnete Seite am Handy: die ganze Seite scrollt ---------- */
 .voll #main{display:none}
@@ -361,7 +361,12 @@ html:not(.breit) #detail>.zurueck{top:12px}
 .wahl .fehlt{margin-top:18px;color:var(--ink);font-weight:500}
 .wahl .hinweis{margin-top:26px;padding:18px 20px;border-radius:22px;background:var(--flaeche);color:var(--grau)}.wahl .hinweis b{font-size:1.0625rem;color:var(--ink)}.wahl .hinweis p{margin-top:2px;line-height:1.42}
 /* ---------- Heute: Lage, Nachrichten ---------- */
-.sheet .lagesatz{font-size:1.625rem;line-height:1.2;letter-spacing:-.022em;text-wrap:pretty}
+.stufe{display:flex;align-items:center;gap:12px}
+.stufe svg{flex:none;width:34px;padding:3px;border-radius:50%;background:var(--petrol);fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.sheet .stufe h2{font-size:1.75rem;line-height:1.15;letter-spacing:-.025em}
+#status>p{margin-top:4px;color:var(--grau);text-wrap:pretty}.stufe+p{margin-top:10px!important}
+.ziel{margin-top:18px}.mehrlesen{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:600}
+.mehrlesen::after{content:"";width:8px;height:8px;border:solid;border-width:2px 2px 0 0;transform:rotate(45deg)}
 .ki{display:inline-flex;align-items:center;gap:7px;min-height:44px;margin-top:6px;color:var(--petrol);font-size:.9375rem;font-weight:600;text-decoration:none}
 .ki svg{flex:none;width:21px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round}
 .ki span{text-decoration:underline;text-decoration-color:rgba(23,50,61,.28);text-underline-offset:4px}
@@ -383,7 +388,12 @@ html:not(.breit) #detail>.zurueck{top:12px}
 .box .chips{margin-top:8px}.paar+.paar{margin-top:10px}
 .mehrfach small{display:block;font-size:1rem;color:var(--grau)}.mehrfach .chips span{padding:5px 13px;font-size:.9375rem;color:var(--ink)}
 .breit .verweise a:hover b,.breit .ki:hover{text-decoration:underline;text-underline-offset:4px}
-.breit .sheet .lagesatz{font-size:1.5rem}
+.breit .stufe{display:flex;align-items:center;gap:12px}
+.stufe svg{flex:none;width:34px;padding:3px;border-radius:50%;background:var(--petrol);fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.sheet .stufe h2{font-size:1.75rem;line-height:1.15;letter-spacing:-.025em}
+#status>p{margin-top:4px;color:var(--grau);text-wrap:pretty}.stufe+p{margin-top:10px!important}
+.ziel{margin-top:18px}.mehrlesen{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:600}
+.mehrlesen::after{content:"";width:8px;height:8px;border:solid;border-width:2px 2px 0 0;transform:rotate(45deg)}
 .tagebuch h2{font-size:1.4rem;letter-spacing:-.015em}
 h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
 @media(max-width:340px){h1,h2,h3{hyphens:auto}}

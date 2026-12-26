@@ -86,7 +86,7 @@ function landschaft() {
   const zeit = zeitJetzt(), lage = lageJetzt(), fest = besonders();
   const weit = breit() && b.weit, name = `${zeit}-${lage}`, pfad = `${weit || b.ordner}/${name}.jpg`, h = b.himmel[name];
   $('gruss').textContent = fest?.gruss || GRUSS[zeit];
-  $('lage').textContent = fest?.ueberschrift ? fest.ueberschrift : !frisch() ? 'Schön, dass du da bist.' : D.heute.ueberschrift;
+  ueberschrift();
   Wetter.opt = { schnee: !!j.schnee, sturm: lage === 'bewegt', nacht: zeit === 'nacht', rauch: b.rauch, breit: !!weit, dorf: b.dorf };
   Himmelszeit = { zeit, klar: lage !== 'bewegt', breit: !!weit, schlitten: !!fest?.schlitten && (zeit === 'abend' || zeit === 'nacht') };
   $('luft').style.setProperty('--maske', b.himmelmaske ? `url("${new URL((weit || b.ordner) + '/' + b.himmelmaske, document.baseURI)}")` : 'none');
@@ -393,11 +393,11 @@ const reihe = l => l.length < 2 ? l[0] || '' : l.slice(0, -1).join(', ') + ' und
 
 /* Ein Satz zur Lage der eigenen Anlagen. Er zählt nur zusammen, was bei den Anlagen steht, und wertet nichts */
 function lageSatz(g) {
-  const los = g.filter(a => a.vielLos), gross = t => t.replace(/^./, c => c.toUpperCase()), wann = frisch() ? 'zuletzt' : `bis zum ${datum(D.stand)}`;
-  if (!los.length) return g.length === 1 ? `${gross(g[0].bei)} war es ${wann} ruhig.` : `Bei deinen Anlagen war es ${wann} ruhig.`;
-  if (los.length === g.length && g.length > 1) return `Bei all deinen Anlagen war ${wann} viel los.`;
-  if (los.length > 3) return `Bei ${los.length} deiner ${g.length} Anlagen war ${wann} viel los.`;
-  return `${gross(reihe(los.map(a => a.bei)))} war ${wann} viel los${los.length < g.length ? ', sonst war es ruhig' : ''}.`;
+  const los = g.filter(a => a.vielLos), gross = t => t.replace(/^./, c => c.toUpperCase());
+  if (!los.length) return g.length === 1 ? `${gross(g[0].bei)} war es zuletzt ruhig.` : 'Bei deinen Anlagen war es zuletzt ruhig.';
+  if (los.length === g.length && g.length > 1) return 'Bei all deinen Anlagen war zuletzt viel los.';
+  if (los.length > 3) return `Bei ${los.length} deiner ${g.length} Anlagen war zuletzt viel los.`;
+  return `${gross(reihe(los.map(a => a.bei)))} war zuletzt viel los${los.length < g.length ? ', sonst war es ruhig' : ''}.`;
 }
 /* Reihenfolge: erst Neues, dann nach Gewicht, bei Gleichstand das, was genau zu einzelnen Anlagen gehört, dann das Datum */
 const neuDrin = n => n.datum >= D.neuAb && n.gewicht > 1;
@@ -406,12 +406,47 @@ const frisch = () => -abstand(D.stand) <= 1;       // abends geschrieben, am nä
 const ZEIGE = 3;
 let mehrNews = false;
 const newsKarte = n => `<a class="karte news" href="#${esc(n.id)}"><small>${datum(n.datum)}</small><h3>${esc(n.titel)}</h3><p>${esc(n.kurz)}</p><span class="trifft">${(m => esc(m.length > 3 ? `${m.slice(0, 2).map(a => a.titel).join(', ')} und ${m.length - 2} weitere` : reihe(m.map(a => a.titel))))(meine(n))}</span></a>`;
+
+/* ---------- Tagesstatus ---------- */
+/* Sagt nur, ob sich das Lesen heute lohnt, nie, was man mit seinem Geld tun soll.
+   Stufe 3 Wichtig, 2 Gut zu wissen, 1 Ruhig, 0 kein frischer Stand. Zuerst zählt der heutige Termin, dann die oberste neue Nachricht.
+   Ohne frische Nachrichten steht nie „Ruhig“ da. Termine gelten auch dann, ihr Datum steht fest. */
+const heuteDran = () => kommende().filter(t => abstand(t.datum) === 0 && !t.ungefaehr);
+const schluessel = x => `${x.id} ${x.datum}`;    // mit Datum, damit eine wiederverwendete Kennung wieder als ungelesen gilt
+function gelesen(x) {
+  const da = [...D.nachrichten, ...D.termine].map(schluessel);
+  Speicher.merke('gelesen', [...new Set([...Speicher.liste('gelesen').filter(k => da.includes(k)), schluessel(x)])]);
+}
+function status() {
+  const g = Speicher.liste('gelesen'), lies = x => g.includes(schluessel(x));
+  const alle = [...heuteDran().map(x => ({ x, termin: true, stufe: x.wichtig ? 3 : 2 })), ...(frisch() ? nachrichten().filter(neuDrin).map(x => ({ x, stufe: x.gewicht })) : [])];
+  const hoch = alle.filter(e => e.stufe === 3), e = hoch.find(e => !lies(e.x)) || hoch[0] || alle[0];
+  return e ? { ...e, fertig: lies(e.x) } : { stufe: frisch() ? 1 : 0 };
+}
+const ZEICHEN = { 3: '<path d="M12 6.5v7M12 17.200v.1"/>', 2: '<path d="M12 11v6.500M12 7v.1"/>', 1: '<path d="M7 12.500l3.500 3.500L17 8.500"/>', 0: '<path d="M12 7v5.200l3.300 2"/>' };
+function zeichneStatus() {
+  const z = $('status'); if (!z) return;
+  const s = status(), { x } = s, g = D.anlagen.filter(a => auswahl().includes(a.id));
+  const titel = { 3: 'Heute wichtig.', 2: 'Gut zu wissen.', 1: 'Heute ist es ruhig.', 0: 'Noch nichts Neues.' }[s.stufe];
+  const saetze = s.fertig ? ['Das hast du schon gelesen. Mehr brauchst du heute nicht.'] : { 3: ['Nimm dir heute kurz Zeit zum Lesen.'], 2: ['Lies es, wenn du eine Minute hast.'],
+    1: ['Du brauchst heute nichts zu lesen.', lageSatz(g)], 0: [`Der letzte Stand ist vom ${datum(D.stand)}.`, 'Ob heute etwas wichtig ist, steht hier, sobald neue Nachrichten geprüft sind.'] }[s.stufe];
+  z.innerHTML = `<div class="stufe"><svg viewBox="0 0 24 24" aria-hidden="true">${ZEICHEN[s.fertig ? 1 : s.stufe]}</svg><h2 id="heute-titel" tabindex="-1">${titel}</h2></div>${saetze.map(p).join('')}
+    ${x ? `<a class="karte dunkel ziel" href="#${esc(x.id)}"><h3>${esc(s.termin ? x.heute : x.titel)}</h3><p>${esc(s.termin ? x.zeile : x.kurz)}</p><span class="mehrlesen">${s.fertig ? 'Noch einmal lesen' : s.termin ? 'Zum Termin' : 'Zur Nachricht'}</span></a>` : ''}
+    <div class="leistung">${Extra.knopf}<a class="ki klein" href="#w-ki">Mit KI gemacht</a></div>`;
+  $('dran').innerHTML = heuteDran().filter(t => t !== x).map(t => `<a class="karte heutedran" href="#${esc(t.id)}"><h3>${esc(t.heute)}</h3><p>${esc(t.zeile)}</p></a>`).join('');
+  ueberschrift(); zeichneNachrichten();
+}
+/* Über dem Tal steht nie etwas von Ruhe, wenn darunter etwas zum Lesen wartet */
+function ueberschrift() {
+  const fest = besonders();
+  $('lage').textContent = fest?.ueberschrift || (!frisch() || (D.tageslage === 'ruhig' && status().stufe > 1) ? 'Schön, dass du da bist.' : D.heute.ueberschrift);
+}
 function zeichneNachrichten() {
   const z = $('news'); if (!z) return;
-  const alle = nachrichten(), neu = alle.some(neuDrin), rest = alle.length - ZEIGE;
-  const [t, x] = !alle.length ? ['Heute nichts Wichtiges', 'Zu deinen Anlagen gibt es gerade keine Nachricht mit guter Quelle.']
-    : !frisch() ? ['Das war zuletzt wichtig', `Die Nachrichten sind vom ${datum(D.stand)}. Neue kommen, sobald sie geprüft sind.`]
-    : neu ? ['Das Wichtigste zu deinen Anlagen', ''] : ['Heute nichts Wichtiges', 'Das war in den Tagen davor.'];
+  const s = status(), alle = nachrichten().filter(n => n !== s.x), rest = alle.length - ZEIGE;   // was oben im Status steht, kommt hier nicht noch einmal
+  z.hidden = !alle.length;
+  const t = !frisch() ? 'Das war zuletzt wichtig' : alle.some(n => n.datum >= D.neuAb) ? 'Mehr zu deinen Anlagen' : 'Das war in den Tagen davor';
+  const x = !frisch() && s.stufe ? `Die Nachrichten sind vom ${datum(D.stand)}. Neue kommen, sobald sie geprüft sind.` : '';
   z.innerHTML = `<h2>${t}</h2>${x ? `<p>${x}</p>` : ''}<div class="liste">${alle.slice(0, mehrNews ? 99 : ZEIGE).map(newsKarte).join('')}</div>${rest > 0 && !mehrNews ? `<button type="button" class="aendern" id="n-mehr">${rest === 1 ? 'Eine weitere Nachricht' : `${rest} weitere Nachrichten`}</button>` : ''}`;
   if ($('n-mehr')) $('n-mehr').onclick = () => {
     mehrNews = true; zeichneNachrichten(); const k = [...z.querySelectorAll('.karte')].slice(ZEIGE); k[0]?.focus({ preventScroll: true });
@@ -420,12 +455,11 @@ function zeichneNachrichten() {
 }
 
 function zeichne() {
-  const gewaehlt = auswahl(), g = D.anlagen.filter(a => gewaehlt.includes(a.id)), k = kommende(), dran = k.filter(t => abstand(t.datum) === 0 && !t.ungefaehr);
+  const gewaehlt = auswahl(), g = D.anlagen.filter(a => gewaehlt.includes(a.id)), k = kommende();
   $('heute-karte').innerHTML = !gewaehlt.length ? `<h2 id="heute-titel" tabindex="-1">Welche Anlagen hast du?</h2>${Wahl.html()}${kiHinweis}<p class="schluss" id="schluss" hidden></p>`
-    : `<h2 id="heute-titel" class="lagesatz" tabindex="-1">${esc(lageSatz(g))}</h2>${kiHinweis}
-    ${dran.map(t => `<a class="karte dunkel heutedran" href="#${esc(t.id)}"><h3>${esc(t.heute)}</h3><p>Tippe hier, dort steht mehr dazu.</p></a>`).join('')}
+    : `<section id="status" aria-label="Status für heute"></section><div id="dran"></div>
     <section id="news" aria-label="Nachrichten"></section>${stand()}<p class="schluss" id="schluss">${schluss()}</p>`;
-  zeichneNachrichten();
+  if (gewaehlt.length) zeichneStatus(); else ueberschrift();
   $('gleich').innerHTML = k[0] ? `<a href="#${esc(k[0].id)}"><small>Als Nächstes</small><b>${k[0].ungefaehr ? esc(k[0].ungefaehr) : `${datum(k[0].datum)}, ${inTagen(k[0].datum).replace(/^./, c => c.toLowerCase())}`}</b><span>${esc(k[0].titel)}</span></a>` : '';
 
   const gross = k[0], hinweis = t => t.unbestaetigt ? marke('Noch offen') : t.wichtig ? marke('Wichtig') : '';
@@ -559,6 +593,7 @@ function oeffne(id, inhalt) {
 function zu() {
   if (!offen) return;
   Voll.aus();
+  zeichneStatus();                      // erst beim Schließen, damit sich neben der offenen Seite nichts verschiebt
   const d = $('detail'), id = offen; offen = null; rollt(); hintergrund(false); Extra.stopp(); document.querySelectorAll('.karte.offen').forEach(k => k.classList.remove('offen'));
   const ende = () => { if (!offen) { d.hidden = true; d.innerHTML = ''; } };
   document.querySelector(`#v-${tab} a[href="#${CSS.escape(id)}"]`)?.focus({ preventScroll: true });
@@ -583,6 +618,7 @@ function zeige(neu) {
   $('pill').style.transform = `translateX(${i * 100}%)`;
   document.querySelectorAll('#nav a').forEach((a, n) => n === i ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   if (neu === tab && !$('v-' + neu).hidden) return;
+  Extra.stopp();
   const richtung = i > TABS.indexOf(tab) ? 1 : -1;
   merke[tab] = Voll.an ? Voll.start : scrollY; tab = neu; rollt();
   for (const t of TABS) $('v-' + t).hidden = t !== neu && !(breit() && t === 'heute');
@@ -607,6 +643,7 @@ function weg() {
     if (offen === h) return;
     if (!offen || inhalt[0] !== tab) zeige(inhalt[0]);
     oeffne(h, inhalt); const n = D.nachrichten.find(x => x.id === h); if (n) gesehen([n]);
+    const x = n || D.termine.find(x => x.id === h && abstand(x.datum) === 0); if (x) gelesen(x);
   } else { zu(); zeige(TABS.includes(h) ? h : 'heute'); }
 }
 addEventListener('hashchange', weg);
