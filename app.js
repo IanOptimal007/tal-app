@@ -500,10 +500,31 @@ const quellen = q => q?.length ? `<div class="quellen">${q.length > 1 ? 'Quellen
 
 /* Eine Nachricht: für alle gleich, dazu je eigener Anlage ein Satz */
 function nachricht(n) {
-  const m = meine(n);
-  return block('Was ist passiert?', n.passiert) + block('Was bedeutet das?', n.bedeutet)
-    + (m.length ? `<div class="block box meins"><h2>Für deine Anlagen</h2>${m.map(a => `<div><h3>${esc(a.titel)}</h3>${p(satzFuer(n, a))}</div>`).join('')}</div>` : '<div class="block box"><p>Diese Nachricht betrifft keine der Anlagen, die du ausgewählt hast.</p></div>')
+  const k = kette(n), m = meine(n).filter(a => !k.drin.includes(a));   // was in der Kette steht, kommt nicht noch einmal
+  return block('Was ist passiert?', n.passiert) + block('Was bedeutet das?', n.bedeutet) + k.html
+    + (k.html && !m.length ? '' : m.length ? `<div class="block box meins"><h2>Für deine Anlagen</h2>${m.map(a => `<div><h3>${esc(a.titel)}</h3>${p(satzFuer(n, a))}</div>`).join('')}</div>` : '<div class="block box"><p>Diese Nachricht betrifft keine der Anlagen, die du ausgewählt hast.</p></div>')
     + haengtDran(n) + quellen(n.quellen);
+}
+/* Kettenreaktion: wie eins zum anderen führt, von der Nachricht bis zu den eigenen Anlagen. Gezeigt werden nur Wege, die dort ankommen.
+   Teilt sich ein Weg, beginnt der nächste noch einmal bei der Stelle, an der er abzweigt */
+function kette(n) {
+  const k = n.kette || [], ort = a => (k.find(s => s.fuer?.includes(a.id)) || (nennt(n, a.id) ? null : k.find(s => s.fuer?.includes(thema(n, a)))))?.id;
+  const drin = meine(n).filter(ort), von = s => drin.filter(a => ort(a) === s.id), folgt = s => k.filter(x => x.nach === s.id);
+  if (!drin.length) return { html: '', drin };
+  const zeigt = s => von(s).length > 0 || folgt(s).some(zeigt), offen = drin.length < 4 ? 'open' : '';
+  const schritt = s => {
+    const m = von(s), kopf = `<h3>${esc(s.titel)}</h3>`;
+    return `<div class="schritt${m.length ? ' dein' : ''}">${s.weil ? `<p class="weil">${esc(s.weil)}</p>` : ''}${s.mehr ? `<details class="auf-t"><summary>${kopf}</summary>${p(s.mehr)}</details>` : kopf}${
+      m.map(a => `<details class="auf-t anlage" ${offen}><summary><h3>${esc(a.titel)}</h3></summary>${p(satzFuer(n, a))}</details>`).join('')}</div>`;
+  };
+  const wege = [[k[0]]];
+  for (const w of wege) for (let s = w[0]; s;) {   // wege wächst dabei: Abzweigungen kommen direkt dahinter, die späteste zuerst
+    // Ein Schritt ohne eigene Anlagen am Ende (weder fuer noch Folgen) schließt den Weg ab, wenn davor eigene stehen
+    const l = folgt(s).filter(x => zeigt(x) || (von(s).length && !x.fuer && !folgt(x).length));
+    if (w.length === 1 && w.ab) { w.push(w.ab); s = w.ab; continue; }
+    wege.splice(wege.indexOf(w) + 1, 0, ...l.slice(1).map(x => Object.assign([s], { ab: x }))); if (l[0]) w.push(l[0]); s = l[0];
+  }
+  return { drin, html: `<div class="block box kette"><h2>So hängt es zusammen</h2>${wege.map(w => `<div class="weg">${w.map((s, i) => w.ab && !i ? `<div class="schritt ab"><h3>${esc(s.titel)}</h3></div>` : schritt(s)).join('')}</div>`).join('')}</div>` };
 }
 /* Zusammenhänge: Firmen mit eigenem Satz zu dieser Nachricht, die man nicht ausgewählt hat. Höchstens drei */
 function haengtDran(n) {

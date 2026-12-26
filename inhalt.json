@@ -55,11 +55,127 @@
     {
      "name": "24/7 Wall St., 22. Dezember (Englisch)",
      "url": "https://247wallst.com/investing/2026/12/23/nvidia-fell-4-6-and-amd-dropped-5-8-should-investors-buy-the-ai-chip-sell-off-heading-into-2027/"
+    },
+    {
+     "name": "Anadolu, 22. Dezember (Englisch)",
+     "url": "https://aa.com.tr/en/economy/chip-stocks-tumble-as-us-congress-approves-sweeping-export-restrictions/4167590"
+    },
+    {
+     "name": "FinanceFeeds zu TSMC",
+     "url": "https://financefeeds.com/de/tsmc-aktie-fallt-taiex-chip-exportgesetz/"
+    },
+    {
+     "name": "MSCI, Zahl der Firmen (Englisch, PDF)",
+     "url": "https://www.msci.com/documents/10199/255599/msci-world-index.pdf"
+    },
+    {
+     "name": "Spectrum News zu seltenen Erden (Englisch)",
+     "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/23/us-china-trade-truce-july-2027"
     }
    ],
    "themen": {
     "chips": "Das Gesetz trifft die Chipbranche direkt. Wie stark eine Firma betroffen ist, hängt davon ab, was sie nach China verkauft."
-   }
+   },
+   "kette": [
+    {
+     "id": "start",
+     "titel": "Neues Chip-Gesetz in den USA"
+    },
+    {
+     "id": "verkauf",
+     "nach": "start",
+     "weil": "Die stärksten KI-Chips dürften dann nicht mehr an Firmen in China gehen.",
+     "titel": "Chipfirmen könnten weniger verkaufen",
+     "mehr": "Wie viel weniger, ist offen. Trump sagt, dass viele Einzelheiten beim Präsidenten liegen. Für ältere Chips bleibt eine Erlaubnis möglich."
+    },
+    {
+     "id": "firmen",
+     "nach": "verkauf",
+     "weil": "Nach der Abstimmung im Parlament fielen viele Aktien von Chipfirmen.",
+     "titel": "Nvidia und andere Chipfirmen",
+     "mehr": "Am 22. Dezember fiel Nvidia um 4,6 Prozent, AMD um 5,8 Prozent und Broadcom um 2,7 Prozent, jeweils verglichen mit dem Vortag.",
+     "fuer": [
+      "a-nvidia",
+      "a-amd",
+      "a-broadcom",
+      "chips"
+     ]
+    },
+    {
+     "id": "etf",
+     "nach": "firmen",
+     "weil": "Einige dieser Firmen gehören zu den größten in weltweiten und amerikanischen ETFs.",
+     "titel": "Große ETFs",
+     "fuer": [
+      "a-world",
+      "a-allworld",
+      "a-acwi",
+      "a-sp500"
+     ]
+    },
+    {
+     "id": "rest",
+     "nach": "etf",
+     "weil": "Die meisten anderen Firmen darin bauen keine Chips.",
+     "titel": "Im ETF kommt nur ein Teil davon an",
+     "mehr": "Im MSCI World zum Beispiel stecken rund 1.250 Firmen. Fällt eine davon, bewegt das den ETF nur ein Stück. Wie viel, hängt davon ab, wie groß sie darin ist."
+    },
+    {
+     "id": "technik",
+     "nach": "firmen",
+     "weil": "In manchen ETFs haben Technik und Chips besonders viel Gewicht.",
+     "titel": "ETFs mit viel Technik",
+     "fuer": [
+      "a-nasdaq",
+      "a-halbleiter",
+      "a-kietf",
+      "a-tech"
+     ]
+    },
+    {
+     "id": "tsmc",
+     "nach": "verkauf",
+     "weil": "Viele Chips werden in Taiwan hergestellt, zum Beispiel die von Nvidia.",
+     "titel": "Der Chiphersteller TSMC",
+     "mehr": "TSMC fiel am 23. Dezember um 3,7 Prozent, verglichen mit dem Vortag. Ein Bericht nennt das Gesetz als Grund. Was es die Firma kostet, ist noch nicht bekannt.",
+     "fuer": [
+      "a-tsmc",
+      "a-em"
+     ]
+    },
+    {
+     "id": "maschinen",
+     "nach": "start",
+     "weil": "Das Gesetz betrifft auch die Maschinen, mit denen Chips entstehen.",
+     "titel": "Chipmaschinen aus Europa",
+     "mehr": "Die USA wollen, dass auch Länder wie die Niederlande strengere Regeln für den Verkauf nach China einführen. Dort sitzt ASML.",
+     "fuer": [
+      "a-asml",
+      "a-europa"
+     ]
+    },
+    {
+     "id": "miete",
+     "nach": "start",
+     "weil": "Starke Chips kann man nicht nur kaufen, sondern auch über das Internet mieten.",
+     "titel": "Vermieter von Rechenleistung",
+     "fuer": [
+      "a-amazon",
+      "a-microsoft",
+      "a-alphabet"
+     ]
+    },
+    {
+     "id": "antwort",
+     "nach": "start",
+     "weil": "China hat Gegenmaßnahmen angekündigt.",
+     "titel": "China könnte weniger seltene Erden liefern",
+     "mehr": "Seltene Erden sind Metalle, die zum Beispiel in Elektroautos stecken. Laut einem Bericht denkt China sogar über ein Verbot der Ausfuhr nach. Ob es so kommt, ist offen.",
+     "fuer": [
+      "a-dax"
+     ]
+    }
+   ]
   },
   {
    "id": "n-china",
@@ -104,7 +220,71 @@
     "china": "China ist Teil der Abmachung. Für Firmen von dort bleiben die Zölle beim Handel mit den USA vorerst gleich.",
     "g-welt": "In diesem ETF stecken viele Firmen, die in die ganze Welt verkaufen. Für sie bleiben die Abgaben vorerst gleich.",
     "auto": "Autofirmen verkaufen und kaufen weltweit ein. Ein Streit zwischen den USA und China trifft sie oft mit. Hier bleiben die Abgaben vorerst gleich."
-   }
+   },
+   "kette": [
+    {
+     "id": "start",
+     "titel": "Handelsfrieden verlängert"
+    },
+    {
+     "id": "zoll",
+     "nach": "start",
+     "weil": "Ohne die Verlängerung wäre die Pause am 10. Januar zu Ende gegangen.",
+     "titel": "Vorerst keine neuen hohen Zölle",
+     "mehr": "Im Streit von 2025 stiegen die Zölle der USA auf Waren aus China zeitweise auf bis zu 145 Prozent."
+    },
+    {
+     "id": "firmen",
+     "nach": "zoll",
+     "weil": "Wer in beiden Ländern kauft oder verkauft, zahlt vorerst nicht mehr als bisher.",
+     "titel": "Firmen mit Geschäft in beiden Ländern",
+     "fuer": [
+      "a-apple",
+      "a-tesla",
+      "a-amazon",
+      "china"
+     ]
+    },
+    {
+     "id": "etf",
+     "nach": "firmen",
+     "weil": "Viele solcher Firmen stecken in großen ETFs.",
+     "titel": "ETFs mit Firmen aus vielen Ländern",
+     "fuer": [
+      "a-world",
+      "a-allworld",
+      "a-acwi",
+      "a-sp500",
+      "a-nasdaq",
+      "a-em",
+      "a-multi",
+      "a-dividende",
+      "g-welt"
+     ]
+    },
+    {
+     "id": "europa",
+     "nach": "zoll",
+     "weil": "Ein Streit zwischen den USA und China trifft oft auch andere Länder.",
+     "titel": "Firmen aus Europa",
+     "fuer": [
+      "a-dax",
+      "a-europa",
+      "a-eurostoxx",
+      "auto"
+     ]
+    },
+    {
+     "id": "chips",
+     "nach": "start",
+     "weil": "Für starke Chips haben die USA eigene Regeln.",
+     "titel": "Bei Chips geht der Streit weiter",
+     "mehr": "Das Parlament der USA hat trotz der Pause strengere Regeln für Chips beschlossen. China hat Gegenmaßnahmen angekündigt.",
+     "fuer": [
+      "a-nvidia"
+     ]
+    }
+   ]
   },
   {
    "id": "n-note",

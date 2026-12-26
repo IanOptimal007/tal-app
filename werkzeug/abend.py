@@ -7,7 +7,7 @@ python3 werkzeug/abend.py einbauen neu.json            baut die Änderungen ein,
 `einbauen` geht immer von der zuletzt veröffentlichten Fassung aus (git HEAD). Man kann neu.json also verbessern und es noch einmal starten.
 Aufbau von neu.json, alles außer `ueberschrift` und `tageslage` darf fehlen:
 {"ueberschrift": "…", "tageslage": "ruhig",
- "nachrichten": [ganze Nachricht wie in inhalt.json], "nachrichten_weg": ["n-…"],
+ "nachrichten": [ganze Nachricht wie in inhalt.json, bei Gewicht 3 mit kette, siehe README], "nachrichten_weg": ["n-…"],
  "termine": [{"id": "t-…", nur die geänderten Felder, bei neuen Terminen alle}], "termine_weg": ["t-…"],
  "geaendert": [{…}], "tagebuch": {"datum", "lage", "satz"},
  "lage": [{"ids": ["a-…", "a-…"], "zeile": "…", "zuletzt": "…", "quellen": [{…}], "vielLos": true}]}
@@ -38,7 +38,7 @@ def lesen(andere=None):
     d, h = zuletzt_online('inhalt.json'), ausgabetag(); A = {a['id']: a for a in lies(os.path.join(W, 'anlagen.json'))['anlagen']}
     print(f'AUSGABE FÜR {WT[h.weekday()]}, {h}. Letzter Stand: {d["stand"]}' + (' (schon von heute!)' if d['stand'] == str(h) else ''))
     print('\nNACHRICHTEN (id | Datum | Gewicht | Titel | Satz)')
-    for n in d['nachrichten']: print(' ', n['id'], '|', n['datum'], '|', n['gewicht'], '|', n['titel'], '|', n['kurz'], '| fällt heute weg' if tage(n['datum'], h) > BLEIBT[n['gewicht']] else '')
+    for n in d['nachrichten']: print(' ', n['id'], '|', n['datum'], '|', n['gewicht'], '|', n['titel'], '|', n['kurz'], '| fällt heute weg' if tage(n['datum'], h) > BLEIBT[n['gewicht']] else '', '| ohne kette' if n['gewicht'] == 3 and not n.get('kette') else '')
     t = sorted(d['termine'], key=lambda x: x['datum'])
     print('\nTERMINE, die jetzt fällig sind: Ergebnis suchen und den nächsten Termin eintragen')
     for x in t:

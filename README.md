@@ -52,6 +52,10 @@ Dafür gibt es `werkzeug/abend.py`. Niemand muss dabei die ganze `inhalt.json` l
 - `kurz` ist genau ein Satz. Es steht auf der Karte. Die Seite zeigt `passiert`, `bedeutet`, die Sätze zu den eigenen Anlagen und `quellen`. Es gibt nur eine Länge.
 - `fuer` nennt je betroffener Anlage einen eigenen Satz: `"a-nvidia": "…"`. Man sieht nur die Sätze zu den eigenen Anlagen, jeder denselben Text.
 - `themen` gilt für alle Anlagen mit diesem Thema: `"chips": "…"`. `g-welt`, `g-zins` und so weiter meint eine ganze Gruppe. So reicht ein Satz für viele Anlagen. Ein eigener Satz unter `fuer` geht vor.
+- `kette` zeigt bei Gewicht 3, wie eins zum anderen führt, von der Nachricht bis zu den eigenen Anlagen („So hängt es zusammen“). Es ist eine Liste von Schritten: `id`, `nach` (der Schritt davor), `weil` (ein Satz, warum das eine zum anderen führt), `titel` (höchstens 45 Zeichen), `mehr` (zum Aufklappen, darf fehlen) und `fuer` (Anlagen oder Themen, die hier ankommen). Beispiel: `n-chips`.
+  - Der erste Schritt hat nur `id` und `titel`. Haben zwei Schritte dasselbe `nach`, teilt sich der Weg. Der wichtigste steht zuerst. Man sieht nur Wege, die zu den eigenen Anlagen führen. Ein letzter Schritt ohne `fuer` schließt den Weg ab („Im ETF kommt nur ein Teil davon an“).
+  - Zu jeder Anlage zeigt die Kette ihren Satz aus `fuer` oder `themen`. `weil` und `mehr` sagen deshalb nicht dasselbe noch einmal. Was in keinem Schritt vorkommt, steht darunter.
+  - Nur belegte Schritte, die Quellen stehen bei der Nachricht. Unsicheres mit „könnte“, nie vorhersagen, wohin ein Kurs geht. Gibt es keine echte Kette, lass sie weg. Meist reichen drei bis sechs Schritte, ohne zusätzliche Suche.
 - `gewicht`: 3 sehr wichtig, 2 wichtig, 1 Randnotiz. `neuAb` ist das Datum, ab dem eine Nachricht in dieser Ausgabe als neu gilt. Es zählt `seit`, ohne `seit` das `datum`. Neues zu den eigenen Anlagen lässt die Lampe oben rechts pulsieren und steht dort, bis es gelesen ist. Danach zeigt sie den Fakt des Tages.
 
 ### Tagesstatus auf der Startseite

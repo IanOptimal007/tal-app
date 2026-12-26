@@ -87,6 +87,21 @@ if d:
         if not isinstance(n['fuer'], dict): fehler(f'{n["id"]}: fuer braucht je Anlage einen eigenen Satz')
         elif any(not str(x).strip() for x in [*n['fuer'].values(), *(n.get('themen') or {}).values()]): fehler(f'{n["id"]}: leerer Satz unter fuer')
         if len(re.findall(r'[.!?](?:\s|$)', re.sub(r'\d\.', '', n['kurz']))) != 1: fehler(f'{n["id"]}: kurz muss genau ein Satz sein')
+        k = n.get('kette') or []; ki = [x.get('id') for x in k]; orte = [i for x in k for i in x.get('fuer') or []]; saetze = {*n['fuer'], *(n.get('themen') or {})}
+        hat = lambda i: i in saetze or any(t in saetze for a in d['anlagen'] if a['id'] == i for t in [*(a.get('themen') or []), 'g-' + a['gruppe']])
+        if n['gewicht'] == 3 and not k: hinweis(f'{n["id"]}: Gewicht 3 ohne kette. Richtig nur, wenn es keine echte Kette gibt')
+        if len(set(ki)) != len(ki) or len(set(orte)) != len(orte): fehler(f'{n["id"]}/kette: Schritt oder Anlage kommt doppelt vor')
+        for j, x in enumerate(k):
+            wo = f'{n["id"]}/kette/{x.get("id")}'; davor = next((y for y in k[:j] if y.get('id') == x.get('nach')), None)
+            if not x.get('id') or not x.get('titel'): fehler(f'{wo}: id oder titel fehlt')
+            if j and (not davor or not x.get('weil')): fehler(f'{wo}: braucht weil und ein nach, das weiter oben steht')
+            if not j and (x.get('nach') or x.get('weil') or x.get('fuer')): fehler(f'{wo}: der erste Schritt ist nur die Nachricht selbst')
+            if j and not x.get('fuer') and not any(y.get('nach') == x.get('id') for y in k) and not (davor or {}).get('fuer'): fehler(f'{wo}: führt zu keiner Anlage')
+            for f, m in (('titel', 45), ('weil', 110), ('mehr', 240)):
+                if len(x.get(f) or '') > m: fehler(f'{wo}: {f} hat {len(x[f])} Zeichen, erlaubt sind {m}')
+            for i in x.get('fuer') or []:
+                if not hat(i): fehler(f'{wo}: zu "{i}" gibt es keinen Satz unter fuer oder themen')
+        for i in saetze - set(orte) if k else []: hinweis(f'{n["id"]}/kette: "{i}" kommt nicht vor und steht deshalb darunter')
     for t in d['termine']: tag(t['datum'], 'termine/' + t['id'])
     if s:
         k = [t for t in d['termine'] if t['datum'] > str(s)]

@@ -37,7 +37,7 @@ def sprich(t):
 def texte():
     d = json.load(open(os.path.join(W, 'inhalt.json'), encoding='utf-8')); T = json.load(open(os.path.join(W, 'werkzeug', 'fest.json'), encoding='utf-8'))
     T.append(f"Der letzte Stand ist vom {datum(d['stand'])[:-5]}.")
-    for n in d['nachrichten']: T += [n[k] for k in ('titel', 'kurz', 'passiert', 'bedeutet')] + list(n['fuer'].values()) + list((n.get('themen') or {}).values()) + [datum_jahr(n['datum'], d['stand'])]
+    for n in d['nachrichten']: T += [n[k] for k in ('titel', 'kurz', 'passiert', 'bedeutet')] + list(n['fuer'].values()) + list((n.get('themen') or {}).values()) + [s.get(k) for s in n.get('kette') or [] for k in ('titel', 'weil', 'mehr')] + [datum_jahr(n['datum'], d['stand'])]
     for t in d['termine']:
         import datetime as dt
         T += [t[k] for k in ('titel', 'heute', 'zeile', 'worum', 'gut', 'wenigerGut')]

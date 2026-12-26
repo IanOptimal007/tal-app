@@ -201,6 +201,24 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}.scene div{transform:none}}
 
+/* ---------- Kettenreaktion auf einer Nachricht ---------- */
+.weg{margin-top:16px}.weg+.weg{margin-top:22px;padding-top:22px;border-top:1px solid var(--linie)}
+.schritt{position:relative;padding-left:32px}
+.schritt::before{content:"";position:absolute;left:6px;top:0;bottom:0;width:2px;background:#c3d2d8}
+.schritt:first-child::before{top:12px}
+.box .schritt h3{position:relative;margin:0;color:var(--ink);font-size:1.0625rem;font-weight:600;line-height:1.4}
+.schritt>h3::before,.schritt>.auf-t:not(.anlage) h3::before{content:"";position:absolute;left:-32px;top:.7em;width:14px;height:14px;margin-top:-7px;box-sizing:border-box;border:3px solid var(--petrol);border-radius:50%;background:var(--flaeche)}
+.schritt:first-child>h3::before,.dein>h3::before,.dein>.auf-t:not(.anlage) h3::before{background:var(--petrol)}
+.box .ab h3{color:var(--grau);font-weight:500}.ab:first-child>h3::before{border-color:#c3d2d8;background:var(--flaeche)}
+.box .weil{position:relative;padding:12px 0 14px;color:var(--grau);line-height:1.42}
+.weil::before{content:"";position:absolute;left:-29px;bottom:8px;width:8px;height:8px;border:solid #7f9ba6;border-width:0 2px 2px 0;transform:rotate(45deg)}
+/* Die Linie endet am letzten Punkt */
+.schritt:last-child:not(.dein){overflow:clip}.schritt:last-child:not(.dein) h3::after{content:"";position:absolute;left:-32px;top:calc(.7em + 7px);width:14px;height:60em;background:var(--flaeche)}
+.box .schritt .auf-t{padding:0;border:0}.schritt .auf-t>p{margin-top:4px}
+.box .schritt .anlage{margin-top:10px;padding:13px 16px;border-radius:18px;background:#e2ecef}.schritt .anlage>p{color:var(--ink)}
+.box .anlage h3{color:var(--petrol);font-weight:700;font-size:1rem}
+#detail:has(.liest) .kette :is(h3,p):not(.liest){opacity:.5}
+
 /* ---------- Tagebuch, Vorlesen ---------- */
 #luft{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;-webkit-mask:var(--maske,none) 0 0/100% 100% no-repeat;mask:var(--maske,none) 0 0/100% 100% no-repeat}
 #gleich{display:none}
