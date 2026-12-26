@@ -44,10 +44,11 @@ const satzFuer = (n, a) => n.fuer?.[a.id] ?? n.themen?.[thema(n, a)] ?? '';   //
 const weite = x => D.anlagen.filter(a => trifft(x, a)).length;                 // wie viele Anlagen betroffen sind: wenige heißt genauer
 const meine = x => { const g = auswahl(); return D.anlagen.filter(a => g.includes(a.id) && trifft(x, a)); };
 const passt = x => meine(x).length > 0;
+const postListe = () => D.anlagen.filter(a => auswahl().includes(a.id)).flatMap(a => [a.id, ...themenVon(a)]);   // damit sw.js auf dem Gerät prüfen kann, ob eine Mitteilung passt
 const GRUPPEN = { welt: 'Welt und Mischung', region: 'Länder und Regionen', dividende: 'Dividende', thema: 'Branchen und Themen', zins: 'Anleihen und Geldmarkt', rohstoff: 'Gold und Rohstoffe', krypto: 'Krypto', 'aktie-de': 'Aktien aus Deutschland', 'aktie-eu': 'Aktien aus Europa', 'aktie-us': 'Aktien aus den USA', 'aktie-asien': 'Aktien aus Asien und Australien' };
 
 function gewaehlt(ids) {
-  Speicher.merke('auswahl', ids);
+  Speicher.merke('auswahl', ids); Post.auswahl(postListe());
   mehrNews = false; zeichne();
   if (offen) { schliessen(); return; }
   if (breit()) $('heute-karte').scrollTop = 0; else scrollTo({ top: 0, behavior: still.matches ? 'auto' : 'smooth' });
@@ -460,7 +461,7 @@ function zeichne() {
   const gewaehlt = auswahl(), g = D.anlagen.filter(a => gewaehlt.includes(a.id)), k = kommende();
   $('heute-karte').innerHTML = !gewaehlt.length ? `<h2 id="heute-titel" tabindex="-1">Welche Anlagen hast du?</h2>${Wahl.html()}${kiHinweis}<p class="schluss" id="schluss" hidden></p>`
     : `<section id="status" aria-label="Status für heute"></section><div id="dran"></div>
-    <section id="news" aria-label="Nachrichten"></section>${stand()}<p class="schluss" id="schluss">${schluss()}</p>`;
+    <section id="news" aria-label="Nachrichten"></section>${Post.platz('frage')}${stand()}<p class="schluss" id="schluss">${schluss()}</p>`;
   if (gewaehlt.length) zeichneStatus(); else ueberschrift();
   $('gleich').innerHTML = k[0] ? `<a href="#${esc(k[0].id)}"><small>Als Nächstes</small><b>${k[0].ungefaehr ? esc(k[0].ungefaehr) : `${datum(k[0].datum)}, ${inTagen(k[0].datum).replace(/^./, c => c.toLowerCase())}`}</b><span>${esc(k[0].titel)}</span></a>` : '';
 
@@ -481,6 +482,7 @@ function zeichne() {
     <div class="begriffe"><h2>Begriffe</h2>${w.begriffe.map((b, i) => `<div class="begriff"><button type="button" id="b${i}" aria-expanded="false" aria-controls="f${i}">${esc(b.frage)}</button><div class="falte" id="f${i}"><p>${esc(b.antwort)}</p></div></div>`).join('')}</div>
     <div class="begriffe" id="fakten"></div>
     ${Extra.tagebuch(D.tagebuch)}
+    ${Post.platz('schalter')}
     <div class="begriffe"><div class="mitbild"><img src="icon-192.png" alt="" width="64" height="64"><h2>${esc(w.handy.titel)}</h2></div>${w.handy.anleitungen.map((a, i) => `<div class="begriff"><button type="button" id="h${i}" aria-expanded="false" aria-controls="g${i}">${esc(a.frage)}</button><div class="falte" id="g${i}"><ol>${a.schritte.map(s => `<li>${esc(s)}</li>`).join('')}</ol></div></div>`).join('')}</div>
     ${stand()}
     <p class="nennung">Fuchs: PixelMannen (CC0), Animation: tomkranis (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>), glTF: AsoboStudio und scurest, bearbeitet.</p>`;
@@ -726,6 +728,13 @@ async function holeNeues() {
   } catch { /* Kein Netz: Der alte Stand bleibt mit seinem Datum stehen */ }
 }
 
+/* Eine Mitteilung wurde angetippt, während die App offen war. Kennt sie die Nachricht noch nicht, lädt sie sich neu */
+function ausMitteilung(ziel) {
+  const kennt = ziel === '#heute' ? frisch() : !!seite(ziel.slice(1));
+  if (location.hash !== ziel) location.hash = ziel;
+  if (!kennt) location.reload();
+}
+
 const lade = f => fetch(f, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
 // Dieselbe Bedingung steht in index.html: Startbildschirm bei jedem Öffnen der Startseite, nicht bei Links auf eine einzelne Seite
 const auftakt = document.documentElement.classList.contains('start');
@@ -733,6 +742,7 @@ if (auftakt) Intro.zeige(); else $('zoom').classList.add('heran');
 Promise.all([...['inhalt', 'landschaften', 'fakten', 'tage', 'anlagen'].map(f => lade(f + '.json')), lade('firmen.json').catch(() => null), lade('rueckblick.json').catch(() => null), lade('tiefe.json').catch(() => null)]).then(([d, l, f, b, a, firmen, rueck, tief]) => {
   festeSeiten = a.anlagen; setze(d, rueck);
   Extra.laden(firmen); Tiefe.laden(tief, d.anlagen); Wahl.laden({ anlagen: d.anlagen, gruppen: GRUPPEN, gewaehlt: auswahl, fertig: gewaehlt }); L = l; F = f; B = b; auffrischen(); weg();
+  Post.auswahl(postListe()); Post.start({ speicher: Speicher, oeffne: ausMitteilung });
   if (auftakt && location.hash !== '#willkommen') Intro.spiele();
 }).catch(e => {
   console.error(e); Intro.ende(true);

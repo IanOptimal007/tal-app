@@ -484,3 +484,14 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
 .breit .sprung button:hover,.breit .wege.allein a:hover{background:#dbe6ea}
 #detail:has(.liest) :is(.tief h3,.wann-t):not(.liest){opacity:.5}
 @media(max-width:360px){.tief.box{padding:20px 16px}.tief table{font-size:.9375rem}.tief thead th{font-size:.75rem}.tief th,.tief td{padding-left:3px}.tief th:last-child,.tief td:last-child{padding-left:6px;padding-right:4px}.tief .ich th{padding-left:4px}.wahlleiste button{font-size:.9375rem}.saeulen{gap:5px}.saeulen small{font-size:.6875rem}.saeulen b{font-size:.8125rem}}
+
+/* ---------- Mitteilungen ---------- */
+section.bescheid{margin-top:22px;padding:20px;border-radius:24px;background:#e9f0f3}section.bescheid h3{margin:0 0 6px}section.bescheid p{color:var(--grau)}
+section.bescheid div{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}section.bescheid button{min-height:48px;padding:0 20px;border-radius:99px;background:#fff;color:var(--petrol);font-weight:600}section.bescheid .ja{background:var(--petrol);color:#fff}
+.bescheid button:disabled{opacity:.5}
+.schalter{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:56px;font-weight:500;line-height:1.35}.schalter~p{color:var(--grau);font-size:.9375rem}
+.schalter input{appearance:none;-webkit-appearance:none;flex:none;width:54px;height:32px;margin:0;border-radius:99px;background:#c9d1d5;position:relative;transition:background .25s;cursor:pointer}
+.schalter input::after{content:"";position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(10,24,40,.3);transition:transform .25s var(--weich)}
+.schalter input:checked{background:var(--petrol)}.schalter input:checked::after{transform:translateX(22px)}.schalter input:disabled{opacity:.5}
+.bescheid>p:not(:last-child){margin-bottom:12px}.sagt{font-weight:600;color:var(--petrol)!important}
+.schalter input:focus-visible{outline:3px solid #7fa7b5;outline-offset:3px}

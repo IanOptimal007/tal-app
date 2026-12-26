@@ -15,7 +15,7 @@ Eine Info-App für Menschen, die gerade anfangen, Geld anzulegen. Man wählt aus
 - Es bleibt gut sichtbar, dass Texte und Stimme mit KI entstehen.
 - Nichts Persönliches. Der Ordner und die Seite sind öffentlich.
 - Alles Gemerkte liegt nur im Browser, mit dem Vorsatz `talapp-`. Unter derselben Adresse laufen andere Seiten, deshalb nie den ganzen Speicher löschen.
-- Es gibt keine Mitteilungen.
+- Mitteilungen sind freiwillig und kommen höchstens einmal am Tag. Die Auswahl der Anlagen verlässt dabei nie das Gerät, siehe „Mitteilungen“.
 - Eine geplante Aufgabe erneuert die Nachrichten von Sonntag bis Freitag spät am Abend, siehe „Ausgabe am Abend“. Schlägt die Prüfung fehl, wird nichts veröffentlicht. Der alte Stand bleibt mit seinem Datum stehen.
 
 ## Herkunft
@@ -66,6 +66,17 @@ Dafür gibt es `werkzeug/abend.py`. Niemand muss dabei die ganze `inhalt.json` l
 - Ist `stand` älter als gestern, steht „Noch nichts Neues“ mit dem Datum da, nie „ruhig“. Heutige Termine mit festem Tag zählen trotzdem.
 - Wer die Karte geöffnet hat, sieht „Das hast du schon gelesen“ (`talapp-gelesen`). Der Code steht in `status()` in `app.js`.
 
+### Mitteilungen
+
+Morgens um 8 Uhr, nur wenn „Heute wichtig“ gilt: eine neue Nachricht mit Gewicht 3 oder ein heutiger Termin mit `wichtig`. Jede Nachricht nur einmal. Wer eine Nachricht auf Gewicht 3 setzt, löst also am nächsten Morgen eine Mitteilung aus.
+
+- `.github/workflows/mitteilungen.yml` startet `werkzeug/melden.py`, ohne KI und ohne Suche. GitHub startet oft verspätet. Der Lauf beginnt deshalb früher und wartet bis 8 Uhr. Nach 11 Uhr geht nichts mehr raus. `python3 werkzeug/melden.py vorschau 2027-01-27` zeigt, was an einem Tag käme.
+- Alle Geräte bekommen dieselbe Nachricht mit der Liste der betroffenen Anlagen und Themen. Erst `sw.js` vergleicht sie auf dem Gerät mit der Auswahl. Passt nichts, steht dort „Nichts Wichtiges für deine Anlagen“. Ganz still bleiben geht nicht, sonst schaltet das iPhone die Mitteilungen ab. Deshalb Gewicht 3 und `wichtig` nur für das, was viele betrifft.
+- `post.js` meldet an und ab. Es legt nur die Adresse des Geräts beim Push-Dienst ab, verschlüsselt, über eine öffentliche Abgabestelle (ntfy). Das Programm holt sie dort ab. Die Kopie der Auswahl für `sw.js` liegt im Browser in der Datenbank `talapp-post`.
+- Der Zweig `mitteilungen` enthält die verschlüsselte Liste, was schon gemeldet wurde und die öffentlichen Schlüssel. Er wird immer durch einen einzigen Commit ersetzt. Nicht von Hand ändern.
+- Einrichten: Secret `TALAPP_KEY` im Repository anlegen (mindestens 32 zufällige Zeichen), „Mitteilungen“ unter Actions einmal starten, `VAPID` und `BOX` aus `schluessel.json` im Zweig `mitteilungen` in `post.js` eintragen, `?v=` erhöhen. Solange sie dort leer sind, sieht man in der App nichts davon.
+- Probe an alle angemeldeten Geräte: „Mitteilungen“ unter Actions mit `probe` starten.
+
 ### Anlagen und Termine
 
 - `anlagen.json` enthält die festen Felder. `inhalt.json` enthält unter `lage` je Anlage nur `zeile` und `zuletzt`, dazu `vielLos` und `quellen`, wenn nötig. Die App setzt beides zusammen. Bei ruhigen Tagen bleibt `lage` einfach stehen.
@@ -95,6 +106,7 @@ Vor jedem Veröffentlichen: `python3 werkzeug/pruefen.py <alte inhalt.json>`
 - Startbildschirm: `#auftakt` in `index.html`, Ablauf in `Intro` (`app.js`), Bewegung in `app.css`. Er läuft bei jedem Öffnen der Startseite rund drei Sekunden, Antippen überspringt ihn. Nicht bei Links auf eine einzelne Seite und nicht bei „Bewegung reduzieren“.
 - `wahl.js`: Auswahl der Anlagen mit Suche, Gruppen und Kennungen
 - `tiefe.js`: Zahlen, Zusammenhänge und Konkurrenz aus `tiefe.json`
+- `post.js` Mitteilungen in der App, `sw.js` Empfang auf dem Gerät. `sw.js` speichert nichts und hält keine Seiten zurück
 - `extra.js`: Firmen in mehreren Anlagen, Tagebuch, Vorlesen
 - `winter.js` Schneefall und Rauch, `schneehaus.js` Schnee zum Anfassen, `leben.js` Fensterlicht, Briefkasten, Fuchs, Sternschnuppe, `himmel.js` Polarlicht, Vögel, Schlitten, `feuerwerk.js` Silvester
 - `bilder/winter`: Handybilder 1000 x 1450. `bilder/winter/weit`: Panorama, 2,55 Handybilder breit. Das Handybild liegt darin deckungsgleich ab 0,8 Breiten von links.
