@@ -1,12 +1,318 @@
 {
- "stand": "2026-12-25",
- "standText": "25. Dezember 2026, früh am Morgen",
- "neuAb": "2026-12-24",
+ "stand": "2026-12-27",
+ "standText": "27. Dezember 2026, spät am Abend",
+ "neuAb": "2026-12-27",
  "tageslage": "ruhig",
  "heute": {
-  "ueberschrift": "Ruhig in die Feiertage."
+  "ueberschrift": "Die Börsen öffnen wieder."
  },
  "nachrichten": [
+  {
+   "id": "n-spacex-chips",
+   "datum": "2026-12-23",
+   "gewicht": 2,
+   "wichtig": [
+    "a-nvidia",
+    "a-spacex"
+   ],
+   "ueber": [
+    "a-nvidia",
+    "a-spacex"
+   ],
+   "titel": "SpaceX will sehr viele Nvidia-Chips",
+   "kurz": "SpaceX will laut einem Bericht 2027 für rund 250 Milliarden Dollar Chips bei Nvidia kaufen.",
+   "passiert": "Das schrieb die New York Times am 23. Dezember und berief sich auf eine Person, die nicht genannt wird. Die Raketenfirma von Elon Musk braucht die Chips für künstliche Intelligenz. Laut dem Bericht ist SpaceX schon der größte Kunde von Nvidia und bekam zeitweise mehr Rabatt als alle anderen Kunden zusammen. Bestätigt haben beide Firmen die Summe nicht.",
+   "bedeutet": "250 Milliarden Dollar wären ungefähr ein Drittel von dem, was Fachleute für 2027 als Umsatz bei Nvidia erwarten. Umsatz ist alles, was eine Firma verkauft. So ein Kunde bringt viel Geschäft. Zugleich hängt dann viel an einer einzigen Firma.",
+   "wirkung": [
+    {
+     "lage": "gemischt",
+     "fuer": [
+      "a-nvidia"
+     ],
+     "satz": "Ein so großer Kunde bringt viel Umsatz. Rabatte drücken aber den Gewinn je Chip, und die Firma hängt stärker an einem einzigen Käufer."
+    },
+    {
+     "lage": "gemischt",
+     "fuer": [
+      "a-spacex"
+     ],
+     "satz": "Mit den Chips kann SpaceX mehr Rechenleistung vermieten. Der Kauf kostet aber sehr viel Geld, und einen Teil davon leiht sich die Firma."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-tsmc"
+     ],
+     "satz": "TSMC stellt Chips für Nvidia her. Mehr Bestellungen könnten hier ankommen, bestätigt ist die Summe aber nicht."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-amd"
+     ],
+     "satz": "SpaceX nutzt laut dem Bericht fast nur Chips von Nvidia. Ein Test mit Chips von AMD führte nicht zum Wechsel."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-nasdaq",
+      "a-halbleiter",
+      "a-kietf",
+      "a-tech",
+      "a-sp500",
+      "a-world",
+      "a-allworld",
+      "a-acwi"
+     ],
+     "satz": "Nvidia ist hier eine der größten Firmen, aber nur eine von vielen. Der Kauf ist außerdem nicht bestätigt."
+    }
+   ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Käme der Kauf so, würde ein einziger Kunde für Nvidia sehr wichtig. Bestätigt ist er nicht, und Bestellungen können sich ändern."
+   },
+   "fuer": {
+    "a-nvidia": "Schon jetzt kam im letzten Quartal gut ein Drittel des Umsatzes von nur drei Kunden. Kauft SpaceX so viel, wächst diese Abhängigkeit. Nvidia hält auch selbst Aktien von SpaceX. Im November hatte Nvidia für das nächste Geschäftsjahr rund 75 Prozent Wachstum in Aussicht gestellt.",
+    "a-spacex": "SpaceX vermietet Rechenleistung an andere Firmen, die künstliche Intelligenz entwickeln. Dafür braucht es die Chips. Elon Musk sagte im Oktober, SpaceX habe dafür 40 Milliarden Dollar geliehen. Fallen die Mieten für Rechenleistung, wird es schwerer, das Geld wieder einzunehmen.",
+    "a-tsmc": "TSMC stellt die Chips her, die Nvidia verkauft. Bestellt SpaceX mehr bei Nvidia, könnte auch TSMC mehr zu tun bekommen. Wie viel, ist nicht bekannt.",
+    "a-amd": "AMD ist der bekannteste Rivale von Nvidia bei KI-Chips. Laut dem Bericht hat die KI-Firma von Musk 2025 rund 6.000 Chips von AMD getestet. Die Programme dafür anzupassen war aber zu viel Arbeit.",
+    "a-nasdaq": "Hier stecken Nvidia und SpaceX beide drin. Bestätigt ist der Kauf aber noch nicht.",
+    "a-halbleiter": "Nvidia gehört hier zu den größten Firmen. Ob SpaceX wirklich so viel bestellt, ist aber noch nicht bestätigt.",
+    "a-kietf": "Nvidia gehört hier zu den größten Firmen. Ob SpaceX wirklich so viel bestellt, ist aber noch nicht bestätigt.",
+    "a-tech": "Nvidia gehört hier zu den größten Firmen. Ob SpaceX wirklich so viel bestellt, ist aber noch nicht bestätigt.",
+    "a-sp500": "Nvidia gehört hier zu den größten Firmen. Ob SpaceX wirklich so viel bestellt, ist aber noch nicht bestätigt.",
+    "a-world": "Nvidia gehört hier zu den größten Firmen. Ob SpaceX wirklich so viel bestellt, ist aber noch nicht bestätigt.",
+    "a-allworld": "Nvidia gehört hier zu den größten Firmen. Ob SpaceX wirklich so viel bestellt, ist aber noch nicht bestätigt.",
+    "a-acwi": "Nvidia gehört hier zu den größten Firmen. Ob SpaceX wirklich so viel bestellt, ist aber noch nicht bestätigt."
+   },
+   "quellen": [
+    {
+     "name": "TIKR bei Yahoo, 23. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-reportedly-plans-buy-250-022911923.html"
+    },
+    {
+     "name": "The Next Web, 23. Dezember (Englisch)",
+     "url": "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt"
+    },
+    {
+     "name": "Tribune (Englisch)",
+     "url": "https://tribune.com.pk/story/2647097/spacex-on-track-to-buy-250b-worth-of-nvidia-chips-in-2027-report"
+    }
+   ],
+   "kette": [
+    {
+     "id": "start",
+     "titel": "SpaceX plant einen riesigen Chip-Kauf"
+    },
+    {
+     "id": "spacex",
+     "nach": "start",
+     "weil": "Die Firma baut Rechenzentren für künstliche Intelligenz und vermietet sie auch an andere.",
+     "titel": "SpaceX gibt sehr viel Geld aus",
+     "mehr": "In den ersten neun Monaten 2026 steckte SpaceX 48,1 Milliarden Dollar in neue Anlagen, mehr als doppelt so viel wie im ganzen Jahr 2025.",
+     "fuer": [
+      "a-spacex"
+     ]
+    },
+    {
+     "id": "nvidia",
+     "nach": "start",
+     "weil": "Fast alle KI-Chips von SpaceX kommen laut dem Bericht von Nvidia.",
+     "titel": "Nvidia bekommt einen noch größeren Kunden",
+     "mehr": "Bei einem so großen Kunden zählt auch der Preis. Wie hoch die Rabatte waren, ist nicht bekannt.",
+     "fuer": [
+      "a-nvidia"
+     ]
+    },
+    {
+     "id": "tsmc",
+     "nach": "nvidia",
+     "weil": "Nvidia entwirft die Chips, hergestellt werden sie bei anderen.",
+     "titel": "Der Hersteller TSMC",
+     "fuer": [
+      "a-tsmc"
+     ]
+    },
+    {
+     "id": "etf",
+     "nach": "nvidia",
+     "weil": "Nvidia gehört zu den größten Firmen in vielen ETFs.",
+     "titel": "ETFs mit Nvidia",
+     "fuer": [
+      "a-nasdaq",
+      "a-halbleiter",
+      "a-kietf",
+      "a-tech",
+      "a-sp500",
+      "a-world",
+      "a-allworld",
+      "a-acwi"
+     ]
+    },
+    {
+     "id": "amd",
+     "nach": "start",
+     "weil": "Was SpaceX bei Nvidia kauft, geht nicht an die Konkurrenz.",
+     "titel": "Der Rivale AMD",
+     "fuer": [
+      "a-amd"
+     ]
+    }
+   ],
+   "seit": "2026-12-27"
+  },
+  {
+   "id": "n-china-auto",
+   "datum": "2026-12-27",
+   "gewicht": 2,
+   "titel": "Chinas Autofirmen verdienen weniger",
+   "kurz": "Die Autofirmen in China haben von Januar bis November 28,5 Prozent weniger verdient als ein Jahr davor.",
+   "passiert": "Das meldete Chinas Statistikamt am 27. Dezember. In China selbst wurden 23 Prozent weniger Autos verkauft. Viele Hersteller locken dort mit hohen Rabatten. Ins Ausland gingen dagegen rund 62 Prozent mehr Autos, zum ersten Mal über zehn Millionen.",
+   "bedeutet": "Wer die Preise senkt, verdient an jedem Auto weniger. Deshalb suchen Firmen aus China Käufer in anderen Ländern. Dort werden sie für andere Marken zur stärkeren Konkurrenz. In Chinas Industrie insgesamt stiegen die Gewinne um 14,8 Prozent, vor allem durch die Elektronik.",
+   "wirkung": [
+    {
+     "lage": "gemischt",
+     "fuer": [
+      "a-byd"
+     ],
+     "satz": "In China verkauft BYD weniger, und Rabatte drücken den Gewinn. Im Ausland wächst die Firma dagegen stark."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-vw",
+      "a-bmw",
+      "a-mercedes"
+     ],
+     "satz": "Schwache Nachfrage und Rabatte in China treffen auch Marken aus Deutschland. Dazu kommt mehr Konkurrenz aus China in anderen Ländern."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-xiaomi"
+     ],
+     "satz": "Xiaomi baut auch Autos und steht im selben Preiskampf. Wie stark er diese Firma trifft, sagen die Zahlen nicht."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-tesla"
+     ],
+     "satz": "Tesla verkauft auch in China Autos. Wie stark der Preiskampf die Firma trifft, sagen die Zahlen nicht."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-em",
+      "a-china"
+     ],
+     "satz": "Autofirmen sind hier nur ein Teil. In Chinas Industrie insgesamt stiegen die Gewinne."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-dax"
+     ],
+     "satz": "Autofirmen sind hier nur ein Teil. Die Zahlen betreffen zuerst Hersteller in China."
+    }
+   ],
+   "langfristig": {
+    "lage": "ja",
+    "satz": "Für Autofirmen eher ja: Der Preiskampf läuft schon länger, und Marken aus China verkaufen immer mehr Autos in anderen Ländern."
+   },
+   "fuer": {
+    "a-byd": "BYD verkaufte bis November in China rund ein Viertel weniger Autos als ein Jahr davor. Ins Ausland gingen dafür 85 Prozent mehr. Dort liegen inzwischen rund vier von zehn Verkäufen.",
+    "a-vw": "VW verkaufte in China im dritten Quartal 39 Prozent weniger Autos als ein Jahr davor. Der schwache Markt dort bleibt also ein Problem.",
+    "a-bmw": "BMW verkaufte in China im dritten Quartal 25 Prozent weniger Autos als ein Jahr davor. Der schwache Markt dort bleibt also ein Problem.",
+    "a-mercedes": "Mercedes verkaufte in China im dritten Quartal ein Drittel weniger Autos als ein Jahr davor. Der schwache Markt dort bleibt also ein Problem.",
+    "a-xiaomi": "Xiaomi ist vor allem für Handys bekannt, baut aber auch Autos. In China kämpft es mit BYD, Tesla und vielen anderen um Käufer.",
+    "a-tesla": "Tesla baut und verkauft auch in China Autos. Dort trifft die Firma auf viele Marken, die ihre Preise senken.",
+    "a-em": "China ist eines der größten Länder in diesem ETF. Autofirmen sind aber nur ein Teil davon.",
+    "a-china": "Hier stecken auch Autofirmen aus China. Besser lief es in der Elektronik: Von dort kamen rund zwei Drittel des Zuwachses in der Industrie.",
+    "a-dax": "Im DAX stecken VW, BMW und Mercedes. Alle drei verkauften zuletzt in China deutlich weniger."
+   },
+   "quellen": [
+    {
+     "name": "ARIVA mit dpa-AFX, 27. Dezember",
+     "url": "https://www.ariva.de/news/gewinne-in-chinas-autobranche-brechen-um-fast-30-prozent-ein-12252096"
+    },
+    {
+     "name": "EVXL, 27. Dezember (Englisch)",
+     "url": "https://evxl.co/2026/12/27/china-automaker-profits-fall-28-percent-record-exports/"
+    },
+    {
+     "name": "WHBL mit Reuters (Englisch)",
+     "url": "https://whbl.com/2026/12/26/chinas-industrial-profits-rise-14-8-in-january-november/"
+    },
+    {
+     "name": "EY-Vergleich der Autofirmen im 3. Quartal",
+     "url": "https://www.nacionale.com/de/articles/warum-fallen-deutsche-autobauer-zurueck-ey-analyse-q3-2026-vw-verlust-china"
+    },
+    {
+     "name": "BMW, Verkaufszahlen im 3. Quartal (Englisch)",
+     "url": "https://www.press.bmwgroup.com/global/article/detail/T0461724EN/"
+    },
+    {
+     "name": "Mercedes-Benz, Zwischenbericht (PDF)",
+     "url": "https://group.mercedes-benz.com/dokumente/investoren/berichte/zwischenberichte/q3/mercedes-benz-zwischenbericht-q3-2026.pdf"
+    }
+   ],
+   "seit": "2026-12-27"
+  },
+  {
+   "id": "n-hormus",
+   "datum": "2026-12-27",
+   "gewicht": 2,
+   "titel": "Unruhe auf wichtigem Weg für Öl",
+   "kurz": "Iran meldet brennende Öltanker in der Straße von Hormus, bestätigt ist das bisher nicht.",
+   "passiert": "Laut Iran sind dort am 27. Dezember mehrere Tanker auf Minen gefahren. Die Schiffe nannte Iran nicht. Die USA hatten frühere Meldungen dieser Art zurückgewiesen, und auch ein großer Verband der Reeder widerspricht: Schäden an Schiffen kämen eher von Drohnen oder Raketen. Der Ölpreis der Sorte Brent lag zuletzt, am 24. Dezember, bei 90,80 Dollar je Fass.",
+   "bedeutet": "Durch diese Meerenge am Persischen Golf fahren viele Schiffe mit Öl. Wird der Weg unsicherer, steigt oft der Ölpreis, weil Öl knapper werden könnte. Am Wochenende wurde Öl nicht gehandelt. Eine Reaktion zeigt sich deshalb erst ab dem 28. Dezember.",
+   "wirkung": [
+    {
+     "lage": "unklar",
+     "fuer": [
+      "oel"
+     ],
+     "satz": "Wird Öl knapper, steigt oft der Preis. Ob die Meldung stimmt und ob sie den Preis bewegt, war am 27. Dezember offen."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-lufthansa"
+     ],
+     "satz": "Teureres Öl macht Kerosin teurer. Ob der Preis wegen der Meldung steigt, war am 27. Dezember offen."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-rohstoffe"
+     ],
+     "satz": "Energie ist ein Teil dieses Korbs. Ob der Ölpreis wegen der Meldung steigt, war am 27. Dezember offen."
+    }
+   ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Der Schiffsverkehr dort ist schon seit Ende Februar stark gestört. Ob sich das durch diese Meldung ändert, weiß man noch nicht."
+   },
+   "fuer": {
+    "a-lufthansa": "Kerosin wird aus Öl gemacht und gehört für Fluglinien zu den großen Kosten. Steigt der Ölpreis länger, wird Fliegen für die Firma teurer.",
+    "a-rohstoffe": "Energie ist ein Teil dieses Korbs. Andere Rohstoffe können sich zur selben Zeit ganz anders bewegen."
+   },
+   "themen": {
+    "oel": "Hier wirkt der Ölpreis direkt. Am 1. Dezember stieg er nach einer ähnlichen Meldung an einem Tag um fast 5 Prozent, später fiel er wieder."
+   },
+   "quellen": [
+    {
+     "name": "The Eastern Herald, 27. Dezember (Englisch)",
+     "url": "https://easternherald.com/2026/12/27/irgc-two-tankers-mines-hormuz-ghanam-southern-route-warning/"
+    },
+    {
+     "name": "The Company Chronicle, 27. Dezember (Englisch)",
+     "url": "https://thecompanychronicle.com/story/weekend-brief-december-27-2026"
+    }
+   ],
+   "seit": "2026-12-27"
+  },
   {
    "id": "n-chips",
    "datum": "2026-12-24",
@@ -16,7 +322,7 @@
    ],
    "titel": "Neues Chip-Gesetz in den USA",
    "kurz": "Trump will ein Gesetz unterschreiben, das starke KI-Chips von China fernhält.",
-   "passiert": "Das Parlament der USA hat strengere Regeln für den Verkauf von KI-Chips nach China beschlossen, ohne Gegenstimme. Präsident Trump sagte am 24. Dezember, dass er das Gesetz unterschreiben will. In Kraft ist es noch nicht.",
+   "passiert": "Das Parlament der USA hat strengere Regeln für den Verkauf von KI-Chips nach China beschlossen, ohne Gegenstimme. Präsident Trump sagte am 24. Dezember, dass er das Gesetz unterschreiben will. Bis zum Mittag des 27. Dezember war keine Unterschrift bekannt, in Kraft ist es also noch nicht.",
    "bedeutet": "Firmen, die solche Chips oder Maschinen dafür bauen, könnten weniger nach China verkaufen. China hat Gegenmaßnahmen angekündigt.",
    "wirkung": [
     {
@@ -154,6 +460,10 @@
     {
      "name": "Spectrum News zu seltenen Erden (Englisch)",
      "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/23/us-china-trade-truce-july-2027"
+    },
+    {
+     "name": "onvista mit dpa-AFX, 27. Dezember",
+     "url": "https://www.onvista.de/news/2026/12-27-china-haelt-ergebnisse-zu-us-handelshemmnissen-vorerst-zurueck-0-10-26597286"
     }
    ],
    "themen": {
@@ -261,182 +571,6 @@
    ]
   },
   {
-   "id": "n-china",
-   "datum": "2026-12-23",
-   "gewicht": 3,
-   "titel": "Handelsfrieden verlängert",
-   "kurz": "Die USA und China verzichten bis Juli 2027 weiter auf sehr hohe Zölle.",
-   "passiert": "Die USA und China verlängern ihre Pause im Handelsstreit. Das wurde am 23. Dezember bekannt. Eigentlich sollte sie am 10. Januar enden. Jetzt gilt sie bis zum 10. Juli 2027.",
-   "bedeutet": "Zölle sind Abgaben auf Waren aus anderen Ländern. Für Firmen, die in beiden Ländern verkaufen, bleibt erst einmal alles, wie es ist.",
-   "wirkung": [
-    {
-     "lage": "gut",
-     "fuer": [
-      "a-apple",
-      "a-tesla",
-      "a-amazon"
-     ],
-     "satz": "Neue hohe Zölle hätten das Geschäft teurer machen können. Sie sind bis Juli 2027 aufgeschoben."
-    },
-    {
-     "lage": "gut",
-     "fuer": [
-      "a-china",
-      "a-em"
-     ],
-     "satz": "Der Handel mit den USA ist für viele Firmen aus China wichtig. Er bleibt bis Juli 2027 besser planbar."
-    },
-    {
-     "lage": "gut",
-     "fuer": [
-      "a-world",
-      "a-allworld",
-      "a-acwi",
-      "a-sp500",
-      "a-nasdaq",
-      "a-multi",
-      "g-welt"
-     ],
-     "satz": "Viele Firmen darin verkaufen in die ganze Welt. Bleiben die Zölle gleich, können sie besser planen."
-    },
-    {
-     "lage": "gut",
-     "fuer": [
-      "a-dax",
-      "auto"
-     ],
-     "satz": "Ein neuer Zollstreit zwischen den USA und China könnte auch deutsche Firmen treffen. Er ist vorerst aufgeschoben."
-    },
-    {
-     "lage": "klein",
-     "fuer": [
-      "a-europa",
-      "a-eurostoxx",
-      "a-dividende"
-     ],
-     "satz": "Die Abmachung gilt nur zwischen den USA und China. Ruhigerer Handel hilft hier höchstens über Umwege."
-    },
-    {
-     "lage": "klein",
-     "fuer": [
-      "a-nvidia"
-     ],
-     "satz": "Für Nvidia zählen vor allem die Regeln für Chips. Die sind von dieser Pause getrennt."
-    },
-    {
-     "lage": "unklar",
-     "fuer": [
-      "china"
-     ],
-     "satz": "Ruhe im Handel kann Firmen aus China helfen. Wie viel diese Firma davon hat, hängt davon ab, was sie in die USA verkauft."
-    }
-   ],
-   "langfristig": {
-    "lage": "nein",
-    "satz": "Die Pause verlängert nur, was schon galt, und endet im Juli 2027. Eine Lösung auf Dauer ist das noch nicht."
-   },
-   "fuer": {
-    "a-nvidia": "Für Nvidia zählen vor allem die Regeln für Chips. Die sind von dieser Pause getrennt.",
-    "a-apple": "Apple verkauft auch in China und lässt dort Geräte bauen. Neue hohe Zölle hätten die Firma direkt treffen können.",
-    "a-tesla": "Tesla baut und verkauft auch in China Autos. Für die Firma bleibt der Handel zwischen beiden Ländern vorerst berechenbar.",
-    "a-amazon": "Viele Waren bei Amazon kommen aus China. Höhere Zölle hätten sie in den USA teurer machen können.",
-    "a-world": "Im MSCI World stecken viele Firmen, die in die ganze Welt verkaufen. Für sie bleiben die Abgaben vorerst gleich.",
-    "a-allworld": "Im FTSE All-World stecken Firmen aus beiden Ländern, aus den USA und aus China.",
-    "a-acwi": "Im MSCI ACWI stecken Firmen aus beiden Ländern, aus den USA und aus China.",
-    "a-sp500": "Viele Firmen im S&P 500 verkaufen in China oder kaufen dort ein. Für sie bleiben die Abgaben vorerst gleich.",
-    "a-nasdaq": "Im Nasdaq-100 stecken viele Firmen, die in China verkaufen oder dort bauen lassen. Für sie bleiben die Abgaben vorerst gleich.",
-    "a-em": "China ist eines der größten Länder in diesem ETF. Der Handel mit den USA ist für viele Firmen dort wichtig.",
-    "a-europa": "Europas Firmen sind nicht direkt Teil der Abmachung. Ein ruhigerer Welthandel betrifft aber auch sie.",
-    "a-dax": "Viele DAX-Firmen verkaufen in die USA und nach China. Ein Streit zwischen beiden trifft oft auch sie.",
-    "a-multi": "Diese Mischung enthält Aktien aus den USA und aus Schwellenländern. Beide Teile hängen am Welthandel.",
-    "a-dividende": "In diesem ETF stecken Firmen aus vielen Industrieländern, die weltweit verkaufen. Direkt betroffen ist er nicht.",
-    "a-eurostoxx": "Europas Firmen sind nicht direkt Teil der Abmachung. Ein ruhigerer Welthandel betrifft aber auch sie."
-   },
-   "quellen": [
-    {
-     "name": "Joyn Newstime",
-     "url": "https://newstime.joyn.de/themen/politik/trump-verlaengert-pause-im-handelsstreit-mit-china-um-sechs-monate-236965"
-    },
-    {
-     "name": "Spectrum News (Englisch)",
-     "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/23/us-china-trade-truce-july-2027"
-    },
-    {
-     "name": "Arab News mit Reuters (Englisch)",
-     "url": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718"
-    }
-   ],
-   "themen": {
-    "china": "China ist Teil der Abmachung. Für Firmen von dort bleiben die Zölle beim Handel mit den USA vorerst gleich.",
-    "g-welt": "In diesem ETF stecken viele Firmen, die in die ganze Welt verkaufen. Für sie bleiben die Abgaben vorerst gleich.",
-    "auto": "Autofirmen verkaufen und kaufen weltweit ein. Ein Streit zwischen den USA und China trifft sie oft mit. Hier bleiben die Abgaben vorerst gleich."
-   },
-   "kette": [
-    {
-     "id": "start",
-     "titel": "Handelsfrieden verlängert"
-    },
-    {
-     "id": "zoll",
-     "nach": "start",
-     "weil": "Ohne die Verlängerung wäre die Pause am 10. Januar zu Ende gegangen.",
-     "titel": "Vorerst keine neuen hohen Zölle",
-     "mehr": "Im Streit von 2025 stiegen die Zölle der USA auf Waren aus China zeitweise auf bis zu 145 Prozent."
-    },
-    {
-     "id": "firmen",
-     "nach": "zoll",
-     "weil": "Wer in beiden Ländern kauft oder verkauft, zahlt vorerst nicht mehr als bisher.",
-     "titel": "Firmen mit Geschäft in beiden Ländern",
-     "fuer": [
-      "a-apple",
-      "a-tesla",
-      "a-amazon",
-      "china"
-     ]
-    },
-    {
-     "id": "etf",
-     "nach": "firmen",
-     "weil": "Viele solcher Firmen stecken in großen ETFs.",
-     "titel": "ETFs mit Firmen aus vielen Ländern",
-     "fuer": [
-      "a-world",
-      "a-allworld",
-      "a-acwi",
-      "a-sp500",
-      "a-nasdaq",
-      "a-em",
-      "a-multi",
-      "a-dividende",
-      "g-welt"
-     ]
-    },
-    {
-     "id": "europa",
-     "nach": "zoll",
-     "weil": "Ein Streit zwischen den USA und China trifft oft auch andere Länder.",
-     "titel": "Firmen aus Europa",
-     "fuer": [
-      "a-dax",
-      "a-europa",
-      "a-eurostoxx",
-      "auto"
-     ]
-    },
-    {
-     "id": "chips",
-     "nach": "start",
-     "weil": "Für starke Chips haben die USA eigene Regeln.",
-     "titel": "Bei Chips geht der Streit weiter",
-     "mehr": "Das Parlament der USA hat trotz der Pause strengere Regeln für Chips beschlossen. China hat Gegenmaßnahmen angekündigt.",
-     "fuer": [
-      "a-nvidia"
-     ]
-    }
-   ]
-  },
-  {
    "id": "n-note",
    "datum": "2026-12-24",
    "gewicht": 2,
@@ -505,299 +639,6 @@
     {
      "name": "24/7 Wall St., 22. Dezember (Englisch)",
      "url": "https://247wallst.com/investing/2026/12/23/nvidia-fell-4-6-and-amd-dropped-5-8-should-investors-buy-the-ai-chip-sell-off-heading-into-2027/"
-    }
-   ]
-  },
-  {
-   "id": "n-tesla",
-   "datum": "2026-12-22",
-   "gewicht": 2,
-   "ueber": [
-    "a-tesla"
-   ],
-   "titel": "Teslas Fahrassistent darf nach Deutschland",
-   "kurz": "Deutschland erkennt seit dem 22. Dezember das Assistenzsystem von Tesla an.",
-   "passiert": "Das System heißt Tesla Assisted Driving. Bis 130 km/h dürfen die Hände vom Lenkrad. Wer fährt, muss trotzdem auf die Straße schauen, sofort eingreifen können und bleibt verantwortlich.",
-   "bedeutet": "Tesla kann das System nun auch hier als Abo verkaufen. Ein selbstfahrendes Auto ist es nicht.",
-   "wirkung": [
-    {
-     "lage": "gut",
-     "fuer": [
-      "a-tesla"
-     ],
-     "satz": "Tesla kann das System nun auch in Deutschland als Abo verkaufen. Wie viele es nehmen, ist noch offen."
-    }
-   ],
-   "langfristig": {
-    "lage": "offen",
-    "satz": "Tesla darf hier etwas Neues verkaufen. Ob daraus ein größeres Geschäft wird, zeigen erst spätere Zahlen."
-   },
-   "fuer": {
-    "a-tesla": "Für Tesla kommt mit Deutschland ein großer Automarkt dazu. Was das im Geschäft ausmacht, zeigen erst spätere Zahlen."
-   },
-   "quellen": [
-    {
-     "name": "Dr. Web",
-     "url": "https://www.drweb.de/tesla-assisted-driving-deutschland-freigabe/"
-    },
-    {
-     "name": "electrive.net",
-     "url": "https://www.electrive.net/2026/12/15/tesla-assisted-driving-eu-zulassung/"
-    }
-   ]
-  },
-  {
-   "id": "n-sap",
-   "datum": "2026-12-22",
-   "gewicht": 2,
-   "ueber": [
-    "a-sap"
-   ],
-   "titel": "SAP will Pigment kaufen",
-   "kurz": "SAP verhandelt über den Kauf von Pigment, einer Firma für Planungsprogramme aus Frankreich.",
-   "passiert": "SAP und Pigment haben am 22. Dezember bekannt gegeben, dass sie nur noch miteinander verhandeln. Mit dem Programm von Pigment planen Firmen zum Beispiel ihre Ausgaben und ihr Personal. Es nutzt künstliche Intelligenz.",
-   "bedeutet": "Noch ist nichts unterschrieben. Klappt es, will SAP das Programm in die eigenen Angebote einbauen.",
-   "wirkung": [
-    {
-     "lage": "unklar",
-     "fuer": [
-      "a-sap"
-     ],
-     "satz": "SAP könnte sein Angebot erweitern, müsste dafür aber erst Geld ausgeben. Unterschrieben ist noch nichts."
-    },
-    {
-     "lage": "klein",
-     "fuer": [
-      "a-dax",
-      "a-europa"
-     ],
-     "satz": "Es geht um einen einzelnen Kauf bei SAP. Für die vielen anderen Firmen darin ändert er nichts."
-    }
-   ],
-   "langfristig": {
-    "lage": "offen",
-    "satz": "Klappt der Kauf, gehört das Programm künftig zu SAP. Unterschrieben ist aber noch nichts, und ob er sich auszahlt, weiß man erst nach Jahren."
-   },
-   "fuer": {
-    "a-sap": "Für SAP wäre es ein weiterer Schritt zu Programmen mit künstlicher Intelligenz. Ob sich der Kauf auszahlt, weiß man erst Jahre später.",
-    "a-dax": "SAP ist eine der größten Firmen im DAX. Nachrichten von dort bewegen den Index oft ein Stück mit.",
-    "a-europa": "SAP gehört zu den größten Firmen im STOXX Europe 600, ist dort aber eine von 600."
-   },
-   "quellen": [
-    {
-     "name": "SAP bei Morningstar (Englisch)",
-     "url": "https://www.morningstar.com/news/pr-newswire/20261222ln25435/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning"
-    },
-    {
-     "name": "t-online",
-     "url": "https://www.t-online.de/finanzen/aktuelles/id_101588920/sap-will-ki-planungsspezialisten-pigment-uebernehmen.html"
-    },
-    {
-     "name": "aktiencheck, SAP",
-     "url": "https://aktiencheck.de/artikel/sap-aktienanalyse-cloud-pigment-bewertung-23-12-2026"
-    }
-   ]
-  },
-  {
-   "id": "n-alphabet",
-   "datum": "2026-12-21",
-   "gewicht": 2,
-   "ueber": [
-    "a-alphabet"
-   ],
-   "titel": "Google bringt neue KI heraus",
-   "kurz": "Google hat am 18. Dezember seine neue künstliche Intelligenz Gemini Helium vorgestellt.",
-   "passiert": "Helium ist das neue KI-Modell von Google. In einem unabhängigen Test schnitt es ähnlich ab wie ein teureres Modell eines Konkurrenten. Die Aktie von Alphabet stieg vom 15. bis 21. Dezember um 10,5 Prozent.",
-   "bedeutet": "Alphabet ist die Firma hinter Google. Sie steht bei künstlicher Intelligenz im Wettbewerb mit vielen anderen.",
-   "wirkung": [
-    {
-     "lage": "gut",
-     "fuer": [
-      "a-alphabet"
-     ],
-     "satz": "Das neue Modell schnitt in einem Test ähnlich gut ab wie ein teureres der Konkurrenz. Der Wettbewerb bleibt aber hart."
-    },
-    {
-     "lage": "klein",
-     "fuer": [
-      "a-nasdaq"
-     ],
-     "satz": "Alphabet ist hier eine der größten Firmen, aber nur eine von 100. Ein neues KI-Modell allein ändert für die anderen wenig."
-    }
-   ],
-   "langfristig": {
-    "lage": "offen",
-    "satz": "Der Wettbewerb bei künstlicher Intelligenz läuft über Jahre. Ein einzelnes neues Modell entscheidet ihn noch nicht."
-   },
-   "fuer": {
-    "a-alphabet": "Trotz des Anstiegs lag die Aktie am 21. Dezember noch rund 28 Prozent unter ihrem höchsten Stand vom Mai.",
-    "a-nasdaq": "Alphabet gehört zu den größten Firmen im Nasdaq-100. Starke Tage dort sind auch im Index zu spüren."
-   },
-   "quellen": [
-    {
-     "name": "24/7 Wall St. (Englisch)",
-     "url": "https://247wallst.com/investing/2026/12/22/wall-street-is-piling-into-alphabet-stock-up-10-5-in-4-days-on-gemini-helium/"
-    },
-    {
-     "name": "Benzinga (Englisch)",
-     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64385409/whats-going-on-with-alphabet-stock-today-4"
-    }
-   ]
-  },
-  {
-   "id": "n-microsoft",
-   "datum": "2026-12-16",
-   "gewicht": 2,
-   "ueber": [
-    "a-microsoft"
-   ],
-   "titel": "Störungen bei Microsoft",
-   "kurz": "Am 13. Dezember fiel ein Teil der Microsoft-Cloud weltweit rund elf Stunden aus.",
-   "passiert": "In der Cloud speichern Firmen ihre Daten und lassen Programme laufen. Am 13. Dezember kamen viele nicht mehr daran. Eine Fluglinie in Indien strich mehr als 260 Flüge. Am 14. Dezember gab es eine zweite Störung, vor allem in Europa.",
-   "bedeutet": "Die Cloud ist für Microsoft ein sehr wichtiges Geschäft. Kunden erwarten, dass sie immer läuft.",
-   "wirkung": [
-    {
-     "lage": "schlecht",
-     "fuer": [
-      "a-microsoft"
-     ],
-     "satz": "Kunden erwarten, dass die Cloud immer läuft. Fällt sie aus, kann das Vertrauen kosten. Der Kurs hat sich seitdem aber wieder erholt."
-    }
-   ],
-   "langfristig": {
-    "lage": "nein",
-    "satz": "Zwei Störungen allein ändern am Geschäft wohl wenig. Anders wäre es, wenn sie sich häufen und Kunden deshalb wechseln."
-   },
-   "fuer": {
-    "a-microsoft": "Seitdem hat sich der Kurs wieder erholt. Am 24. Dezember stieg er um 1,4 Prozent."
-   },
-   "quellen": [
-    {
-     "name": "GeekWire (Englisch)",
-     "url": "https://geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps"
-    },
-    {
-     "name": "24/7 Wall St. (Englisch)",
-     "url": "https://247wallst.com/investing/2026/12/15/microsoft-stock-hits-its-lowest-since-july-after-a-second-outage-in-2-days/"
-    },
-    {
-     "name": "Kalkine (Englisch)",
-     "url": "https://kalkine.com/news/general-news/gemini-helium-launch-and-a-holiday-rebound-frame-mega-cap-tech-apple-nasdaqaapl-alphabet-nasdaqgoogl-close-higher"
-    }
-   ]
-  },
-  {
-   "id": "n-amazon",
-   "datum": "2026-12-21",
-   "gewicht": 2,
-   "ueber": [
-    "a-amazon"
-   ],
-   "titel": "Amazon kauft Atomstrom für 20 Jahre",
-   "kurz": "Amazon hat sich am 21. Dezember Strom aus einem Atomkraftwerk in den USA gesichert.",
-   "passiert": "Der Vertrag mit dem Stromkonzern Vistra läuft über 20 Jahre. Das Kraftwerk Beaver Valley steht im Bundesstaat Pennsylvania. Am selben Tag gab Amazon bekannt, dass der KI-Helfer Instinct künftig Produkte von Amazon vorschlagen darf.",
-   "bedeutet": "Rechenzentren für künstliche Intelligenz brauchen sehr viel Strom. Große Technikfirmen sichern ihn sich deshalb oft für viele Jahre.",
-   "wirkung": [
-    {
-     "lage": "gut",
-     "fuer": [
-      "a-amazon"
-     ],
-     "satz": "Rechenzentren brauchen sehr viel Strom, und ein Teil davon ist nun gesichert. Dafür bindet sich Amazon für 20 Jahre."
-    }
-   ],
-   "langfristig": {
-    "lage": "ja",
-    "satz": "Der Vertrag läuft über 20 Jahre. Er sichert Strom für die Rechenzentren, in die Amazon gerade sehr viel Geld steckt."
-   },
-   "fuer": {
-    "a-amazon": "Amazon gibt gerade sehr viel Geld für Rechenzentren aus. Der Strom dafür ist nun ein Stück weiter gesichert."
-   },
-   "quellen": [
-    {
-     "name": "Vistra (Englisch)",
-     "url": "https://investor.vistracorp.com/news-events/news-releases/detail/348/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm"
-    },
-    {
-     "name": "GeekWire (Englisch)",
-     "url": "https://geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout"
-    },
-    {
-     "name": "HeyGoTrade (Englisch)",
-     "url": "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-23-2026/"
-    }
-   ]
-  },
-  {
-   "id": "n-apple",
-   "datum": "2026-12-21",
-   "gewicht": 2,
-   "ueber": [
-    "a-apple"
-   ],
-   "titel": "Apple schließt Sicherheitslücke",
-   "kurz": "Apple hat am 21. Dezember ein wichtiges Update für iPhone und iPad veröffentlicht.",
-   "passiert": "Das Update heißt iOS 27.3.1. Es schließt eine Lücke bei der Datensicherung. Apple sagt, sie könnte bei sehr gezielten Angriffen auf einzelne Personen ausgenutzt worden sein.",
-   "bedeutet": "Solche Updates gehören bei Apple dazu. Für das Geschäft der Firma ist eine einzelne Lücke meist nicht entscheidend.",
-   "wirkung": [
-    {
-     "lage": "klein",
-     "fuer": [
-      "a-apple"
-     ],
-     "satz": "Solche Updates gehören bei Apple dazu. Auch der Kurs reagierte kaum."
-    }
-   ],
-   "langfristig": {
-    "lage": "nein",
-    "satz": "Die Lücke ist mit dem Update geschlossen. Am Geschäft von Apple ändert das nichts."
-   },
-   "fuer": {
-    "a-apple": "Der Kurs reagierte kaum. Für das Geschäft schauen viele gerade eher auf die Preise für Speicherchips, weil sie iPhones in der Herstellung teurer machen."
-   },
-   "quellen": [
-    {
-     "name": "BleepingComputer (Englisch)",
-     "url": "https://bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks"
-    },
-    {
-     "name": "The Next Web (Englisch)",
-     "url": "https://thenextweb.com/news/apple-earnings-q4-2026-memory-costs-margins"
-    }
-   ]
-  },
-  {
-   "id": "n-nasdaq",
-   "datum": "2026-12-21",
-   "gewicht": 2,
-   "titel": "Fünf neue Firmen im Nasdaq-100",
-   "kurz": "Seit dem 21. Dezember hat der Nasdaq-100 fünf neue Mitglieder.",
-   "passiert": "Neu dabei sind Anthropic, General Motors, Hilton, Kimberly-Clark und Medline. Dafür gehen Alnylam, CoreWeave, DexCom, Microchip und Old Dominion.",
-   "bedeutet": "Einmal im Jahr wird die Liste nach festen Regeln neu sortiert. ETFs auf den Index passen sich von selbst an.",
-   "wirkung": [
-    {
-     "lage": "klein",
-     "fuer": [
-      "a-nasdaq"
-     ],
-     "satz": "Nur fünf von 100 Firmen wechseln. Die größten sind dieselben geblieben."
-    }
-   ],
-   "langfristig": {
-    "lage": "nein",
-    "satz": "Die Liste wird jedes Jahr nach festen Regeln neu sortiert. Das gehört zum Index dazu."
-   },
-   "fuer": {
-    "a-nasdaq": "Fünf von 100 Firmen sind neu. Die größten Firmen im Index sind dieselben geblieben."
-   },
-   "quellen": [
-    {
-     "name": "StockTitan (Englisch)",
-     "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed"
-    },
-    {
-     "name": "Jorgai, Liste der Firmen (Englisch)",
-     "url": "https://jorgai.com/blog/nasdaq-100-changes-december-2026"
     }
    ]
   },
@@ -898,6 +739,270 @@
    "themen": {
     "schwellenlaender": "Taiwan gehört auch zu diesem ETF, hat dort aber viel weniger Gewicht als in einem reinen Schwellenländer-ETF."
    }
+  },
+  {
+   "id": "n-krypto",
+   "datum": "2026-12-24",
+   "gewicht": 2,
+   "titel": "Bitcoin und Ether steigen",
+   "kurz": "Beide Kryptowährungen legten rund um Heiligabend deutlich zu.",
+   "passiert": "Bitcoin stand am 24. Dezember rund 6 Prozent höher als eine Woche davor. Ether stieg binnen 24 Stunden um rund 6 Prozent. Ende November war Bitcoin aber noch deutlich teurer.",
+   "bedeutet": "Kryptowährungen werden auch an Feiertagen gehandelt. Sprünge von mehreren Prozent an einem Tag sind hier normal, nach oben und nach unten.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-bitcoin",
+      "a-ethereum"
+     ],
+     "satz": "Der Preis ist rund um Heiligabend gestiegen. Sprünge von mehreren Prozent sind hier aber normal, nach oben und nach unten."
+    }
+   ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Sprünge von mehreren Prozent sind hier normal. An Bitcoin und Ether selbst hat sich dadurch nichts geändert."
+   },
+   "fuer": {
+    "a-bitcoin": "Bitcoin lag am 24. Dezember rund 6 Prozent höher als eine Woche davor.",
+    "a-ethereum": "Ether stieg am 24. Dezember binnen 24 Stunden um rund 6 Prozent."
+   },
+   "quellen": [
+    {
+     "name": "aktiencheck, 24. Dezember",
+     "url": "https://aktiencheck.de/artikel/krypto-tagesbilanz-bitcoin-kurs-liquidationen-heiligabend-24-12-2026-22-uhr"
+    },
+    {
+     "name": "Verbraucherzentrale",
+     "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354"
+    }
+   ]
+  },
+  {
+   "id": "n-usboerse",
+   "datum": "2026-12-24",
+   "gewicht": 1,
+   "titel": "US-Börsen vor Weihnachten im Plus",
+   "kurz": "Am kurzen Handelstag vor Weihnachten legten die US-Börsen etwas zu.",
+   "passiert": "Der S&P 500 stieg am 24. Dezember um 0,7 Prozent, der Nasdaq-100 um 0,5 Prozent. Zugelegt haben vor allem große Technikfirmen.",
+   "bedeutet": "Rund um die Feiertage wird weniger gehandelt. Einzelne Tage sagen dann noch weniger aus als sonst.",
+   "wirkung": [
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-sp500",
+      "a-nasdaq",
+      "a-world",
+      "a-allworld",
+      "a-acwi",
+      "a-russell",
+      "a-tech"
+     ],
+     "satz": "Es ging nur um weniger als ein Prozent nach oben, und rund um die Feiertage wird wenig gehandelt. Das sagt kaum etwas aus."
+    }
+   ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Das war ein einzelner, kurzer Handelstag. An den Firmen selbst hat sich dadurch nichts geändert."
+   },
+   "fuer": {
+    "a-sp500": "Der S&P 500 legte damit den zweiten Tag in Folge zu.",
+    "a-nasdaq": "Der Nasdaq-100 stieg etwas weniger als der breite US-Markt.",
+    "a-world": "Rund sieben von zehn Teilen des MSCI World stecken in US-Firmen. Deren Kurse bestimmen also viel.",
+    "a-allworld": "Mehr als die Hälfte des FTSE All-World steckt in US-Firmen. Deren Kurse bestimmen also viel.",
+    "a-acwi": "Mehr als die Hälfte des MSCI ACWI steckt in US-Firmen. Deren Kurse bestimmen also viel.",
+    "a-russell": "Zugelegt haben vor allem große Technikfirmen. In diesem ETF stecken dagegen kleinere Firmen.",
+    "a-tech": "Technikfirmen bestimmen auch den Nasdaq-100. Er stieg an diesem Tag um 0,5 Prozent."
+   },
+   "quellen": [
+    {
+     "name": "finanzen.at",
+     "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-gewinne-vor-der-weihnachtspause-1036852861"
+    },
+    {
+     "name": "MarketScreener (Englisch)",
+     "url": "https://www.marketscreener.com/news/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains-ce7959dbdb8df321"
+    }
+   ]
+  },
+  {
+   "id": "n-china",
+   "datum": "2026-12-23",
+   "gewicht": 3,
+   "titel": "Handelsfrieden verlängert",
+   "kurz": "Die USA und China verzichten bis Juli 2027 weiter auf sehr hohe Zölle.",
+   "passiert": "Die USA und China verlängern ihre Pause im Handelsstreit. Das wurde am 23. Dezember bekannt. Eigentlich sollte sie am 10. Januar enden. Jetzt gilt sie bis zum 10. Juli 2027. Am 27. Dezember hat China zwei Untersuchungen zum Handel mit den USA beendet. Die Ergebnisse will es erst später nennen.",
+   "bedeutet": "Zölle sind Abgaben auf Waren aus anderen Ländern. Für Firmen, die in beiden Ländern verkaufen, bleibt erst einmal alles, wie es ist.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-apple",
+      "a-tesla",
+      "a-amazon"
+     ],
+     "satz": "Neue hohe Zölle hätten das Geschäft teurer machen können. Sie sind bis Juli 2027 aufgeschoben."
+    },
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-china",
+      "a-em"
+     ],
+     "satz": "Der Handel mit den USA ist für viele Firmen aus China wichtig. Er bleibt bis Juli 2027 besser planbar."
+    },
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-world",
+      "a-allworld",
+      "a-acwi",
+      "a-sp500",
+      "a-nasdaq",
+      "a-multi",
+      "g-welt"
+     ],
+     "satz": "Viele Firmen darin verkaufen in die ganze Welt. Bleiben die Zölle gleich, können sie besser planen."
+    },
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-dax",
+      "auto"
+     ],
+     "satz": "Ein neuer Zollstreit zwischen den USA und China könnte auch deutsche Firmen treffen. Er ist vorerst aufgeschoben."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-europa",
+      "a-eurostoxx",
+      "a-dividende"
+     ],
+     "satz": "Die Abmachung gilt nur zwischen den USA und China. Ruhigerer Handel hilft hier höchstens über Umwege."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-nvidia"
+     ],
+     "satz": "Für Nvidia zählen vor allem die Regeln für Chips. Die sind von dieser Pause getrennt."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "china"
+     ],
+     "satz": "Ruhe im Handel kann Firmen aus China helfen. Wie viel diese Firma davon hat, hängt davon ab, was sie in die USA verkauft."
+    }
+   ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Die Pause verlängert nur, was schon galt, und endet im Juli 2027. Eine Lösung auf Dauer ist das noch nicht."
+   },
+   "fuer": {
+    "a-nvidia": "Für Nvidia zählen vor allem die Regeln für Chips. Die sind von dieser Pause getrennt.",
+    "a-apple": "Apple verkauft auch in China und lässt dort Geräte bauen. Neue hohe Zölle hätten die Firma direkt treffen können.",
+    "a-tesla": "Tesla baut und verkauft auch in China Autos. Für die Firma bleibt der Handel zwischen beiden Ländern vorerst berechenbar.",
+    "a-amazon": "Viele Waren bei Amazon kommen aus China. Höhere Zölle hätten sie in den USA teurer machen können.",
+    "a-world": "Im MSCI World stecken viele Firmen, die in die ganze Welt verkaufen. Für sie bleiben die Abgaben vorerst gleich.",
+    "a-allworld": "Im FTSE All-World stecken Firmen aus beiden Ländern, aus den USA und aus China.",
+    "a-acwi": "Im MSCI ACWI stecken Firmen aus beiden Ländern, aus den USA und aus China.",
+    "a-sp500": "Viele Firmen im S&P 500 verkaufen in China oder kaufen dort ein. Für sie bleiben die Abgaben vorerst gleich.",
+    "a-nasdaq": "Im Nasdaq-100 stecken viele Firmen, die in China verkaufen oder dort bauen lassen. Für sie bleiben die Abgaben vorerst gleich.",
+    "a-em": "China ist eines der größten Länder in diesem ETF. Der Handel mit den USA ist für viele Firmen dort wichtig.",
+    "a-europa": "Europas Firmen sind nicht direkt Teil der Abmachung. Ein ruhigerer Welthandel betrifft aber auch sie.",
+    "a-dax": "Viele DAX-Firmen verkaufen in die USA und nach China. Ein Streit zwischen beiden trifft oft auch sie.",
+    "a-multi": "Diese Mischung enthält Aktien aus den USA und aus Schwellenländern. Beide Teile hängen am Welthandel.",
+    "a-dividende": "In diesem ETF stecken Firmen aus vielen Industrieländern, die weltweit verkaufen. Direkt betroffen ist er nicht.",
+    "a-eurostoxx": "Europas Firmen sind nicht direkt Teil der Abmachung. Ein ruhigerer Welthandel betrifft aber auch sie."
+   },
+   "quellen": [
+    {
+     "name": "Joyn Newstime",
+     "url": "https://newstime.joyn.de/themen/politik/trump-verlaengert-pause-im-handelsstreit-mit-china-um-sechs-monate-236965"
+    },
+    {
+     "name": "Spectrum News (Englisch)",
+     "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/23/us-china-trade-truce-july-2027"
+    },
+    {
+     "name": "Arab News mit Reuters (Englisch)",
+     "url": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718"
+    },
+    {
+     "name": "onvista mit dpa-AFX, 27. Dezember",
+     "url": "https://www.onvista.de/news/2026/12-27-china-haelt-ergebnisse-zu-us-handelshemmnissen-vorerst-zurueck-0-10-26597286"
+    }
+   ],
+   "themen": {
+    "china": "China ist Teil der Abmachung. Für Firmen von dort bleiben die Zölle beim Handel mit den USA vorerst gleich.",
+    "g-welt": "In diesem ETF stecken viele Firmen, die in die ganze Welt verkaufen. Für sie bleiben die Abgaben vorerst gleich.",
+    "auto": "Autofirmen verkaufen und kaufen weltweit ein. Ein Streit zwischen den USA und China trifft sie oft mit. Hier bleiben die Abgaben vorerst gleich."
+   },
+   "kette": [
+    {
+     "id": "start",
+     "titel": "Handelsfrieden verlängert"
+    },
+    {
+     "id": "zoll",
+     "nach": "start",
+     "weil": "Ohne die Verlängerung wäre die Pause am 10. Januar zu Ende gegangen.",
+     "titel": "Vorerst keine neuen hohen Zölle",
+     "mehr": "Im Streit von 2025 stiegen die Zölle der USA auf Waren aus China zeitweise auf bis zu 145 Prozent."
+    },
+    {
+     "id": "firmen",
+     "nach": "zoll",
+     "weil": "Wer in beiden Ländern kauft oder verkauft, zahlt vorerst nicht mehr als bisher.",
+     "titel": "Firmen mit Geschäft in beiden Ländern",
+     "fuer": [
+      "a-apple",
+      "a-tesla",
+      "a-amazon",
+      "china"
+     ]
+    },
+    {
+     "id": "etf",
+     "nach": "firmen",
+     "weil": "Viele solcher Firmen stecken in großen ETFs.",
+     "titel": "ETFs mit Firmen aus vielen Ländern",
+     "fuer": [
+      "a-world",
+      "a-allworld",
+      "a-acwi",
+      "a-sp500",
+      "a-nasdaq",
+      "a-em",
+      "a-multi",
+      "a-dividende",
+      "g-welt"
+     ]
+    },
+    {
+     "id": "europa",
+     "nach": "zoll",
+     "weil": "Ein Streit zwischen den USA und China trifft oft auch andere Länder.",
+     "titel": "Firmen aus Europa",
+     "fuer": [
+      "a-dax",
+      "a-europa",
+      "a-eurostoxx",
+      "auto"
+     ]
+    },
+    {
+     "id": "chips",
+     "nach": "start",
+     "weil": "Für starke Chips haben die USA eigene Regeln.",
+     "titel": "Bei Chips geht der Streit weiter",
+     "mehr": "Das Parlament der USA hat trotz der Pause strengere Regeln für Chips beschlossen. China hat Gegenmaßnahmen angekündigt.",
+     "fuer": [
+      "a-nvidia"
+     ]
+    }
+   ]
   },
   {
    "id": "n-ezb",
@@ -1103,49 +1208,51 @@
    }
   },
   {
-   "id": "n-usboerse",
-   "datum": "2026-12-24",
-   "gewicht": 1,
-   "titel": "US-Börsen vor Weihnachten im Plus",
-   "kurz": "Am kurzen Handelstag vor Weihnachten legten die US-Börsen etwas zu.",
-   "passiert": "Der S&P 500 stieg am 24. Dezember um 0,7 Prozent, der Nasdaq-100 um 0,5 Prozent. Zugelegt haben vor allem große Technikfirmen.",
-   "bedeutet": "Rund um die Feiertage wird weniger gehandelt. Einzelne Tage sagen dann noch weniger aus als sonst.",
+   "id": "n-oel",
+   "datum": "2026-12-23",
+   "gewicht": 2,
+   "titel": "Öl wird billiger",
+   "kurz": "Der Preis für Öl der Sorte Brent fiel am 23. Dezember um rund 3,5 Prozent.",
+   "passiert": "Am 23. Dezember fiel der Ölpreis deutlich. Kurz davor wurde bekannt, dass die USA keine neuen Angriffe auf den Iran planen. Damit sank die Sorge, dass Öl knapp wird.",
+   "bedeutet": "Öl steckt in Benzin, Heizöl und Kerosin. Fällt der Preis, sinken für viele Firmen die Kosten. Ölfirmen verdienen dann oft weniger.",
    "wirkung": [
     {
-     "lage": "klein",
+     "lage": "gut",
      "fuer": [
-      "a-sp500",
-      "a-nasdaq",
-      "a-world",
-      "a-allworld",
-      "a-acwi",
-      "a-russell",
-      "a-tech"
+      "a-lufthansa"
      ],
-     "satz": "Es ging nur um weniger als ein Prozent nach oben, und rund um die Feiertage wird wenig gehandelt. Das sagt kaum etwas aus."
+     "satz": "Kerosin gehört zu den großen Kosten einer Fluglinie. Bleibt Öl länger billiger, spart die Firma Geld."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-rohstoffe"
+     ],
+     "satz": "Energie ist ein Teil dieses Korbs. Fällt der Ölpreis, drückt das auf seinen Wert."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "oel"
+     ],
+     "satz": "Der Ölpreis wirkt hier direkt. Fällt er, drückt das meist mit. Ein einzelner Tag sagt aber wenig darüber, wie es weitergeht."
     }
    ],
    "langfristig": {
     "lage": "nein",
-    "satz": "Das war ein einzelner, kurzer Handelstag. An den Firmen selbst hat sich dadurch nichts geändert."
+    "satz": "Hier geht es um einen einzelnen Tag. Erst wenn Öl länger billiger bleibt, spüren es auch die Firmen auf Dauer."
    },
    "fuer": {
-    "a-sp500": "Der S&P 500 legte damit den zweiten Tag in Folge zu.",
-    "a-nasdaq": "Der Nasdaq-100 stieg etwas weniger als der breite US-Markt.",
-    "a-world": "Rund sieben von zehn Teilen des MSCI World stecken in US-Firmen. Deren Kurse bestimmen also viel.",
-    "a-allworld": "Mehr als die Hälfte des FTSE All-World steckt in US-Firmen. Deren Kurse bestimmen also viel.",
-    "a-acwi": "Mehr als die Hälfte des MSCI ACWI steckt in US-Firmen. Deren Kurse bestimmen also viel.",
-    "a-russell": "Zugelegt haben vor allem große Technikfirmen. In diesem ETF stecken dagegen kleinere Firmen.",
-    "a-tech": "Technikfirmen bestimmen auch den Nasdaq-100. Er stieg an diesem Tag um 0,5 Prozent."
+    "a-rohstoffe": "Energie ist ein Teil dieses Korbs. Andere Rohstoffe können sich zur selben Zeit ganz anders bewegen.",
+    "a-lufthansa": "Kerosin gehört für Fluglinien zu den großen Kosten. Fällt der Ölpreis länger, wird Fliegen für die Firma billiger."
+   },
+   "themen": {
+    "oel": "Hier wirkt der Ölpreis direkt. Ein einzelner Tag sagt aber wenig darüber, wie es weitergeht."
    },
    "quellen": [
     {
-     "name": "finanzen.at",
-     "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-gewinne-vor-der-weihnachtspause-1036852861"
-    },
-    {
-     "name": "MarketScreener (Englisch)",
-     "url": "https://www.marketscreener.com/news/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains-ce7959dbdb8df321"
+     "name": "aktiencheck, 24. Dezember",
+     "url": "https://aktiencheck.de/artikel/oelpreis-brent-90-dollar-heiligabend-wochenbilanz-kriegspraemie-24-12-2026-10"
     }
    ]
   },
@@ -1185,6 +1292,257 @@
     {
      "name": "ARIVA",
      "url": "https://www.ariva.de/news/roundup-aktien-europa-schluss-aufwaerts-normales-12250809"
+    }
+   ]
+  },
+  {
+   "id": "n-tesla",
+   "datum": "2026-12-22",
+   "gewicht": 2,
+   "ueber": [
+    "a-tesla"
+   ],
+   "titel": "Teslas Fahrassistent darf nach Deutschland",
+   "kurz": "Deutschland erkennt seit dem 22. Dezember das Assistenzsystem von Tesla an.",
+   "passiert": "Das System heißt Tesla Assisted Driving. Bis 130 km/h dürfen die Hände vom Lenkrad. Wer fährt, muss trotzdem auf die Straße schauen, sofort eingreifen können und bleibt verantwortlich.",
+   "bedeutet": "Tesla kann das System nun auch hier als Abo verkaufen. Ein selbstfahrendes Auto ist es nicht.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-tesla"
+     ],
+     "satz": "Tesla kann das System nun auch in Deutschland als Abo verkaufen. Wie viele es nehmen, ist noch offen."
+    }
+   ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Tesla darf hier etwas Neues verkaufen. Ob daraus ein größeres Geschäft wird, zeigen erst spätere Zahlen."
+   },
+   "fuer": {
+    "a-tesla": "Für Tesla kommt mit Deutschland ein großer Automarkt dazu. Was das im Geschäft ausmacht, zeigen erst spätere Zahlen."
+   },
+   "quellen": [
+    {
+     "name": "Dr. Web",
+     "url": "https://www.drweb.de/tesla-assisted-driving-deutschland-freigabe/"
+    },
+    {
+     "name": "electrive.net",
+     "url": "https://www.electrive.net/2026/12/15/tesla-assisted-driving-eu-zulassung/"
+    }
+   ]
+  },
+  {
+   "id": "n-sap",
+   "datum": "2026-12-22",
+   "gewicht": 2,
+   "ueber": [
+    "a-sap"
+   ],
+   "titel": "SAP will Pigment kaufen",
+   "kurz": "SAP verhandelt über den Kauf von Pigment, einer Firma für Planungsprogramme aus Frankreich.",
+   "passiert": "SAP und Pigment haben am 22. Dezember bekannt gegeben, dass sie nur noch miteinander verhandeln. Mit dem Programm von Pigment planen Firmen zum Beispiel ihre Ausgaben und ihr Personal. Es nutzt künstliche Intelligenz.",
+   "bedeutet": "Noch ist nichts unterschrieben. Klappt es, will SAP das Programm in die eigenen Angebote einbauen.",
+   "wirkung": [
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-sap"
+     ],
+     "satz": "SAP könnte sein Angebot erweitern, müsste dafür aber erst Geld ausgeben. Unterschrieben ist noch nichts."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-dax",
+      "a-europa"
+     ],
+     "satz": "Es geht um einen einzelnen Kauf bei SAP. Für die vielen anderen Firmen darin ändert er nichts."
+    }
+   ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Klappt der Kauf, gehört das Programm künftig zu SAP. Unterschrieben ist aber noch nichts, und ob er sich auszahlt, weiß man erst nach Jahren."
+   },
+   "fuer": {
+    "a-sap": "Für SAP wäre es ein weiterer Schritt zu Programmen mit künstlicher Intelligenz. Ob sich der Kauf auszahlt, weiß man erst Jahre später.",
+    "a-dax": "SAP ist eine der größten Firmen im DAX. Nachrichten von dort bewegen den Index oft ein Stück mit.",
+    "a-europa": "SAP gehört zu den größten Firmen im STOXX Europe 600, ist dort aber eine von 600."
+   },
+   "quellen": [
+    {
+     "name": "SAP bei Morningstar (Englisch)",
+     "url": "https://www.morningstar.com/news/pr-newswire/20261222ln25435/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning"
+    },
+    {
+     "name": "t-online",
+     "url": "https://www.t-online.de/finanzen/aktuelles/id_101588920/sap-will-ki-planungsspezialisten-pigment-uebernehmen.html"
+    },
+    {
+     "name": "aktiencheck, SAP",
+     "url": "https://aktiencheck.de/artikel/sap-aktienanalyse-cloud-pigment-bewertung-23-12-2026"
+    }
+   ]
+  },
+  {
+   "id": "n-alphabet",
+   "datum": "2026-12-21",
+   "gewicht": 2,
+   "ueber": [
+    "a-alphabet"
+   ],
+   "titel": "Google bringt neue KI heraus",
+   "kurz": "Google hat am 18. Dezember seine neue künstliche Intelligenz Gemini Helium vorgestellt.",
+   "passiert": "Helium ist das neue KI-Modell von Google. In einem unabhängigen Test schnitt es ähnlich ab wie ein teureres Modell eines Konkurrenten. Die Aktie von Alphabet stieg vom 15. bis 21. Dezember um 10,5 Prozent.",
+   "bedeutet": "Alphabet ist die Firma hinter Google. Sie steht bei künstlicher Intelligenz im Wettbewerb mit vielen anderen.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-alphabet"
+     ],
+     "satz": "Das neue Modell schnitt in einem Test ähnlich gut ab wie ein teureres der Konkurrenz. Der Wettbewerb bleibt aber hart."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-nasdaq"
+     ],
+     "satz": "Alphabet ist hier eine der größten Firmen, aber nur eine von 100. Ein neues KI-Modell allein ändert für die anderen wenig."
+    }
+   ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Der Wettbewerb bei künstlicher Intelligenz läuft über Jahre. Ein einzelnes neues Modell entscheidet ihn noch nicht."
+   },
+   "fuer": {
+    "a-alphabet": "Trotz des Anstiegs lag die Aktie am 21. Dezember noch rund 28 Prozent unter ihrem höchsten Stand vom Mai.",
+    "a-nasdaq": "Alphabet gehört zu den größten Firmen im Nasdaq-100. Starke Tage dort sind auch im Index zu spüren."
+   },
+   "quellen": [
+    {
+     "name": "24/7 Wall St. (Englisch)",
+     "url": "https://247wallst.com/investing/2026/12/22/wall-street-is-piling-into-alphabet-stock-up-10-5-in-4-days-on-gemini-helium/"
+    },
+    {
+     "name": "Benzinga (Englisch)",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64385409/whats-going-on-with-alphabet-stock-today-4"
+    }
+   ]
+  },
+  {
+   "id": "n-amazon",
+   "datum": "2026-12-21",
+   "gewicht": 2,
+   "ueber": [
+    "a-amazon"
+   ],
+   "titel": "Amazon kauft Atomstrom für 20 Jahre",
+   "kurz": "Amazon hat sich am 21. Dezember Strom aus einem Atomkraftwerk in den USA gesichert.",
+   "passiert": "Der Vertrag mit dem Stromkonzern Vistra läuft über 20 Jahre. Das Kraftwerk Beaver Valley steht im Bundesstaat Pennsylvania. Am selben Tag gab Amazon bekannt, dass der KI-Helfer Instinct künftig Produkte von Amazon vorschlagen darf.",
+   "bedeutet": "Rechenzentren für künstliche Intelligenz brauchen sehr viel Strom. Große Technikfirmen sichern ihn sich deshalb oft für viele Jahre.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-amazon"
+     ],
+     "satz": "Rechenzentren brauchen sehr viel Strom, und ein Teil davon ist nun gesichert. Dafür bindet sich Amazon für 20 Jahre."
+    }
+   ],
+   "langfristig": {
+    "lage": "ja",
+    "satz": "Der Vertrag läuft über 20 Jahre. Er sichert Strom für die Rechenzentren, in die Amazon gerade sehr viel Geld steckt."
+   },
+   "fuer": {
+    "a-amazon": "Amazon gibt gerade sehr viel Geld für Rechenzentren aus. Der Strom dafür ist nun ein Stück weiter gesichert."
+   },
+   "quellen": [
+    {
+     "name": "Vistra (Englisch)",
+     "url": "https://investor.vistracorp.com/news-events/news-releases/detail/348/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm"
+    },
+    {
+     "name": "GeekWire (Englisch)",
+     "url": "https://geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout"
+    },
+    {
+     "name": "HeyGoTrade (Englisch)",
+     "url": "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-23-2026/"
+    }
+   ]
+  },
+  {
+   "id": "n-apple",
+   "datum": "2026-12-21",
+   "gewicht": 2,
+   "ueber": [
+    "a-apple"
+   ],
+   "titel": "Apple schließt Sicherheitslücke",
+   "kurz": "Apple hat am 21. Dezember ein wichtiges Update für iPhone und iPad veröffentlicht.",
+   "passiert": "Das Update heißt iOS 27.3.1. Es schließt eine Lücke bei der Datensicherung. Apple sagt, sie könnte bei sehr gezielten Angriffen auf einzelne Personen ausgenutzt worden sein.",
+   "bedeutet": "Solche Updates gehören bei Apple dazu. Für das Geschäft der Firma ist eine einzelne Lücke meist nicht entscheidend.",
+   "wirkung": [
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-apple"
+     ],
+     "satz": "Solche Updates gehören bei Apple dazu. Auch der Kurs reagierte kaum."
+    }
+   ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Die Lücke ist mit dem Update geschlossen. Am Geschäft von Apple ändert das nichts."
+   },
+   "fuer": {
+    "a-apple": "Der Kurs reagierte kaum. Für das Geschäft schauen viele gerade eher auf die Preise für Speicherchips, weil sie iPhones in der Herstellung teurer machen."
+   },
+   "quellen": [
+    {
+     "name": "BleepingComputer (Englisch)",
+     "url": "https://bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks"
+    },
+    {
+     "name": "The Next Web (Englisch)",
+     "url": "https://thenextweb.com/news/apple-earnings-q4-2026-memory-costs-margins"
+    }
+   ]
+  },
+  {
+   "id": "n-nasdaq",
+   "datum": "2026-12-21",
+   "gewicht": 2,
+   "titel": "Fünf neue Firmen im Nasdaq-100",
+   "kurz": "Seit dem 21. Dezember hat der Nasdaq-100 fünf neue Mitglieder.",
+   "passiert": "Neu dabei sind Anthropic, General Motors, Hilton, Kimberly-Clark und Medline. Dafür gehen Alnylam, CoreWeave, DexCom, Microchip und Old Dominion.",
+   "bedeutet": "Einmal im Jahr wird die Liste nach festen Regeln neu sortiert. ETFs auf den Index passen sich von selbst an.",
+   "wirkung": [
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-nasdaq"
+     ],
+     "satz": "Nur fünf von 100 Firmen wechseln. Die größten sind dieselben geblieben."
+    }
+   ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Die Liste wird jedes Jahr nach festen Regeln neu sortiert. Das gehört zum Index dazu."
+   },
+   "fuer": {
+    "a-nasdaq": "Fünf von 100 Firmen sind neu. Die größten Firmen im Index sind dieselben geblieben."
+   },
+   "quellen": [
+    {
+     "name": "StockTitan (Englisch)",
+     "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed"
+    },
+    {
+     "name": "Jorgai, Liste der Firmen (Englisch)",
+     "url": "https://jorgai.com/blog/nasdaq-100-changes-december-2026"
     }
    ]
   },
@@ -1349,93 +1707,83 @@
    ]
   },
   {
-   "id": "n-oel",
-   "datum": "2026-12-23",
+   "id": "n-microsoft",
+   "datum": "2026-12-16",
    "gewicht": 2,
-   "titel": "Öl wird billiger",
-   "kurz": "Der Preis für Öl der Sorte Brent fiel am 23. Dezember um rund 3,5 Prozent.",
-   "passiert": "Am 23. Dezember fiel der Ölpreis deutlich. Kurz davor wurde bekannt, dass die USA keine neuen Angriffe auf den Iran planen. Damit sank die Sorge, dass Öl knapp wird.",
-   "bedeutet": "Öl steckt in Benzin, Heizöl und Kerosin. Fällt der Preis, sinken für viele Firmen die Kosten. Ölfirmen verdienen dann oft weniger.",
+   "ueber": [
+    "a-microsoft"
+   ],
+   "titel": "Störungen bei Microsoft",
+   "kurz": "Am 13. Dezember fiel ein Teil der Microsoft-Cloud weltweit rund elf Stunden aus.",
+   "passiert": "In der Cloud speichern Firmen ihre Daten und lassen Programme laufen. Am 13. Dezember kamen viele nicht mehr daran. Eine Fluglinie in Indien strich mehr als 260 Flüge. Am 14. Dezember gab es eine zweite Störung, vor allem in Europa.",
+   "bedeutet": "Die Cloud ist für Microsoft ein sehr wichtiges Geschäft. Kunden erwarten, dass sie immer läuft.",
    "wirkung": [
     {
-     "lage": "gut",
-     "fuer": [
-      "a-lufthansa"
-     ],
-     "satz": "Kerosin gehört zu den großen Kosten einer Fluglinie. Bleibt Öl länger billiger, spart die Firma Geld."
-    },
-    {
      "lage": "schlecht",
      "fuer": [
-      "a-rohstoffe"
+      "a-microsoft"
      ],
-     "satz": "Energie ist ein Teil dieses Korbs. Fällt der Ölpreis, drückt das auf seinen Wert."
-    },
-    {
-     "lage": "schlecht",
-     "fuer": [
-      "oel"
-     ],
-     "satz": "Der Ölpreis wirkt hier direkt. Fällt er, drückt das meist mit. Ein einzelner Tag sagt aber wenig darüber, wie es weitergeht."
+     "satz": "Kunden erwarten, dass die Cloud immer läuft. Fällt sie aus, kann das Vertrauen kosten. Der Kurs hat sich seitdem aber wieder erholt."
     }
    ],
    "langfristig": {
     "lage": "nein",
-    "satz": "Hier geht es um einen einzelnen Tag. Erst wenn Öl länger billiger bleibt, spüren es auch die Firmen auf Dauer."
+    "satz": "Zwei Störungen allein ändern am Geschäft wohl wenig. Anders wäre es, wenn sie sich häufen und Kunden deshalb wechseln."
    },
    "fuer": {
-    "a-rohstoffe": "Energie ist ein Teil dieses Korbs. Andere Rohstoffe können sich zur selben Zeit ganz anders bewegen.",
-    "a-lufthansa": "Kerosin gehört für Fluglinien zu den großen Kosten. Fällt der Ölpreis länger, wird Fliegen für die Firma billiger."
-   },
-   "themen": {
-    "oel": "Hier wirkt der Ölpreis direkt. Ein einzelner Tag sagt aber wenig darüber, wie es weitergeht."
+    "a-microsoft": "Seitdem hat sich der Kurs wieder erholt. Am 24. Dezember stieg er um 1,4 Prozent."
    },
    "quellen": [
     {
-     "name": "aktiencheck, 24. Dezember",
-     "url": "https://aktiencheck.de/artikel/oelpreis-brent-90-dollar-heiligabend-wochenbilanz-kriegspraemie-24-12-2026-10"
-    }
-   ]
-  },
-  {
-   "id": "n-krypto",
-   "datum": "2026-12-24",
-   "gewicht": 2,
-   "titel": "Bitcoin und Ether steigen",
-   "kurz": "Beide Kryptowährungen legten rund um Heiligabend deutlich zu.",
-   "passiert": "Bitcoin stand am 24. Dezember rund 6 Prozent höher als eine Woche davor. Ether stieg binnen 24 Stunden um rund 6 Prozent. Ende November war Bitcoin aber noch deutlich teurer.",
-   "bedeutet": "Kryptowährungen werden auch an Feiertagen gehandelt. Sprünge von mehreren Prozent an einem Tag sind hier normal, nach oben und nach unten.",
-   "wirkung": [
-    {
-     "lage": "gut",
-     "fuer": [
-      "a-bitcoin",
-      "a-ethereum"
-     ],
-     "satz": "Der Preis ist rund um Heiligabend gestiegen. Sprünge von mehreren Prozent sind hier aber normal, nach oben und nach unten."
-    }
-   ],
-   "langfristig": {
-    "lage": "nein",
-    "satz": "Sprünge von mehreren Prozent sind hier normal. An Bitcoin und Ether selbst hat sich dadurch nichts geändert."
-   },
-   "fuer": {
-    "a-bitcoin": "Bitcoin lag am 24. Dezember rund 6 Prozent höher als eine Woche davor.",
-    "a-ethereum": "Ether stieg am 24. Dezember binnen 24 Stunden um rund 6 Prozent."
-   },
-   "quellen": [
-    {
-     "name": "aktiencheck, 24. Dezember",
-     "url": "https://aktiencheck.de/artikel/krypto-tagesbilanz-bitcoin-kurs-liquidationen-heiligabend-24-12-2026-22-uhr"
+     "name": "GeekWire (Englisch)",
+     "url": "https://geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps"
     },
     {
-     "name": "Verbraucherzentrale",
-     "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354"
+     "name": "24/7 Wall St. (Englisch)",
+     "url": "https://247wallst.com/investing/2026/12/15/microsoft-stock-hits-its-lowest-since-july-after-a-second-outage-in-2-days/"
+    },
+    {
+     "name": "Kalkine (Englisch)",
+     "url": "https://kalkine.com/news/general-news/gemini-helium-launch-and-a-holiday-rebound-frame-mega-cap-tech-apple-nasdaqaapl-alphabet-nasdaqgoogl-close-higher"
     }
    ]
   }
  ],
  "termine": [
+  {
+   "id": "t-protokoll",
+   "fuer": [
+    "a-sp500",
+    "a-nasdaq",
+    "a-world",
+    "a-allworld",
+    "a-acwi",
+    "a-tech",
+    "a-gold"
+   ],
+   "datum": "2026-12-30",
+   "uhrzeit": "20:00 Uhr",
+   "titel": "Bericht der US-Notenbank",
+   "zeile": "Worüber hat sie im Dezember gesprochen?",
+   "heute": "Heute Abend zeigt die US-Notenbank, worüber sie im Dezember gesprochen hat.",
+   "worum": "Die US-Notenbank hat am 9. Dezember ihren Zins auf 4 bis 4,25 Prozent erhöht. Jetzt veröffentlicht sie das Protokoll, also eine Zusammenfassung der Sitzung. Neue Zinsen werden an diesem Tag nicht beschlossen. Viele an der Börse suchen darin nach Hinweisen auf die Sitzung Ende Januar.",
+   "gut": "Es steht nichts Überraschendes darin. Dann bleibt es meist ruhig.",
+   "wenigerGut": "Viele in der Notenbank wollen die Zinsen schnell weiter erhöhen. Das könnte Aktien und Anleihen bremsen.",
+   "quellen": [
+    {
+     "name": "finanzen.at, Wochenvorschau",
+     "url": "https://www.finanzen.at/nachrichten/aktien/wochenvorschau-28-dezember-2026-bis-3-januar-2027-53-kw-1036851983"
+    },
+    {
+     "name": "Regards of Wall Street (Englisch)",
+     "url": "https://www.regardsofwallstreet.com/news/fomc-minutes-december-30-2026-what-time-january-hike"
+    }
+   ],
+   "themen": [
+    "anleihen-usa",
+    "g-welt"
+   ]
+  },
   {
    "id": "t-chips",
    "fuer": [
@@ -5378,15 +5726,24 @@
    ]
   },
   "a-spacex": {
-   "zeile": "Starship: Erstmals kamen beide Raketenstufen heil zurück.",
-   "zuletzt": "Bei einem Testflug kurz vor Weihnachten wurden erstmals beide Stufen der Rakete Starship wieder aufgefangen. Am 20. Oktober meldete SpaceX für das Sommerquartal deutlich mehr Umsatz und einen Gewinn.",
+   "zeile": "Laut einem Bericht will SpaceX sehr viele Chips von Nvidia kaufen.",
+   "zuletzt": "Für 2027 geht es laut New York Times um rund 250 Milliarden Dollar. Bestätigt ist das nicht. Kurz vor Weihnachten wurden bei einem Testflug erstmals beide Stufen der Rakete Starship wieder aufgefangen.",
    "vielLos": true,
    "quellen": [
+    {
+     "name": "TIKR bei Yahoo, 23. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-reportedly-plans-buy-250-022911923.html"
+    },
+    {
+     "name": "The Next Web, 23. Dezember (Englisch)",
+     "url": "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt"
+    },
     {
      "name": "Axios, Quartalszahlen (Englisch)",
      "url": "https://axios.com/2026/10/20/spacex-earnings-ai-elon-musk"
     }
-   ]
+   ],
+   "vom": "2026-12-27"
   },
   "a-starbucks": {
    "zeile": "Ruhig. Die letzten Zahlen kamen im Oktober.",
@@ -5477,8 +5834,15 @@
    ]
   },
   "a-byd": {
-   "zeile": "Im November rund 500.000 Fahrzeuge verkauft.",
-   "zuletzt": "Im November verkaufte BYD 500.170 Fahrzeuge mit Elektro- oder Hybridantrieb, 4,2 Prozent mehr als ein Jahr davor. Die Exporte stiegen um 31 Prozent. Das wurde Anfang Dezember bekannt."
+   "zeile": "In China läuft es schwächer, im Ausland deutlich besser.",
+   "zuletzt": "Von Januar bis November verkaufte BYD in China rund ein Viertel weniger Autos als ein Jahr davor. Ins Ausland gingen 85 Prozent mehr. Im November waren es insgesamt 500.170 Fahrzeuge.",
+   "quellen": [
+    {
+     "name": "EVXL, 27. Dezember (Englisch)",
+     "url": "https://evxl.co/2026/12/27/china-automaker-profits-fall-28-percent-record-exports/"
+    }
+   ],
+   "vom": "2026-12-27"
   },
   "a-droneshield": {
    "zeile": "Ende November neue Aufträge aus den USA.",

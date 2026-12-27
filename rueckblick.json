@@ -1,6 +1,42 @@
 {
  "ereignisse": [
   {
+   "id": "n-hormus",
+   "datum": "2026-12-27",
+   "satz": "Iran meldet brennende Öltanker in der Straße von Hormus, bestätigt ist das bisher nicht.",
+   "fuer": [
+    "a-lufthansa",
+    "a-rohstoffe"
+   ],
+   "quelle": {
+    "name": "The Eastern Herald, 27. Dezember (Englisch)",
+    "url": "https://easternherald.com/2026/12/27/irgc-two-tankers-mines-hormuz-ghanam-southern-route-warning/"
+   },
+   "themen": [
+    "oel"
+   ]
+  },
+  {
+   "id": "n-china-auto",
+   "datum": "2026-12-27",
+   "satz": "Die Autofirmen in China haben von Januar bis November 28,5 Prozent weniger verdient als ein Jahr davor.",
+   "fuer": [
+    "a-bmw",
+    "a-byd",
+    "a-china",
+    "a-dax",
+    "a-em",
+    "a-mercedes",
+    "a-tesla",
+    "a-vw",
+    "a-xiaomi"
+   ],
+   "quelle": {
+    "name": "ARIVA mit dpa-AFX, 27. Dezember",
+    "url": "https://www.ariva.de/news/gewinne-in-chinas-autobranche-brechen-um-fast-30-prozent-ein-12252096"
+   }
+  },
+  {
    "id": "n-usboerse",
    "datum": "2026-12-24",
    "satz": "Am kurzen Handelstag vor Weihnachten legten die US-Börsen etwas zu.",
@@ -133,6 +169,29 @@
     "anleihen-usa",
     "silber"
    ]
+  },
+  {
+   "id": "n-spacex-chips",
+   "datum": "2026-12-23",
+   "satz": "SpaceX will laut einem Bericht 2027 für rund 250 Milliarden Dollar Chips bei Nvidia kaufen.",
+   "fuer": [
+    "a-acwi",
+    "a-allworld",
+    "a-amd",
+    "a-halbleiter",
+    "a-kietf",
+    "a-nasdaq",
+    "a-nvidia",
+    "a-sp500",
+    "a-spacex",
+    "a-tech",
+    "a-tsmc",
+    "a-world"
+   ],
+   "quelle": {
+    "name": "TIKR bei Yahoo, 23. Dezember (Englisch)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-reportedly-plans-buy-250-022911923.html"
+   }
   },
   {
    "id": "n-oel",
@@ -1600,50 +1659,6 @@
    "quelle": {
     "name": "BASF, 3. Quartal 2026",
     "url": "https://www.basf.com/global/de/media/news-releases/2026/10/p-26-180"
-   }
-  },
-  {
-   "datum": "2026-10-27",
-   "satz": "Porsche meldete für neun Monate 5,9 Prozent weniger Umsatz und 16 Prozent weniger ausgelieferte Autos.",
-   "fuer": [
-    "a-porscheag"
-   ],
-   "quelle": {
-    "name": "Porsche, Quartalszahlen",
-    "url": "https://newsroom.porsche.com/de/2026/unternehmen/porsche-finanzen-q3-2026-43486.html"
-   }
-  },
-  {
-   "datum": "2026-10-27",
-   "satz": "Der Umsatz im Sommerquartal wuchs um 2 Prozent.",
-   "fuer": [
-    "a-paypal"
-   ],
-   "quelle": {
-    "name": "PayPal Newsroom (Englisch)",
-    "url": "https://newsroom.paypal-corp.com/2026-10-27-PayPal-Reports-Third-Quarter-2026-Results"
-   }
-  },
-  {
-   "datum": "2026-10-27",
-   "satz": "Der Umsatz im Sommerquartal wuchs um 7 Prozent.",
-   "fuer": [
-    "a-cocacola"
-   ],
-   "quelle": {
-    "name": "Coca-Cola, Quartalszahlen (Englisch)",
-    "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1176/coca-cola-reports-third-quarter-2026-results-and-raises-full-year-guidance"
-   }
-  },
-  {
-   "datum": "2026-10-26",
-   "satz": "Der Umsatz im Sommerquartal wuchs um 1,5 Prozent.",
-   "fuer": [
-    "a-verizon"
-   ],
-   "quelle": {
-    "name": "Verizon, Quartalszahlen (Englisch)",
-    "url": "https://verizon.com/about/news/verizon-delivers-another-record-breaking-quarter"
    }
   }
  ]
