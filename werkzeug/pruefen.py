@@ -32,7 +32,7 @@ def texte(x, pfad=''):
         for i, v in enumerate(x): yield from texte(v, f'{pfad}[{i}]')
     elif isinstance(x, str): yield pfad.lstrip('.'), x
 if d:
-    PFLICHT = {'nachrichten': ['id', 'datum', 'gewicht', 'titel', 'kurz', 'passiert', 'bedeutet', 'wirkung', 'fuer', 'quellen'],
+    PFLICHT = {'nachrichten': ['id', 'datum', 'gewicht', 'titel', 'kurz', 'passiert', 'bedeutet', 'wirkung', 'langfristig', 'fuer', 'quellen'],
                'termine': ['id', 'datum', 'titel', 'zeile', 'heute', 'worum', 'gut', 'wenigerGut', 'fuer', 'quellen'],
                'anlagen': ['id', 'gruppe', 'titel', 'bei', 'kurz', 'suche', 'zeile', 'was', 'drin', 'ausschuettung', 'zuletzt', 'schwankt', 'quellen', 'kennungen'], 'tagebuch': ['datum', 'lage', 'satz']}
     for k in ['stand', 'standText', 'neuAb', 'tageslage', 'heute', 'nachrichten', 'termine', 'anlagen', 'wissen']:
@@ -109,6 +109,8 @@ if d:
             if i not in worte and not any(t in worte for a in d['anlagen'] if a['id'] == i for t in art(a)): fehler(f'{n["id"]}/wirkung: "{i}" kommt weder unter fuer noch unter themen vor')
         ohne = [a['id'] for a in d['anlagen'] if (a['id'] in worte or any(t in worte for t in art(a))) and a['id'] not in orte and not any(t in orte for t in art(a))]
         if ohne: fehler(f'{n["id"]}/wirkung: Einstufung fehlt fuer {", ".join(ohne)}')
+        g = n.get('langfristig') or {}
+        if g and (g.get('lage') not in ('ja', 'nein', 'offen') or not g.get('satz') or len(g['satz']) > 180): fehler(f'{n["id"]}/langfristig: lage muss ja, nein oder offen sein, satz hoechstens 180 Zeichen')
         k = n.get('kette') or []; ki = [x.get('id') for x in k]; orte = [i for x in k for i in x.get('fuer') or []]; saetze = {*n['fuer'], *(n.get('themen') or {})}
         hat = lambda i: i in saetze or any(t in saetze for a in d['anlagen'] if a['id'] == i for t in [*(a.get('themen') or []), 'g-' + a['gruppe']])
         if (n['gewicht'] == 3 or n.get('wichtig')) and not k: hinweis(f'{n["id"]}: wichtig, aber ohne kette. Richtig nur, wenn es keine echte Kette gibt')

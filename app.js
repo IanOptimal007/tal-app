@@ -448,7 +448,11 @@ function wirkungBox(n) {
   const namen = m => `<ul class="namen">${m.map((a, i) => `<li data-lies="${esc(a.titel)}">${i && i === m.length - 1 ? 'und ' : ''}${esc(a.titel)}${i < m.length - 2 ? ',' : ''}</li>`).join(' ')}</ul>`;
   return `<div class="block box deutung">${l.map(e => `<section class="w-${e.lage}"><div class="wirkung">${wirkungZeichen(e.lage)}<h2>${WIRKUNG[e.lage][0]}</h2></div>${[...e.gruende].map(([w, m]) => `<div class="weshalb">${namen(m)}${p(w.satz)}</div>`).join('')}</section>`).join('')}<p class="klein">Das ist eine Einschätzung. Der Kurs kann sich trotzdem anders bewegen.</p></div>`;
 }
-const newsKarte = n => `<a class="karte news" href="#${esc(n.id)}"><small>${datum(n.datum)}</small><h3>${esc(n.titel)}</h3><p>${esc(n.kurz)}</p><span class="trifft">${esc(grund(n))}</span>${wirkungKurz(n)}</a>`;
+/* Ändert die Nachricht auf Dauer etwas, oder bewegt sie vor allem kurz den Kurs? Eine Antwort je Nachricht, für alle gleich */
+const DAUER = { ja: ['Ändert langfristig eher etwas', 'Eher ja.'], nein: ['Ändert langfristig eher nichts', 'Eher nein.'], offen: ['Langfristig noch offen', 'Das ist noch offen.'] };
+const dauerKurz = n => DAUER[n.langfristig?.lage] ? `<span class="wirkung dauer"><i aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M12 7.500V12l3 2"/></svg></i><span>${DAUER[n.langfristig.lage][0]}</span></span>` : '';
+const dauerBox = n => DAUER[n.langfristig?.lage] ? `<div class="block box dauer"><h2>Ändert das langfristig etwas?</h2><p class="antwort">${DAUER[n.langfristig.lage][1]}</p>${p(n.langfristig.satz)}</div>` : '';
+const newsKarte = n => `<a class="karte news" href="#${esc(n.id)}"><small>${datum(n.datum)}</small><h3>${esc(n.titel)}</h3><p>${esc(n.kurz)}</p><span class="trifft">${esc(grund(n))}</span>${wirkungKurz(n)}${dauerKurz(n)}</a>`;
 
 /* ---------- Tagesstatus ---------- */
 /* Sagt nur, ob sich das Lesen heute lohnt, nie, was man mit seinem Geld tun soll.
@@ -474,7 +478,7 @@ function zeichneStatus() {
   const saetze = s.fertig ? ['Das hast du schon gelesen. Mehr brauchst du heute nicht.'] : { 3: ['Nimm dir heute kurz Zeit zum Lesen.'], 2: ['Lies es, wenn du eine Minute hast.'],
     1: ['Du brauchst heute nichts zu lesen.', lageSatz(g)], 0: [`Der letzte Stand ist vom ${datum(D.stand)}.`, 'Ob heute etwas wichtig ist, steht hier, sobald neue Nachrichten geprüft sind.'] }[s.stufe];
   z.innerHTML = `<div class="stufe"><svg viewBox="0 0 24 24" aria-hidden="true">${ZEICHEN[s.fertig ? 1 : s.stufe]}</svg><h2 id="heute-titel" tabindex="-1">${titel}</h2></div>${saetze.map(p).join('')}
-    ${x ? `<a class="karte dunkel ziel" href="#${esc(x.id)}"><h3>${esc(s.termin ? x.heute : x.titel)}</h3><p>${esc(s.termin ? x.zeile : x.kurz)}</p><p class="trifft">${esc(grund(x))}</p>${s.termin ? '' : wirkungKurz(x)}<span class="mehrlesen">${s.fertig ? 'Noch einmal lesen' : s.termin ? 'Zum Termin' : 'Zur Nachricht'}</span></a>` : ''}
+    ${x ? `<a class="karte dunkel ziel" href="#${esc(x.id)}"><h3>${esc(s.termin ? x.heute : x.titel)}</h3><p>${esc(s.termin ? x.zeile : x.kurz)}</p><p class="trifft">${esc(grund(x))}</p>${s.termin ? '' : wirkungKurz(x) + dauerKurz(x)}<span class="mehrlesen">${s.fertig ? 'Noch einmal lesen' : s.termin ? 'Zum Termin' : 'Zur Nachricht'}</span></a>` : ''}
     <div class="leistung">${Extra.knopf}<a class="ki klein" href="#w-ki">Mit KI gemacht</a></div>`;
   $('dran').innerHTML = heuteDran().filter(t => t !== x).map(t => `<a class="karte heutedran" href="#${esc(t.id)}"><h3>${esc(t.heute)}</h3><p>${esc(t.zeile)}</p><p class="trifft">${esc(grund(t))}</p></a>`).join('');
   ueberschrift(); zeichneNachrichten();
@@ -543,7 +547,7 @@ const quellen = q => q?.length ? `<div class="quellen">${q.length > 1 ? 'Quellen
 /* Eine Nachricht: für alle gleich, dazu je eigener Anlage ein Satz */
 function nachricht(n) {
   const k = kette(n), m = meine(n).filter(a => !k.drin.includes(a));   // was in der Kette steht, kommt nicht noch einmal
-  return wirkungBox(n) + block('Was ist passiert?', n.passiert) + block('Was bedeutet das?', n.bedeutet) + k.html
+  return wirkungBox(n) + dauerBox(n) + block('Was ist passiert?', n.passiert) + block('Was bedeutet das?', n.bedeutet) + k.html
     + (k.html && !m.length ? '' : m.length ? `<div class="block box meins"><h2>Für deine Anlagen</h2>${m.map(a => `<div><h3>${esc(a.titel)}</h3>${p(satzFuer(n, a))}</div>`).join('')}</div>` : '<div class="block box"><p>Diese Nachricht betrifft keine der Anlagen, die du ausgewählt hast.</p></div>')
     + haengtDran(n) + quellen(n.quellen);
 }

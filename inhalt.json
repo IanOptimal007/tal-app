@@ -94,6 +94,10 @@
      "satz": "Die Regeln gelten für besonders starke KI-Chips. Wie viel diese Firma davon nach China verkauft, ist hier nicht belegt."
     }
    ],
+   "langfristig": {
+    "lage": "ja",
+    "satz": "Ein Gesetz wirkt über Jahre, nicht nur ein paar Tage. Für Chipfirmen könnte China als Kunde kleiner werden. In Kraft ist es aber noch nicht."
+   },
    "fuer": {
     "a-nvidia": "Nvidia ist direkt betroffen. Die stärksten Chips der Firma dürften dann nicht mehr an Firmen in China gehen. Für ältere Modelle bleibt eine Erlaubnis möglich.",
     "a-amd": "AMD fiel am 22. Dezember um 5,8 Prozent und damit stärker als Nvidia. Das Gesetz gilt für beide. Dass auch der Rivale betroffen ist, half hier nicht.",
@@ -327,6 +331,10 @@
      "satz": "Ruhe im Handel kann Firmen aus China helfen. Wie viel diese Firma davon hat, hängt davon ab, was sie in die USA verkauft."
     }
    ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Die Pause verlängert nur, was schon galt, und endet im Juli 2027. Eine Lösung auf Dauer ist das noch nicht."
+   },
    "fuer": {
     "a-nvidia": "Für Nvidia zählen vor allem die Regeln für Chips. Die sind von dieser Pause getrennt.",
     "a-apple": "Apple verkauft auch in China und lässt dort Geräte bauen. Neue hohe Zölle hätten die Firma direkt treffen können.",
@@ -465,6 +473,10 @@
      "satz": "Nvidia hat hier viel Gewicht. Der größte Teil des Rückgangs war aber schon am nächsten Tag wieder aufgeholt."
     }
    ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Kurssprünge an zwei Tagen ändern am Geschäft nichts. Auch die neue Kreditnote liegt nur drei Stufen unter der besten."
+   },
    "fuer": {
     "a-nvidia": "Bei einer einzelnen Aktie hängt alles an einer Firma. Solche Sprünge gleicht hier nichts aus.",
     "a-amd": "Die gesenkte Kreditnote betrifft nur Nvidia. Trotzdem fiel AMD am selben Tag um 5,8 Prozent, denn das neue Chip-Gesetz traf die ganze Branche.",
@@ -516,6 +528,10 @@
      "satz": "Tesla kann das System nun auch in Deutschland als Abo verkaufen. Wie viele es nehmen, ist noch offen."
     }
    ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Tesla darf hier etwas Neues verkaufen. Ob daraus ein größeres Geschäft wird, zeigen erst spätere Zahlen."
+   },
    "fuer": {
     "a-tesla": "Für Tesla kommt mit Deutschland ein großer Automarkt dazu. Was das im Geschäft ausmacht, zeigen erst spätere Zahlen."
    },
@@ -558,6 +574,10 @@
      "satz": "Es geht um einen einzelnen Kauf bei SAP. Für die vielen anderen Firmen darin ändert er nichts."
     }
    ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Klappt der Kauf, gehört das Programm künftig zu SAP. Unterschrieben ist aber noch nichts, und ob er sich auszahlt, weiß man erst nach Jahren."
+   },
    "fuer": {
     "a-sap": "Für SAP wäre es ein weiterer Schritt zu Programmen mit künstlicher Intelligenz. Ob sich der Kauf auszahlt, weiß man erst Jahre später.",
     "a-dax": "SAP ist eine der größten Firmen im DAX. Nachrichten von dort bewegen den Index oft ein Stück mit.",
@@ -605,6 +625,10 @@
      "satz": "Alphabet ist hier eine der größten Firmen, aber nur eine von 100. Ein neues KI-Modell allein ändert für die anderen wenig."
     }
    ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Der Wettbewerb bei künstlicher Intelligenz läuft über Jahre. Ein einzelnes neues Modell entscheidet ihn noch nicht."
+   },
    "fuer": {
     "a-alphabet": "Trotz des Anstiegs lag die Aktie am 21. Dezember noch rund 28 Prozent unter ihrem höchsten Stand vom Mai.",
     "a-nasdaq": "Alphabet gehört zu den größten Firmen im Nasdaq-100. Starke Tage dort sind auch im Index zu spüren."
@@ -640,6 +664,10 @@
      "satz": "Kunden erwarten, dass die Cloud immer läuft. Fällt sie aus, kann das Vertrauen kosten. Der Kurs hat sich seitdem aber wieder erholt."
     }
    ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Zwei Störungen allein ändern am Geschäft wohl wenig. Anders wäre es, wenn sie sich häufen und Kunden deshalb wechseln."
+   },
    "fuer": {
     "a-microsoft": "Seitdem hat sich der Kurs wieder erholt. Am 24. Dezember stieg er um 1,4 Prozent."
    },
@@ -678,6 +706,10 @@
      "satz": "Rechenzentren brauchen sehr viel Strom, und ein Teil davon ist nun gesichert. Dafür bindet sich Amazon für 20 Jahre."
     }
    ],
+   "langfristig": {
+    "lage": "ja",
+    "satz": "Der Vertrag läuft über 20 Jahre. Er sichert Strom für die Rechenzentren, in die Amazon gerade sehr viel Geld steckt."
+   },
    "fuer": {
     "a-amazon": "Amazon gibt gerade sehr viel Geld für Rechenzentren aus. Der Strom dafür ist nun ein Stück weiter gesichert."
    },
@@ -716,6 +748,10 @@
      "satz": "Solche Updates gehören bei Apple dazu. Auch der Kurs reagierte kaum."
     }
    ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Die Lücke ist mit dem Update geschlossen. Am Geschäft von Apple ändert das nichts."
+   },
    "fuer": {
     "a-apple": "Der Kurs reagierte kaum. Für das Geschäft schauen viele gerade eher auf die Preise für Speicherchips, weil sie iPhones in der Herstellung teurer machen."
    },
@@ -747,6 +783,10 @@
      "satz": "Nur fünf von 100 Firmen wechseln. Die größten sind dieselben geblieben."
     }
    ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Die Liste wird jedes Jahr nach festen Regeln neu sortiert. Das gehört zum Index dazu."
+   },
    "fuer": {
     "a-nasdaq": "Fünf von 100 Firmen sind neu. Die größten Firmen im Index sind dieselben geblieben."
    },
@@ -785,6 +825,10 @@
      "satz": "Goldminen verkaufen ihr Gold zum aktuellen Preis. Fällt er, bleibt ihnen oft weniger Gewinn."
     }
    ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Ein schwaches Jahr sagt nicht, wie es weitergeht. Viel hängt davon ab, wie sich die Zinsen entwickeln."
+   },
    "fuer": {
     "a-gold": "In Euro kann die Entwicklung anders aussehen als in Dollar, weil sich auch der Wechselkurs bewegt.",
     "a-goldminen": "Goldminen verkaufen ihr Gold zum aktuellen Preis. Ein niedrigerer Goldpreis drückt deshalb oft auf ihren Gewinn."
@@ -831,6 +875,10 @@
      "satz": "Taiwan ist hier nur ein kleinerer Teil. Ein guter Teil des Rückgangs war nach einem Tag wieder aufgeholt."
     }
    ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Das waren zwei bewegte Tage an der Börse. Länger nachwirken könnte eher das Chip-Gesetz der USA, das dahintersteckt."
+   },
    "fuer": {
     "a-em": "Taiwan ist das Land mit dem größten Gewicht in diesem ETF. Deshalb spürt man solche Tage hier deutlich.",
     "a-allworld": "Taiwan gehört auch zum FTSE All-World, hat dort aber viel weniger Gewicht als in einem reinen Schwellenländer-ETF.",
@@ -922,6 +970,10 @@
      "satz": "Banken und Versicherungen haben hier viel Gewicht, und ihr Geschäft hängt an den Zinsen. Der Zins im Euroraum ist aber nur einer von mehreren, die zählen."
     }
    ],
+   "langfristig": {
+    "lage": "ja",
+    "satz": "Der höhere Zins gilt, bis die EZB ihn wieder ändert. So lange wirkt er auf Kredite, Erspartes und Anleihen."
+   },
    "fuer": {
     "a-overnight": "Dieser ETF folgt dem Zins über Nacht. Steigt der Zins, steigt auch sein laufender Ertrag. Fällt der Zins, sinkt er wieder.",
     "a-multi": "Ein Teil dieser Mischung sind Anleihen. Steigen die Zinsen, fallen meist die Kurse von Anleihen, die es schon gibt.",
@@ -1013,6 +1065,10 @@
      "satz": "Gold und Silber bringen keine Zinsen. Hohe Zinsen in den USA drücken deshalb oft auf den Preis."
     }
    ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Ein einzelner Monat entscheidet wenig. Bleiben die Preise länger so hoch, könnten die Zinsen steigen, und das wirkt dann länger nach."
+   },
    "fuer": {
     "a-sp500": "Höhere Zinsen machen Kredite für US-Firmen teurer. Im S&P 500 stecken nur solche Firmen.",
     "a-nasdaq": "Aktien von Technikfirmen reagieren oft besonders stark auf Zinsen, weil bei ihnen viel Hoffnung auf spätere Gewinne im Kurs steckt.",
@@ -1069,6 +1125,10 @@
      "satz": "Es ging nur um weniger als ein Prozent nach oben, und rund um die Feiertage wird wenig gehandelt. Das sagt kaum etwas aus."
     }
    ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Das war ein einzelner, kurzer Handelstag. An den Firmen selbst hat sich dadurch nichts geändert."
+   },
    "fuer": {
     "a-sp500": "Der S&P 500 legte damit den zweiten Tag in Folge zu.",
     "a-nasdaq": "Der Nasdaq-100 stieg etwas weniger als der breite US-Markt.",
@@ -1108,6 +1168,10 @@
      "satz": "Billigeres Öl senkt für viele Firmen die Kosten. Wer Öl verkauft, hat es dafür schwerer. Ein einzelner Tag sagt aber wenig aus."
     }
    ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Das war ein guter Tag an der Börse. An den Firmen selbst ändert ein einzelner Tag kaum etwas."
+   },
    "fuer": {
     "a-dax": "Der DAX war an diesem Tag stärker als viele andere Börsen in Europa.",
     "a-europa": "Der STOXX Europe 600 umfasst viele Länder. Gute Tage in einem Land gleichen dort schlechte in einem anderen aus. Diesmal ging es fast überall aufwärts.",
@@ -1144,6 +1208,10 @@
      "satz": "Novo Nordisk kann in den USA ein weiteres Mittel verkaufen. Die Konkurrenz ist aber stark, und wie viele es nehmen, zeigt sich später."
     }
    ],
+   "langfristig": {
+    "lage": "ja",
+    "satz": "Ein neues Mittel kann über Jahre Geld bringen. Wie viel, hängt davon ab, ob es sich gegen die starke Konkurrenz durchsetzt."
+   },
    "fuer": {
     "a-novo": "Mittel zum Abnehmen sind für Novo Nordisk sehr wichtig. Deshalb zählen Zulassungen und Studien hier besonders viel."
    },
@@ -1181,6 +1249,10 @@
      "satz": "Beide Firmen verkaufen ähnliche Waren. Ob adidas dasselbe spürt, zeigen erst die eigenen Zahlen."
     }
    ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Drei schwache Monate allein sagen noch wenig. Es kommt darauf an, ob der Umbau im Internet wirkt und China sich erholt."
+   },
    "fuer": {
     "a-nike": "Das ist die wichtigste Nachricht zu Nike in diesem Monat. Die nächsten Zahlen kommen im Frühjahr.",
     "a-adidas": "adidas verkauft ähnliche Waren, ist aber eine eigene Firma. Die Zahlen von Nike sagen nichts Sicheres über adidas."
@@ -1226,6 +1298,10 @@
      "satz": "Rheinmetall steckt nur in manchen Rüstungs-ETFs. Ob deiner dabei ist, steht in seinem Datenblatt."
     }
    ],
+   "langfristig": {
+    "lage": "ja",
+    "satz": "Der Auftrag bringt Arbeit bis 2029, nicht nur für ein paar Wochen. Danach kommt es auf neue Aufträge an."
+   },
    "fuer": {
     "a-rheinmetall": "Die Bundeswehr ist ein wichtiger Kunde von Rheinmetall. Der Auftrag verteilt sich auf mehrere Jahre.",
     "a-hensoldt": "Hensoldt verkauft auch an Armeen, bekommt diesen Auftrag aber nicht. Direkt betroffen ist die Firma nicht.",
@@ -1258,6 +1334,10 @@
      "satz": "Sparen kann später helfen, kostet aber zuerst selbst Geld. Ob das Programm wirkt, zeigen erst die nächsten Jahre."
     }
    ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Weniger Kosten können der Firma auf Dauer helfen. Ob das gelingt, zeigen erst die Zahlen der nächsten Jahre."
+   },
    "fuer": {
     "a-vw": "Das Programm betrifft die ganze Firma. Ob es wirkt, zeigen erst die Zahlen der nächsten Jahre."
    },
@@ -1299,6 +1379,10 @@
      "satz": "Der Ölpreis wirkt hier direkt. Fällt er, drückt das meist mit. Ein einzelner Tag sagt aber wenig darüber, wie es weitergeht."
     }
    ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Hier geht es um einen einzelnen Tag. Erst wenn Öl länger billiger bleibt, spüren es auch die Firmen auf Dauer."
+   },
    "fuer": {
     "a-rohstoffe": "Energie ist ein Teil dieses Korbs. Andere Rohstoffe können sich zur selben Zeit ganz anders bewegen.",
     "a-lufthansa": "Kerosin gehört für Fluglinien zu den großen Kosten. Fällt der Ölpreis länger, wird Fliegen für die Firma billiger."
@@ -1331,6 +1415,10 @@
      "satz": "Der Preis ist rund um Heiligabend gestiegen. Sprünge von mehreren Prozent sind hier aber normal, nach oben und nach unten."
     }
    ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Sprünge von mehreren Prozent sind hier normal. An Bitcoin und Ether selbst hat sich dadurch nichts geändert."
+   },
    "fuer": {
     "a-bitcoin": "Bitcoin lag am 24. Dezember rund 6 Prozent höher als eine Woche davor.",
     "a-ethereum": "Ether stieg am 24. Dezember binnen 24 Stunden um rund 6 Prozent."

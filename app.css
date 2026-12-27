@@ -402,6 +402,8 @@ html:not(.breit) #detail>.zurueck{top:12px}
 .dunkel .wirkung{color:#fff}.dunkel .wirkung i{background:#fff;color:var(--ton)}.dunkel .wirkung+.mehrlesen{margin-top:16px}
 .deutung .wirkung{margin:0}.deutung .wirkung i{width:30px;height:30px}.deutung .wirkung svg{width:17px;height:17px}.deutung .wirkung h2{margin:0;color:var(--ton)}
 .deutung section+section{margin-top:20px;padding-top:20px;border-top:1px solid var(--linie)}
+.wirkung.dauer{--ton:var(--grau);font-weight:500}.wirkung.dauer i,.dunkel .wirkung.dauer i{background:none;color:inherit}.wirkung.dauer svg{width:22px;height:22px;stroke-width:2}
+.antwort{font-weight:700}
 .weshalb{margin-top:10px}.weshalb+.weshalb{margin-top:16px}.box .namen{font-weight:700;color:var(--ink)}.box .namen li{display:inline;margin:0;padding:0;border:0}
 .deutung>.klein{margin-top:18px;font-size:.9375rem;color:var(--grau)}
 /* ---------- Nachricht und Anlage ---------- */

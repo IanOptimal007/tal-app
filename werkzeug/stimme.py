@@ -37,7 +37,7 @@ def sprich(t):
 def texte():
     d = json.load(open(os.path.join(W, 'inhalt.json'), encoding='utf-8')); T = json.load(open(os.path.join(W, 'werkzeug', 'fest.json'), encoding='utf-8'))
     T.append(f"Der letzte Stand ist vom {datum(d['stand'])[:-5]}.")
-    for n in d['nachrichten']: T += [n[k] for k in ('titel', 'kurz', 'passiert', 'bedeutet')] + list(n['fuer'].values()) + list((n.get('themen') or {}).values()) + [s.get(k) for s in n.get('kette') or [] for k in ('titel', 'weil', 'mehr')] + [w['satz'] for w in n.get('wirkung') or []] + [datum_jahr(n['datum'], d['stand'])]
+    for n in d['nachrichten']: T += [n[k] for k in ('titel', 'kurz', 'passiert', 'bedeutet')] + list(n['fuer'].values()) + list((n.get('themen') or {}).values()) + [s.get(k) for s in n.get('kette') or [] for k in ('titel', 'weil', 'mehr')] + [w['satz'] for w in n.get('wirkung') or []] + [(n.get('langfristig') or {}).get('satz')] + [datum_jahr(n['datum'], d['stand'])]
     for t in d['termine']:
         import datetime as dt
         T += [t[k] for k in ('titel', 'heute', 'zeile', 'worum', 'gut', 'wenigerGut')]
