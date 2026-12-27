@@ -27,7 +27,7 @@ Die App ist eine eigenständige Kopie der Seite in mein-depot. Die wird von hier
 | Datei | Wofür |
 | --- | --- |
 | `anlagen.json` | Feste Seiten der Anlagen: Erklärung, Kosten, Kennungen, Themen. Ändert sich selten |
-| `inhalt.json` | Was sich täglich ändert: `lage` je Anlage, Nachrichten, Termine, dazu Wissen und Tagebuch |
+| `inhalt.json` | Was sich täglich ändert: `lage` je Anlage, Nachrichten, Termine, Wochenüberblick, dazu Wissen und Tagebuch |
 | `firmen.json` | Welche bekannten Firmen in mehreren Anlagen stecken, nur Namen und keine Anteile |
 | `tiefe.json` | Mehr Tiefe je Firma: Zusammenhänge, Zahlen, Erwartungen, Konkurrenz, Meinungen |
 | `fakten.json` | Fakt des Tages |
@@ -75,6 +75,15 @@ Dafür gibt es `werkzeug/abend.py`. Niemand muss dabei die ganze `inhalt.json` l
 - Neu ist, was ab `neuAb` hier steht. Deshalb `stand` und `neuAb` bei jeder Ausgabe anpassen, sonst stimmt der Status nicht.
 - Ist `stand` älter als gestern, steht „Noch nichts Neues“ mit dem Datum da, nie „ruhig“. Heutige Termine mit festem Tag zählen trotzdem.
 - Wer die Karte geöffnet hat, sieht „Das hast du schon gelesen“ (`talapp-gelesen`). Der Code steht in `status()` in `app.js`.
+
+### Wochenüberblick
+
+- `wochen` in `inhalt.json`: einmal in der Woche, was passiert ist, wie es zusammenspielt und worüber man sich deshalb informieren könnte. Für alle derselbe Text. Geschrieben wird er im Lauf am Sonntag für Montag bis Sonntag, fällt der aus, am Montag oder Dienstag. `abend.py lesen` sagt, wenn er fällig ist, und zeigt, was in der Woche schon geprüft wurde und welche Themen die Wochen davor hatten. In die Datei für `einbauen` kommt er als `woche`, ohne `id`, `datum`, `von` und `bis`. Die letzten acht bleiben stehen.
+- `titel` (45 Zeichen) und `kurz` (ein Satz) stehen auf der Startseite. Dazu 2 bis 7 `ereignisse` mit `datum`, `titel`, `satz`, `quelle` und, wenn es sie gibt, `nachricht` (die Kennung).
+- `zusammen`: 1 bis 3 Absätze mit `titel` und `text`. Hier steht, wie die Ereignisse ineinandergreifen, nicht noch einmal, was passiert ist. Nur Verbindungen, die eine Quelle nennt oder die sich klar aus belegten Tatsachen ergeben. Unsicheres mit „könnte“.
+- `blick`: 0 bis 3 Themen oder Unternehmen, die durch das Zusammenspiel auffallen. Ein Hinweis zum Informieren, nie ein Rat und nie eine Vorhersage. Jedes braucht `thema` (feste Kennung wie `strom-fuer-ki`), `titel`, `warum` (aus den Ereignissen), `dagegen` (das stärkste belegte Gegenargument), `achten` (woran man merkt, wohin es geht) und als Ziel `anlagen` aus der App. Passt keine, dann `artikel`.
+- Themen wachsen über die Wochen. Geht eines weiter, bleibt `thema` gleich, `bisher` sagt, was davor war, und das Werkzeug trägt `seit` weiter. Ein Thema, an dem sich nichts getan hat, fällt weg. War ein früherer Hinweis falsch, steht das da.
+- Gibt die Woche nichts her, bleibt `blick` leer und `ruhig` sagt das in ein bis zwei Sätzen. Nie auffüllen.
 
 ### Mitteilungen
 

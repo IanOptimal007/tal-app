@@ -10,6 +10,7 @@ Aufbau von neu.json, alles außer `ueberschrift` und `tageslage` darf fehlen:
  "nachrichten": [ganze Nachricht wie in inhalt.json, `wichtig` nennt, für wen es wichtig ist, dann mit kette, siehe README, `wirkung` stuft je Anlage ein: eher gut oder schlecht, `langfristig` sagt, ob sie auf Dauer etwas ändert], "nachrichten_weg": ["n-…"],
  "termine": [{"id": "t-…", nur die geänderten Felder, bei neuen Terminen alle}], "termine_weg": ["t-…"],
  "geaendert": [{…}], "tagebuch": {"datum", "lage", "satz"},
+ "woche": {nur sonntags, siehe „Wochenüberblick“ im README: "titel", "kurz", "ereignisse", "zusammen", "blick", "quellen", ohne blick auch "ruhig"},
  "lage": [{"ids": ["a-…", "a-…"], "zeile": "…", "zuletzt": "…", "quellen": [{…}], "vielLos": true}]}
 """
 import datetime as dt, json, os, subprocess, sys
@@ -22,6 +23,7 @@ WT = ['Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag', 'Son
 BLEIBT = {1: 5, 2: 12, 3: 21}      # so viele Tage bleibt eine Nachricht je Gewicht. Danach steht sie noch im Rückblick
 MINDESTENS = 6                     # so viele bleiben immer stehen, auch wenn sie älter sind
 VIEL_LOS = 7                       # so viele Tage steht „Viel los“ an einer Anlage
+WOCHEN = 8                         # so viele Wochenüberblicke bleiben stehen
 ALT = {'aktie': 30, 'andere': 7}   # so alt darf die Lage werden, bevor sie als fällig gilt
 
 def lies(p): return json.load(open(p, encoding='utf-8'))
@@ -34,6 +36,19 @@ def ausgabetag():
 def tage(a, b): return (dt.date.fromisoformat(str(b)) - dt.date.fromisoformat(str(a))).days
 def hoch(n): return 3 if n.get('wichtig') else n['gewicht']      # so wichtig ist es für die, die es am meisten betrifft
 def vom(x): return x.get('vom', '2026-12-25')
+def sonntag(h): return h - dt.timedelta(days=(h.weekday() + 1) % 7)      # der letzte Sonntag, am Sonntag selbst der heutige
+
+def woche_lesen(d, h):
+    s = sonntag(h); da = any(w['datum'] == str(s) for w in d.get('wochen') or [])
+    if da or h.weekday() not in (6, 0, 1): print(f'\nWOCHENÜBERBLICK: nichts zu tun' + (f', der vom {s} steht schon' if da else '')); return
+    ab = str(s - dt.timedelta(days=6)); print(f'\nWOCHENÜBERBLICK FÄLLIG für {ab} bis {s} (README, „Wochenüberblick“). Schon geprüft aus dieser Woche:')
+    for e in zuletzt_online('rueckblick.json')['ereignisse']:
+        if ab <= e['datum'] <= str(s): print(' ', e['datum'], '|', e.get('id', 'ohne Nachricht'), '|', e['satz'], '|', *e['fuer'][:4], '|', e['quelle']['url'])
+    print('Themen der letzten Wochen (geht eines weiter, dieselbe Kennung unter thema nehmen und in bisher sagen, was daraus wurde):')
+    gezeigt = set()
+    for w in d.get('wochen') or []:
+        for b in w['blick']:
+            if b['thema'] not in gezeigt: gezeigt.add(b['thema']); print(f"  {b['thema']} | seit {b['seit']}, zuletzt {w['datum']} | {b['titel']}: {b['warum']} Dagegen: {b['dagegen']} Achten: {b['achten']}")
 
 def lesen(andere=None):
     d, h = zuletzt_online('inhalt.json'), ausgabetag(); A = {a['id']: a for a in lies(os.path.join(W, 'anlagen.json'))['anlagen']}
@@ -53,6 +68,7 @@ def lesen(andere=None):
         if not x['zeile'].startswith('Keine eigenen') and tage(vom(x), h) > ALT[art]: f.append((art == 'aktie', vom(x), i, x['zeile']))
     print(f'\nLAGE, älteste zuerst ({len(f)} fällig, höchstens 12 gezeigt): neu schreiben, wo es Belegtes gibt')
     for _, v, i, z in sorted(f)[:12]: print(' ', i, '|', v, '|', z)
+    woche_lesen(d, h)
     print('\nLetzter Satz im Tagebuch:', json.dumps(d['tagebuch'][0], ensure_ascii=False))
     print('\nALLE ANLAGEN (Gruppe: Kennung = Themen)')
     for g in dict.fromkeys(a['gruppe'] for a in A.values()): print(f' g-{g}:', ', '.join(f"{a['id']} ({' '.join(a.get('themen') or [])})" for a in A.values() if a['gruppe'] == g))
@@ -89,6 +105,12 @@ def einbauen(p):
     ids = {x['id'] for x in d['nachrichten'] + d['termine']}
     d['geaendert'] = [x for x in (n.get('geaendert') or []) + d['geaendert'] if tage(x['datum'], h) <= 30 and x['ziel'] in ids]
     if n.get('tagebuch'): d['tagebuch'] = ([n['tagebuch']] + [x for x in d['tagebuch'] if x['datum'] != n['tagebuch']['datum']])[:260]
+    if n.get('woche'):
+        s = sonntag(dt.date.fromisoformat(h)); alte = [w for w in d.get('wochen') or [] if w['datum'] != str(s)]
+        seit = {b['thema']: b['seit'] for w in reversed(alte) for b in w['blick']}   # die jüngste Woche gewinnt, sie trägt das älteste Datum weiter
+        w = {'id': f'w-{s}', 'datum': str(s), 'von': str(s - dt.timedelta(days=6)), 'bis': str(s), **{k: v for k, v in n['woche'].items() if k not in ('id', 'datum', 'von', 'bis')}}
+        w['blick'] = [{**b, 'seit': seit.get(b['thema'], str(s))} for b in w.get('blick') or []]
+        d['wochen'] = sorted([w] + alte, key=lambda x: x['datum'], reverse=True)[:WOCHEN]
     for x in n.get('lage') or []:
         for i in x['ids']:
             if i not in d['lage']: probleme.append(f'lage: {i} gibt es nicht'); continue

@@ -38,6 +38,10 @@ def texte():
     d = json.load(open(os.path.join(W, 'inhalt.json'), encoding='utf-8')); T = json.load(open(os.path.join(W, 'werkzeug', 'fest.json'), encoding='utf-8'))
     T.append(f"Der letzte Stand ist vom {datum(d['stand'])[:-5]}.")
     for n in d['nachrichten']: T += [n[k] for k in ('titel', 'kurz', 'passiert', 'bedeutet')] + list(n['fuer'].values()) + list((n.get('themen') or {}).values()) + [s.get(k) for s in n.get('kette') or [] for k in ('titel', 'weil', 'mehr')] + [w['satz'] for w in n.get('wirkung') or []] + [(n.get('langfristig') or {}).get('satz')] + [datum_jahr(n['datum'], d['stand'])]
+    for w in d.get('wochen') or []:
+        a, b = datum(w['von'])[:-5], datum(w['bis'])[:-5]
+        T += [w['titel'], w.get('ruhig'), f"{a.split()[0] if w['von'][5:7] == w['bis'][5:7] else a} bis {b}"] + [e[k] for e in w['ereignisse'] for k in ('titel', 'satz')] + [z[k] for z in w['zusammen'] for k in ('titel', 'text')]
+        T += [x.get(k) for x in w['blick'] for k in ('titel', 'warum', 'bisher', 'dagegen', 'achten')]
     for t in d['termine']:
         import datetime as dt
         T += [t[k] for k in ('titel', 'heute', 'zeile', 'worum', 'gut', 'wenigerGut')]

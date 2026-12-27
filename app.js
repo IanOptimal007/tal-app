@@ -504,7 +504,7 @@ function zeichneNachrichten() {
 function zeichne() {
   const gewaehlt = auswahl(), g = D.anlagen.filter(a => gewaehlt.includes(a.id)), k = kommende();
   $('heute-karte').innerHTML = !gewaehlt.length ? `<h2 id="heute-titel" tabindex="-1">Welche Anlagen hast du?</h2>${Wahl.html()}${kiHinweis}<p class="schluss" id="schluss" hidden></p>`
-    : `<section id="status" aria-label="Status für heute"></section><div id="dran"></div>
+    : `<section id="status" aria-label="Status für heute"></section><div id="dran"></div>${wochenKarte()}
     <section id="news" aria-label="Nachrichten"></section>${Post.platz('frage')}${stand()}<p class="schluss" id="schluss">${schluss()}</p>`;
   if (gewaehlt.length) zeichneStatus(); else ueberschrift();
   $('gleich').innerHTML = k[0] ? `<a href="#${esc(k[0].id)}"><small>Als Nächstes</small><b>${k[0].ungefaehr ? esc(k[0].ungefaehr) : `${datum(k[0].datum)}, ${inTagen(k[0].datum).replace(/^./, c => c.toLowerCase())}`}</b><span>${esc(k[0].titel)}</span></a>` : '';
@@ -537,6 +537,34 @@ $('v-wissen').addEventListener('click', e => {
   const b = e.target.closest('.begriff > button'); if (!b) return;
   b.setAttribute('aria-expanded', b.parentNode.classList.toggle('auf'));
 });
+
+/* ---------- Wochenüberblick ---------- */
+/* Einmal in der Woche: was passiert ist, wie es zusammenspielt und worüber man sich deshalb informieren könnte. Für alle derselbe Text, neueste Woche zuerst.
+   Auf der Startseite steht er höchstens zwei Wochen, falls eine Ausgabe ausfällt */
+const wochen = () => (D.wochen || []).filter(w => abstand(w.datum) <= 0);
+const zeitraum = w => `${w.von.slice(5, 7) === w.bis.slice(5, 7) ? `${tag(w.von).getDate()}.` : datum(w.von)} bis ${datum(w.bis)}`;
+function wochenKarte() {
+  const w = wochen()[0]; if (!w || -abstand(w.datum) >= 14) return '';
+  return `<section id="woche" aria-label="Wochenüberblick"><h2>Die Woche im Überblick</h2><a class="karte news" href="#${esc(w.id)}"><small>${zeitraum(w)}</small><h3>${esc(w.titel)}</h3><p>${esc(w.kurz)}</p><span class="mehrlesen">Zum Überblick</span></a></section>`;
+}
+function wocheSeite(w) {
+  const g = auswahl(), extern = q => `<a href="${esc(q.url)}" target="_blank" rel="noopener noreferrer"><small>Artikel zum Nachlesen</small><b>${esc(q.name)}</b></a>`;
+  const ereignis = e => `<li><small>${datum(e.datum)}</small><b>${esc(e.titel)}</b><span>${esc(e.satz)}</span>${D.nachrichten.some(n => n.id === e.nachricht) ? `<a href="#${esc(e.nachricht)}" aria-label="Mehr dazu: ${esc(e.titel)}">Mehr dazu</a>` : `<a href="${esc(e.quelle.url)}" target="_blank" rel="noopener noreferrer">Quelle: ${esc(e.quelle.name)}</a>`}</li>`;
+  const blick = b => {
+    const ziele = (b.anlagen || []).map(i => D.anlagen.find(a => a.id === i)).filter(Boolean);
+    return `<div class="block box blick"><span class="art">${b.seit < w.datum ? `Thema seit dem ${datum(b.seit)}` : 'Neues Thema'}</span><h2>${esc(b.titel)}</h2>${p(b.warum)}${b.bisher ? `<h3>Was vorher war</h3>${p(b.bisher)}` : ''}
+      <h3>Was dagegen spricht</h3>${p(b.dagegen)}<h3>Worauf du achten kannst</h3>${p(b.achten)}
+      <div class="verweise">${ziele.map(a => `<a href="#${esc(a.id)}"><small>${g.includes(a.id) ? 'In deiner Auswahl' : 'In der App nachlesen'}</small><b>${esc(a.titel)}</b></a>`).join('')}${(b.artikel || []).map(extern).join('')}</div></div>`;
+  };
+  const frueher = wochen().filter(x => x.datum < w.datum).slice(0, 7);
+  return box('Was ist passiert?', `<ul class="rueck ereignisse">${w.ereignisse.map(ereignis).join('')}</ul>`)
+    + `<div class="block box meins"><h2>So hängt es zusammen</h2>${w.zusammen.map(z => `<div><h3>${esc(z.titel)}</h3>${p(z.text)}</div>`).join('')}</div>`
+    + `<div class="block"><h2>Darüber kannst du dich informieren</h2>${p(w.blick.length ? 'Diese Themen fallen durch die Ereignisse der Woche auf. Das ist ein Hinweis zum Nachlesen und kein Rat zum Kaufen oder Verkaufen.' : w.ruhig)}</div>`
+    + w.blick.map(blick).join('')
+    + `<div class="block">${p('Wie die Ereignisse zusammenspielen, ist eine Einschätzung. Es kann auch anders kommen.')}</div>`
+    + (frueher.length ? `<div class="block box ansteht"><h2>Frühere Wochen</h2><div class="verweise">${frueher.map(x => `<a href="#${esc(x.id)}"><small>${zeitraum(x)}</small><b>${esc(x.titel)}</b></a>`).join('')}</div></div>` : '')
+    + quellen(w.quellen);
+}
 
 /* ---------- Einzelseiten ---------- */
 const block = (t, x) => `<div class="block"><h2>${t}</h2><p>${esc(x)}</p></div>`;
@@ -592,6 +620,7 @@ const grundZeile = x => passt(x) ? `<p class="grund">${esc(grund(x))}</p>` : '';
 function seite(id) {
   if (id === 'auswahl') return ['anlagen', 'Welche Anlagen hast du?', Wahl.html()];
   if (id === 'doppelt') return ['anlagen', 'Steckt mehrfach drin', Extra.doppeltSeite(auswahl(), D.anlagen) + quellen(Extra.doppeltQuellen())];
+  const w = wochen().find(x => x.id === id); if (w) return ['heute', w.titel, wocheSeite(w), `<p class="wann">${zeitraum(w)}</p>`];
   const n = D.nachrichten.find(x => x.id === id), t = D.termine.find(x => x.id === id), a = D.anlagen.find(x => x.id === id);
   const s = D.wissen.sturm, ki = D.wissen.ki;
   if (n) return ['heute', n.titel, `<div id="n-text">${nachricht(n)}</div>`, `${grundZeile(n)}<p class="wann">${datumJahr(n.datum)}</p>`];

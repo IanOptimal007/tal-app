@@ -126,6 +126,40 @@ if d:
             for i in x.get('fuer') or []:
                 if not hat(i): fehler(f'{wo}: zu "{i}" gibt es keinen Satz unter fuer oder themen')
         for i in saetze - set(orte) if k else []: hinweis(f'{n["id"]}/kette: "{i}" kommt nicht vor und steht deshalb darunter')
+    # Wochenueberblick: was passiert ist, wie es zusammenspielt, worueber man sich informieren koennte. Immer mit Gegenargument
+    wo = d.get('wochen') or []; wd = [w.get('datum', '') for w in wo]
+    if wd != sorted(wd, reverse=True) or len(set(wd)) != len(wd): fehler('wochen: neueste zuerst, je Sonntag nur eine')
+    quelle_ok = lambda q: bool(q and q.get('name') and str(q.get('url', '')).startswith('https://'))
+    def lang(wer, x, grenzen):
+        for f, m in grenzen:
+            if not x.get(f): fehler(f'{wer}: {f} fehlt')
+            elif len(x[f]) > m: fehler(f'{wer}: {f} hat {len(x[f])} Zeichen, erlaubt sind {m}')
+    for w in wo:
+        n = f'wochen/{w.get("id")}'; x = tag(w.get('datum', ''), n)
+        if x and (x.weekday() != 6 or w['id'] != f'w-{x}' or w.get('bis') != str(x) or w.get('von') != str(x - dt.timedelta(days=6))): fehler(f'{n}: datum muss ein Sonntag sein, id, von und bis setzt abend.py')
+        lang(n, w, (('titel', 45), ('kurz', 170)))
+        if len(re.findall(r'[.!?](?:\s|$)', re.sub(r'\d\.', '', w.get('kurz', '')))) != 1: fehler(f'{n}: kurz muss genau ein Satz sein')
+        if not 2 <= len(w.get('ereignisse') or []) <= 7: fehler(f'{n}: 2 bis 7 ereignisse')
+        if not 1 <= len(w.get('zusammen') or []) <= 3: fehler(f'{n}: 1 bis 3 Absaetze unter zusammen')
+        if len(w.get('blick') or []) > 3: fehler(f'{n}: hoechstens 3 Themen unter blick')
+        if not w.get('blick') and not w.get('ruhig'): fehler(f'{n}: ohne blick braucht es unter ruhig einen Satz, dass die Woche nichts hergab')
+        if not w.get('quellen') or not all(map(quelle_ok, w['quellen'])): fehler(f'{n}: quellen fehlen oder sind unvollstaendig')
+        for e in w.get('ereignisse') or []:
+            lang(f'{n}/ereignisse', e, (('titel', 45), ('satz', 240))); y = tag(e.get('datum', ''), n)
+            if y and not str(w.get('von')) <= str(y) <= str(w.get('bis')): fehler(f'{n}: Ereignis vom {y} liegt nicht in der Woche')
+            if not quelle_ok(e.get('quelle')): fehler(f'{n}: "{e.get("titel")}" braucht eine Quelle')
+        for z in w.get('zusammen') or []: lang(f'{n}/zusammen', z, (('titel', 45), ('text', 520)))
+        for b in w.get('blick') or []:
+            m = f'{n}/blick/{b.get("thema")}'; lang(m, b, (('titel', 45), ('warum', 520), ('dagegen', 460), ('achten', 320)))
+            if not re.fullmatch(r'[a-z0-9-]+', b.get('thema') or ''): fehler(f'{m}: thema ist eine Kennung aus kleinen Buchstaben, die ueber die Wochen gleich bleibt')
+            if tag(b.get('seit', ''), m) and b['seit'] > w['datum']: fehler(f'{m}: seit liegt nach der Woche')
+            if len(b.get('bisher') or '') > 400: fehler(f'{m}: bisher ist laenger als 400 Zeichen')
+            if not b.get('anlagen') and not b.get('artikel'): fehler(f'{m}: braucht eine Anlage aus der App oder einen Artikel')
+            for q in b.get('artikel') or []:
+                if not quelle_ok(q): fehler(f'{m}: Artikel ohne Name oder https-Adresse')
+            if w is wo[0]:   # aeltere Wochen duerfen auf etwas zeigen, das es nicht mehr gibt, die App laesst es dann weg
+                for i in b.get('anlagen') or []:
+                    if i not in da: fehler(f'{m}: Anlage "{i}" gibt es nicht')
     for t in d['termine']: tag(t['datum'], 'termine/' + t['id'])
     if s:
         k = [t for t in d['termine'] if t['datum'] > str(s)]
@@ -152,7 +186,7 @@ if d:
         if re.search(r'€|\b\d[\d.]*\s?(Euro|EUR)\b', t): hinweis(f'{p}: Betrag in Euro? "{t[:70]}"')
         if re.search(r'[—–]', t): hinweis(f'{p}: Gedankenstrich')
         if re.search(r'\bDE\d{2}(\s?\d{4}){4}|\bIBAN\b|Depotnummer|Kontonummer', t): fehler(f'{p}: Kontodaten')
-        if re.match(r'(nachrichten|anlagen|tagebuch)', p) and re.search(r'\b(gestern|vorgestern|heute früh|am (Montag|Dienstag|Mittwoch|Donnerstag|Freitag))\b', t, re.I): hinweis(f'{p}: lieber ein genaues Datum: "{t[:70]}"')
+        if re.match(r'(nachrichten|anlagen|tagebuch|wochen)', p) and re.search(r'\b(gestern|vorgestern|heute früh|am (Montag|Dienstag|Mittwoch|Donnerstag|Freitag))\b', t, re.I): hinweis(f'{p}: lieber ein genaues Datum: "{t[:70]}"')
     if alt:
         def nach(x, g): return {e['id']: e for e in x.get(g, [])}
         for i in nach(alt, 'anlagen'):

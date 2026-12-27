@@ -5404,5 +5404,195 @@
     }
    ]
   }
- }
+ },
+ "wochen": [
+  {
+   "id": "w-2026-12-27",
+   "datum": "2026-12-27",
+   "von": "2026-12-21",
+   "bis": "2026-12-27",
+   "titel": "KI braucht Chips, Strom und Rohstoffe",
+   "kurz": "Ein Gesetz in den USA, eine Drohung aus China und ein Stromvertrag von Amazon hängen enger zusammen, als es aussieht.",
+   "ereignisse": [
+    {
+     "datum": "2026-12-21",
+     "titel": "Strenges Chip-Gesetz beschlossen",
+     "satz": "Das Parlament der USA will starke KI-Chips und Maschinen für Chips von China fernhalten. Trump sagte am 24. Dezember, dass er unterschreiben will.",
+     "quelle": {
+      "name": "Arab News mit Reuters (Englisch)",
+      "url": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718"
+     },
+     "nachricht": "n-chips"
+    },
+    {
+     "datum": "2026-12-21",
+     "titel": "Amazon sichert sich Atomstrom",
+     "satz": "Amazon kauft 20 Jahre lang Strom aus einem Atomkraftwerk in den USA. Dort könnten auch neue, kleinere Reaktoren entstehen.",
+     "quelle": {
+      "name": "Vistra (Englisch)",
+      "url": "https://investor.vistracorp.com/news-events/news-releases/detail/348/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm"
+     },
+     "nachricht": "n-amazon"
+    },
+    {
+     "datum": "2026-12-23",
+     "titel": "China droht mit seltenen Erden",
+     "satz": "Laut Reuters prüft China, weniger seltene Erden ins Ausland zu liefern oder die Ausfuhr ganz zu verbieten. Ob das schon entschieden ist, ist offen.",
+     "quelle": {
+      "name": "Handelsblatt, 23. Dezember",
+      "url": "https://www.handelsblatt.com/politik/international/handel-china-erwaegt-offenbar-exportverbot-fuer-seltene-erden/100279966.html"
+     }
+    },
+    {
+     "datum": "2026-12-23",
+     "titel": "Handelsfrieden verlängert",
+     "satz": "Die USA und China verzichten bis zum 10. Juli 2027 weiter auf sehr hohe Zölle.",
+     "quelle": {
+      "name": "Arab News mit Reuters (Englisch)",
+      "url": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718"
+     },
+     "nachricht": "n-china"
+    },
+    {
+     "datum": "2026-12-23",
+     "titel": "Höherer Zins in Europa",
+     "satz": "Seit dem 23. Dezember gilt im Euroraum ein Leitzins von 2,75 Prozent. Die Notenbank begründet das vor allem mit teurer Energie.",
+     "quelle": {
+      "name": "Bundesbank, 17. Dezember",
+      "url": "https://www.bundesbank.de/de/aufgaben/themen/ezb-rat-hebt-leitzinsen-an-1019400"
+     },
+     "nachricht": "n-ezb"
+    },
+    {
+     "datum": "2026-12-23",
+     "titel": "Preise in den USA steigen weiter schnell",
+     "satz": "Das Maß, auf das die US-Notenbank besonders schaut, lag im November 3,8 Prozent höher als ein Jahr davor. Ihr Ziel sind 2 Prozent.",
+     "quelle": {
+      "name": "FinanzNachrichten",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70459423-usa-konsumausgaben-legen-etwas-staerker-zu-als-erwartet-016.htm"
+     },
+     "nachricht": "n-usa"
+    }
+   ],
+   "zusammen": [
+    {
+     "titel": "Beide Länder nutzen, was dem anderen fehlt",
+     "text": "Die USA haben die stärksten Chips. China liefert einen großen Teil der seltenen Erden, also Metalle für Motoren und Elektronik. Das Chip-Gesetz macht das eine knapper, und China droht, das andere knapper zu machen. Gleichzeitig verlängern beide ihren Handelsfrieden. Im Streit geht es also gerade weniger um Zölle für alles und mehr um einzelne Dinge, die schwer zu ersetzen sind."
+    },
+    {
+     "titel": "Künstliche Intelligenz braucht mehr als Chips",
+     "text": "Ein Rechenzentrum für KI braucht Chips, sehr viel Strom und Geld für den Bau. In dieser Woche hat sich bei allen drei etwas getan: neue Regeln für Chips, ein Stromvertrag über 20 Jahre und ein höherer Zins. Ein höherer Zins macht Kredite teurer. Fehlt eines der drei Dinge oder wird es teurer, kann das auch die anderen bremsen."
+    },
+    {
+     "titel": "Energie steckt auch in den Zinsen",
+     "text": "Die Notenbank in Europa erhöht den Zins, weil teure Energie viele andere Preise mit nach oben zieht. Öl wurde am 23. Dezember rund 3,5 Prozent billiger. Am Morgen des 24. Dezember stand der Preis trotzdem fast genau so hoch wie eine Woche davor. Ein einzelner Tag mit billigerem Öl sagt deshalb noch wenig darüber, wie es mit den Zinsen weitergeht."
+    }
+   ],
+   "blick": [
+    {
+     "thema": "strom-fuer-ki",
+     "seit": "2026-12-27",
+     "titel": "Strom für Rechenzentren",
+     "warum": "Ein Technikkonzern bindet sich für 20 Jahre an ein Atomkraftwerk. Das zeigt, wie wichtig sicherer Strom für KI geworden ist. Damit rücken Firmen in den Blick, die Kraftwerke und Stromnetze ausrüsten, zum Beispiel Siemens Energy, und Firmen rund um Atomkraft.",
+     "bisher": "Siemens Energy meldete im November Aufträge für 164 Milliarden Euro, so viel wie nie zuvor. Rund 15 Milliarden davon hängen mit Rechenzentren zusammen.",
+     "dagegen": "Der größte Teil dieser Aufträge hat also nichts mit KI zu tun. Die US-Bank JPMorgan glaubt, dass die Bestellungen beim Konkurrenten GE Vernova ihren Höhepunkt wohl erreicht haben. Zweifel an KI drückten bis November auch den Kurs von Siemens Energy.",
+     "achten": "Geben große Technikfirmen 2027 noch mehr für Rechenzentren aus oder weniger? Hinweise darauf stehen in ihren Quartalszahlen. Und werden aus geplanten Kraftwerken wirklich gebaute?",
+     "anlagen": [
+      "a-siemensenergy",
+      "a-uran"
+     ]
+    },
+    {
+     "thema": "chipmaschinen",
+     "seit": "2026-12-27",
+     "titel": "Maschinen, die Chips bauen",
+     "warum": "ASML aus den Niederlanden baut Maschinen, mit denen Chips hergestellt werden. Das Gesetz aus den USA zielt auch auf solche Maschinen und auf ihre Wartung in China. Rund ein Fünftel des Umsatzes kommt 2026 aus China. So kann ein Gesetz aus den USA eine Firma in Europa treffen.",
+     "bisher": "Am 9. Dezember warnte ASML im Parlament der Niederlande: Strengere Regeln könnten China erst recht dazu bringen, eigene Maschinen zu entwickeln.",
+     "dagegen": "ASML sagt, dass sich am Betrieb erst einmal nichts ändert. Gilt das Gesetz, haben andere Länder 150 Tage Zeit für neue Regeln. Und die Nachfrage nach Chips ist hoch: Der Hersteller TSMC meldete für November 63,5 Prozent mehr Umsatz als im Jahr davor.",
+     "achten": "Übernehmen die Niederlande die strengeren Regeln? Darf ASML Maschinen in China weiter warten? Und was sagt die Firma bei den nächsten Quartalszahlen über China?",
+     "anlagen": [
+      "a-asml",
+      "a-tsmc"
+     ]
+    },
+    {
+     "thema": "seltene-erden",
+     "seit": "2026-12-27",
+     "titel": "Seltene Erden",
+     "warum": "Diese Metalle stecken zum Beispiel in Motoren von Elektroautos und in Bauteilen für Chips. Von allem, was Deutschland davon außerhalb der EU einkauft, kamen von Januar bis August 2026 rund 97 Prozent direkt aus China. Liefert China weniger, könnten das Autofirmen und Hersteller von Elektronik spüren.",
+     "dagegen": "Bisher ist es eine Drohung. Der Handelsfrieden gilt weiter. In die EU lieferte China bis September 2026 sogar 23 Prozent mehr als im Jahr davor.",
+     "achten": "Unterschreibt Trump das Chip-Gesetz, und wie antwortet China darauf? Einen Teil seiner Regeln für die Ausfuhr hat China nur bis zum 10. Januar 2027 ausgesetzt. Danach könnte es strenger werden.",
+     "anlagen": [],
+     "artikel": [
+      {
+       "name": "KfW Research zu seltenen Erden, 13. November (PDF)",
+       "url": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Auf-einen-Blick/2026_11_13_Seltene-Erden.pdf"
+      }
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Arab News mit Reuters (Englisch)",
+     "url": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718"
+    },
+    {
+     "name": "Handelsblatt, 23. Dezember",
+     "url": "https://www.handelsblatt.com/politik/international/handel-china-erwaegt-offenbar-exportverbot-fuer-seltene-erden/100279966.html"
+    },
+    {
+     "name": "Vistra (Englisch)",
+     "url": "https://investor.vistracorp.com/news-events/news-releases/detail/348/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm"
+    },
+    {
+     "name": "Bundesbank, 17. Dezember",
+     "url": "https://www.bundesbank.de/de/aufgaben/themen/ezb-rat-hebt-leitzinsen-an-1019400"
+    },
+    {
+     "name": "FinanzNachrichten",
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70459423-usa-konsumausgaben-legen-etwas-staerker-zu-als-erwartet-016.htm"
+    },
+    {
+     "name": "KfW Research zu seltenen Erden, 13. November (PDF)",
+     "url": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Auf-einen-Blick/2026_11_13_Seltene-Erden.pdf"
+    },
+    {
+     "name": "aktiencheck zum Ölpreis, 24. Dezember",
+     "url": "https://aktiencheck.de/artikel/oelpreis-brent-90-dollar-heiligabend-wochenbilanz-kriegspraemie-24-12-2026-10"
+    },
+    {
+     "name": "Chip Dispatch zu seltenen Erden (Englisch)",
+     "url": "https://chipdispatch.com/articles/rare-earth-ban-weighed-by-beijing-as-trump-readies-chip-law-signing"
+    },
+    {
+     "name": "Turbomachinery Magazine zu Siemens Energy (Englisch)",
+     "url": "https://www.turbomachinerymag.com/view/siemens-energy-fy2026-record-backlog-164-billion-gas-services-orders"
+    },
+    {
+     "name": "Börsen-Zeitung zu Siemens Energy, 19. November",
+     "url": "https://www.boersen-zeitung.de/kapitalmaerkte/ki-skepsis-bremst-siemens-energy-aus"
+    },
+    {
+     "name": "Benzinga zu GE Vernova, 23. Dezember (Englisch)",
+     "url": "https://longbridge.com/en/news/309607435"
+    },
+    {
+     "name": "Bloomberg zu ASML, 9. Dezember (Englisch)",
+     "url": "https://news.bgov.com/artificial-intelligence/asml-warns-chip-industry-to-face-knock-on-effect-from-us-curbs"
+    },
+    {
+     "name": "aktiencheck zu ASML, 15. Dezember",
+     "url": "https://aktiencheck.de/artikel/asml-china-export"
+    },
+    {
+     "name": "Börse Express zu ASML, 24. Dezember",
+     "url": "https://www.boerse-express.com/news/articles/asml-holding-aktie-trump-will-die-exportbremse-unterschreiben-974404"
+    },
+    {
+     "name": "TSMC, Umsatz im November (Englisch)",
+     "url": "https://pr.tsmc.com/english/news/3361"
+    }
+   ]
+  }
+ ]
 }

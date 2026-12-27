@@ -510,3 +510,8 @@ section.bescheid div{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}sectio
 
 /* Warum man etwas sieht */
 .grund{margin-top:10px;font-weight:600;color:var(--ink)}.grund+.wann{margin-top:4px;font-weight:500;color:var(--grau)}
+
+/* ---------- Wochenüberblick ---------- */
+#woche{margin-top:30px}#woche .karte{margin-top:14px}
+.ereignisse small{display:block;font-size:.9375rem;color:var(--grau)}
+.blick .art{margin:0 0 2px;font-size:.9375rem}.blick .verweise{margin-top:18px}
