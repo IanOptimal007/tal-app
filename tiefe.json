@@ -2631,6 +2631,366 @@
      "url": "https://goldesel.de/artikel/abendupdate-23-11-dax-schliesst-nach-huang-rueckkehr-215-hoeher-nasdaq-100-vor-bestem-tag-des-jahres-us-oel-unter-80-dollar"
     }
    ]
+  },
+  "index-ganzewelt": {
+   "von": [
+    "a-allworld",
+    "a-acwi",
+    "a-acwiimi"
+   ],
+   "namen": [
+    "USA",
+    "Taiwan"
+   ],
+   "intro": "In diesem ETF stecken Industrieländer und Schwellenländer zusammen. Ein Tag im November zeigt, wie eine Nachricht aus den USA bis nach Taiwan reicht.",
+   "ereignisse": [
+    {
+     "datum": "2026-11-23",
+     "titel": "Eine Nachricht aus den USA bewegt Taiwan noch stärker",
+     "werte": [
+      4.7,
+      9.0
+     ],
+     "satz": "Nvidia holte seinen Chef zurück. Zuerst stieg die Börse in den USA, am nächsten Tag die in Taiwan. Dort steckt TSMC, das die Chips für Nvidia herstellt."
+    }
+   ],
+   "merke": "Viele Länder im ETF heißt nicht, dass sie sich getrennt bewegen. Frag bei einer Nachricht: Hängen beide Seiten an derselben Branche?",
+   "kette": [
+    {
+     "titel": "Nvidia plant, TSMC baut",
+     "text": "Nvidia entwirft Chips in den USA. TSMC stellt sie in Taiwan her, mit Maschinen von ASML aus den Niederlanden. Läuft es bei einem schlecht, merken es alle drei.",
+     "ids": [
+      "a-nvidia",
+      "a-tsmc",
+      "a-asml"
+     ]
+    },
+    {
+     "titel": "Der Dollar wirkt in zwei Richtungen",
+     "text": "Ein stärkerer Dollar macht US-Aktien in Euro mehr wert. Viele Schwellenländer haben aber Schulden in Dollar, die dann teurer werden.",
+     "ids": []
+    },
+    {
+     "titel": "Teures Öl teilt die Welt",
+     "text": "Länder wie Indien kaufen viel Öl ein und leiden darunter. Ölfirmen verdienen mehr.",
+     "ids": [
+      "a-shell"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "The Company Chronicle, Börse am 23. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-snaps-seven-day-slide-4-7-percent-nvidia-31-percent-november-23-2026"
+    },
+    {
+     "name": "MLQ, Börsen in Asien am 24. November (Englisch)",
+     "url": "https://mlq.ai/news/taiwans-taiex-closes-up-9-and-the-kospi-tops-5000-as-asian-chipmakers-rally-on-huangs-return/"
+    }
+   ]
+  },
+  "index-klein": {
+   "von": [
+    "a-smallcap"
+   ],
+   "namen": [
+    "Kleine Firmen",
+    "Große Firmen"
+   ],
+   "intro": "Kleine und große Firmen reagieren oft unterschiedlich stark. Die Zahlen hier zeigen kleine US-Firmen (Russell 2000) und große US-Firmen (S&P 500).",
+   "ereignisse": [
+    {
+     "datum": "2026-11-20",
+     "titel": "Chipaktien stürzen ab",
+     "werte": [
+      -2.8,
+      -3.7
+     ],
+     "satz": "Der Auslöser kam von Nvidia und anderen Chipfirmen. Unter den kleinen gibt es davon weniger. Sie fielen auch, aber nicht so stark."
+    },
+    {
+     "datum": "2026-11-23",
+     "titel": "Nvidia holt seinen Chef zurück",
+     "werte": [
+      3.4,
+      4.7
+     ],
+     "satz": "Beim Aufholen war es umgekehrt. Die großen stiegen mehr, weil Nvidia bei ihnen viel zählt."
+    }
+   ],
+   "merke": "Dreht sich alles um die großen Technikfirmen, bewegt sich dieser ETF oft weniger. Geht es um Zinsen, kann er stärker schwanken.",
+   "kette": [
+    {
+     "titel": "Zinsen treffen kleine zuerst",
+     "text": "Kleine Firmen haben oft Kredite, deren Zins sich anpasst. Steigen die Zinsen, zahlen sie schnell mehr.",
+     "ids": []
+    },
+    {
+     "titel": "Große Kunden, kleine Lieferanten",
+     "text": "Viele kleine Firmen liefern Teile an Industrie und Technik. Bestellen die Großen weniger, merken es die Kleinen.",
+     "ids": [
+      "a-siemens"
+     ]
+    },
+    {
+     "titel": "Die Wirtschaft im eigenen Land",
+     "text": "Kleine Firmen verkaufen mehr zu Hause. Läuft es dort gut, hilft das ihnen mehr als den Riesen.",
+     "ids": []
+    }
+   ],
+   "quellen": [
+    {
+     "name": "The Company Chronicle, Börse am 20. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-3-7-percent-nasdaq-5-3-percent-nvidia-14-percent-vix-35-november-20-2026"
+    },
+    {
+     "name": "The Company Chronicle, Börse am 23. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-snaps-seven-day-slide-4-7-percent-nvidia-31-percent-november-23-2026"
+    },
+    {
+     "name": "CEO Economy, kleine US-Firmen im November (Englisch)",
+     "url": "https://ceoeconomy.com/article/russell-2000-small-caps-15-percent-below-record-nov-2026"
+    }
+   ]
+  },
+  "index-sri": {
+   "von": [
+    "a-worldsri"
+   ],
+   "namen": [
+    "SRI",
+    "MSCI World"
+   ],
+   "intro": "Dieser ETF nimmt aus dem MSCI World nur einen Teil der Firmen. Deshalb kann er sich anders bewegen, obwohl „World“ im Namen steht.",
+   "ereignisse": [],
+   "merke": "Frag bei einer Nachricht zuerst: Ist die Firma überhaupt in der Auswahl?",
+   "kette": [
+    {
+     "titel": "Weniger Firmen, mehr Gewicht",
+     "text": "Fehlen mehrere Riesen, zählt der Rest mehr. Nvidia ist hier die größte Firma und wiegt mehr als im normalen MSCI World.",
+     "ids": [
+      "a-nvidia"
+     ]
+    },
+    {
+     "titel": "Öl fehlt fast ganz",
+     "text": "Steigt der Ölpreis, verdienen Ölfirmen mehr. Davon hat dieser ETF kaum etwas. Fällt der Preis, schadet es ihm auch kaum.",
+     "ids": [
+      "a-shell"
+     ]
+    },
+    {
+     "titel": "Chipmaschinen sind stark vertreten",
+     "text": "ASML baut Maschinen für Chipfabriken. Sparen die Fabriken, trifft das den ETF mehr als den normalen MSCI World.",
+     "ids": [
+      "a-asml",
+      "a-tsmc"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "MarketScreener, Firmen im iShares MSCI World SRI (Englisch)",
+     "url": "https://www.marketscreener.com/quote/etf/ISHARES-MSCI-WORLD-SRI-UC-112013674/components/"
+    }
+   ]
+  },
+  "index-nasdaq": {
+   "von": [
+    "a-nasdaq",
+    "a-sp500"
+   ],
+   "namen": [
+    "Nasdaq",
+    "S&P 500"
+   ],
+   "intro": "Der Nasdaq-100 bewegt sich oft in dieselbe Richtung wie der S&P 500, aber stärker. Die Zahlen hier gelten für alle Firmen an der Börse Nasdaq. Der Nasdaq-100 nimmt daraus 100 der größten.",
+   "ereignisse": [
+    {
+     "datum": "2026-11-20",
+     "titel": "Chipaktien stürzen ab",
+     "werte": [
+      -5.3,
+      -3.7
+     ],
+     "satz": "Nvidia verlor 14 Prozent, Broadcom 12 und AMD 13. An der Nasdaq zählen sie mehr, deshalb fiel sie stärker."
+    },
+    {
+     "datum": "2026-11-23",
+     "titel": "Drei Tage später geht es zurück",
+     "werte": [
+      6.5,
+      4.7
+     ],
+     "satz": "Nvidia holte seinen Chef zurück. Auch nach oben war die Bewegung größer."
+    },
+    {
+     "datum": "2026-11-24",
+     "titel": "Technik fällt, der Rest hält",
+     "werte": [
+      -1.5,
+      -0.5
+     ],
+     "satz": "An diesem Tag stieg der Dow Jones mit seinen 30 großen US-Firmen sogar. Fällt nur die Technik, spürt es die Nasdaq am meisten."
+    }
+   ],
+   "merke": "Der Nasdaq-100 ist kein anderer Markt als der S&P 500, sondern ein Ausschnitt mit mehr Technik. Deshalb schwankt er mehr.",
+   "kette": [
+    {
+     "titel": "Wer kauft, wer verdient",
+     "text": "Microsoft, Amazon, Alphabet und Meta bauen Rechenzentren. Nvidia, Broadcom, AMD und Micron verkaufen dafür Chips. Sparen die einen, fehlt den anderen der Umsatz. Beide Seiten stecken im selben Index.",
+     "ids": [
+      "a-microsoft",
+      "a-amazon",
+      "a-alphabet",
+      "a-meta",
+      "a-nvidia",
+      "a-broadcom",
+      "a-amd",
+      "a-micron"
+     ]
+    },
+    {
+     "titel": "Zinsen treffen Technik oft stärker",
+     "text": "Viel von ihrem Gewinn wird erst in Jahren erwartet. Steigen die Zinsen, ist er heute weniger wert.",
+     "ids": []
+    },
+    {
+     "titel": "Teure Chips drücken später auf den Gewinn",
+     "text": "Die Firmen verteilen die Kosten für ihre Rechenzentren auf mehrere Jahre. Veralten Chips schneller, sinkt der Gewinn.",
+     "ids": [
+      "a-meta",
+      "a-microsoft"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "The Company Chronicle, Börse am 20. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-3-7-percent-nasdaq-5-3-percent-nvidia-14-percent-vix-35-november-20-2026"
+    },
+    {
+     "name": "The Company Chronicle, Börse am 23. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-snaps-seven-day-slide-4-7-percent-nvidia-31-percent-november-23-2026"
+    },
+    {
+     "name": "ifyouspent, Börse am 24. November",
+     "url": "https://news.ifyouspent.com/de/news/stock-market-november-24-2026-tech-slides-dow-gains-explained"
+    },
+    {
+     "name": "XTB, Nasdaq-100 am 16. Dezember (Englisch)",
+     "url": "https://www.xtb.com/int/market-analysis/news-and-research/chart-of-the-day-what-s-next-for-us100-nasdaq-100-down-18-valuations-near-2018-lows-16-12-2026"
+    }
+   ]
+  },
+  "index-schwellen": {
+   "von": [
+    "a-em",
+    "a-tsmc"
+   ],
+   "namen": [
+    "Taiwan",
+    "China"
+   ],
+   "intro": "Schwellenländer klingt nach einer Gruppe. In Wahrheit bewegen sich die Länder darin sehr unterschiedlich. Ein Tag im November zeigt das.",
+   "ereignisse": [
+    {
+     "datum": "2026-11-24",
+     "titel": "Taiwan springt, China steht still",
+     "werte": [
+      9.0,
+      0.2
+     ],
+     "satz": "Nvidia hatte seinen Chef zurückgeholt. In Taiwan stieg TSMC so stark, wie es dort an einem Tag erlaubt ist. Südkorea gewann 7 Prozent. In Schanghai passierte fast nichts, weil dort wenige Firmen an Nvidia hängen."
+    }
+   ],
+   "merke": "Frag bei einer Nachricht: Geht es um Chips? Dann bewegen sich Taiwan und Südkorea. Geht es um die Wirtschaft in China, bewegen sich andere Firmen.",
+   "kette": [
+    {
+     "titel": "Chips aus Taiwan und Südkorea",
+     "text": "TSMC stellt Chips für Nvidia, Apple und AMD her. Samsung und SK Hynix liefern den Speicher dazu. Bestellen die US-Firmen mehr, verdienen alle drei.",
+     "ids": [
+      "a-tsmc",
+      "a-nvidia",
+      "a-apple",
+      "a-amd"
+     ]
+    },
+    {
+     "titel": "Der Dollar",
+     "text": "Steigt er, ziehen Anleger oft Geld aus Schwellenländern ab. Außerdem werden Schulden in Dollar teurer.",
+     "ids": []
+    },
+    {
+     "titel": "Teures Öl",
+     "text": "Indien und andere Länder müssen viel Öl kaufen. Saudi-Arabien und Brasilien verkaufen es. Dieselbe Nachricht hilft einem Land und schadet dem anderen.",
+     "ids": []
+    }
+   ],
+   "quellen": [
+    {
+     "name": "MLQ, Börsen in Asien am 24. November (Englisch)",
+     "url": "https://mlq.ai/news/taiwans-taiex-closes-up-9-and-the-kospi-tops-5000-as-asian-chipmakers-rally-on-huangs-return/"
+    },
+    {
+     "name": "Ashmore, Ausblick auf Schwellenländer, Dezember (Englisch, PDF)",
+     "url": "https://www.ashmoregroup.com/en-us/document/emergingview-dec26"
+    }
+   ]
+  },
+  "index-europa": {
+   "von": [
+    "a-eurostoxx",
+    "a-europa",
+    "a-dax"
+   ],
+   "namen": [
+    "Euroraum",
+    "Europa"
+   ],
+   "intro": "Europas Börsen hängen an wenigen großen Themen: Energie, Zinsen, Zölle und Chips. Hier siehst du, wer bei welchem Thema gewinnt und wer verliert.",
+   "ereignisse": [],
+   "merke": "Frag bei einer Nachricht: Hilft sie Banken und Ölfirmen, oder hilft sie Firmen, die viel verkaufen und Energie brauchen?",
+   "kette": [
+    {
+     "titel": "Teure Energie",
+     "text": "Ölfirmen wie Shell verdienen mehr. Chemie, Fluglinien und Autobauer zahlen mehr.",
+     "ids": [
+      "a-shell",
+      "a-basf",
+      "a-lufthansa",
+      "a-bmw"
+     ]
+    },
+    {
+     "titel": "Steigende Zinsen",
+     "text": "Banken und Versicherer verdienen an höheren Zinsen oft mehr. Für Firmen mit vielen Schulden, etwa Vonovia, wird es teurer.",
+     "ids": [
+      "a-allianz",
+      "a-munichre",
+      "a-vonovia"
+     ]
+    },
+    {
+     "titel": "Chips aus aller Welt brauchen Maschinen aus Europa",
+     "text": "ASML liefert Maschinen an TSMC, Samsung und Intel. Bauen sie neue Fabriken, wächst ASML.",
+     "ids": [
+      "a-asml",
+      "a-tsmc",
+      "a-intel"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Reuters bei Investing.com, Gewinne in Europa, 24. November (Englisch)",
+     "url": "https://www.investing.com/news/stock-market-news/europes-earnings-boom-challengeswall-street-but-may-prove-fleeting-5047123"
+    },
+    {
+     "name": "Goldman Sachs, Europa 2027 (Englisch)",
+     "url": "https://www.goldmansachs.com/insights/articles/european-stocks-are-forecast-to-rise-in-2027-even-as-earnings-growth-slows"
+    }
+   ]
   }
  },
  "vergleiche": {
@@ -14875,8 +15235,7 @@
       "Ein Teil vom Plus kommt von Ölfirmen. Sinkt der Preis, fällt er wieder weg."
      ]
     ],
-    "andere": "Was im S&P 500 passiert, spürst du fast genauso im MSCI World und noch stärker im Nasdaq-100. Dort haben dieselben großen Firmen viel Gewicht.",
-    "bis": "2026-12-31"
+    "andere": "Was im S&P 500 passiert, spürst du fast genauso im MSCI World und noch stärker im Nasdaq-100. Dort haben dieselben großen Firmen viel Gewicht."
    },
    "meinungen": {
     "dafuer": [
@@ -15100,8 +15459,7 @@
       "Neue Zölle der USA treffen Firmen, die viel dorthin verkaufen."
      ]
     ],
-    "andere": "Läuft es bei SAP, Siemens und der Allianz gut, hilft das auch dem EURO STOXX 50. Dort gehören sie ebenfalls zu den großen.",
-    "bis": "2026-12-31"
+    "andere": "Läuft es bei SAP, Siemens und der Allianz gut, hilft das auch dem EURO STOXX 50. Dort gehören sie ebenfalls zu den großen."
    },
    "meinungen": {
     "dafuer": [
@@ -15430,6 +15788,1700 @@
      [
       "MSCI World und S&P 500",
       "Der S&P 500 enthält nur US-Firmen. Weil sie auch im MSCI World fast drei Viertel ausmachen, laufen beide oft ähnlich."
+     ]
+    ]
+   }
+  },
+  "a-allworld": {
+   "paar": "index-ganzewelt",
+   "zahlen": {
+    "titel": "Was verdienen die Firmen darin?",
+    "reihen": [
+     {
+      "name": "Zuletzt",
+      "einheit": "Prozent mehr Gewinn in den zwölf Monaten bis November 2026",
+      "werte": [
+       [
+        "Industrieländer",
+        23
+       ],
+       [
+        "Schwellenländer",
+        48
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Aber man kann die Gewinne der Firmen darin zusammenzählen. In den Schwellenländern wuchsen sie zuletzt etwa doppelt so schnell. Das meiste davon kam von Chipfirmen aus Südkorea und Taiwan."
+     },
+     {
+      "name": "Jahr 2027",
+      "einheit": "Prozent mehr Gewinn als 2026",
+      "werte": [
+       [
+        "Industrieländer",
+        15,
+        "markt"
+       ],
+       [
+        "Schwellenländer",
+        30,
+        "markt"
+       ]
+      ],
+      "satz": "2027 soll es überall langsamer gehen. Der Abstand soll aber bleiben. Das sind Erwartungen von Ende November, sie ändern sich mit jedem Quartal."
+     },
+     {
+      "name": "Preis",
+      "einheit": "Kurs geteilt durch den Gewinn, der für ein Jahr erwartet wird (KGV)",
+      "werte": [
+       [
+        "USA",
+        17.5
+       ],
+       [
+        "Schwellenländer",
+        7.7
+       ]
+      ],
+      "satz": "Das zeigt, wie viel man für einen Dollar Gewinn bezahlt, Stand Ende November. Firmen aus Schwellenländern kosten weniger als halb so viel. Der Markt traut ihren Gewinnen weniger, zum Beispiel wegen Politik und Währungen."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Gewinn der Firmen im Jahr 2027, Vergleich mit 2026",
+    "naechstes": {
+     "markt": "+15 % Industrieländer, +30 % Schwellenländer",
+     "marktHinweis": "Stand Ende November"
+    },
+    "satz": "Der Markt rechnet 2027 weiter mit mehr Gewinn, aber mit weniger Tempo. Die meisten großen Firmen melden zwischen Ende Januar und Ende Februar, TSMC schon Mitte Januar.",
+    "fragen": [
+     [
+      "Bringen die Rechenzentren genug ein?",
+      "Große US-Firmen geben dafür sehr viel Geld aus. Davon leben auch Chipfirmen in Taiwan und Südkorea."
+     ],
+     [
+      "Holt China auf?",
+      "Zuletzt sanken die Gewinne dort leicht. 2027 soll es rund 18 Prozent mehr geben."
+     ],
+     [
+      "Wie weit steigen die Zinsen?",
+      "Die Notenbanken in den USA und im Euroraum haben sie zuletzt erhöht. Das macht Kredite teurer."
+     ]
+    ],
+    "andere": "Wer dazu einen ETF auf den MSCI World, den S&P 500 oder Schwellenländer hat, besitzt viele Firmen doppelt."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Fast alles in einem",
+      "Wächst ein Land oder eine Branche stärker, steigt der Anteil im Index von allein mit."
+     ],
+     [
+      "Die Gewinne tragen",
+      "Sie wuchsen zuletzt in Industrie- und Schwellenländern deutlich."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Trotzdem viel USA",
+      "Mehr als die Hälfte vom Gewicht liegt in einem Land. Fällt die Börse dort stark, fällt der ETF mit."
+     ],
+     [
+      "Die Hoffnungen sind hoch",
+      "Vor allem bei Chipfirmen ist schon viel Wachstum eingerechnet."
+     ]
+    ],
+    "privat": "Bei neuen Sparplänen der Consorsbank lag 2026 erstmals der FTSE All-World vorn. Die Bank erklärt das mit der Kritik am hohen US-Anteil im MSCI World.",
+    "privatHinweis": "Eine Bank, nicht alle Anleger"
+   },
+   "quellen": [
+    {
+     "name": "Ashmore, Ausblick auf Schwellenländer, Dezember (Englisch, PDF)",
+     "url": "https://www.ashmoregroup.com/en-us/document/emergingview-dec26"
+    },
+    {
+     "name": "Allianz Research, Ausblick vom 16. Dezember (Englisch, PDF)",
+     "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/economic-research/publications/specials/en/2026/december/Economic-outlook-Q4-2026-Allianz.pdf"
+    },
+    {
+     "name": "Fonds für alle, FTSE All-World",
+     "url": "https://www.fondsfueralle.de/finanzlexikon/ftse-all-world/"
+    },
+    {
+     "name": "extraETF, beliebte Sparpläne 2026",
+     "url": "https://extraetf.com/de/news/beliebteste-etf-sparplaene-2026-ftse-all-world-ueberholt-msci-world"
+    },
+    {
+     "name": "The Company Chronicle, Börse am 23. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-snaps-seven-day-slide-4-7-percent-nvidia-31-percent-november-23-2026"
+    }
+   ],
+   "firmen": {
+    "ids": [
+     "a-apple",
+     "a-nvidia",
+     "a-microsoft",
+     "a-amazon",
+     "a-alphabet",
+     "a-tsmc",
+     "a-asml",
+     "a-alibaba"
+    ],
+    "satz": "Die ersten fünf sind die Schwergewichte aus den USA. TSMC, ASML und Alibaba sind Beispiele aus Taiwan, Europa und China. Alibaba zählt nur wenig."
+   },
+   "halt": {
+    "satz": "Je mehr eine Firma an der Börse wert ist, desto mehr zählt sie.",
+    "punkte": [
+     [
+      "USA",
+      "Gut drei Fünftel vom Gewicht sind US-Firmen. Danach kommen Japan und Großbritannien."
+     ],
+     [
+      "Schwellenländer",
+      "Sie machen rund ein Zehntel aus, verteilt auf mehr als 2.000 Firmen. Die meisten davon sind winzig im Index."
+     ],
+     [
+      "Technik",
+      "Die größten Firmen kommen fast alle aus dieser Branche."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "Index",
+     "Firmen, rund",
+     "Mit Schwellenländern"
+    ],
+    "zeilen": [
+     [
+      "a-allworld",
+      "FTSE All-World",
+      "4.200",
+      "ja"
+     ],
+     [
+      "a-acwi",
+      "MSCI ACWI",
+      "2.400",
+      "ja"
+     ],
+     [
+      "a-acwiimi",
+      "MSCI ACWI IMI",
+      "8.000",
+      "ja"
+     ],
+     [
+      "a-world",
+      "MSCI World",
+      "1.250",
+      "nein"
+     ]
+    ],
+    "lesen": [
+     [
+      "FTSE All-World und MSCI ACWI",
+      "Beide wollen dasselbe zeigen. Unterschied: Südkorea zählt bei FTSE als Industrieland, bei MSCI als Schwellenland. Die Kurse liegen langfristig sehr nah beieinander."
+     ],
+     [
+      "FTSE All-World und MSCI World",
+      "Im MSCI World fehlen Schwellenländer. Hier machen sie rund ein Zehntel aus."
+     ]
+    ]
+   }
+  },
+  "a-acwi": {
+   "paar": "index-ganzewelt",
+   "zahlen": {
+    "titel": "Was verdienen die Firmen darin?",
+    "reihen": [
+     {
+      "name": "Zuletzt",
+      "einheit": "Prozent mehr Gewinn in den zwölf Monaten bis November 2026",
+      "werte": [
+       [
+        "Industrieländer",
+        23
+       ],
+       [
+        "Schwellenländer",
+        48
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Aber man kann die Gewinne der Firmen darin zusammenzählen. In den Schwellenländern wuchsen sie zuletzt etwa doppelt so schnell. Das meiste davon kam von Chipfirmen aus Südkorea und Taiwan."
+     },
+     {
+      "name": "Jahr 2027",
+      "einheit": "Prozent mehr Gewinn als 2026",
+      "werte": [
+       [
+        "Industrieländer",
+        15,
+        "markt"
+       ],
+       [
+        "Schwellenländer",
+        30,
+        "markt"
+       ]
+      ],
+      "satz": "2027 soll es überall langsamer gehen. Der Abstand soll aber bleiben. Das sind Erwartungen von Ende November, sie ändern sich mit jedem Quartal."
+     },
+     {
+      "name": "Preis",
+      "einheit": "Kurs geteilt durch den Gewinn, der für ein Jahr erwartet wird (KGV)",
+      "werte": [
+       [
+        "USA",
+        17.5
+       ],
+       [
+        "Schwellenländer",
+        7.7
+       ]
+      ],
+      "satz": "Das zeigt, wie viel man für einen Dollar Gewinn bezahlt, Stand Ende November. Firmen aus Schwellenländern kosten weniger als halb so viel. Der Markt traut ihren Gewinnen weniger, zum Beispiel wegen Politik und Währungen."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Gewinn der Firmen im Jahr 2027, Vergleich mit 2026",
+    "naechstes": {
+     "markt": "+15 % Industrieländer, +30 % Schwellenländer",
+     "marktHinweis": "Stand Ende November"
+    },
+    "satz": "Der Markt rechnet 2027 weiter mit mehr Gewinn, aber mit weniger Tempo. Die meisten großen Firmen melden zwischen Ende Januar und Ende Februar, TSMC schon Mitte Januar.",
+    "fragen": [
+     [
+      "Bringen die Rechenzentren genug ein?",
+      "Große US-Firmen geben dafür sehr viel Geld aus. Davon leben auch Chipfirmen in Taiwan und Südkorea."
+     ],
+     [
+      "Holt China auf?",
+      "Zuletzt sanken die Gewinne dort leicht. 2027 soll es rund 18 Prozent mehr geben."
+     ],
+     [
+      "Wie weit steigen die Zinsen?",
+      "Die Notenbanken in den USA und im Euroraum haben sie zuletzt erhöht. Das macht Kredite teurer."
+     ]
+    ],
+    "andere": "Der MSCI ACWI ist der MSCI World plus Schwellenländer. Was einen von beiden bewegt, spürst du hier auch."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Industrie- und Schwellenländer zusammen",
+      "Wie viel von beidem darin steckt, ergibt sich von allein aus dem Börsenwert."
+     ],
+     [
+      "Die Gewinne tragen",
+      "Sie wuchsen zuletzt in beiden Gruppen deutlich."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Trotzdem viel USA",
+      "Fast zwei Drittel vom Gewicht liegen in einem Land."
+     ],
+     [
+      "Kleine Firmen fehlen",
+      "Der Index enthält nur große und mittlere. Wer kleine sucht, findet sie im MSCI ACWI IMI."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Ashmore, Ausblick auf Schwellenländer, Dezember (Englisch, PDF)",
+     "url": "https://www.ashmoregroup.com/en-us/document/emergingview-dec26"
+    },
+    {
+     "name": "Allianz Research, Ausblick vom 16. Dezember (Englisch, PDF)",
+     "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/economic-research/publications/specials/en/2026/december/Economic-outlook-Q4-2026-Allianz.pdf"
+    },
+    {
+     "name": "Fonds für alle, MSCI ACWI",
+     "url": "https://www.fondsfueralle.de/finanzlexikon/msci-acwi/"
+    },
+    {
+     "name": "The Company Chronicle, Börse am 23. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-snaps-seven-day-slide-4-7-percent-nvidia-31-percent-november-23-2026"
+    }
+   ],
+   "firmen": {
+    "ids": [
+     "a-apple",
+     "a-nvidia",
+     "a-microsoft",
+     "a-amazon",
+     "a-alphabet",
+     "a-tsmc",
+     "a-asml",
+     "a-alibaba"
+    ],
+    "satz": "Die ersten sechs stehen ganz vorn. ASML und Alibaba sind Beispiele aus Europa und China. Sie zählen viel weniger."
+   },
+   "halt": {
+    "satz": "Je mehr eine Firma an der Börse wert ist, desto mehr zählt sie.",
+    "punkte": [
+     [
+      "USA",
+      "Knapp zwei Drittel vom Gewicht sind US-Firmen."
+     ],
+     [
+      "Schwellenländer",
+      "Sie machen rund ein Achtel aus. Vorn liegt Taiwan, vor allem wegen TSMC."
+     ],
+     [
+      "Fast der ganze Markt",
+      "Der Index deckt rund 85 Prozent aller Aktien ab, die man weltweit kaufen kann."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "Index",
+     "Firmen, rund",
+     "Mit Schwellenländern"
+    ],
+    "zeilen": [
+     [
+      "a-allworld",
+      "FTSE All-World",
+      "4.200",
+      "ja"
+     ],
+     [
+      "a-acwi",
+      "MSCI ACWI",
+      "2.400",
+      "ja"
+     ],
+     [
+      "a-acwiimi",
+      "MSCI ACWI IMI",
+      "8.000",
+      "ja"
+     ],
+     [
+      "a-world",
+      "MSCI World",
+      "1.250",
+      "nein"
+     ]
+    ],
+    "lesen": [
+     [
+      "MSCI ACWI und FTSE All-World",
+      "Beide wollen dasselbe zeigen. Der FTSE All-World enthält mehr mittlere Firmen. Weil sie wenig zählen, laufen beide fast gleich."
+     ],
+     [
+      "MSCI ACWI und MSCI World",
+      "Durch die Schwellenländer sinkt der US-Anteil von fast drei Vierteln auf knapp zwei Drittel. Das ist spürbar, aber keine andere Welt."
+     ]
+    ]
+   }
+  },
+  "a-acwiimi": {
+   "paar": "index-ganzewelt",
+   "zahlen": {
+    "titel": "Was verdienen die Firmen darin?",
+    "reihen": [
+     {
+      "name": "Zuletzt",
+      "einheit": "Prozent mehr Gewinn in den zwölf Monaten bis November 2026",
+      "werte": [
+       [
+        "Industrieländer",
+        23
+       ],
+       [
+        "Schwellenländer",
+        48
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Aber man kann die Gewinne der Firmen darin zusammenzählen. In den Schwellenländern wuchsen sie zuletzt etwa doppelt so schnell. Das meiste davon kam von Chipfirmen aus Südkorea und Taiwan."
+     },
+     {
+      "name": "Jahr 2027",
+      "einheit": "Prozent mehr Gewinn als 2026",
+      "werte": [
+       [
+        "Industrieländer",
+        15,
+        "markt"
+       ],
+       [
+        "Schwellenländer",
+        30,
+        "markt"
+       ]
+      ],
+      "satz": "2027 soll es überall langsamer gehen. Der Abstand soll aber bleiben. Das sind Erwartungen von Ende November, sie ändern sich mit jedem Quartal."
+     },
+     {
+      "name": "Kleine Firmen",
+      "einheit": "Prozent mehr Gewinn im Jahr 2027",
+      "werte": [
+       [
+        "Kleine",
+        17,
+        "markt"
+       ],
+       [
+        "Große",
+        14,
+        "markt"
+       ]
+      ],
+      "satz": "So schätzte der Markt es im Juni für Industrieländer. Kleine Firmen sollen etwas schneller wachsen. Im Index zählen sie aber nur wenig."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Gewinn der Firmen im Jahr 2027, Vergleich mit 2026",
+    "naechstes": {
+     "markt": "+15 % Industrieländer, +30 % Schwellenländer",
+     "marktHinweis": "Stand Ende November"
+    },
+    "satz": "Der Markt rechnet 2027 weiter mit mehr Gewinn, aber mit weniger Tempo. Die meisten großen Firmen melden zwischen Ende Januar und Ende Februar, kleine oft erst danach.",
+    "fragen": [
+     [
+      "Bringen die Rechenzentren genug ein?",
+      "Große US-Firmen geben dafür sehr viel Geld aus. Davon leben auch Chipfirmen in Taiwan und Südkorea."
+     ],
+     [
+      "Holt China auf?",
+      "Zuletzt sanken die Gewinne dort leicht. 2027 soll es rund 18 Prozent mehr geben."
+     ],
+     [
+      "Holen kleine Firmen auf?",
+      "Sie haben oft Kredite mit wechselndem Zins. Steigende Zinsen treffen sie schneller."
+     ]
+    ],
+    "andere": "Was den MSCI ACWI oder den FTSE All-World bewegt, bewegt auch diesen ETF. Die vielen kleinen Firmen ändern daran wenig."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "So breit wie kaum ein anderer",
+      "Große, mittlere und kleine Firmen aus Industrie- und Schwellenländern stecken in einem ETF."
+     ],
+     [
+      "Kleine werden manchmal groß",
+      "Wächst eine kleine Firma stark, ist sie hier von Anfang an dabei."
+     ]
+    ],
+    "dagegen": [
+     [
+      "8.000 Firmen klingt nach mehr, als es ist",
+      "Die größten bestimmen den Kurs. Die kleinsten merkst du kaum."
+     ],
+     [
+      "Trotzdem viel USA",
+      "Das größte Gewicht liegt in einem Land."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Ashmore, Ausblick auf Schwellenländer, Dezember (Englisch, PDF)",
+     "url": "https://www.ashmoregroup.com/en-us/document/emergingview-dec26"
+    },
+    {
+     "name": "Allianz Research, Ausblick vom 16. Dezember (Englisch, PDF)",
+     "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/economic-research/publications/specials/en/2026/december/Economic-outlook-Q4-2026-Allianz.pdf"
+    },
+    {
+     "name": "Janus Henderson, Gewinne kleiner Firmen, Juni (Englisch)",
+     "url": "https://www.janushenderson.com/en-au/institutional/article/chart-to-watch-will-stronger-global-small-cap-earnings-forecasts-be-the-catalyst-for-a-valuation-reset/"
+    },
+    {
+     "name": "Fonds für alle, MSCI ACWI",
+     "url": "https://www.fondsfueralle.de/finanzlexikon/msci-acwi/"
+    },
+    {
+     "name": "The Company Chronicle, Börse am 23. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-snaps-seven-day-slide-4-7-percent-nvidia-31-percent-november-23-2026"
+    }
+   ],
+   "firmen": {
+    "ids": [
+     "a-apple",
+     "a-nvidia",
+     "a-microsoft",
+     "a-amazon",
+     "a-alphabet",
+     "a-tsmc",
+     "a-asml",
+     "a-alibaba"
+    ],
+    "satz": "Die ersten sechs stehen ganz vorn. ASML und Alibaba sind Beispiele aus Europa und China. Sie zählen viel weniger."
+   },
+   "halt": {
+    "satz": "Je mehr eine Firma an der Börse wert ist, desto mehr zählt sie.",
+    "punkte": [
+     [
+      "USA",
+      "Das mit Abstand größte Gewicht. Danach folgen Japan, Großbritannien und Taiwan."
+     ],
+     [
+      "Wenige Riesen",
+      "Auch bei 8.000 Firmen entscheiden vor allem die größten."
+     ],
+     [
+      "Technik",
+      "Keine Branche zählt mehr."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "Index",
+     "Firmen, rund",
+     "Mit Schwellenländern"
+    ],
+    "zeilen": [
+     [
+      "a-allworld",
+      "FTSE All-World",
+      "4.200",
+      "ja"
+     ],
+     [
+      "a-acwi",
+      "MSCI ACWI",
+      "2.400",
+      "ja"
+     ],
+     [
+      "a-acwiimi",
+      "MSCI ACWI IMI",
+      "8.000",
+      "ja"
+     ],
+     [
+      "a-world",
+      "MSCI World",
+      "1.250",
+      "nein"
+     ]
+    ],
+    "lesen": [
+     [
+      "ACWI IMI und ACWI",
+      "IMI heißt, dass auch kleine Firmen dabei sind. Das sind mehr als dreimal so viele Namen, aber nur ein kleiner Teil vom Gewicht."
+     ],
+     [
+      "ACWI IMI und FTSE All-World",
+      "Dem FTSE All-World fehlen die ganz kleinen. Die großen Firmen sind dieselben."
+     ]
+    ]
+   }
+  },
+  "a-smallcap": {
+   "paar": "index-klein",
+   "zahlen": {
+    "titel": "Was verdienen kleine Firmen?",
+    "reihen": [
+     {
+      "name": "Jahr 2026",
+      "einheit": "Prozent mehr Gewinn als 2025",
+      "werte": [
+       [
+        "Kleine",
+        33,
+        "markt"
+       ],
+       [
+        "Große",
+        20,
+        "markt"
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Hier siehst du, wie viel mehr Gewinn der Markt im Juni für alle Firmen zusammen erwartet hat. Kleine Firmen hatten vorher ein paar schwache Jahre."
+     },
+     {
+      "name": "Jahr 2027",
+      "einheit": "Prozent mehr Gewinn als 2026",
+      "werte": [
+       [
+        "Kleine",
+        17,
+        "markt"
+       ],
+       [
+        "Große",
+        14,
+        "markt"
+       ]
+      ],
+      "satz": "Auch 2027 sollen die kleinen etwas schneller wachsen. Der Abstand wird aber kleiner."
+     },
+     {
+      "name": "Preis",
+      "einheit": "Kurs geteilt durch den Gewinn, der für ein Jahr erwartet wird (KGV)",
+      "werte": [
+       [
+        "USA groß",
+        19
+       ],
+       [
+        "USA klein",
+        17
+       ],
+       [
+        "Rest groß",
+        15
+       ],
+       [
+        "Rest klein",
+        13
+       ]
+      ],
+      "satz": "Das zeigt, wie viel man für einen Dollar Gewinn bezahlt, Stand Ende Oktober. Kleine Firmen kosten überall weniger als große. „Rest“ sind die Industrieländer ohne die USA."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Gewinn im Jahr 2027, Vergleich mit 2026",
+    "naechstes": {
+     "markt": "+17 %",
+     "marktHinweis": "kleine Firmen aus Industrieländern, Stand Juni"
+    },
+    "satz": "Für kleine Firmen erwartet der Markt 2027 rund 17 Prozent mehr Gewinn. Sie melden oft später als die großen, viele erst Ende Februar und im März.",
+    "fragen": [
+     [
+      "Wie weit steigen die Zinsen?",
+      "Die US-Notenbank hat sie im September zum ersten Mal seit 2023 erhöht. Kurz davor begannen kleine Firmen zu fallen."
+     ],
+     [
+      "Kommt der Gewinn wirklich?",
+      "Nach 2022 erholten sich die Gewinne kleiner Firmen langsamer als die der großen."
+     ],
+     [
+      "Wie läuft die Wirtschaft?",
+      "Kleine Firmen spüren einen Abschwung meist früher."
+     ]
+    ],
+    "andere": "Im MSCI World stecken nur große und mittlere Firmen. Die Listen überschneiden sich also kaum."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Sie kosten weniger",
+      "Gemessen am erwarteten Gewinn sind kleine Firmen günstiger zu haben als große."
+     ],
+     [
+      "Weniger Chips und KI",
+      "Der ETF hängt nicht an ein paar Technikriesen."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Viele machen kaum Gewinn",
+      "Kleine Firmen haben oft weniger Reserven, wenn es schlecht läuft."
+     ],
+     [
+      "Teure Kredite",
+      "Jede Zinserhöhung kostet sie mehr als die großen."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Janus Henderson, Gewinne kleiner Firmen, Juni (Englisch)",
+     "url": "https://www.janushenderson.com/en-au/institutional/article/chart-to-watch-will-stronger-global-small-cap-earnings-forecasts-be-the-catalyst-for-a-valuation-reset/"
+    },
+    {
+     "name": "Schroders, Aktien im November (Englisch, PDF)",
+     "url": "https://theideafarm.com/wp-content/uploads/2026/11/schroders-equity-lens-november-2026.pdf"
+    },
+    {
+     "name": "CEO Economy, kleine US-Firmen im November (Englisch)",
+     "url": "https://ceoeconomy.com/article/russell-2000-small-caps-15-percent-below-record-nov-2026"
+    },
+    {
+     "name": "The Company Chronicle, Börse am 20. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-3-7-percent-nasdaq-5-3-percent-nvidia-14-percent-vix-35-november-20-2026"
+    },
+    {
+     "name": "The Company Chronicle, Börse am 23. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-snaps-seven-day-slide-4-7-percent-nvidia-31-percent-november-23-2026"
+    }
+   ],
+   "halt": {
+    "satz": "Kein einzelner Name entscheidet hier. Drei andere Dinge zählen mehr.",
+    "punkte": [
+     [
+      "USA",
+      "Sie haben das meiste Gewicht. Danach folgen Japan, Kanada und Großbritannien."
+     ],
+     [
+      "Finanzen, Industrie, Technik",
+      "Diese Branchen liegen vorn. Sie hängen stark daran, wie die Wirtschaft läuft."
+     ],
+     [
+      "Sehr viele Namen",
+      "Rund 3.600 Firmen. Geht eine pleite, merkst du es kaum."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "Index",
+     "Firmen, rund",
+     "Größe"
+    ],
+    "zeilen": [
+     [
+      "a-smallcap",
+      "World Small Cap",
+      "3.600",
+      "klein"
+     ],
+     [
+      "a-world",
+      "MSCI World",
+      "1.250",
+      "groß und mittel"
+     ],
+     [
+      "a-acwiimi",
+      "ACWI IMI",
+      "8.000",
+      "alle"
+     ]
+    ],
+    "lesen": [
+     [
+      "Small Cap und MSCI World",
+      "Beide zeigen dieselben Länder. Der eine nimmt die kleinen Firmen, der andere die großen."
+     ],
+     [
+      "Small Cap und ACWI IMI",
+      "Im ACWI IMI sind kleine Firmen auch dabei, gehen dort aber neben den Riesen fast unter."
+     ]
+    ]
+   }
+  },
+  "a-worldsri": {
+   "paar": "index-sri",
+   "zahlen": {
+    "titel": "Was verdienen Firmen aus Industrieländern?",
+    "reihen": [
+     {
+      "name": "Gewinne",
+      "einheit": "Prozent mehr Gewinn, Vergleich mit dem Jahr davor",
+      "werte": [
+       [
+        "Zuletzt",
+        23
+       ],
+       [
+        "2027",
+        15,
+        "markt"
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Für genau diese Auswahl haben wir keine geprüfte Gewinnzahl gefunden. Die Balken gelten für alle Firmen im MSCI World, Stand Ende November."
+     },
+     {
+      "name": "Preis",
+      "einheit": "Kurs geteilt durch den Gewinn, der für ein Jahr erwartet wird (KGV)",
+      "werte": [
+       [
+        "Ende 25",
+        20
+       ],
+       [
+        "Dez 26",
+        17
+       ]
+      ],
+      "satz": "Das zeigt, wie viel man für einen Dollar Gewinn bezahlt, auch hier für den ganzen MSCI World. 2026 stiegen die Gewinne viel schneller als die Kurse."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Gewinn im Jahr 2027, Vergleich mit 2026",
+    "naechstes": {
+     "markt": "+15 %",
+     "marktHinweis": "alle Firmen im MSCI World, Stand Ende November"
+    },
+    "satz": "Der Markt rechnet für Firmen aus Industrieländern 2027 mit rund 15 Prozent mehr Gewinn. Für diesen ETF zählen besonders die Zahlen von Nvidia im Februar.",
+    "fragen": [
+     [
+      "Was macht Nvidia?",
+      "Keine Firma zählt hier mehr."
+     ],
+     [
+      "Welche Firmen fliegen raus?",
+      "Die Auswahl wird regelmäßig geprüft. Verschlechtert sich eine Note, muss eine Firma gehen."
+     ],
+     [
+      "Bleibt das Öl teuer?",
+      "Dann läuft der normale MSCI World oft etwas besser, weil dort Ölfirmen dabei sind."
+     ]
+    ],
+    "andere": "Wer auch den normalen MSCI World hat, besitzt alle Firmen von hier doppelt."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Klare Regeln",
+      "Waffen, Tabak, Kohlestrom und einiges mehr sind ausgeschlossen."
+     ],
+     [
+      "Viele Länder",
+      "Auch Firmen aus Europa und Japan sind dabei."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Weniger Ausgleich",
+      "Einige der größten Firmen der Welt stehen hier nicht vorn. Deshalb hängt mehr an den übrigen."
+     ],
+     [
+      "Auch gute Noten sind Ansichtssache",
+      "Verschiedene Anbieter bewerten dieselbe Firma unterschiedlich."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "MarketScreener, Firmen im iShares MSCI World SRI (Englisch)",
+     "url": "https://www.marketscreener.com/quote/etf/ISHARES-MSCI-WORLD-SRI-UC-112013674/components/"
+    },
+    {
+     "name": "Ashmore, Ausblick auf Schwellenländer, Dezember (Englisch, PDF)",
+     "url": "https://www.ashmoregroup.com/en-us/document/emergingview-dec26"
+    },
+    {
+     "name": "Fidelity bei Investment Week (Englisch, Werbung eines Anbieters)",
+     "url": "https://www.investmentweek.co.uk/sponsored/4539890/partner-insight-earnings-test-2027"
+    }
+   ],
+   "firmen": {
+    "ids": [
+     "a-nvidia",
+     "a-asml",
+     "a-tesla",
+     "a-disney",
+     "a-cocacola",
+     "a-intel"
+    ],
+    "satz": "Diese sechs gehören zu den zehn größten im ETF. Apple, Microsoft, Amazon und Alphabet stehen hier nicht unter den größten."
+   },
+   "halt": {
+    "satz": "Weil viele Firmen fehlen, zählen die übrigen mehr.",
+    "punkte": [
+     [
+      "Nvidia",
+      "Rund ein Zwölftel vom Gewicht steckt in dieser einen Firma."
+     ],
+     [
+      "Die Regeln",
+      "Wer hinein darf, entscheiden Noten für Umwelt und Verhalten, nicht nur die Größe."
+     ],
+     [
+      "USA",
+      "Auch hier kommen die meisten großen Firmen von dort."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "Index",
+     "Auswahl",
+     "Größte Firma"
+    ],
+    "zeilen": [
+     [
+      "a-worldsri",
+      "World SRI",
+      "nur gute Noten",
+      "Nvidia"
+     ],
+     [
+      "a-world",
+      "MSCI World",
+      "alle großen",
+      "Apple"
+     ]
+    ],
+    "lesen": [
+     [
+      "SRI und MSCI World",
+      "Beide haben dieselben Länder. SRI nimmt aus jeder Branche nur ungefähr ein Viertel."
+     ],
+     [
+      "Was das im Alltag heißt",
+      "An manchen Tagen läuft SRI besser, an anderen schlechter. Meistens liegt es daran, welche Riesen fehlen."
+     ]
+    ]
+   }
+  },
+  "a-nasdaq": {
+   "paar": "index-nasdaq",
+   "zahlen": {
+    "titel": "Was verdienen die Firmen darin?",
+    "reihen": [
+     {
+      "name": "Gewinne",
+      "einheit": "Prozent mehr Gewinn, Vergleich mit dem Jahr davor",
+      "werte": [
+       [
+        "Pro Jahr, 5 Jahre",
+        19
+       ],
+       [
+        "Zuletzt",
+        49
+       ],
+       [
+        "2027",
+        28,
+        "markt"
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Aber man kann die Gewinne der Firmen darin zusammenzählen. Der erste Balken ist der Schnitt der letzten fünf Jahre. In den zwölf Monaten bis November war es weit mehr. Für 2027 rechnet der Markt mit rund 28 Prozent."
+     },
+     {
+      "name": "Preis",
+      "einheit": "Kurs geteilt durch den Gewinn, der für ein Jahr erwartet wird (KGV)",
+      "werte": [
+       [
+        "Hoch",
+        27
+       ],
+       [
+        "Dez 26",
+        18.1
+       ]
+      ],
+      "satz": "Das zeigt, wie viel man für einen Dollar Gewinn bezahlt. In den letzten Jahren lag die Zahl oft bei bis zu 27. Jetzt ist sie rund 23 Prozent niedriger als im langjährigen Schnitt, weil die Kurse fielen und die erwarteten Gewinne stiegen."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Gewinn aller Firmen im Jahr 2027, Vergleich mit 2026",
+    "naechstes": {
+     "markt": "+28 %",
+     "marktHinweis": "Stand Mitte Dezember"
+    },
+    "satz": "Der Markt rechnet 2027 mit rund 28 Prozent mehr Gewinn. Die meisten großen Firmen melden Ende Januar und Anfang Februar, Nvidia Ende Februar.",
+    "fragen": [
+     [
+      "Bringen die Rechenzentren genug ein?",
+      "Das ist die größte Frage. Firmen haben Ausgaben und Zusagen von mehr als 3,5 Billionen Dollar rund um KI gemacht."
+     ],
+     [
+      "Bleiben die Schätzungen so hoch?",
+      "In der Vergangenheit lagen Schätzungen für das nächste Jahr beim S&P 500 im Schnitt rund 6 Prozentpunkte zu hoch."
+     ],
+     [
+      "Wie weit steigen die Zinsen?",
+      "Die US-Notenbank hat sie zuletzt erhöht."
+     ]
+    ],
+    "andere": "Fast alle großen Firmen stecken auch im S&P 500 und im MSCI World. Fällt der Nasdaq-100 stark, fallen diese meistens mit, nur weniger."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Die Gewinne wachsen schnell",
+      "Schneller als bei jedem anderen großen US-Index."
+     ],
+     [
+      "Der Preis ist gesunken",
+      "Vom Hoch im Oktober bis Mitte Dezember verlor der Index fast 18 Prozent, die erwarteten Gewinne aber nicht."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Alles hängt an einem Thema",
+      "Geben ein paar Firmen weniger für KI aus, trifft das viele andere im Index gleichzeitig."
+     ],
+     [
+      "Rechnungen kommen noch",
+      "Ein großer Teil der Zusagen für Rechenzentren steht noch nicht in den Bilanzen."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "XTB, Nasdaq-100 am 16. Dezember (Englisch)",
+     "url": "https://www.xtb.com/int/market-analysis/news-and-research/chart-of-the-day-what-s-next-for-us100-nasdaq-100-down-18-valuations-near-2018-lows-16-12-2026"
+    },
+    {
+     "name": "Siblis Research, Gewinne im Nasdaq-100 (Englisch)",
+     "url": "https://siblisresearch.com/data/nasdaq-100-pe-ratio/"
+    },
+    {
+     "name": "WhichIndex, Firmen im Nasdaq-100 (Englisch)",
+     "url": "https://whichindex.com/indexes/nasdaq-100/"
+    },
+    {
+     "name": "Börse Express, Nasdaq-100 am 20. November",
+     "url": "https://www.boerse-express.com/news/articles/nasdaq-100-freitagscrash-um-55-prozent-965451"
+    },
+    {
+     "name": "The Company Chronicle, Börse am 20. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-3-7-percent-nasdaq-5-3-percent-nvidia-14-percent-vix-35-november-20-2026"
+    },
+    {
+     "name": "The Company Chronicle, Börse am 23. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-snaps-seven-day-slide-4-7-percent-nvidia-31-percent-november-23-2026"
+    },
+    {
+     "name": "ifyouspent, Börse am 24. November",
+     "url": "https://news.ifyouspent.com/de/news/stock-market-november-24-2026-tech-slides-dow-gains-explained"
+    }
+   ],
+   "firmen": {
+    "ids": [
+     "a-apple",
+     "a-nvidia",
+     "a-microsoft",
+     "a-alphabet",
+     "a-amazon",
+     "a-tesla",
+     "a-micron",
+     "a-amd",
+     "a-meta",
+     "a-walmart",
+     "a-spacex"
+    ],
+    "satz": "Das sind die größten im Index. Ende Januar melden viele davon in derselben Woche. Dann schwankt der ETF oft stark."
+   },
+   "halt": {
+    "satz": "Große Firmen zählen mehr. Damit keine zu viel zählt, gibt es Obergrenzen.",
+    "punkte": [
+     [
+      "Zehn große Firmen",
+      "Sie machen zusammen fast die Hälfte aus."
+     ],
+     [
+      "Technik",
+      "Rund drei Fünftel vom Gewicht. Dazu kommen Firmen wie Amazon und Alphabet, die ebenfalls viel Technik kaufen."
+     ],
+     [
+      "Keine Banken",
+      "Banken und Versicherer sind ausgeschlossen. Läuft es dort gut, hat der ETF nichts davon."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "Index",
+     "Firmen, rund",
+     "Technik"
+    ],
+    "zeilen": [
+     [
+      "a-nasdaq",
+      "Nasdaq-100",
+      "100",
+      "sehr viel"
+     ],
+     [
+      "a-sp500",
+      "S&P 500",
+      "500",
+      "viel"
+     ],
+     [
+      "a-tech",
+      "Technologie",
+      "je nach ETF",
+      "fast nur"
+     ]
+    ],
+    "lesen": [
+     [
+      "Nasdaq-100 und S&P 500",
+      "Die Riesen sind dieselben. Im Nasdaq-100 fehlen Banken, dafür zählt jede Technikfirma mehr."
+     ],
+     [
+      "Nasdaq-100 und Technologie-ETF",
+      "Im Nasdaq-100 stecken auch Händler wie Amazon und Walmart. Ein Technologie-ETF hat sie nicht."
+     ]
+    ]
+   }
+  },
+  "a-em": {
+   "paar": "index-schwellen",
+   "zahlen": {
+    "titel": "Was verdienen die Firmen darin?",
+    "reihen": [
+     {
+      "name": "Zuletzt",
+      "einheit": "Prozent mehr Gewinn in den zwölf Monaten bis November 2026",
+      "werte": [
+       [
+        "Alle",
+        48
+       ],
+       [
+        "Südkorea",
+        258
+       ],
+       [
+        "Taiwan",
+        55
+       ],
+       [
+        "Indien",
+        2
+       ],
+       [
+        "China",
+        -4
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Aber man kann die Gewinne der Firmen darin zusammenzählen. Fast alles kam von Chipfirmen aus Südkorea und Taiwan. In China sanken die Gewinne sogar leicht."
+     },
+     {
+      "name": "Jahr 2027",
+      "einheit": "Prozent mehr Gewinn als 2026",
+      "werte": [
+       [
+        "Alle",
+        30,
+        "markt"
+       ],
+       [
+        "Südkorea",
+        48,
+        "markt"
+       ],
+       [
+        "Taiwan",
+        33,
+        "markt"
+       ],
+       [
+        "China",
+        18,
+        "markt"
+       ],
+       [
+        "Indien",
+        16,
+        "markt"
+       ]
+      ],
+      "satz": "2027 soll das Wachstum breiter werden. Auch China und Indien sollen wieder mehr verdienen. Das sind Erwartungen von Ende November."
+     },
+     {
+      "name": "Preis",
+      "einheit": "Kurs geteilt durch den Gewinn, der für ein Jahr erwartet wird (KGV)",
+      "werte": [
+       [
+        "Schwellenländer",
+        7.7
+       ],
+       [
+        "USA",
+        17.5
+       ]
+      ],
+      "satz": "Das zeigt, wie viel man für einen Dollar Gewinn bezahlt, Stand Ende November. Firmen aus Schwellenländern kosten weniger als halb so viel. Der Markt glaubt also nicht ganz, dass die Gewinne so hoch bleiben."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Gewinn aller Firmen im Jahr 2027, Vergleich mit 2026",
+    "naechstes": {
+     "markt": "+30 %",
+     "marktHinweis": "Stand Ende November"
+    },
+    "satz": "Der Markt rechnet 2027 mit rund 30 Prozent mehr Gewinn. TSMC meldet schon Mitte Januar, viele chinesische Firmen erst im Februar und März.",
+    "fragen": [
+     [
+      "Hält der Hunger nach Chips?",
+      "Speicherchips wurden 2026 sehr teuer. Fällt der Preis, sinken die Gewinne in Südkorea schnell."
+     ],
+     [
+      "Kaufen die Menschen in China wieder mehr?",
+      "Davon hängen Firmen wie Alibaba ab."
+     ],
+     [
+      "Wie entwickelt sich der Dollar?",
+      "Ein starker Dollar war 2026 eine Last für viele dieser Länder."
+     ]
+    ],
+    "andere": "Steigt der Kurs hier wegen Chips, laufen oft auch der Nasdaq-100 und Halbleiter-ETFs gut. Sie hängen an denselben Kunden."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Das Wachstum wird breiter",
+      "Neun von elf Branchen sollen 2027 mindestens 10 Prozent mehr verdienen."
+     ],
+     [
+      "Der Preis ist niedrig",
+      "Gemessen am erwarteten Gewinn kosten die Firmen weniger als halb so viel wie in den USA."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Drei Firmen entscheiden viel",
+      "Schwächeln TSMC, Samsung oder SK Hynix, spürt das der ganze ETF."
+     ],
+     [
+      "Politik und Währung",
+      "Regierungen greifen in manchen Ländern stärker ein. Und fällt die Währung, verlierst du beim Umrechnen."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Ashmore, Ausblick auf Schwellenländer, Dezember (Englisch, PDF)",
+     "url": "https://www.ashmoregroup.com/en-us/document/emergingview-dec26"
+    },
+    {
+     "name": "T. Rowe Price bei FNArena, Schwellenländer (Englisch)",
+     "url": "https://fnarena.com/2026/11/23/emerging-markets-beyond-the-ai-boom/"
+    },
+    {
+     "name": "Allianz Research, Ausblick vom 16. Dezember (Englisch, PDF)",
+     "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/economic-research/publications/specials/en/2026/december/Economic-outlook-Q4-2026-Allianz.pdf"
+    },
+    {
+     "name": "MLQ, Börsen in Asien am 24. November (Englisch)",
+     "url": "https://mlq.ai/news/taiwans-taiex-closes-up-9-and-the-kospi-tops-5000-as-asian-chipmakers-rally-on-huangs-return/"
+    }
+   ],
+   "firmen": {
+    "ids": [
+     "a-tsmc",
+     "a-alibaba",
+     "a-xiaomi",
+     "a-byd"
+    ],
+    "satz": "TSMC ist mit Abstand die größte Firma im Index. Samsung, SK Hynix und Tencent gehören auch zu den größten, haben in der App aber noch keine eigene Seite."
+   },
+   "halt": {
+    "satz": "Je mehr eine Firma an der Börse wert ist, desto mehr zählt sie.",
+    "punkte": [
+     [
+      "Drei Chipfirmen",
+      "TSMC, Samsung und SK Hynix machen zusammen rund ein Drittel aus."
+     ],
+     [
+      "Asien",
+      "Rund vier Fünftel vom Gewicht liegen dort, vor allem in Taiwan, China, Südkorea und Indien."
+     ],
+     [
+      "Der Rest der Welt",
+      "Brasilien, Mexiko, Südafrika oder Saudi-Arabien sind dabei, zählen aber wenig."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "Index",
+     "Schwellenländer",
+     "Länder"
+    ],
+    "zeilen": [
+     [
+      "a-em",
+      "Emerging Markets",
+      "nur",
+      "24"
+     ],
+     [
+      "a-acwi",
+      "MSCI ACWI",
+      "rund ein Achtel",
+      "47"
+     ],
+     [
+      "a-allworld",
+      "FTSE All-World",
+      "rund ein Zehntel",
+      "48"
+     ],
+     [
+      "a-world",
+      "MSCI World",
+      "keine",
+      "23"
+     ]
+    ],
+    "lesen": [
+     [
+      "Schwellenländer und MSCI World",
+      "Beide überschneiden sich nicht. Zusammen ergeben sie ungefähr den MSCI ACWI."
+     ],
+     [
+      "Südkorea",
+      "Bei MSCI ist es ein Schwellenland, bei FTSE ein Industrieland. Deshalb fehlen Samsung und SK Hynix in ETFs auf FTSE-Schwellenländer."
+     ]
+    ]
+   }
+  },
+  "a-eurostoxx": {
+   "paar": "index-europa",
+   "zahlen": {
+    "titel": "Was verdienen die Firmen im Euroraum?",
+    "reihen": [
+     {
+      "name": "Gewinne",
+      "einheit": "Prozent mehr Gewinn als im Jahr davor",
+      "werte": [
+       [
+        "2026",
+        17,
+        "markt"
+       ],
+       [
+        "2027",
+        12,
+        "markt"
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Aber man kann die Gewinne der Firmen darin zusammenzählen. Für 2026 erwartet der Markt rund 17 Prozent mehr, für 2027 noch rund 12. Vor allem Ölfirmen hatten 2026 ein starkes Jahr."
+     },
+     {
+      "name": "Vergleich 2027",
+      "einheit": "Prozent mehr Gewinn als 2026",
+      "werte": [
+       [
+        "Euroraum",
+        12,
+        "markt"
+       ],
+       [
+        "USA",
+        16.4,
+        "markt"
+       ]
+      ],
+      "satz": "2026 wuchsen die Gewinne in den USA etwa doppelt so schnell. 2027 soll der Abstand kleiner werden."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Gewinn aller Firmen im Jahr 2027, Vergleich mit 2026",
+    "naechstes": {
+     "markt": "+12 %",
+     "marktHinweis": "Stand Dezember"
+    },
+    "satz": "Der Markt rechnet 2027 mit rund 12 Prozent mehr Gewinn. ASML, SAP und LVMH melden Ende Januar, viele andere im Februar.",
+    "fragen": [
+     [
+      "Bleibt Energie teuer?",
+      "Sie half 2026 den Ölfirmen, belastet aber viele andere."
+     ],
+     [
+      "Wie weit geht die EZB?",
+      "Die Europäische Zentralbank hat die Zinsen im Dezember erhöht. Banken hilft das, für Kredite von Firmen gilt das Gegenteil."
+     ],
+     [
+      "Was macht ASML?",
+      "Keine Firma zählt in diesem Index mehr."
+     ]
+    ],
+    "andere": "Große deutsche Firmen wie SAP, Siemens und die Allianz stecken auch im DAX. Wer beide ETFs hat, besitzt sie doppelt."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Nicht nur Technik",
+      "Banken, Industrie, Technik und Konsum sind ähnlich stark vertreten."
+     ],
+     [
+      "Weniger KI als in den USA",
+      "An manchen Tagen, an denen US-Technik fiel, hielten sich Börsen in Europa besser."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Langsameres Wachstum",
+      "Goldman Sachs erwartet, dass die Gewinne in Europa 2027 langsamer wachsen als in anderen Regionen."
+     ],
+     [
+      "Nur 50 Firmen",
+      "Eine einzelne Firma zählt hier viel mehr als in einem Welt-ETF."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Allianz Research, Ausblick vom 16. Dezember (Englisch, PDF)",
+     "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/economic-research/publications/specials/en/2026/december/Economic-outlook-Q4-2026-Allianz.pdf"
+    },
+    {
+     "name": "FactSet, Gewinne im S&P 500, 18. Dezember (Englisch, PDF)",
+     "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826A.pdf"
+    },
+    {
+     "name": "Fonds für alle, EURO STOXX 50",
+     "url": "https://www.fondsfueralle.de/finanzlexikon/euro-stoxx-50/"
+    },
+    {
+     "name": "Goldman Sachs, Europa 2027 (Englisch)",
+     "url": "https://www.goldmansachs.com/insights/articles/european-stocks-are-forecast-to-rise-in-2027-even-as-earnings-growth-slows"
+    },
+    {
+     "name": "Reuters bei Investing.com, Gewinne in Europa, 24. November (Englisch)",
+     "url": "https://www.investing.com/news/stock-market-news/europes-earnings-boom-challengeswall-street-but-may-prove-fleeting-5047123"
+    }
+   ],
+   "firmen": {
+    "ids": [
+     "a-asml",
+     "a-siemens",
+     "a-sap",
+     "a-allianz",
+     "a-lvmh",
+     "a-airbus",
+     "a-telekom",
+     "a-munichre"
+    ],
+    "satz": "Diese acht gehören zu den größeren im Index. LVMH nennt den Gewinn nur alle sechs Monate."
+   },
+   "halt": {
+    "satz": "Je mehr die frei gehandelten Aktien einer Firma wert sind, desto mehr zählt sie.",
+    "punkte": [
+     [
+      "ASML",
+      "Rund ein Zehntel vom Gewicht steckt in dieser einen Firma."
+     ],
+     [
+      "Frankreich und Deutschland",
+      "Sie stellen zusammen deutlich mehr als die Hälfte."
+     ],
+     [
+      "Zehn große Firmen",
+      "Sie machen gut zwei Fünftel aus."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "Index",
+     "Firmen, rund",
+     "Woher"
+    ],
+    "zeilen": [
+     [
+      "a-eurostoxx",
+      "EURO STOXX 50",
+      "50",
+      "Euroländer"
+     ],
+     [
+      "a-dax",
+      "DAX",
+      "40",
+      "Deutschland"
+     ],
+     [
+      "a-europa",
+      "STOXX Europe 600",
+      "600",
+      "ganz Europa"
+     ]
+    ],
+    "lesen": [
+     [
+      "EURO STOXX 50 und STOXX Europe 600",
+      "Hier fehlen Firmen aus Ländern ohne Euro, zum Beispiel Nestlé, Novartis und Shell. Dafür zählt ASML mehr als doppelt so viel."
+     ],
+     [
+      "EURO STOXX 50 und DAX",
+      "In den Nachrichten zählt der DAX die Dividenden mit, der EURO STOXX 50 meistens nicht. Deshalb sieht der DAX im Vergleich besser aus, als er ist."
+     ]
+    ]
+   }
+  },
+  "a-europa": {
+   "paar": "index-europa",
+   "zahlen": {
+    "titel": "Was verdienen die Firmen darin?",
+    "reihen": [
+     {
+      "name": "Drittes Quartal",
+      "einheit": "Prozent mehr Gewinn als im selben Quartal ein Jahr davor",
+      "werte": [
+       [
+        "Alle",
+        29
+       ],
+       [
+        "Ohne Energie",
+        15
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Aber man kann die Gewinne der Firmen darin zusammenzählen. Im dritten Quartal 2026 waren es rund 29 Prozent mehr. Ohne Ölfirmen und Versorger bleibt davon nur etwa die Hälfte."
+     },
+     {
+      "name": "Jahr 2027",
+      "einheit": "Prozent mehr Gewinn als 2026",
+      "werte": [
+       [
+        "Alle",
+        9,
+        "markt"
+       ],
+       [
+        "Ohne Energie",
+        13,
+        "markt"
+       ]
+      ],
+      "satz": "2027 dreht sich das Bild. Ölfirmen sollen weniger verdienen als 2026 und den Schnitt drücken. Die übrigen Firmen sollen weiter wachsen."
+     },
+     {
+      "name": "Preis",
+      "einheit": "Kurs geteilt durch den Gewinn, der für ein Jahr erwartet wird (KGV)",
+      "werte": [
+       [
+        "Schnitt",
+        14.3
+       ],
+       [
+        "Sep 26",
+        14.1
+       ]
+      ],
+      "satz": "Das zeigt, wie viel man für einen Euro Gewinn bezahlt. Ende September lag die Zahl fast genau im langjährigen Schnitt. Sie gilt für den MSCI Europe, einen sehr ähnlichen Index."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Gewinn aller Firmen im Jahr 2027, Vergleich mit 2026",
+    "naechstes": {
+     "markt": "+9 %",
+     "marktHinweis": "Stand November"
+    },
+    "satz": "Der Markt rechnet 2027 mit rund 9 Prozent mehr Gewinn. Die meisten großen Firmen melden zwischen Ende Januar und Anfang März.",
+    "fragen": [
+     [
+      "Wie stark fällt die Energie?",
+      "Sie brachte im dritten Quartal fast zwei Drittel vom Gewinnwachstum. Das wird sich kaum wiederholen."
+     ],
+     [
+      "Halten die Banken?",
+      "Zusammen mit der Technik kam gut ein Viertel vom Wachstum von ihnen."
+     ],
+     [
+      "Kommt mehr Geld aus dem Ausland?",
+      "Zuletzt kauften vor allem Anleger aus den USA mehr Aktien aus Europa."
+     ]
+    ],
+    "andere": "Steigt der Ölpreis, verdienen Shell und andere mehr. Goldman Sachs schätzt aber, dass teures Öl die Börsen in Europa insgesamt eher drückt."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Breit verteilt",
+      "Keine Firma zählt mehr als ein Zwanzigstel. Auch Großbritannien und die Schweiz sind dabei."
+     ],
+     [
+      "Weniger KI als in den USA",
+      "Fielen KI-Aktien, hielten sich Börsen wie die in Zürich und London oft besser."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Das Wachstum lässt nach",
+      "Goldman Sachs rechnet 2027 nur mit rund 7 Prozent mehr Gewinn, nach 18 Prozent im Jahr 2026."
+     ],
+     [
+      "Viele Währungen",
+      "Mehr als ein Drittel notiert nicht in Euro. Fällt das Pfund, verlierst du beim Umrechnen."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Barclays bei Yahoo Finance, Gewinne in Europa (Englisch)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/barclays-sees-european-earnings-growth-105217673.html"
+    },
+    {
+     "name": "Goldman Sachs, Europa 2027 (Englisch)",
+     "url": "https://www.goldmansachs.com/insights/articles/european-stocks-are-forecast-to-rise-in-2027-even-as-earnings-growth-slows"
+    },
+    {
+     "name": "Reuters bei Investing.com, Gewinne in Europa, 24. November (Englisch)",
+     "url": "https://www.investing.com/news/stock-market-news/europes-earnings-boom-challengeswall-street-but-may-prove-fleeting-5047123"
+    },
+    {
+     "name": "J.P. Morgan, Guide to the Markets, 30. September (Englisch)",
+     "url": "https://am.jpmorgan.com/lu/en/asset-management/per/insights/market-insights/guide-to-the-markets/"
+    },
+    {
+     "name": "Fonds für alle, STOXX Europe 600",
+     "url": "https://www.fondsfueralle.de/finanzlexikon/stoxx-europe-600/"
+    }
+   ],
+   "firmen": {
+    "ids": [
+     "a-asml",
+     "a-shell",
+     "a-sap",
+     "a-siemens",
+     "a-allianz",
+     "a-novo",
+     "a-airbus"
+    ],
+    "satz": "Diese sieben sind Beispiele aus fünf Ländern. Auch Roche, Novartis, HSBC, AstraZeneca und Nestlé zählen viel, haben in der App aber keine eigene Seite."
+   },
+   "halt": {
+    "satz": "Je mehr die frei gehandelten Aktien einer Firma wert sind, desto mehr zählt sie.",
+    "punkte": [
+     [
+      "Großbritannien und die Schweiz",
+      "Sie machen zusammen mehr als ein Drittel aus."
+     ],
+     [
+      "Finanzen und Industrie",
+      "Das sind die größten Branchen. Danach kommt Gesundheit."
+     ],
+     [
+      "Zehn große Firmen",
+      "Sie machen weniger als ein Fünftel aus. Im EURO STOXX 50 sind es mehr als zwei Fünftel."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "Index",
+     "Firmen, rund",
+     "Woher"
+    ],
+    "zeilen": [
+     [
+      "a-europa",
+      "STOXX Europe 600",
+      "600",
+      "ganz Europa"
+     ],
+     [
+      "a-eurostoxx",
+      "EURO STOXX 50",
+      "50",
+      "Euroländer"
+     ],
+     [
+      "a-dax",
+      "DAX",
+      "40",
+      "Deutschland"
+     ]
+    ],
+    "lesen": [
+     [
+      "STOXX Europe 600 und EURO STOXX 50",
+      "Hier sind auch Länder ohne Euro dabei. Deshalb zählen Medikamente, Öl und Lebensmittel mehr."
+     ],
+     [
+      "STOXX Europe 600 und MSCI World",
+      "Die großen Firmen von hier stecken auch im MSCI World. Dort zählen sie neben den US-Riesen aber wenig."
      ]
     ]
    }
@@ -16381,6 +18433,159 @@
     "Breite",
     "Auch Banken, Industrie und Firmen aus Europa und Japan legen zu.",
     "Nur noch wenige Riesen steigen, der Rest fällt."
+   ]
+  ],
+  "a-allworld": [
+   [
+    "Die großen US-Technikfirmen",
+    "Sie verdienen mehr, als erwartet wurde.",
+    "Mehrere enttäuschen gleichzeitig."
+   ],
+   [
+    "Schwellenländer",
+    "Auch China und Indien verdienen wieder mehr.",
+    "Nur Chipfirmen wachsen, der Rest bleibt stehen."
+   ],
+   [
+    "Der Dollar",
+    "Er wird stärker. Dann sind die US-Aktien in Euro mehr wert.",
+    "Er wird schwächer, dann verlierst du beim Umrechnen."
+   ]
+  ],
+  "a-acwi": [
+   [
+    "Die großen US-Technikfirmen",
+    "Sie verdienen mehr, als erwartet wurde.",
+    "Mehrere enttäuschen gleichzeitig."
+   ],
+   [
+    "TSMC",
+    "Der Umsatz wächst weiter so schnell wie zuletzt.",
+    "Kunden bestellen weniger Chips."
+   ],
+   [
+    "Der Dollar",
+    "Er wird stärker. Dann sind die US-Aktien in Euro mehr wert.",
+    "Er wird schwächer, dann verlierst du beim Umrechnen."
+   ]
+  ],
+  "a-acwiimi": [
+   [
+    "Die großen US-Technikfirmen",
+    "Sie verdienen mehr, als erwartet wurde.",
+    "Mehrere enttäuschen gleichzeitig."
+   ],
+   [
+    "Kleine Firmen",
+    "Ihre Gewinne steigen wirklich so, wie es erwartet wird.",
+    "Teure Kredite fressen den Gewinn auf."
+   ],
+   [
+    "Der Dollar",
+    "Er wird stärker. Dann sind die US-Aktien in Euro mehr wert.",
+    "Er wird schwächer, dann verlierst du beim Umrechnen."
+   ]
+  ],
+  "a-smallcap": [
+   [
+    "Zinsen",
+    "Sie steigen nicht weiter oder sinken.",
+    "Sie steigen schneller als gedacht."
+   ],
+   [
+    "Gewinne",
+    "Die kleinen Firmen holen auf, wie es erwartet wird.",
+    "Die Erwartungen werden nach unten korrigiert."
+   ],
+   [
+    "Wirtschaft",
+    "Firmen und Kunden geben mehr aus.",
+    "Die USA rutschen in einen Abschwung."
+   ]
+  ],
+  "a-worldsri": [
+   [
+    "Nvidia und ASML",
+    "Beide verdienen mehr, als erwartet wurde.",
+    "Ihre Kunden geben weniger für Rechenzentren und Chipfabriken aus."
+   ],
+   [
+    "Die Auswahl",
+    "Große Firmen bleiben dabei.",
+    "Eine große Firma verliert ihre gute Note und muss raus."
+   ],
+   [
+    "Der Dollar",
+    "Er wird stärker. Dann sind die US-Aktien in Euro mehr wert.",
+    "Er wird schwächer, dann verlierst du beim Umrechnen."
+   ]
+  ],
+  "a-nasdaq": [
+   [
+    "Ausgaben für Rechenzentren",
+    "Microsoft, Amazon, Alphabet und Meta geben weiter viel aus und verdienen daran.",
+    "Eine von ihnen kürzt. Dann fallen oft auch die Chipfirmen."
+   ],
+   [
+    "Gewinnschätzungen",
+    "Sie bleiben stabil, auch wenn die Kurse schwanken.",
+    "Sie werden nach unten korrigiert."
+   ],
+   [
+    "Zinsen in den USA",
+    "Sie steigen nicht weiter.",
+    "Sie steigen schneller als gedacht."
+   ]
+  ],
+  "a-em": [
+   [
+    "TSMC, Samsung und SK Hynix",
+    "Sie melden neue Rekorde und volle Auftragsbücher.",
+    "Speicherchips werden billiger oder Kunden bestellen weniger."
+   ],
+   [
+    "China",
+    "Die Menschen geben mehr Geld aus.",
+    "Neue Zölle oder Streit mit den USA."
+   ],
+   [
+    "Der Dollar",
+    "Er wird schwächer, das hilft vielen dieser Länder.",
+    "Er steigt weiter."
+   ]
+  ],
+  "a-eurostoxx": [
+   [
+    "ASML",
+    "Die Bestellungen für Chipmaschinen steigen.",
+    "Kunden verschieben neue Fabriken."
+   ],
+   [
+    "Banken",
+    "Sie verdienen an den höheren Zinsen mehr.",
+    "Mehr Kredite fallen aus."
+   ],
+   [
+    "Energie und Zölle",
+    "Energie wird billiger, neue Zölle bleiben aus.",
+    "Energie bleibt teuer oder die USA verlangen neue Zölle."
+   ]
+  ],
+  "a-europa": [
+   [
+    "Gewinne ohne Energie",
+    "Industrie, Banken und Technik wachsen weiter.",
+    "Nur Ölfirmen verdienen mehr, der Rest bleibt stehen."
+   ],
+   [
+    "Energiepreise",
+    "Öl und Gas werden billiger, das hilft den meisten Firmen.",
+    "Sie steigen weiter."
+   ],
+   [
+    "Pfund und Franken",
+    "Sie bleiben stark, dann sind diese Aktien in Euro mehr wert.",
+    "Sie fallen gegenüber dem Euro."
    ]
   ]
  }

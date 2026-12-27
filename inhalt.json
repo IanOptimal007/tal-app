@@ -1647,6 +1647,195 @@
    ]
   },
   {
+   "id": "t-tsmc",
+   "datum": "2027-01-14",
+   "titel": "TSMC zeigt seine Zahlen",
+   "zeile": "Wichtig für alle, die Chips brauchen oder verkaufen.",
+   "heute": "Heute zeigt TSMC seine Zahlen für Oktober bis Dezember.",
+   "worum": "TSMC berichtet über die Monate Oktober bis Dezember. Die Firma stellt Chips für Nvidia, Apple und AMD her. Deshalb zeigen ihre Zahlen früh, wie viel diese Kunden bestellen.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-tsmc",
+    "a-em"
+   ],
+   "quellen": [
+    {
+     "name": "TSMC, Termine für Anleger (Englisch)",
+     "url": "https://investor.tsmc.com/english/quarterly-results/2026/q4"
+    }
+   ],
+   "wichtig": [
+    "a-tsmc"
+   ],
+   "ueber": [
+    "a-tsmc"
+   ],
+   "firma": "a-tsmc"
+  },
+  {
+   "id": "t-jpmorgan",
+   "datum": "2027-01-14",
+   "titel": "JPMorgan zeigt seine Zahlen",
+   "zeile": "Damit beginnt in den USA die Zeit der Quartalszahlen.",
+   "heute": "Heute zeigt JPMorgan seine Zahlen für 2026.",
+   "worum": "JPMorgan berichtet über das letzte Quartal und das ganze Jahr 2026. Die Bank gehört zu den ersten großen US-Firmen, die Zahlen nennen. Sie sieht früh, ob Menschen und Firmen ihre Kredite zurückzahlen.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-jpmorgan"
+   ],
+   "quellen": [
+    {
+     "name": "JPMorgan, Mitteilung zum Termin (Englisch)",
+     "url": "https://www.stocktitan.net/news/JPM/jp-morgan-chase-to-host-fourth-quarter-and-full-year-2026-earnings-e15pffp7qw7h.html"
+    }
+   ],
+   "wichtig": [
+    "a-jpmorgan"
+   ],
+   "ueber": [
+    "a-jpmorgan"
+   ],
+   "firma": "a-jpmorgan"
+  },
+  {
+   "id": "t-unitedhealth",
+   "datum": "2027-01-15",
+   "titel": "UnitedHealth zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von UnitedHealth erwartet.",
+   "worum": "UnitedHealth berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-unitedhealth"
+   ],
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US91324P1021"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Mitte Januar",
+   "wichtig": [
+    "a-unitedhealth"
+   ],
+   "ueber": [
+    "a-unitedhealth"
+   ],
+   "firma": "a-unitedhealth"
+  },
+  {
+   "id": "t-netflix",
+   "datum": "2027-01-21",
+   "titel": "Netflix zeigt seine Zahlen",
+   "zeile": "Das ganze Jahr 2026 im Überblick.",
+   "heute": "Heute zeigt Netflix neue Zahlen.",
+   "worum": "Netflix berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-netflix"
+   ],
+   "quellen": [
+    {
+     "name": "Netflix, Terminmitteilung (Englisch)",
+     "url": "https://s22.q4cdn.com/959853165/files/doc_news/Netflix-to-Announce-Fourth-Quarter-2026-Financial-Results-2026.pdf"
+    }
+   ],
+   "wichtig": [
+    "a-netflix"
+   ],
+   "ueber": [
+    "a-netflix"
+   ],
+   "firma": "a-netflix"
+  },
+  {
+   "id": "t-pg",
+   "datum": "2027-01-22",
+   "titel": "Procter & Gamble zeigt seine Zahlen",
+   "zeile": "Die letzten drei Monate im Überblick.",
+   "heute": "Heute zeigt Procter & Gamble neue Zahlen.",
+   "worum": "Procter & Gamble berichtet über die Monate Oktober bis Dezember. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-pg"
+   ],
+   "quellen": [
+    {
+     "name": "P&G, Termin (Englisch)",
+     "url": "https://us.pg.com/newsroom/news-releases/PG-to-Webcast-Discussion-of-Second-Quarter-FY-2627-Earnings-Results-on-January-22/"
+    }
+   ],
+   "wichtig": [
+    "a-pg"
+   ],
+   "ueber": [
+    "a-pg"
+   ],
+   "firma": "a-pg"
+  },
+  {
+   "id": "t-jnj",
+   "datum": "2027-01-26",
+   "titel": "Johnson & Johnson zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Johnson & Johnson erwartet.",
+   "worum": "Johnson & Johnson berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-jnj"
+   ],
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US4781601046"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Ende Januar",
+   "wichtig": [
+    "a-jnj"
+   ],
+   "ueber": [
+    "a-jnj"
+   ],
+   "firma": "a-jnj"
+  },
+  {
+   "id": "t-3m",
+   "datum": "2027-01-26",
+   "titel": "3M zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von 3M erwartet.",
+   "worum": "3M berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-3m"
+   ],
+   "quellen": [
+    {
+     "name": "3M bei Finviz, Zahlen (Englisch)",
+     "url": "https://finviz.com/news/404345/3m-reports-third-quarter-2026-results-raises-full-year-eps-guidance"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Ende Januar",
+   "wichtig": [
+    "a-3m"
+   ],
+   "ueber": [
+    "a-3m"
+   ],
+   "firma": "a-3m"
+  },
+  {
    "id": "t-fed",
    "fuer": [
     "a-sp500",
@@ -1752,6 +1941,87 @@
    "firma": "a-microsoft"
   },
   {
+   "id": "t-asml",
+   "datum": "2027-01-27",
+   "titel": "ASML zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von ASML erwartet.",
+   "worum": "ASML berichtet über die Monate Oktober bis Dezember. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-asml"
+   ],
+   "quellen": [
+    {
+     "name": "MarketScreener, Termine",
+     "url": "https://uk.marketscreener.com/quote/stock/ASML-HOLDING-6268/calendar/"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Ende Januar",
+   "wichtig": [
+    "a-asml"
+   ],
+   "ueber": [
+    "a-asml"
+   ],
+   "firma": "a-asml"
+  },
+  {
+   "id": "t-att",
+   "datum": "2027-01-27",
+   "titel": "AT&T zeigt seine Zahlen",
+   "zeile": "Das ganze Jahr 2026 im Überblick.",
+   "heute": "Heute zeigt AT&T neue Zahlen.",
+   "worum": "AT&T berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-att"
+   ],
+   "quellen": [
+    {
+     "name": "AT&T (Englisch)",
+     "url": "https://about.att.com/story/2026/3q-earnings.html"
+    }
+   ],
+   "wichtig": [
+    "a-att"
+   ],
+   "ueber": [
+    "a-att"
+   ]
+  },
+  {
+   "id": "t-meta",
+   "datum": "2027-01-27",
+   "titel": "Meta zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Meta erwartet.",
+   "worum": "Meta berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-meta"
+   ],
+   "quellen": [
+    {
+     "name": "Meta, Quartalszahlen bei Morningstar (Englisch)",
+     "url": "https://www.morningstar.com/news/pr-newswire/20261021sf75627/meta-reports-third-quarter-2026-results"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Ende Januar",
+   "wichtig": [
+    "a-meta"
+   ],
+   "ueber": [
+    "a-meta"
+   ],
+   "firma": "a-meta"
+  },
+  {
    "id": "t-sap",
    "datum": "2027-01-28",
    "titel": "SAP zeigt seine Zahlen",
@@ -1777,6 +2047,142 @@
     "a-sap"
    ],
    "firma": "a-sap"
+  },
+  {
+   "id": "t-deutschebank",
+   "datum": "2027-01-28",
+   "titel": "Deutsche Bank zeigt ihre Zahlen",
+   "zeile": "Das ganze Jahr 2026 im Überblick.",
+   "heute": "Heute zeigt die Deutsche Bank neue Zahlen.",
+   "worum": "Die Deutsche Bank berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-deutschebank"
+   ],
+   "quellen": [
+    {
+     "name": "Deutsche Bank, Termine",
+     "url": "https://investor-relations.db.com/reports-and-events/financial-calendar?language_id=3&kid=ir-de-finanzkalender-htm.redirect-en.shortcut"
+    }
+   ],
+   "wichtig": [
+    "a-deutschebank"
+   ],
+   "ueber": [
+    "a-deutschebank"
+   ]
+  },
+  {
+   "id": "t-lvmh",
+   "datum": "2027-01-28",
+   "titel": "LVMH zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von LVMH erwartet.",
+   "worum": "LVMH berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-lvmh"
+   ],
+   "quellen": [
+    {
+     "name": "Idéal Investisseur (Englisch)",
+     "url": "https://www.ideal-investisseur.fr/en/stock-calendar/LVMH-FR0000121014.html"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Ende Januar",
+   "wichtig": [
+    "a-lvmh"
+   ],
+   "ueber": [
+    "a-lvmh"
+   ],
+   "firma": "a-lvmh"
+  },
+  {
+   "id": "t-visa",
+   "datum": "2027-01-28",
+   "titel": "Visa zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Visa erwartet.",
+   "worum": "Visa berichtet über die Monate Oktober bis Dezember. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-visa"
+   ],
+   "quellen": [
+    {
+     "name": "Zacks, Visa-Zahlen (Englisch)",
+     "url": "https://www.zacks.com/stock/news/3017346/visa-q4-earnings-beat-estimates-on-strong-payment-volumes"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Ende Januar",
+   "wichtig": [
+    "a-visa"
+   ],
+   "ueber": [
+    "a-visa"
+   ],
+   "firma": "a-visa"
+  },
+  {
+   "id": "t-intel",
+   "datum": "2027-01-28",
+   "titel": "Intel zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Intel erwartet.",
+   "worum": "Intel berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-intel"
+   ],
+   "quellen": [
+    {
+     "name": "Intel, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000050863/000005086326000188/q326earningsrelease.htm"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Ende Januar",
+   "wichtig": [
+    "a-intel"
+   ],
+   "ueber": [
+    "a-intel"
+   ],
+   "firma": "a-intel"
+  },
+  {
+   "id": "t-mastercard",
+   "datum": "2027-01-28",
+   "titel": "Mastercard zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Mastercard erwartet.",
+   "worum": "Mastercard berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-mastercard"
+   ],
+   "quellen": [
+    {
+     "name": "Mastercard, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001141391/000114139126000122/ma09302026-exx991xearnings.htm"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Ende Januar",
+   "wichtig": [
+    "a-mastercard"
+   ],
+   "ueber": [
+    "a-mastercard"
+   ]
   },
   {
    "id": "t-apple",
@@ -1808,6 +2214,118 @@
    "firma": "a-apple"
   },
   {
+   "id": "t-palantir",
+   "datum": "2027-02-01",
+   "titel": "Palantir zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Palantir erwartet.",
+   "worum": "Palantir berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-palantir"
+   ],
+   "quellen": [
+    {
+     "name": "Palantir, Quartalszahlen bei der SEC (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000045/a2026q3ex991pressrelease.htm"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Anfang Februar",
+   "wichtig": [
+    "a-palantir"
+   ],
+   "ueber": [
+    "a-palantir"
+   ],
+   "firma": "a-palantir"
+  },
+  {
+   "id": "t-paypal",
+   "datum": "2027-02-02",
+   "titel": "PayPal zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von PayPal erwartet.",
+   "worum": "PayPal berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-paypal"
+   ],
+   "quellen": [
+    {
+     "name": "PayPal Newsroom (Englisch)",
+     "url": "https://newsroom.paypal-corp.com/2026-10-27-PayPal-Reports-Third-Quarter-2026-Results"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Anfang Februar",
+   "wichtig": [
+    "a-paypal"
+   ],
+   "ueber": [
+    "a-paypal"
+   ],
+   "firma": "a-paypal"
+  },
+  {
+   "id": "t-amd",
+   "datum": "2027-02-02",
+   "titel": "AMD zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von AMD erwartet.",
+   "worum": "AMD berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-amd"
+   ],
+   "quellen": [
+    {
+     "name": "AMD, Quartalszahlen bei Finviz (Englisch)",
+     "url": "https://finviz.com/news/414840/amd-reports-third-quarter-2026-financial-results"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Anfang Februar",
+   "firma": "a-amd",
+   "wichtig": [
+    "a-amd"
+   ],
+   "ueber": [
+    "a-amd"
+   ]
+  },
+  {
+   "id": "t-pfizer",
+   "datum": "2027-02-02",
+   "titel": "Pfizer zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Pfizer erwartet.",
+   "worum": "Pfizer berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-pfizer"
+   ],
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US7170811035"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Anfang Februar",
+   "wichtig": [
+    "a-pfizer"
+   ],
+   "ueber": [
+    "a-pfizer"
+   ],
+   "firma": "a-pfizer"
+  },
+  {
    "id": "t-alphabet",
    "datum": "2027-02-03",
    "titel": "Alphabet zeigt seine Zahlen",
@@ -1834,6 +2352,88 @@
     "a-alphabet"
    ],
    "firma": "a-alphabet"
+  },
+  {
+   "id": "t-infineon",
+   "datum": "2027-02-03",
+   "titel": "Infineon zeigt seine Zahlen",
+   "zeile": "Die letzten drei Monate im Überblick.",
+   "heute": "Heute zeigt Infineon neue Zahlen.",
+   "worum": "Infineon berichtet über die Monate Oktober bis Dezember. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-infineon"
+   ],
+   "quellen": [
+    {
+     "name": "onvista, Firmenmitteilung",
+     "url": "https://www.onvista.de/news/2026/11-10-eqs-news-infineon-schliesst-gj-2026-mit-rekordquartal-ab-und-erwartet-fuer-gj-2027-starkes-umsatzwachstum-von-mehr-als-20-prozent-und-steigerung-der-profitabilitaet-um-5-prozentpunkte-0-37-26574401"
+    }
+   ],
+   "wichtig": [
+    "a-infineon"
+   ],
+   "ueber": [
+    "a-infineon"
+   ],
+   "firma": "a-infineon"
+  },
+  {
+   "id": "t-novo",
+   "datum": "2027-02-03",
+   "titel": "Novo Nordisk zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Novo Nordisk erwartet.",
+   "worum": "Novo Nordisk berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-novo"
+   ],
+   "quellen": [
+    {
+     "name": "MarketScreener, Termine",
+     "url": "https://ch.marketscreener.com/kurs/aktie/NOVO-NORDISK-A-S-1412980/termine/"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Anfang Februar",
+   "wichtig": [
+    "a-novo"
+   ],
+   "ueber": [
+    "a-novo"
+   ],
+   "firma": "a-novo"
+  },
+  {
+   "id": "t-disney",
+   "datum": "2027-02-03",
+   "titel": "Disney zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Disney erwartet.",
+   "worum": "Disney berichtet über die Monate Oktober bis Dezember. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-disney"
+   ],
+   "quellen": [
+    {
+     "name": "Finviz, Disney-Zahlen (Englisch)",
+     "url": "https://finviz.com/news/424018/disney-beats-fourth-quarter-earnings-estimates-as-streaming-revenue-rises-19"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Anfang Februar",
+   "wichtig": [
+    "a-disney"
+   ],
+   "ueber": [
+    "a-disney"
+   ],
+   "firma": "a-disney"
   },
   {
    "id": "t-amazon",
@@ -1903,6 +2503,472 @@
    ]
   },
   {
+   "id": "t-shell",
+   "datum": "2027-02-04",
+   "titel": "Shell zeigt seine Zahlen",
+   "zeile": "Die letzten drei Monate im Überblick.",
+   "heute": "Heute zeigt Shell neue Zahlen.",
+   "worum": "Shell berichtet über die Monate Oktober bis Dezember. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-shell"
+   ],
+   "quellen": [
+    {
+     "name": "Shell, 3. Quartal (Englisch)",
+     "url": "https://www.morningstar.com/news/globe-newswire/1001280565/shell-plc-publishes-third-quarter-2026-press-release"
+    }
+   ],
+   "wichtig": [
+    "a-shell"
+   ],
+   "ueber": [
+    "a-shell"
+   ],
+   "firma": "a-shell"
+  },
+  {
+   "id": "t-spacex",
+   "datum": "2027-02-09",
+   "titel": "SpaceX zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "Heute werden die Zahlen von SpaceX erwartet.",
+   "worum": "SpaceX berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-spacex"
+   ],
+   "quellen": [
+    {
+     "name": "CME Group Elite, Termin (Englisch)",
+     "url": "https://www.cmelitegroup.com/knowledge-hub/spacex-earnings-date/"
+    }
+   ],
+   "unbestaetigt": true,
+   "wichtig": [
+    "a-spacex"
+   ],
+   "ueber": [
+    "a-spacex"
+   ],
+   "firma": "a-spacex"
+  },
+  {
+   "id": "t-cocacola",
+   "datum": "2027-02-09",
+   "titel": "Coca-Cola zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Coca-Cola erwartet.",
+   "worum": "Coca-Cola berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-cocacola"
+   ],
+   "quellen": [
+    {
+     "name": "Coca-Cola, Quartalszahlen (Englisch)",
+     "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1176/coca-cola-reports-third-quarter-2026-results-and-raises-full-year-guidance"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Anfang bis Mitte Februar",
+   "wichtig": [
+    "a-cocacola"
+   ],
+   "ueber": [
+    "a-cocacola"
+   ],
+   "firma": "a-cocacola"
+  },
+  {
+   "id": "t-mcdonalds",
+   "datum": "2027-02-09",
+   "titel": "McDonald's zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von McDonald's erwartet.",
+   "worum": "McDonald's berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-mcdonalds"
+   ],
+   "quellen": [
+    {
+     "name": "McDonald's, Quartalszahlen (Englisch)",
+     "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/Q3-2026-results.html"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Anfang bis Mitte Februar",
+   "wichtig": [
+    "a-mcdonalds"
+   ],
+   "ueber": [
+    "a-mcdonalds"
+   ],
+   "firma": "a-mcdonalds"
+  },
+  {
+   "id": "t-pepsi",
+   "datum": "2027-02-10",
+   "titel": "PepsiCo zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von PepsiCo erwartet.",
+   "worum": "PepsiCo berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-pepsi"
+   ],
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US7134481081"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Um den 10. Februar",
+   "wichtig": [
+    "a-pepsi"
+   ],
+   "ueber": [
+    "a-pepsi"
+   ],
+   "firma": "a-pepsi"
+  },
+  {
+   "id": "t-siemens",
+   "datum": "2027-02-11",
+   "titel": "Siemens zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Siemens erwartet.",
+   "worum": "Siemens berichtet über die Monate Oktober bis Dezember. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-siemens"
+   ],
+   "quellen": [
+    {
+     "name": "MarketScreener, Termine",
+     "url": "https://at.marketscreener.com/kurs/aktie/SIEMENS-AG-56358595/termine/"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Mitte Februar",
+   "wichtig": [
+    "a-siemens"
+   ],
+   "ueber": [
+    "a-siemens"
+   ],
+   "firma": "a-siemens"
+  },
+  {
+   "id": "t-siemensenergy",
+   "datum": "2027-02-11",
+   "titel": "Siemens Energy zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "Heute werden die Zahlen von Siemens Energy erwartet.",
+   "worum": "Siemens Energy berichtet über die Monate Oktober bis Dezember. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-siemensenergy"
+   ],
+   "quellen": [
+    {
+     "name": "finanzen.net",
+     "url": "https://www.finanzen.net/termine/siemens_energy_5"
+    }
+   ],
+   "unbestaetigt": true,
+   "wichtig": [
+    "a-siemensenergy"
+   ],
+   "ueber": [
+    "a-siemensenergy"
+   ],
+   "firma": "a-siemensenergy"
+  },
+  {
+   "id": "t-bat",
+   "datum": "2027-02-11",
+   "titel": "BAT zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von BAT erwartet.",
+   "worum": "BAT berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-bat"
+   ],
+   "quellen": [
+    {
+     "name": "marketscreener, Termine",
+     "url": "https://de.marketscreener.com/kurs/aktie/BRITISH-AMERICAN-TOBACCO--4001163/termine/"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Mitte Februar",
+   "wichtig": [
+    "a-bat"
+   ],
+   "ueber": [
+    "a-bat"
+   ],
+   "firma": "a-bat"
+  },
+  {
+   "id": "t-unilever",
+   "datum": "2027-02-11",
+   "titel": "Unilever zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Unilever erwartet.",
+   "worum": "Unilever berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-unilever"
+   ],
+   "quellen": [
+    {
+     "name": "marketscreener, Termine",
+     "url": "https://de.marketscreener.com/kurs/aktie/UNILEVER-PLC-9590186/termine/"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Mitte Februar",
+   "wichtig": [
+    "a-unilever"
+   ],
+   "ueber": [
+    "a-unilever"
+   ],
+   "firma": "a-unilever"
+  },
+  {
+   "id": "t-commerzbank",
+   "datum": "2027-02-11",
+   "titel": "Commerzbank zeigt ihre Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "Heute werden die Zahlen von der Commerzbank erwartet.",
+   "worum": "Die Commerzbank berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-commerzbank"
+   ],
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/DE000CBK1001"
+    }
+   ],
+   "unbestaetigt": true,
+   "wichtig": [
+    "a-commerzbank"
+   ],
+   "ueber": [
+    "a-commerzbank"
+   ]
+  },
+  {
+   "id": "t-mercedes",
+   "datum": "2027-02-18",
+   "titel": "Mercedes-Benz zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Mercedes-Benz erwartet.",
+   "worum": "Mercedes-Benz berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-mercedes"
+   ],
+   "quellen": [
+    {
+     "name": "MarketScreener, Termine",
+     "url": "https://de.marketscreener.com/kurs/aktie/MERCEDES-BENZ-GROUP-AG-436541/termine/"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Mitte Februar",
+   "wichtig": [
+    "a-mercedes"
+   ],
+   "ueber": [
+    "a-mercedes"
+   ],
+   "firma": "a-mercedes"
+  },
+  {
+   "id": "t-vonovia",
+   "datum": "2027-02-18",
+   "titel": "Vonovia zeigt seine Zahlen",
+   "zeile": "Das ganze Jahr 2026 im Überblick.",
+   "heute": "Heute zeigt Vonovia neue Zahlen.",
+   "worum": "Vonovia berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-vonovia"
+   ],
+   "quellen": [
+    {
+     "name": "Vonovia, Mitteilung",
+     "url": "https://www.vonovia.com/content/download/358354/file/9M2026_Vonovia_Operatives_Gesch__ft_robust_im_aktuell_schwierigen_makro__konomischen_Umfeld.pdf"
+    }
+   ],
+   "wichtig": [
+    "a-vonovia"
+   ],
+   "ueber": [
+    "a-vonovia"
+   ],
+   "firma": "a-vonovia"
+  },
+  {
+   "id": "t-airbus",
+   "datum": "2027-02-18",
+   "titel": "Airbus zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Airbus erwartet.",
+   "worum": "Airbus berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-airbus"
+   ],
+   "quellen": [
+    {
+     "name": "marketscreener (Englisch)",
+     "url": "https://www.marketscreener.com/quote/stock/AIRBUS-SE-4637/calendar/"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Mitte Februar",
+   "wichtig": [
+    "a-airbus"
+   ],
+   "ueber": [
+    "a-airbus"
+   ],
+   "firma": "a-airbus"
+  },
+  {
+   "id": "t-nestle",
+   "datum": "2027-02-18",
+   "titel": "Nestlé zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Nestlé erwartet.",
+   "worum": "Nestlé berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-nestle"
+   ],
+   "quellen": [
+    {
+     "name": "marketscreener (Englisch)",
+     "url": "https://www.marketscreener.com/quote/stock/NESTLE-S-A-9365334/calendar/"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Mitte Februar",
+   "wichtig": [
+    "a-nestle"
+   ],
+   "ueber": [
+    "a-nestle"
+   ]
+  },
+  {
+   "id": "t-alibaba",
+   "datum": "2027-02-18",
+   "titel": "Alibaba zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Alibaba erwartet.",
+   "worum": "Alibaba berichtet über die Monate Oktober bis Dezember. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-alibaba"
+   ],
+   "quellen": [
+    {
+     "name": "marketscreener (Englisch)",
+     "url": "https://www.marketscreener.com/quote/stock/ALIBABA-GROUP-HOLDING-LIM-17916677/calendar/"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Februar",
+   "wichtig": [
+    "a-alibaba"
+   ],
+   "ueber": [
+    "a-alibaba"
+   ],
+   "firma": "a-alibaba"
+  },
+  {
+   "id": "t-nel",
+   "datum": "2027-02-19",
+   "titel": "Nel zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "Heute werden die Zahlen von Nel erwartet.",
+   "worum": "Nel berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-nel"
+   ],
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/NO0010081235"
+    }
+   ],
+   "unbestaetigt": true,
+   "wichtig": [
+    "a-nel"
+   ],
+   "ueber": [
+    "a-nel"
+   ],
+   "firma": "a-nel"
+  },
+  {
+   "id": "t-realty",
+   "datum": "2027-02-23",
+   "titel": "Realty Income zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Realty Income erwartet.",
+   "worum": "Realty Income berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-realty"
+   ],
+   "quellen": [
+    {
+     "name": "Realty Income, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000726728/000072672826000056/o-991q32026.htm"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Ende Februar",
+   "wichtig": [
+    "a-realty"
+   ],
+   "ueber": [
+    "a-realty"
+   ],
+   "firma": "a-realty"
+  },
+  {
    "id": "t-nvidia",
    "fuer": [
     "a-nvidia",
@@ -1965,6 +3031,573 @@
    "firma": "a-allianz"
   },
   {
+   "id": "t-bayer",
+   "datum": "2027-02-24",
+   "titel": "Bayer zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Bayer erwartet.",
+   "worum": "Bayer berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-bayer"
+   ],
+   "quellen": [
+    {
+     "name": "MarketScreener, Termine",
+     "url": "https://de.marketscreener.com/kurs/aktie/BAYER-AG-436063/termine/"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Ende Februar",
+   "wichtig": [
+    "a-bayer"
+   ],
+   "ueber": [
+    "a-bayer"
+   ],
+   "firma": "a-bayer"
+  },
+  {
+   "id": "t-eon",
+   "datum": "2027-02-24",
+   "titel": "E.ON zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "Heute werden die Zahlen von E.ON erwartet.",
+   "worum": "E.ON berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-eon"
+   ],
+   "quellen": [
+    {
+     "name": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/eon-dividende-2027"
+    }
+   ],
+   "unbestaetigt": true,
+   "wichtig": [
+    "a-eon"
+   ],
+   "ueber": [
+    "a-eon"
+   ],
+   "firma": "a-eon"
+  },
+  {
+   "id": "t-hensoldt",
+   "datum": "2027-02-24",
+   "titel": "Hensoldt zeigt seine Zahlen",
+   "zeile": "Das ganze Jahr 2026 im Überblick.",
+   "heute": "Heute zeigt Hensoldt neue Zahlen.",
+   "worum": "Hensoldt berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-hensoldt"
+   ],
+   "quellen": [
+    {
+     "name": "Hensoldt, Finanzkalender",
+     "url": "https://investors.hensoldt.net/de/financial-calendar"
+    }
+   ],
+   "wichtig": [
+    "a-hensoldt"
+   ],
+   "ueber": [
+    "a-hensoldt"
+   ],
+   "firma": "a-hensoldt"
+  },
+  {
+   "id": "t-fresenius",
+   "datum": "2027-02-24",
+   "titel": "Fresenius zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "Heute werden die Zahlen von Fresenius erwartet.",
+   "worum": "Fresenius berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-fresenius"
+   ],
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/DE000FRE5EN2"
+    }
+   ],
+   "unbestaetigt": true,
+   "wichtig": [
+    "a-fresenius"
+   ],
+   "ueber": [
+    "a-fresenius"
+   ]
+  },
+  {
+   "id": "t-telekom",
+   "datum": "2027-02-25",
+   "titel": "Telekom zeigt ihre Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von der Telekom erwartet.",
+   "worum": "Die Telekom berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-telekom"
+   ],
+   "quellen": [
+    {
+     "name": "aktiencheck, 24. Dezember",
+     "url": "https://aktiencheck.de/artikel/deutsche-telekom-aktie-31-milliarden-euro-rueckkauf-sind-durch-traegt-die-aktie"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Ende Februar",
+   "wichtig": [
+    "a-telekom"
+   ],
+   "ueber": [
+    "a-telekom"
+   ],
+   "firma": "a-telekom"
+  },
+  {
+   "id": "t-munichre",
+   "datum": "2027-02-25",
+   "titel": "Münchener Rück zeigt ihre Zahlen",
+   "zeile": "Das ganze Jahr 2026 im Überblick.",
+   "heute": "Heute zeigt die Münchener Rück neue Zahlen.",
+   "worum": "Die Münchener Rück berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-munichre"
+   ],
+   "quellen": [
+    {
+     "name": "Munich Re (Englisch)",
+     "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-12-10.html"
+    }
+   ],
+   "wichtig": [
+    "a-munichre"
+   ],
+   "ueber": [
+    "a-munichre"
+   ],
+   "firma": "a-munichre"
+  },
+  {
+   "id": "t-basf",
+   "datum": "2027-02-26",
+   "titel": "BASF zeigt seine Zahlen",
+   "zeile": "Das ganze Jahr 2026 im Überblick.",
+   "heute": "Heute zeigt BASF neue Zahlen.",
+   "worum": "BASF berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-basf"
+   ],
+   "quellen": [
+    {
+     "name": "BASF, Termine",
+     "url": "https://www.basf.com/global/de/investors/calendar-and-publications/calendar"
+    }
+   ],
+   "wichtig": [
+    "a-basf"
+   ],
+   "ueber": [
+    "a-basf"
+   ],
+   "firma": "a-basf"
+  },
+  {
+   "id": "t-berkshire",
+   "datum": "2027-02-27",
+   "titel": "Berkshire Hathaway zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Berkshire Hathaway erwartet.",
+   "worum": "Berkshire Hathaway berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-berkshire"
+   ],
+   "quellen": [
+    {
+     "name": "CME Elite Group (Englisch)",
+     "url": "https://www.cmelitegroup.com/knowledge-hub/berkshire-hathaway-earnings-date/"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Ende Februar",
+   "wichtig": [
+    "a-berkshire"
+   ],
+   "ueber": [
+    "a-berkshire"
+   ],
+   "firma": "a-berkshire"
+  },
+  {
+   "id": "t-biontech",
+   "datum": "2027-03-02",
+   "titel": "BioNTech zeigt seine Zahlen",
+   "zeile": "Das ganze Jahr 2026 im Überblick.",
+   "heute": "Heute zeigt BioNTech neue Zahlen.",
+   "worum": "BioNTech berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-biontech"
+   ],
+   "quellen": [
+    {
+     "name": "BioSpace (Englisch)",
+     "url": "https://biospace.com/press-releases/biontech-announces-third-quarter-2026-financial-results-and-corporate-update"
+    }
+   ],
+   "wichtig": [
+    "a-biontech"
+   ],
+   "ueber": [
+    "a-biontech"
+   ],
+   "firma": "a-biontech"
+  },
+  {
+   "id": "t-adidas",
+   "datum": "2027-03-03",
+   "titel": "Adidas zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "Heute werden die Zahlen von adidas erwartet.",
+   "worum": "Adidas berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-adidas"
+   ],
+   "quellen": [
+    {
+     "name": "finanzen.net",
+     "url": "https://www.finanzen.net/termine/adidas"
+    }
+   ],
+   "unbestaetigt": true,
+   "wichtig": [
+    "a-adidas"
+   ],
+   "ueber": [
+    "a-adidas"
+   ]
+  },
+  {
+   "id": "t-renk",
+   "datum": "2027-03-03",
+   "titel": "RENK zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "Heute werden die Zahlen von RENK erwartet.",
+   "worum": "RENK berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-renk"
+   ],
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/DE000RENK730"
+    }
+   ],
+   "unbestaetigt": true,
+   "wichtig": [
+    "a-renk"
+   ],
+   "ueber": [
+    "a-renk"
+   ],
+   "firma": "a-renk"
+  },
+  {
+   "id": "t-rwe",
+   "datum": "2027-03-04",
+   "titel": "RWE zeigt seine Zahlen",
+   "zeile": "Das ganze Jahr 2026 im Überblick.",
+   "heute": "Heute zeigt RWE neue Zahlen.",
+   "worum": "RWE berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-rwe"
+   ],
+   "quellen": [
+    {
+     "name": "RWE, Zwischenmitteilung",
+     "url": "https://www.rwe.com/-/media/RWE/documents/05-investor-relations/finanzkalendar-und-veroeffentlichungen/2026-Q3/rwe-zwischenmitteilung-q1-q3-2026.pdf"
+    }
+   ],
+   "wichtig": [
+    "a-rwe"
+   ],
+   "ueber": [
+    "a-rwe"
+   ],
+   "firma": "a-rwe"
+  },
+  {
+   "id": "t-broadcom",
+   "datum": "2027-03-04",
+   "titel": "Broadcom zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Broadcom erwartet.",
+   "worum": "Broadcom berichtet über die Monate November bis Januar. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-broadcom"
+   ],
+   "quellen": [
+    {
+     "name": "Broadcom, Quartalszahlen (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Anfang März",
+   "wichtig": [
+    "a-broadcom"
+   ],
+   "ueber": [
+    "a-broadcom"
+   ],
+   "firma": "a-broadcom"
+  },
+  {
+   "id": "t-dhl",
+   "datum": "2027-03-05",
+   "titel": "DHL zeigt seine Zahlen",
+   "zeile": "Das ganze Jahr 2026 im Überblick.",
+   "heute": "Heute zeigt DHL neue Zahlen.",
+   "worum": "DHL berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-dhl"
+   ],
+   "quellen": [
+    {
+     "name": "DHL, Termine",
+     "url": "https://group.dhl.com/de/investoren/veranstaltungen/kalender.html"
+    }
+   ],
+   "wichtig": [
+    "a-dhl"
+   ],
+   "ueber": [
+    "a-dhl"
+   ],
+   "firma": "a-dhl"
+  },
+  {
+   "id": "t-lufthansa",
+   "datum": "2027-03-05",
+   "titel": "Lufthansa zeigt seine Zahlen",
+   "zeile": "Das ganze Jahr 2026 im Überblick.",
+   "heute": "Heute zeigt Lufthansa neue Zahlen.",
+   "worum": "Lufthansa berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-lufthansa"
+   ],
+   "quellen": [
+    {
+     "name": "Lufthansa, Finanzkalender",
+     "url": "https://investor-relations.lufthansagroup.com/de/veranstaltungen/finanzkalender.html"
+    }
+   ],
+   "wichtig": [
+    "a-lufthansa"
+   ],
+   "ueber": [
+    "a-lufthansa"
+   ],
+   "firma": "a-lufthansa"
+  },
+  {
+   "id": "t-vw",
+   "datum": "2027-03-09",
+   "titel": "Volkswagen zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Volkswagen erwartet.",
+   "worum": "Volkswagen berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-vw"
+   ],
+   "quellen": [
+    {
+     "name": "MarketScreener, Termine",
+     "url": "https://de.marketscreener.com/kurs/aktie/VOLKSWAGEN-AG-436737/termine/"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Anfang März",
+   "wichtig": [
+    "a-vw"
+   ],
+   "ueber": [
+    "a-vw"
+   ],
+   "firma": "a-vw"
+  },
+  {
+   "id": "t-rheinmetall",
+   "datum": "2027-03-11",
+   "titel": "Rheinmetall zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Rheinmetall erwartet.",
+   "worum": "Rheinmetall berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-rheinmetall"
+   ],
+   "quellen": [
+    {
+     "name": "aktiencheck, 23. Dezember",
+     "url": "https://aktiencheck.de/artikel/rheinmetall-aktienanalyse-dax-spitze-auftragsbestand-bewertung-23-12-2026"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Mitte März",
+   "wichtig": [
+    "a-rheinmetall"
+   ],
+   "ueber": [
+    "a-rheinmetall"
+   ],
+   "firma": "a-rheinmetall"
+  },
+  {
+   "id": "t-bmw",
+   "datum": "2027-03-11",
+   "titel": "BMW zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "Heute werden die Zahlen von BMW erwartet.",
+   "worum": "BMW berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-bmw"
+   ],
+   "quellen": [
+    {
+     "name": "aktiencheck",
+     "url": "https://aktiencheck.de/artikel/bmw-dividende-2027"
+    }
+   ],
+   "unbestaetigt": true,
+   "wichtig": [
+    "a-bmw"
+   ],
+   "ueber": [
+    "a-bmw"
+   ],
+   "firma": "a-bmw"
+  },
+  {
+   "id": "t-nike",
+   "datum": "2027-03-18",
+   "titel": "Nike zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Nike erwartet.",
+   "worum": "Nike berichtet über die Monate Dezember bis Februar. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-nike"
+   ],
+   "quellen": [
+    {
+     "name": "Quartz, Quartalszahlen (Englisch)",
+     "url": "https://qz.com/nike-revenue-falls-11-misses-estimates-china-sales-121726"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Zweite Märzhälfte",
+   "wichtig": [
+    "a-nike"
+   ],
+   "ueber": [
+    "a-nike"
+   ],
+   "firma": "a-nike"
+  },
+  {
+   "id": "t-xiaomi",
+   "datum": "2027-03-23",
+   "titel": "Xiaomi zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von Xiaomi erwartet.",
+   "worum": "Xiaomi berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-xiaomi"
+   ],
+   "quellen": [
+    {
+     "name": "marketscreener, Termine",
+     "url": "https://de.marketscreener.com/kurs/aktie/XIAOMI-CORPORATION-45271958/termine/"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Ende März",
+   "wichtig": [
+    "a-xiaomi"
+   ],
+   "ueber": [
+    "a-xiaomi"
+   ],
+   "firma": "a-xiaomi"
+  },
+  {
+   "id": "t-byd",
+   "datum": "2027-03-26",
+   "titel": "BYD zeigt seine Zahlen",
+   "zeile": "Erwartet, aber noch nicht bestätigt.",
+   "heute": "In diesen Tagen werden die Zahlen von BYD erwartet.",
+   "worum": "BYD berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
+   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
+   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-byd"
+   ],
+   "quellen": [
+    {
+     "name": "marketscreener, Termine",
+     "url": "https://ch.marketscreener.com/kurs/aktie/BYD-COMPANY-LIMITED-5640763/termine/"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Ende März",
+   "wichtig": [
+    "a-byd"
+   ],
+   "ueber": [
+    "a-byd"
+   ],
+   "firma": "a-byd"
+  },
+  {
    "id": "t-china",
    "fuer": [
     "a-nvidia",
@@ -2009,1586 +3642,6 @@
     "schwellenlaender",
     "g-welt",
     "chips"
-   ]
-  },
-  {
-   "id": "t-basf",
-   "datum": "2027-02-26",
-   "titel": "BASF zeigt seine Zahlen",
-   "zeile": "Das ganze Jahr 2026 im Überblick.",
-   "heute": "Heute zeigt BASF neue Zahlen.",
-   "worum": "BASF berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-basf"
-   ],
-   "quellen": [
-    {
-     "name": "BASF, Termine",
-     "url": "https://www.basf.com/global/de/investors/calendar-and-publications/calendar"
-    }
-   ],
-   "wichtig": [
-    "a-basf"
-   ],
-   "ueber": [
-    "a-basf"
-   ],
-   "firma": "a-basf"
-  },
-  {
-   "id": "t-mercedes",
-   "datum": "2027-02-18",
-   "titel": "Mercedes-Benz zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Mercedes-Benz erwartet.",
-   "worum": "Mercedes-Benz berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-mercedes"
-   ],
-   "quellen": [
-    {
-     "name": "MarketScreener, Termine",
-     "url": "https://de.marketscreener.com/kurs/aktie/MERCEDES-BENZ-GROUP-AG-436541/termine/"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Mitte Februar",
-   "wichtig": [
-    "a-mercedes"
-   ],
-   "ueber": [
-    "a-mercedes"
-   ],
-   "firma": "a-mercedes"
-  },
-  {
-   "id": "t-telekom",
-   "datum": "2027-02-25",
-   "titel": "Telekom zeigt ihre Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von der Telekom erwartet.",
-   "worum": "Die Telekom berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-telekom"
-   ],
-   "quellen": [
-    {
-     "name": "aktiencheck, 24. Dezember",
-     "url": "https://aktiencheck.de/artikel/deutsche-telekom-aktie-31-milliarden-euro-rueckkauf-sind-durch-traegt-die-aktie"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Ende Februar",
-   "wichtig": [
-    "a-telekom"
-   ],
-   "ueber": [
-    "a-telekom"
-   ],
-   "firma": "a-telekom"
-  },
-  {
-   "id": "t-rheinmetall",
-   "datum": "2027-03-11",
-   "titel": "Rheinmetall zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Rheinmetall erwartet.",
-   "worum": "Rheinmetall berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-rheinmetall"
-   ],
-   "quellen": [
-    {
-     "name": "aktiencheck, 23. Dezember",
-     "url": "https://aktiencheck.de/artikel/rheinmetall-aktienanalyse-dax-spitze-auftragsbestand-bewertung-23-12-2026"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Mitte März",
-   "wichtig": [
-    "a-rheinmetall"
-   ],
-   "ueber": [
-    "a-rheinmetall"
-   ],
-   "firma": "a-rheinmetall"
-  },
-  {
-   "id": "t-munichre",
-   "datum": "2027-02-25",
-   "titel": "Münchener Rück zeigt ihre Zahlen",
-   "zeile": "Das ganze Jahr 2026 im Überblick.",
-   "heute": "Heute zeigt die Münchener Rück neue Zahlen.",
-   "worum": "Die Münchener Rück berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-munichre"
-   ],
-   "quellen": [
-    {
-     "name": "Munich Re (Englisch)",
-     "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-12-10.html"
-    }
-   ],
-   "wichtig": [
-    "a-munichre"
-   ],
-   "ueber": [
-    "a-munichre"
-   ],
-   "firma": "a-munichre"
-  },
-  {
-   "id": "t-dhl",
-   "datum": "2027-03-05",
-   "titel": "DHL zeigt seine Zahlen",
-   "zeile": "Das ganze Jahr 2026 im Überblick.",
-   "heute": "Heute zeigt DHL neue Zahlen.",
-   "worum": "DHL berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-dhl"
-   ],
-   "quellen": [
-    {
-     "name": "DHL, Termine",
-     "url": "https://group.dhl.com/de/investoren/veranstaltungen/kalender.html"
-    }
-   ],
-   "wichtig": [
-    "a-dhl"
-   ],
-   "ueber": [
-    "a-dhl"
-   ],
-   "firma": "a-dhl"
-  },
-  {
-   "id": "t-bayer",
-   "datum": "2027-02-24",
-   "titel": "Bayer zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Bayer erwartet.",
-   "worum": "Bayer berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-bayer"
-   ],
-   "quellen": [
-    {
-     "name": "MarketScreener, Termine",
-     "url": "https://de.marketscreener.com/kurs/aktie/BAYER-AG-436063/termine/"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Ende Februar",
-   "wichtig": [
-    "a-bayer"
-   ],
-   "ueber": [
-    "a-bayer"
-   ],
-   "firma": "a-bayer"
-  },
-  {
-   "id": "t-biontech",
-   "datum": "2027-03-02",
-   "titel": "BioNTech zeigt seine Zahlen",
-   "zeile": "Das ganze Jahr 2026 im Überblick.",
-   "heute": "Heute zeigt BioNTech neue Zahlen.",
-   "worum": "BioNTech berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-biontech"
-   ],
-   "quellen": [
-    {
-     "name": "BioSpace (Englisch)",
-     "url": "https://biospace.com/press-releases/biontech-announces-third-quarter-2026-financial-results-and-corporate-update"
-    }
-   ],
-   "wichtig": [
-    "a-biontech"
-   ],
-   "ueber": [
-    "a-biontech"
-   ],
-   "firma": "a-biontech"
-  },
-  {
-   "id": "t-vw",
-   "datum": "2027-03-09",
-   "titel": "Volkswagen zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Volkswagen erwartet.",
-   "worum": "Volkswagen berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-vw"
-   ],
-   "quellen": [
-    {
-     "name": "MarketScreener, Termine",
-     "url": "https://de.marketscreener.com/kurs/aktie/VOLKSWAGEN-AG-436737/termine/"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Anfang März",
-   "wichtig": [
-    "a-vw"
-   ],
-   "ueber": [
-    "a-vw"
-   ],
-   "firma": "a-vw"
-  },
-  {
-   "id": "t-siemens",
-   "datum": "2027-02-11",
-   "titel": "Siemens zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Siemens erwartet.",
-   "worum": "Siemens berichtet über die Monate Oktober bis Dezember. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-siemens"
-   ],
-   "quellen": [
-    {
-     "name": "MarketScreener, Termine",
-     "url": "https://at.marketscreener.com/kurs/aktie/SIEMENS-AG-56358595/termine/"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Mitte Februar",
-   "wichtig": [
-    "a-siemens"
-   ],
-   "ueber": [
-    "a-siemens"
-   ],
-   "firma": "a-siemens"
-  },
-  {
-   "id": "t-siemensenergy",
-   "datum": "2027-02-11",
-   "titel": "Siemens Energy zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "Heute werden die Zahlen von Siemens Energy erwartet.",
-   "worum": "Siemens Energy berichtet über die Monate Oktober bis Dezember. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-siemensenergy"
-   ],
-   "quellen": [
-    {
-     "name": "finanzen.net",
-     "url": "https://www.finanzen.net/termine/siemens_energy_5"
-    }
-   ],
-   "unbestaetigt": true,
-   "wichtig": [
-    "a-siemensenergy"
-   ],
-   "ueber": [
-    "a-siemensenergy"
-   ],
-   "firma": "a-siemensenergy"
-  },
-  {
-   "id": "t-vonovia",
-   "datum": "2027-02-18",
-   "titel": "Vonovia zeigt seine Zahlen",
-   "zeile": "Das ganze Jahr 2026 im Überblick.",
-   "heute": "Heute zeigt Vonovia neue Zahlen.",
-   "worum": "Vonovia berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-vonovia"
-   ],
-   "quellen": [
-    {
-     "name": "Vonovia, Mitteilung",
-     "url": "https://www.vonovia.com/content/download/358354/file/9M2026_Vonovia_Operatives_Gesch__ft_robust_im_aktuell_schwierigen_makro__konomischen_Umfeld.pdf"
-    }
-   ],
-   "wichtig": [
-    "a-vonovia"
-   ],
-   "ueber": [
-    "a-vonovia"
-   ],
-   "firma": "a-vonovia"
-  },
-  {
-   "id": "t-lufthansa",
-   "datum": "2027-03-05",
-   "titel": "Lufthansa zeigt seine Zahlen",
-   "zeile": "Das ganze Jahr 2026 im Überblick.",
-   "heute": "Heute zeigt Lufthansa neue Zahlen.",
-   "worum": "Lufthansa berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-lufthansa"
-   ],
-   "quellen": [
-    {
-     "name": "Lufthansa, Finanzkalender",
-     "url": "https://investor-relations.lufthansagroup.com/de/veranstaltungen/finanzkalender.html"
-    }
-   ],
-   "wichtig": [
-    "a-lufthansa"
-   ],
-   "ueber": [
-    "a-lufthansa"
-   ],
-   "firma": "a-lufthansa"
-  },
-  {
-   "id": "t-infineon",
-   "datum": "2027-02-03",
-   "titel": "Infineon zeigt seine Zahlen",
-   "zeile": "Die letzten drei Monate im Überblick.",
-   "heute": "Heute zeigt Infineon neue Zahlen.",
-   "worum": "Infineon berichtet über die Monate Oktober bis Dezember. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-infineon"
-   ],
-   "quellen": [
-    {
-     "name": "onvista, Firmenmitteilung",
-     "url": "https://www.onvista.de/news/2026/11-10-eqs-news-infineon-schliesst-gj-2026-mit-rekordquartal-ab-und-erwartet-fuer-gj-2027-starkes-umsatzwachstum-von-mehr-als-20-prozent-und-steigerung-der-profitabilitaet-um-5-prozentpunkte-0-37-26574401"
-    }
-   ],
-   "wichtig": [
-    "a-infineon"
-   ],
-   "ueber": [
-    "a-infineon"
-   ],
-   "firma": "a-infineon"
-  },
-  {
-   "id": "t-bmw",
-   "datum": "2027-03-11",
-   "titel": "BMW zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "Heute werden die Zahlen von BMW erwartet.",
-   "worum": "BMW berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-bmw"
-   ],
-   "quellen": [
-    {
-     "name": "aktiencheck",
-     "url": "https://aktiencheck.de/artikel/bmw-dividende-2027"
-    }
-   ],
-   "unbestaetigt": true,
-   "wichtig": [
-    "a-bmw"
-   ],
-   "ueber": [
-    "a-bmw"
-   ],
-   "firma": "a-bmw"
-  },
-  {
-   "id": "t-deutschebank",
-   "datum": "2027-01-28",
-   "titel": "Deutsche Bank zeigt ihre Zahlen",
-   "zeile": "Das ganze Jahr 2026 im Überblick.",
-   "heute": "Heute zeigt die Deutsche Bank neue Zahlen.",
-   "worum": "Die Deutsche Bank berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-deutschebank"
-   ],
-   "quellen": [
-    {
-     "name": "Deutsche Bank, Termine",
-     "url": "https://investor-relations.db.com/reports-and-events/financial-calendar?language_id=3&kid=ir-de-finanzkalender-htm.redirect-en.shortcut"
-    }
-   ],
-   "wichtig": [
-    "a-deutschebank"
-   ],
-   "ueber": [
-    "a-deutschebank"
-   ]
-  },
-  {
-   "id": "t-eon",
-   "datum": "2027-02-24",
-   "titel": "E.ON zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "Heute werden die Zahlen von E.ON erwartet.",
-   "worum": "E.ON berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-eon"
-   ],
-   "quellen": [
-    {
-     "name": "aktiencheck",
-     "url": "https://aktiencheck.de/artikel/eon-dividende-2027"
-    }
-   ],
-   "unbestaetigt": true,
-   "wichtig": [
-    "a-eon"
-   ],
-   "ueber": [
-    "a-eon"
-   ],
-   "firma": "a-eon"
-  },
-  {
-   "id": "t-rwe",
-   "datum": "2027-03-04",
-   "titel": "RWE zeigt seine Zahlen",
-   "zeile": "Das ganze Jahr 2026 im Überblick.",
-   "heute": "Heute zeigt RWE neue Zahlen.",
-   "worum": "RWE berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-rwe"
-   ],
-   "quellen": [
-    {
-     "name": "RWE, Zwischenmitteilung",
-     "url": "https://www.rwe.com/-/media/RWE/documents/05-investor-relations/finanzkalendar-und-veroeffentlichungen/2026-Q3/rwe-zwischenmitteilung-q1-q3-2026.pdf"
-    }
-   ],
-   "wichtig": [
-    "a-rwe"
-   ],
-   "ueber": [
-    "a-rwe"
-   ],
-   "firma": "a-rwe"
-  },
-  {
-   "id": "t-adidas",
-   "datum": "2027-03-03",
-   "titel": "Adidas zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "Heute werden die Zahlen von adidas erwartet.",
-   "worum": "Adidas berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-adidas"
-   ],
-   "quellen": [
-    {
-     "name": "finanzen.net",
-     "url": "https://www.finanzen.net/termine/adidas"
-    }
-   ],
-   "unbestaetigt": true,
-   "wichtig": [
-    "a-adidas"
-   ],
-   "ueber": [
-    "a-adidas"
-   ]
-  },
-  {
-   "id": "t-hensoldt",
-   "datum": "2027-02-24",
-   "titel": "Hensoldt zeigt seine Zahlen",
-   "zeile": "Das ganze Jahr 2026 im Überblick.",
-   "heute": "Heute zeigt Hensoldt neue Zahlen.",
-   "worum": "Hensoldt berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-hensoldt"
-   ],
-   "quellen": [
-    {
-     "name": "Hensoldt, Finanzkalender",
-     "url": "https://investors.hensoldt.net/de/financial-calendar"
-    }
-   ],
-   "wichtig": [
-    "a-hensoldt"
-   ],
-   "ueber": [
-    "a-hensoldt"
-   ],
-   "firma": "a-hensoldt"
-  },
-  {
-   "id": "t-novo",
-   "datum": "2027-02-03",
-   "titel": "Novo Nordisk zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Novo Nordisk erwartet.",
-   "worum": "Novo Nordisk berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-novo"
-   ],
-   "quellen": [
-    {
-     "name": "MarketScreener, Termine",
-     "url": "https://ch.marketscreener.com/kurs/aktie/NOVO-NORDISK-A-S-1412980/termine/"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Anfang Februar",
-   "wichtig": [
-    "a-novo"
-   ],
-   "ueber": [
-    "a-novo"
-   ],
-   "firma": "a-novo"
-  },
-  {
-   "id": "t-asml",
-   "datum": "2027-01-27",
-   "titel": "ASML zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von ASML erwartet.",
-   "worum": "ASML berichtet über die Monate Oktober bis Dezember. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-asml"
-   ],
-   "quellen": [
-    {
-     "name": "MarketScreener, Termine",
-     "url": "https://uk.marketscreener.com/quote/stock/ASML-HOLDING-6268/calendar/"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Ende Januar",
-   "wichtig": [
-    "a-asml"
-   ],
-   "ueber": [
-    "a-asml"
-   ],
-   "firma": "a-asml"
-  },
-  {
-   "id": "t-lvmh",
-   "datum": "2027-01-28",
-   "titel": "LVMH zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von LVMH erwartet.",
-   "worum": "LVMH berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-lvmh"
-   ],
-   "quellen": [
-    {
-     "name": "Idéal Investisseur (Englisch)",
-     "url": "https://www.ideal-investisseur.fr/en/stock-calendar/LVMH-FR0000121014.html"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Ende Januar",
-   "wichtig": [
-    "a-lvmh"
-   ],
-   "ueber": [
-    "a-lvmh"
-   ],
-   "firma": "a-lvmh"
-  },
-  {
-   "id": "t-bat",
-   "datum": "2027-02-11",
-   "titel": "BAT zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von BAT erwartet.",
-   "worum": "BAT berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-bat"
-   ],
-   "quellen": [
-    {
-     "name": "marketscreener, Termine",
-     "url": "https://de.marketscreener.com/kurs/aktie/BRITISH-AMERICAN-TOBACCO--4001163/termine/"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Mitte Februar",
-   "wichtig": [
-    "a-bat"
-   ],
-   "ueber": [
-    "a-bat"
-   ],
-   "firma": "a-bat"
-  },
-  {
-   "id": "t-shell",
-   "datum": "2027-02-04",
-   "titel": "Shell zeigt seine Zahlen",
-   "zeile": "Die letzten drei Monate im Überblick.",
-   "heute": "Heute zeigt Shell neue Zahlen.",
-   "worum": "Shell berichtet über die Monate Oktober bis Dezember. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-shell"
-   ],
-   "quellen": [
-    {
-     "name": "Shell, 3. Quartal (Englisch)",
-     "url": "https://www.morningstar.com/news/globe-newswire/1001280565/shell-plc-publishes-third-quarter-2026-press-release"
-    }
-   ],
-   "wichtig": [
-    "a-shell"
-   ],
-   "ueber": [
-    "a-shell"
-   ],
-   "firma": "a-shell"
-  },
-  {
-   "id": "t-unilever",
-   "datum": "2027-02-11",
-   "titel": "Unilever zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Unilever erwartet.",
-   "worum": "Unilever berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-unilever"
-   ],
-   "quellen": [
-    {
-     "name": "marketscreener, Termine",
-     "url": "https://de.marketscreener.com/kurs/aktie/UNILEVER-PLC-9590186/termine/"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Mitte Februar",
-   "wichtig": [
-    "a-unilever"
-   ],
-   "ueber": [
-    "a-unilever"
-   ],
-   "firma": "a-unilever"
-  },
-  {
-   "id": "t-airbus",
-   "datum": "2027-02-18",
-   "titel": "Airbus zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Airbus erwartet.",
-   "worum": "Airbus berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-airbus"
-   ],
-   "quellen": [
-    {
-     "name": "marketscreener (Englisch)",
-     "url": "https://www.marketscreener.com/quote/stock/AIRBUS-SE-4637/calendar/"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Mitte Februar",
-   "wichtig": [
-    "a-airbus"
-   ],
-   "ueber": [
-    "a-airbus"
-   ],
-   "firma": "a-airbus"
-  },
-  {
-   "id": "t-nestle",
-   "datum": "2027-02-18",
-   "titel": "Nestlé zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Nestlé erwartet.",
-   "worum": "Nestlé berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-nestle"
-   ],
-   "quellen": [
-    {
-     "name": "marketscreener (Englisch)",
-     "url": "https://www.marketscreener.com/quote/stock/NESTLE-S-A-9365334/calendar/"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Mitte Februar",
-   "wichtig": [
-    "a-nestle"
-   ],
-   "ueber": [
-    "a-nestle"
-   ]
-  },
-  {
-   "id": "t-byd",
-   "datum": "2027-03-26",
-   "titel": "BYD zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von BYD erwartet.",
-   "worum": "BYD berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-byd"
-   ],
-   "quellen": [
-    {
-     "name": "marketscreener, Termine",
-     "url": "https://ch.marketscreener.com/kurs/aktie/BYD-COMPANY-LIMITED-5640763/termine/"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Ende März",
-   "wichtig": [
-    "a-byd"
-   ],
-   "ueber": [
-    "a-byd"
-   ],
-   "firma": "a-byd"
-  },
-  {
-   "id": "t-xiaomi",
-   "datum": "2027-03-23",
-   "titel": "Xiaomi zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Xiaomi erwartet.",
-   "worum": "Xiaomi berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-xiaomi"
-   ],
-   "quellen": [
-    {
-     "name": "marketscreener, Termine",
-     "url": "https://de.marketscreener.com/kurs/aktie/XIAOMI-CORPORATION-45271958/termine/"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Ende März",
-   "wichtig": [
-    "a-xiaomi"
-   ],
-   "ueber": [
-    "a-xiaomi"
-   ],
-   "firma": "a-xiaomi"
-  },
-  {
-   "id": "t-alibaba",
-   "datum": "2027-02-18",
-   "titel": "Alibaba zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Alibaba erwartet.",
-   "worum": "Alibaba berichtet über die Monate Oktober bis Dezember. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-alibaba"
-   ],
-   "quellen": [
-    {
-     "name": "marketscreener (Englisch)",
-     "url": "https://www.marketscreener.com/quote/stock/ALIBABA-GROUP-HOLDING-LIM-17916677/calendar/"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Februar",
-   "wichtig": [
-    "a-alibaba"
-   ],
-   "ueber": [
-    "a-alibaba"
-   ],
-   "firma": "a-alibaba"
-  },
-  {
-   "id": "t-spacex",
-   "datum": "2027-02-09",
-   "titel": "SpaceX zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "Heute werden die Zahlen von SpaceX erwartet.",
-   "worum": "SpaceX berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-spacex"
-   ],
-   "quellen": [
-    {
-     "name": "CME Group Elite, Termin (Englisch)",
-     "url": "https://www.cmelitegroup.com/knowledge-hub/spacex-earnings-date/"
-    }
-   ],
-   "unbestaetigt": true,
-   "wichtig": [
-    "a-spacex"
-   ],
-   "ueber": [
-    "a-spacex"
-   ],
-   "firma": "a-spacex"
-  },
-  {
-   "id": "t-att",
-   "datum": "2027-01-27",
-   "titel": "AT&T zeigt seine Zahlen",
-   "zeile": "Das ganze Jahr 2026 im Überblick.",
-   "heute": "Heute zeigt AT&T neue Zahlen.",
-   "worum": "AT&T berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-att"
-   ],
-   "quellen": [
-    {
-     "name": "AT&T (Englisch)",
-     "url": "https://about.att.com/story/2026/3q-earnings.html"
-    }
-   ],
-   "wichtig": [
-    "a-att"
-   ],
-   "ueber": [
-    "a-att"
-   ]
-  },
-  {
-   "id": "t-nel",
-   "datum": "2027-02-19",
-   "titel": "Nel zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "Heute werden die Zahlen von Nel erwartet.",
-   "worum": "Nel berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-nel"
-   ],
-   "quellen": [
-    {
-     "name": "onvista",
-     "url": "https://www.onvista.de/aktien/NO0010081235"
-    }
-   ],
-   "unbestaetigt": true,
-   "wichtig": [
-    "a-nel"
-   ],
-   "ueber": [
-    "a-nel"
-   ],
-   "firma": "a-nel"
-  },
-  {
-   "id": "t-commerzbank",
-   "datum": "2027-02-11",
-   "titel": "Commerzbank zeigt ihre Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "Heute werden die Zahlen von der Commerzbank erwartet.",
-   "worum": "Die Commerzbank berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-commerzbank"
-   ],
-   "quellen": [
-    {
-     "name": "onvista",
-     "url": "https://www.onvista.de/aktien/DE000CBK1001"
-    }
-   ],
-   "unbestaetigt": true,
-   "wichtig": [
-    "a-commerzbank"
-   ],
-   "ueber": [
-    "a-commerzbank"
-   ]
-  },
-  {
-   "id": "t-fresenius",
-   "datum": "2027-02-24",
-   "titel": "Fresenius zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "Heute werden die Zahlen von Fresenius erwartet.",
-   "worum": "Fresenius berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-fresenius"
-   ],
-   "quellen": [
-    {
-     "name": "onvista",
-     "url": "https://www.onvista.de/aktien/DE000FRE5EN2"
-    }
-   ],
-   "unbestaetigt": true,
-   "wichtig": [
-    "a-fresenius"
-   ],
-   "ueber": [
-    "a-fresenius"
-   ]
-  },
-  {
-   "id": "t-renk",
-   "datum": "2027-03-03",
-   "titel": "RENK zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "Heute werden die Zahlen von RENK erwartet.",
-   "worum": "RENK berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-renk"
-   ],
-   "quellen": [
-    {
-     "name": "onvista",
-     "url": "https://www.onvista.de/aktien/DE000RENK730"
-    }
-   ],
-   "unbestaetigt": true,
-   "wichtig": [
-    "a-renk"
-   ],
-   "ueber": [
-    "a-renk"
-   ],
-   "firma": "a-renk"
-  },
-  {
-   "id": "t-cocacola",
-   "datum": "2027-02-09",
-   "titel": "Coca-Cola zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Coca-Cola erwartet.",
-   "worum": "Coca-Cola berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-cocacola"
-   ],
-   "quellen": [
-    {
-     "name": "Coca-Cola, Quartalszahlen (Englisch)",
-     "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1176/coca-cola-reports-third-quarter-2026-results-and-raises-full-year-guidance"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Anfang bis Mitte Februar",
-   "wichtig": [
-    "a-cocacola"
-   ],
-   "ueber": [
-    "a-cocacola"
-   ],
-   "firma": "a-cocacola"
-  },
-  {
-   "id": "t-paypal",
-   "datum": "2027-02-02",
-   "titel": "PayPal zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von PayPal erwartet.",
-   "worum": "PayPal berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-paypal"
-   ],
-   "quellen": [
-    {
-     "name": "PayPal Newsroom (Englisch)",
-     "url": "https://newsroom.paypal-corp.com/2026-10-27-PayPal-Reports-Third-Quarter-2026-Results"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Anfang Februar",
-   "wichtig": [
-    "a-paypal"
-   ],
-   "ueber": [
-    "a-paypal"
-   ],
-   "firma": "a-paypal"
-  },
-  {
-   "id": "t-realty",
-   "datum": "2027-02-23",
-   "titel": "Realty Income zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Realty Income erwartet.",
-   "worum": "Realty Income berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-realty"
-   ],
-   "quellen": [
-    {
-     "name": "Realty Income, Quartalszahlen (Englisch)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0000726728/000072672826000056/o-991q32026.htm"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Ende Februar",
-   "wichtig": [
-    "a-realty"
-   ],
-   "ueber": [
-    "a-realty"
-   ],
-   "firma": "a-realty"
-  },
-  {
-   "id": "t-meta",
-   "datum": "2027-01-27",
-   "titel": "Meta zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Meta erwartet.",
-   "worum": "Meta berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-meta"
-   ],
-   "quellen": [
-    {
-     "name": "Meta, Quartalszahlen bei Morningstar (Englisch)",
-     "url": "https://www.morningstar.com/news/pr-newswire/20261021sf75627/meta-reports-third-quarter-2026-results"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Ende Januar",
-   "wichtig": [
-    "a-meta"
-   ],
-   "ueber": [
-    "a-meta"
-   ],
-   "firma": "a-meta"
-  },
-  {
-   "id": "t-mcdonalds",
-   "datum": "2027-02-09",
-   "titel": "McDonald's zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von McDonald's erwartet.",
-   "worum": "McDonald's berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-mcdonalds"
-   ],
-   "quellen": [
-    {
-     "name": "McDonald's, Quartalszahlen (Englisch)",
-     "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/Q3-2026-results.html"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Anfang bis Mitte Februar",
-   "wichtig": [
-    "a-mcdonalds"
-   ],
-   "ueber": [
-    "a-mcdonalds"
-   ],
-   "firma": "a-mcdonalds"
-  },
-  {
-   "id": "t-nike",
-   "datum": "2027-03-18",
-   "titel": "Nike zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Nike erwartet.",
-   "worum": "Nike berichtet über die Monate Dezember bis Februar. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-nike"
-   ],
-   "quellen": [
-    {
-     "name": "Quartz, Quartalszahlen (Englisch)",
-     "url": "https://qz.com/nike-revenue-falls-11-misses-estimates-china-sales-121726"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Zweite Märzhälfte",
-   "wichtig": [
-    "a-nike"
-   ],
-   "ueber": [
-    "a-nike"
-   ],
-   "firma": "a-nike"
-  },
-  {
-   "id": "t-palantir",
-   "datum": "2027-02-01",
-   "titel": "Palantir zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Palantir erwartet.",
-   "worum": "Palantir berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-palantir"
-   ],
-   "quellen": [
-    {
-     "name": "Palantir, Quartalszahlen bei der SEC (Englisch)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000045/a2026q3ex991pressrelease.htm"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Anfang Februar",
-   "wichtig": [
-    "a-palantir"
-   ],
-   "ueber": [
-    "a-palantir"
-   ],
-   "firma": "a-palantir"
-  },
-  {
-   "id": "t-pepsi",
-   "datum": "2027-02-10",
-   "titel": "PepsiCo zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von PepsiCo erwartet.",
-   "worum": "PepsiCo berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-pepsi"
-   ],
-   "quellen": [
-    {
-     "name": "onvista",
-     "url": "https://www.onvista.de/aktien/US7134481081"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Um den 10. Februar",
-   "wichtig": [
-    "a-pepsi"
-   ],
-   "ueber": [
-    "a-pepsi"
-   ],
-   "firma": "a-pepsi"
-  },
-  {
-   "id": "t-amd",
-   "datum": "2027-02-02",
-   "titel": "AMD zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von AMD erwartet.",
-   "worum": "AMD berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-amd"
-   ],
-   "quellen": [
-    {
-     "name": "AMD, Quartalszahlen bei Finviz (Englisch)",
-     "url": "https://finviz.com/news/414840/amd-reports-third-quarter-2026-financial-results"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Anfang Februar",
-   "firma": "a-amd",
-   "wichtig": [
-    "a-amd"
-   ],
-   "ueber": [
-    "a-amd"
-   ]
-  },
-  {
-   "id": "t-pg",
-   "datum": "2027-01-22",
-   "titel": "Procter & Gamble zeigt seine Zahlen",
-   "zeile": "Die letzten drei Monate im Überblick.",
-   "heute": "Heute zeigt Procter & Gamble neue Zahlen.",
-   "worum": "Procter & Gamble berichtet über die Monate Oktober bis Dezember. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-pg"
-   ],
-   "quellen": [
-    {
-     "name": "P&G, Termin (Englisch)",
-     "url": "https://us.pg.com/newsroom/news-releases/PG-to-Webcast-Discussion-of-Second-Quarter-FY-2627-Earnings-Results-on-January-22/"
-    }
-   ],
-   "wichtig": [
-    "a-pg"
-   ],
-   "ueber": [
-    "a-pg"
-   ],
-   "firma": "a-pg"
-  },
-  {
-   "id": "t-berkshire",
-   "datum": "2027-02-27",
-   "titel": "Berkshire Hathaway zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Berkshire Hathaway erwartet.",
-   "worum": "Berkshire Hathaway berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-berkshire"
-   ],
-   "quellen": [
-    {
-     "name": "CME Elite Group (Englisch)",
-     "url": "https://www.cmelitegroup.com/knowledge-hub/berkshire-hathaway-earnings-date/"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Ende Februar",
-   "wichtig": [
-    "a-berkshire"
-   ],
-   "ueber": [
-    "a-berkshire"
-   ],
-   "firma": "a-berkshire"
-  },
-  {
-   "id": "t-netflix",
-   "datum": "2027-01-21",
-   "titel": "Netflix zeigt seine Zahlen",
-   "zeile": "Das ganze Jahr 2026 im Überblick.",
-   "heute": "Heute zeigt Netflix neue Zahlen.",
-   "worum": "Netflix berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-netflix"
-   ],
-   "quellen": [
-    {
-     "name": "Netflix, Terminmitteilung (Englisch)",
-     "url": "https://s22.q4cdn.com/959853165/files/doc_news/Netflix-to-Announce-Fourth-Quarter-2026-Financial-Results-2026.pdf"
-    }
-   ],
-   "wichtig": [
-    "a-netflix"
-   ],
-   "ueber": [
-    "a-netflix"
-   ],
-   "firma": "a-netflix"
-  },
-  {
-   "id": "t-jnj",
-   "datum": "2027-01-26",
-   "titel": "Johnson & Johnson zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Johnson & Johnson erwartet.",
-   "worum": "Johnson & Johnson berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-jnj"
-   ],
-   "quellen": [
-    {
-     "name": "onvista",
-     "url": "https://www.onvista.de/aktien/US4781601046"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Ende Januar",
-   "wichtig": [
-    "a-jnj"
-   ],
-   "ueber": [
-    "a-jnj"
-   ],
-   "firma": "a-jnj"
-  },
-  {
-   "id": "t-visa",
-   "datum": "2027-01-28",
-   "titel": "Visa zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Visa erwartet.",
-   "worum": "Visa berichtet über die Monate Oktober bis Dezember. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-visa"
-   ],
-   "quellen": [
-    {
-     "name": "Zacks, Visa-Zahlen (Englisch)",
-     "url": "https://www.zacks.com/stock/news/3017346/visa-q4-earnings-beat-estimates-on-strong-payment-volumes"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Ende Januar",
-   "wichtig": [
-    "a-visa"
-   ],
-   "ueber": [
-    "a-visa"
-   ],
-   "firma": "a-visa"
-  },
-  {
-   "id": "t-intel",
-   "datum": "2027-01-28",
-   "titel": "Intel zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Intel erwartet.",
-   "worum": "Intel berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-intel"
-   ],
-   "quellen": [
-    {
-     "name": "Intel, Quartalszahlen (Englisch)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0000050863/000005086326000188/q326earningsrelease.htm"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Ende Januar",
-   "wichtig": [
-    "a-intel"
-   ],
-   "ueber": [
-    "a-intel"
-   ],
-   "firma": "a-intel"
-  },
-  {
-   "id": "t-disney",
-   "datum": "2027-02-03",
-   "titel": "Disney zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Disney erwartet.",
-   "worum": "Disney berichtet über die Monate Oktober bis Dezember. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-disney"
-   ],
-   "quellen": [
-    {
-     "name": "Finviz, Disney-Zahlen (Englisch)",
-     "url": "https://finviz.com/news/424018/disney-beats-fourth-quarter-earnings-estimates-as-streaming-revenue-rises-19"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Anfang Februar",
-   "wichtig": [
-    "a-disney"
-   ],
-   "ueber": [
-    "a-disney"
-   ],
-   "firma": "a-disney"
-  },
-  {
-   "id": "t-unitedhealth",
-   "datum": "2027-01-15",
-   "titel": "UnitedHealth zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von UnitedHealth erwartet.",
-   "worum": "UnitedHealth berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-unitedhealth"
-   ],
-   "quellen": [
-    {
-     "name": "onvista",
-     "url": "https://www.onvista.de/aktien/US91324P1021"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Mitte Januar",
-   "wichtig": [
-    "a-unitedhealth"
-   ],
-   "ueber": [
-    "a-unitedhealth"
-   ],
-   "firma": "a-unitedhealth"
-  },
-  {
-   "id": "t-pfizer",
-   "datum": "2027-02-02",
-   "titel": "Pfizer zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Pfizer erwartet.",
-   "worum": "Pfizer berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-pfizer"
-   ],
-   "quellen": [
-    {
-     "name": "onvista",
-     "url": "https://www.onvista.de/aktien/US7170811035"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Anfang Februar",
-   "wichtig": [
-    "a-pfizer"
-   ],
-   "ueber": [
-    "a-pfizer"
-   ],
-   "firma": "a-pfizer"
-  },
-  {
-   "id": "t-3m",
-   "datum": "2027-01-26",
-   "titel": "3M zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von 3M erwartet.",
-   "worum": "3M berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-3m"
-   ],
-   "quellen": [
-    {
-     "name": "3M bei Finviz, Zahlen (Englisch)",
-     "url": "https://finviz.com/news/404345/3m-reports-third-quarter-2026-results-raises-full-year-eps-guidance"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Ende Januar",
-   "wichtig": [
-    "a-3m"
-   ],
-   "ueber": [
-    "a-3m"
-   ],
-   "firma": "a-3m"
-  },
-  {
-   "id": "t-broadcom",
-   "datum": "2027-03-04",
-   "titel": "Broadcom zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Broadcom erwartet.",
-   "worum": "Broadcom berichtet über die Monate November bis Januar. Viele schauen auch darauf, was die Firma für die nächsten Monate erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-broadcom"
-   ],
-   "quellen": [
-    {
-     "name": "Broadcom, Quartalszahlen (Englisch)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Anfang März",
-   "wichtig": [
-    "a-broadcom"
-   ],
-   "ueber": [
-    "a-broadcom"
-   ],
-   "firma": "a-broadcom"
-  },
-  {
-   "id": "t-mastercard",
-   "datum": "2027-01-28",
-   "titel": "Mastercard zeigt seine Zahlen",
-   "zeile": "Erwartet, aber noch nicht bestätigt.",
-   "heute": "In diesen Tagen werden die Zahlen von Mastercard erwartet.",
-   "worum": "Mastercard berichtet über das ganze Jahr 2026. Dazu sagt die Firma meist, was sie für das neue Jahr erwartet. Der Termin ist eine Erwartung. Bestätigt ist er nach unserer Kenntnis noch nicht.",
-   "gut": "Die Geschäfte laufen etwa so, wie es die meisten erwarten. Dann bleibt der Kurs oft ruhig.",
-   "wenigerGut": "Die Zahlen oder der Ausblick überraschen. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-mastercard"
-   ],
-   "quellen": [
-    {
-     "name": "Mastercard, Quartalszahlen (Englisch)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001141391/000114139126000122/ma09302026-exx991xearnings.htm"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Ende Januar",
-   "wichtig": [
-    "a-mastercard"
-   ],
-   "ueber": [
-    "a-mastercard"
    ]
   }
  ],
