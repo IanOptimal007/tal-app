@@ -551,7 +551,7 @@ function wocheSeite(w) {
   const g = auswahl(), extern = q => `<a href="${esc(q.url)}" target="_blank" rel="noopener noreferrer"><small>Artikel zum Nachlesen</small><b>${esc(q.name)}</b></a>`;
   const ereignis = e => `<li><small>${datum(e.datum)}</small><b>${esc(e.titel)}</b><span>${esc(e.satz)}</span>${D.nachrichten.some(n => n.id === e.nachricht) ? `<a href="#${esc(e.nachricht)}" aria-label="Mehr dazu: ${esc(e.titel)}">Mehr dazu</a>` : `<a href="${esc(e.quelle.url)}" target="_blank" rel="noopener noreferrer">Quelle: ${esc(e.quelle.name)}</a>`}</li>`;
   const blick = b => {
-    const ziele = (b.anlagen || []).map(i => D.anlagen.find(a => a.id === i)).filter(Boolean);
+    const ziele = (b.anlagen || []).map(i => D.anlagen.find(a => a.id === i && (!a.ruht || g.includes(i)))).filter(Boolean);
     return `<div class="block box blick"><span class="art">${b.seit < w.datum ? `Thema seit dem ${datum(b.seit)}` : 'Neues Thema'}</span><h2>${esc(b.titel)}</h2>${p(b.warum)}${b.bisher ? `<h3>Was vorher war</h3>${p(b.bisher)}` : ''}
       <h3>Was dagegen spricht</h3>${p(b.dagegen)}<h3>Worauf du achten kannst</h3>${p(b.achten)}
       <div class="verweise">${ziele.map(a => `<a href="#${esc(a.id)}"><small>${g.includes(a.id) ? 'In deiner Auswahl' : 'In der App nachlesen'}</small><b>${esc(a.titel)}</b></a>`).join('')}${(b.artikel || []).map(extern).join('')}</div></div>`;
@@ -600,9 +600,10 @@ function kette(n) {
   }
   return { drin, html: `<div class="block box kette"><h2>So hängt es zusammen</h2>${wege.map(w => `<div class="weg">${w.map((s, i) => w.ab && !i ? `<div class="schritt ab"><h3>${esc(s.titel)}</h3></div>` : schritt(s)).join('')}</div>`).join('')}</div>` };
 }
+const RUHT = 'Diese Anlage kann man nicht mehr neu auswählen, weil sie seltener vorkommt. Bei dir bleibt sie. Nachrichten dazu siehst du weiter, der Text über die Lage wird aber nicht mehr regelmäßig erneuert.';
 /* Zusammenhänge: Firmen mit eigenem Satz zu dieser Nachricht, die man nicht ausgewählt hat. Höchstens drei */
 function haengtDran(n) {
-  const g = auswahl(), l = D.anlagen.filter(a => a.gruppe.startsWith('aktie') && n.fuer?.[a.id] && !g.includes(a.id)).sort((a, b) => Object.keys(n.fuer).indexOf(a.id) - Object.keys(n.fuer).indexOf(b.id)).slice(0, 3);
+  const g = auswahl(), l = D.anlagen.filter(a => a.gruppe.startsWith('aktie') && !a.ruht && n.fuer?.[a.id] && !g.includes(a.id)).sort((a, b) => Object.keys(n.fuer).indexOf(a.id) - Object.keys(n.fuer).indexOf(b.id)).slice(0, 3);
   return l.length ? `<div class="block box meins"><h2>Wer hängt noch dran?</h2>${l.map(a => `<div><h3><a href="#${esc(a.id)}">${esc(a.titel)}</a></h3>${p(n.fuer[a.id])}</div>`).join('')}</div>` : '';
 }
 /* Rückblick: was bei einer Anlage in den letzten Wochen los war. Aktuelle Nachrichten kommen von selbst dazu,
@@ -633,7 +634,7 @@ function seite(id) {
     const termine = D.termine.filter(x => trifft(x, a) && abstand(x.datum) >= 0).sort((x, y) => weite(x) - weite(y) || (x.datum > y.datum ? 1 : -1)).slice(0, 4).sort((x, y) => x.datum > y.datum ? 1 : -1);
     const zeile = (x, d) => `<a href="#${esc(x.id)}"><small>${d}</small><b>${esc(x.titel)}</b></a>`;
     const tf = Tiefe.seite(id);
-    return ['anlagen', a.titel, block('Wie ist die Lage?', a.zeile) + (tf ? Tiefe.sprung : '') + box('Was ist das?', p(a.was)) + tf + box('Was steckt drin?', p(a.drin))
+    return ['anlagen', a.titel, block('Wie ist die Lage?', a.zeile) + (a.ruht ? `<p class="leise ruht">${esc(RUHT)}</p>` : '') + (tf ? Tiefe.sprung(id) : '') + box('Was ist das?', p(a.was)) + Tiefe.achten(id) + tf + box('Was steckt drin?', p(a.drin))
       + (a.kosten ? box('Was kostet das im Jahr?', p(a.kosten)) : '') + (a.ausschuettung ? box('Wird etwas ausgezahlt?', p(a.ausschuettung)) : '')
       + rueckblick(a)
       + `<div class="block box ansteht"><h2>Was steht an?</h2>${termine.length ? `<div class="verweise">${termine.map(x => zeile(x, wann(x) + (x.unbestaetigt && !x.ungefaehr ? ', noch offen' : ''))).join('')}</div>` : '<p>Gerade steht kein Termin fest.</p>'}</div>`

@@ -119,11 +119,186 @@
      "url": "https://www.tomshardware.com/tech-industry/semiconductors/custom-ai-asics-examined-from-broadcom-to-mtia"
     }
    ]
+  },
+  "ki-ausgaben": {
+   "von": [
+    "a-microsoft",
+    "a-alphabet",
+    "a-amazon",
+    "a-meta"
+   ],
+   "namen": [
+    "Microsoft",
+    "Alphabet"
+   ],
+   "intro": "Microsoft, Alphabet, Amazon und Meta stecken so viel Geld in Rechenzentren wie nie. An der Börse zählt deshalb nicht nur, wie stark sie wachsen. Es zählt auch, ob am Ende noch Geld übrig bleibt. Zwei Tage im Oktober zeigen das.",
+   "ereignisse": [
+    {
+     "datum": "2026-10-29",
+     "titel": "Zwei Zahlen am selben Abend, zwei Reaktionen",
+     "werte": [
+      -0.2,
+      -12.6
+     ],
+     "satz": "Bei beiden wuchs das Geschäft mit Rechenzentren stark. Bei Microsoft blieben nach allen Ausgaben 18,6 Milliarden Dollar übrig. Bei Alphabet flossen 9,1 Milliarden mehr ab, als hereinkamen, und die Werbung wuchs langsamer als gedacht."
+    },
+    {
+     "datum": "2026-10-30",
+     "titel": "Amazon verfehlt die Erwartung knapp",
+     "werte": [
+      -1.4,
+      -1.8
+     ],
+     "satz": "Auch Amazon gab mehr aus, als hereinkam. Der ganze Markt verlor an diesem Tag aber noch etwas mehr. Ohne diesen Vergleich sieht ein Minus schnell nach einem Problem der Firma aus.",
+     "namen": [
+      "Amazon",
+      "S&P 500"
+     ]
+    }
+   ],
+   "merke": "Schau bei diesen Firmen auf zwei Dinge zugleich: Wie schnell wächst das Geschäft, und was bleibt nach den Ausgaben übrig? Vergleiche ein Minus immer mit dem ganzen Markt. Eine feste Regel ist das nicht.",
+   "kette": [
+    {
+     "titel": "Ihr Geld ist der Umsatz der Chipfirmen",
+     "text": "Was diese vier ausgeben, landet zu einem großen Teil bei Nvidia, Broadcom, AMD und TSMC. Kürzen sie, kann das ihrer eigenen Kasse helfen und den Chipfirmen schaden. Die gleiche Nachricht kann also zwei Richtungen haben.",
+     "ids": [
+      "a-nvidia",
+      "a-broadcom",
+      "a-tsmc"
+     ]
+    },
+    {
+     "titel": "Drei vermieten Rechenleistung, Meta nicht im selben Maß",
+     "text": "Microsoft, Amazon und Alphabet vermieten ihre Rechenzentren an andere Firmen und bekommen so direkt Geld zurück. Meta nutzt sie vor allem für die eigenen Apps und die Werbung. Deshalb wird dort oft strenger gefragt, was die Ausgaben bringen.",
+     "ids": [
+      "a-meta",
+      "a-oracle"
+     ]
+    },
+    {
+     "titel": "Gewinne, die nur auf dem Papier stehen",
+     "text": "Alphabet und Amazon gehören Teile der KI-Firma Anthropic, Alphabet dazu ein Teil von SpaceX. Steigt deren Wert, steigt auch der gemeldete Gewinn, ohne dass Geld fließt. Fällt der Wert, kippt es. Im Herbst drückte genau das den Gewinn von Alphabet.",
+     "ids": [
+      "a-spacex"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Schlusskurse vom 29. Oktober (Englisch)",
+     "url": "https://portfolio-terminal.com/markets/stock-market-close/october-29-2026"
+    },
+    {
+     "name": "Schlusskurse vom 30. Oktober (Englisch)",
+     "url": "https://portfolio-terminal.com/markets/stock-market-close/october-30-2026"
+    },
+    {
+     "name": "SiliconAngle zu Microsoft (Englisch)",
+     "url": "https://siliconangle.com/2026/10/28/microsofts-stock-rises-on-solid-earnings-and-revenue-beat-with-azure-growing-48/"
+    },
+    {
+     "name": "Kaohoon zu Alphabet (Englisch)",
+     "url": "https://www.kaohooninternational.com/markets/593457"
+    },
+    {
+     "name": "Neoteo zu Alphabet (Englisch)",
+     "url": "https://www.neoteo.com/en/alphabets-q3-2026-results-search-and-cloud-grow-free-cash-flow-is-negative"
+    },
+    {
+     "name": "Constellation Research zu Amazon (Englisch)",
+     "url": "https://www.constellationr.com/insights/news/aws-q3-revenue-growth-surges-39-capex-stings-amazons-cash-flow"
+    },
+    {
+     "name": "TheStreet, Gewinne aus Beteiligungen (Englisch)",
+     "url": "https://www.thestreet.com/markets/big-tech-blowout-profits-hide-paper-gains-amazon-microsoft-meta-openai-anthropic-spacex"
+    }
+   ]
+  },
+  "speicher": {
+   "von": [
+    "a-apple",
+    "a-intel",
+    "a-micron"
+   ],
+   "namen": [
+    "Intel",
+    "S&P 500"
+   ],
+   "intro": "Rechenzentren für KI brauchen riesige Mengen Speicherchips. Dadurch sind sie knapp und teuer geworden. Das freut die Hersteller und trifft alle, die Computer und Handys bauen. Zwei Tage zeigen beide Seiten.",
+   "ereignisse": [
+    {
+     "datum": "2026-10-30",
+     "titel": "Intel warnt vor schwachen PC-Verkäufen",
+     "werte": [
+      -28.6,
+      -1.8
+     ],
+     "satz": "Der Umsatz war so hoch wie erwartet. Doch Intel rechnet für das nächste Quartal mit weniger als der Markt. Ein Grund: Teurer Speicher macht Computer teurer, und dann werden weniger gekauft."
+    },
+    {
+     "datum": "2026-12-17",
+     "titel": "Micron vor seinen Rekordzahlen",
+     "werte": [
+      7.2
+     ],
+     "satz": "Der Speicherhersteller stieg am Tag der Zahlen. Danach meldete er 63,6 Milliarden Dollar Umsatz, mehr als viermal so viel wie ein Jahr davor. Nach Börsenschluss gab der Kurs trotzdem nach. Die Erwartungen waren schon sehr hoch.",
+     "namen": [
+      "Micron"
+     ]
+    }
+   ],
+   "merke": "Frag bei einer Nachricht zu Preisen: Wer verkauft das, und wer muss es einkaufen? Was dem einen hilft, kostet den anderen Geld.",
+   "kette": [
+    {
+     "titel": "Apple spürt es beim Einkauf",
+     "text": "Apple rechnet damit, dass von jedem Verkauf etwas weniger übrig bleibt, und nennt teureren Speicher als Grund. Große Firmen kommen mit so etwas meist leichter zurecht als kleine, weil sie höhere Preise verlangen können.",
+     "ids": [
+      "a-apple"
+     ]
+    },
+    {
+     "titel": "Billige Handys trifft es härter",
+     "text": "Im dritten Quartal wurden weltweit 22 Prozent weniger Handys ausgeliefert. Bei Apple waren es 4 Prozent weniger, bei Xiaomi 29. Bei günstigen Geräten macht der Speicher einen größeren Teil der Kosten aus.",
+     "ids": [
+      "a-apple",
+      "a-xiaomi"
+     ]
+    },
+    {
+     "titel": "Speicher schwankt seit jeher stark",
+     "text": "Sind Chips knapp, bauen alle neue Fabriken. Sind die fertig, gibt es oft zu viele, und die Preise fallen. Micron sagt, dass es bis 2028 knapp bleibt. Sicher ist das nicht.",
+     "ids": [
+      "a-micron"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Schlusskurse vom 30. Oktober (Englisch)",
+     "url": "https://portfolio-terminal.com/markets/stock-market-close/october-30-2026"
+    },
+    {
+     "name": "24/7 Wall St. zu Intel (Englisch)",
+     "url": "https://247wallst.com/investing/2026/10/30/intel-plunges-25-as-weak-outlook-and-pc-slump-overshadow-earnings-beat-dell-tumbles-13-amd-sinks-10-nvidia-falls-3/"
+    },
+    {
+     "name": "mlq.ai zu Micron (Englisch)",
+     "url": "https://mlq.ai/news/micron-q1-revenue-more-than-quadruples-to-6361b-as-net-income-hits-472b/"
+    },
+    {
+     "name": "TelecomLead, Handys im 3. Quartal nach IDC (Englisch)",
+     "url": "https://telecomlead.com/smart-phone/global-smartphone-shipments-fall-22-in-q3-2026-as-samsung-and-apple-capture-45-share-128195"
+    },
+    {
+     "name": "Constellation Research zu Apple (Englisch)",
+     "url": "https://www.constellationr.com/insights/news/apple-q4-better-expected-all-eyes-iphone-duo-rollout"
+    }
+   ]
   }
  },
  "vergleiche": {
   "ki-chips": {
-   "stand": "Letztes gemeldetes Quartal, je nach Firma bis Ende September, Oktober oder Anfang November 2026. KGV vom 9. Dezember 2026.",
+   "stand": "Letztes gemeldetes Quartal, je nach Firma bis Ende September bis Anfang Dezember 2026. KGV vom 9. Dezember 2026, für Micron liegt keins aus derselben Quelle vor.",
    "zeilen": [
     {
      "id": "a-nvidia",
@@ -132,6 +307,22 @@
      "plus": 103,
      "bleibt": 67,
      "kgv": 13
+    },
+    {
+     "id": "a-micron",
+     "name": "Micron",
+     "umsatz": 63.6,
+     "plus": 366,
+     "bleibt": 83,
+     "kgv": null
+    },
+    {
+     "id": "a-tsmc",
+     "name": "TSMC",
+     "umsatz": 46.7,
+     "plus": 41,
+     "bleibt": 59,
+     "kgv": 19
     },
     {
      "id": "a-broadcom",
@@ -218,6 +409,117 @@
     {
      "name": "Epoch AI, Rechenleistung (Englisch)",
      "url": "https://epoch.ai/graphs/ai-chip-market-share-by-designer"
+    },
+    {
+     "name": "TSMC, Quartal bis September 2026 (Englisch)",
+     "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf"
+    },
+    {
+     "name": "Micron bei der SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=723125&type=10-Q"
+    }
+   ]
+  },
+  "tech-riesen": {
+   "stand": "Quartal bis Ende September 2026. KGV mit dem erwarteten Gewinn für 2027, Kurse vom 24. Dezember 2026.",
+   "zeilen": [
+    {
+     "id": "a-amazon",
+     "name": "Amazon",
+     "umsatz": 201.9,
+     "plus": 12,
+     "bleibt": 14,
+     "kgv": 26
+    },
+    {
+     "id": "a-alphabet",
+     "name": "Alphabet",
+     "umsatz": 127.6,
+     "plus": 25,
+     "bleibt": 32,
+     "kgv": 20
+    },
+    {
+     "id": "a-apple",
+     "name": "Apple",
+     "umsatz": 114.5,
+     "plus": 12,
+     "bleibt": 31,
+     "kgv": 36
+    },
+    {
+     "id": "a-microsoft",
+     "name": "Microsoft",
+     "umsatz": 92.3,
+     "plus": 19,
+     "bleibt": 50,
+     "kgv": 21
+    },
+    {
+     "id": "a-meta",
+     "name": "Meta",
+     "umsatz": 64.6,
+     "plus": 26,
+     "bleibt": 20,
+     "kgv": 22
+    }
+   ],
+   "lesen": [
+    [
+     "Bleibt übrig",
+     "So viel bleibt von 100 Dollar Umsatz nach allen laufenden Kosten. Amazon verkauft viele Waren mit wenig Gewinn, deshalb ist der Wert dort niedrig. Bei Meta fehlen in diesem Quartal 9,9 Milliarden Dollar wegen eines Rechtsstreits."
+    ],
+    [
+     "KGV",
+     "Der Kurs geteilt durch den Gewinn, den der Markt für 2027 erwartet. Apple hat hier den höchsten Wert, obwohl es am langsamsten wächst. Manche sehen darin Vertrauen in ein stabiles Geschäft, andere eine hohe Latte."
+    ]
+   ],
+   "anteil": {
+    "titel": "Wer vermietet die meiste Rechenleistung?",
+    "satz": "Anteil am weltweiten Geschäft mit gemieteten Rechenzentren im dritten Quartal 2026, geschätzt von Synergy. Google lag ein Jahr davor noch bei 13 Prozent.",
+    "werte": [
+     [
+      "Amazon",
+      26
+     ],
+     [
+      "Microsoft",
+      19
+     ],
+     [
+      "Google",
+      16
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=320193&type=10-Q"
+    },
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=789019&type=10-Q"
+    },
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044&type=10-Q"
+    },
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724&type=10-Q"
+    },
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801&type=10-Q"
+    },
+    {
+     "name": "AktienCheck, KGV-Vergleich vom 25. Dezember",
+     "url": "https://aktiencheck.de/artikel/us-tech-vs-dax-aktien-kgv-vergleich-2027"
+    },
+    {
+     "name": "Shattered, Marktanteile nach Synergy (Englisch)",
+     "url": "https://shattered.io/aws-falls-28-percent-google-cloud-record-15-2026/"
     }
    ]
   }
@@ -655,6 +957,2687 @@
      "url": "https://stocktwits.com/news-articles/markets/equity/amd-stock-michael-burry-wont-touch-nvidia-headline-trade/cNGu40nR97l"
     }
    ]
+  },
+  "a-apple": {
+   "paar": "speicher",
+   "vergleich": "tech-riesen",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        102.5
+       ],
+       [
+        "Dez 25",
+        143.8
+       ],
+       [
+        "Mär 26",
+        111.2
+       ],
+       [
+        "Jun 26",
+        109.4
+       ],
+       [
+        "Sep 26",
+        114.5
+       ],
+       [
+        "Dez 26",
+        156.4,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Das Weihnachtsquartal bis Dezember ist immer das stärkste, deshalb vergleicht man mit demselben Quartal im Vorjahr. Zuletzt waren es 12 Prozent mehr. Das iPhone brachte 57,6 Milliarden, die Dienste wie App Store und Cloud 31,6."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        27.5
+       ],
+       [
+        "Dez 25",
+        42.1
+       ],
+       [
+        "Mär 26",
+        29.6
+       ],
+       [
+        "Jun 26",
+        29.8
+       ],
+       [
+        "Sep 26",
+        30.7
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Der Gewinn wuchs zuletzt etwa so schnell wie der Umsatz. Apple gibt für KI-Rechenzentren viel weniger aus als Microsoft oder Alphabet."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (Bruttomarge)",
+      "werte": [
+       [
+        "Sep 25",
+        47
+       ],
+       [
+        "Dez 25",
+        48
+       ],
+       [
+        "Mär 26",
+        49
+       ],
+       [
+        "Jun 26",
+        50
+       ],
+       [
+        "Sep 26",
+        48
+       ]
+      ],
+      "satz": "Die Bruttomarge zeigt, was nach den Kosten der Herstellung übrig bleibt. Für das Weihnachtsquartal rechnet Apple mit 45 bis 46 Prozent. Gründe sind teurerer Speicher und die Kosten für die neue Siri."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2025",
+        416.2
+       ],
+       [
+        "2026",
+        478.8
+       ],
+       [
+        "2027",
+        528.3,
+        "markt"
+       ],
+       [
+        "2028",
+        571.0,
+        "markt"
+       ]
+      ],
+      "satz": "Das Geschäftsjahr von Apple endet im September. Das Jahr 2026 brachte 15 Prozent mehr Umsatz. Die gestreiften Jahre sind Schätzungen des Marktes von Mitte November."
+     }
+    ]
+   },
+   "ausblick": {
+    "zuletzt": {
+     "erwartet": 113.4,
+     "gemeldet": 114.5
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "+7 bis +10 %",
+     "firmaHinweis": "Wachstum zum Vorjahr, damals 143,8",
+     "markt": "156,4",
+     "marktHinweis": "Stand Mitte November"
+    },
+    "satz": "Die Latte liegt bei Wachstum von rund 9 Prozent. Das ist weniger als zuletzt, aber Apple sagt, dass es nicht genug Geräte liefern kann. Für den Kurs zählt, ob die Zahlen besser oder schlechter sind als erwartet.",
+    "fragen": [
+     [
+      "Wie gut verkauft sich das iPhone Duo?",
+      "Das erste faltbare iPhone kam erst nach dem letzten Quartal. Es ist bisher schwer zu bekommen."
+     ],
+     [
+      "Wie viel bleibt von jedem Verkauf?",
+      "Speicherchips sind viel teurer geworden. Apple rechnet deshalb mit einer kleineren Marge."
+     ],
+     [
+      "Was macht China?",
+      "Dort lag der Umsatz zuletzt unter den Erwartungen."
+     ]
+    ],
+    "andere": "Verkauft Apple viele Geräte, bekommen TSMC und Broadcom mehr Aufträge für Chips. Für Samsung und Xiaomi ist ein starkes iPhone eher harte Konkurrenz."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Ein stabiles Geschäft",
+      "Apple nahm im letzten Jahr nach allen Ausgaben rund 136 Milliarden Dollar ein. Wer zuversichtlich ist, sieht darin Sicherheit, gerade wenn die Stimmung bei KI kippt."
+     ],
+     [
+      "Handys verlieren, Apple kaum",
+      "Der Handymarkt schrumpfte im dritten Quartal um 22 Prozent, Apple nur um 4. Der Marktanteil stieg auf 22 Prozent."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Sehr viel ist schon eingerechnet",
+      "Der Kurs liegt beim 36-Fachen des erwarteten Gewinns. Microsoft und Alphabet liegen bei rund 20. Schon kleine Enttäuschungen können dann stark wirken."
+     ],
+     [
+      "Einmalige Hilfe fällt weg",
+      "Zuletzt halfen zurückgezahlte Zölle beim Gewinn. Das dürfte sich so nicht wiederholen."
+     ]
+    ],
+    "privat": "Kunden der US-Bank Schwab haben im November mehr Apple-Aktien verkauft als gekauft. Beim britischen Anbieter Freetrade lag Apple bei den Käufen auf Platz 10. Der Kurs war bis kurz vor Weihnachten im Jahr rund 25 Prozent gestiegen. Einige haben also wohl Gewinne mitgenommen.",
+    "privatHinweis": "Das zeigt nur die Kunden dieser Anbieter und nur einen Monat. Wie es weitergeht, zeigt es nicht."
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=320193&type=10-Q"
+    },
+    {
+     "name": "Constellation Research zu Apple (Englisch)",
+     "url": "https://www.constellationr.com/insights/news/apple-q4-better-expected-all-eyes-iphone-duo-rollout"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/AAPL/analysis"
+    },
+    {
+     "name": "AktienCheck zu Apple (Englisch)",
+     "url": "https://aktiencheck.de/en/artikel/apple-aktienanalyse-iphone-duo-bewertung-konsens-21-12-2026"
+    },
+    {
+     "name": "TelecomLead, Handys im 3. Quartal nach IDC (Englisch)",
+     "url": "https://telecomlead.com/smart-phone/global-smartphone-shipments-fall-22-in-q3-2026-as-samsung-and-apple-capture-45-share-128195"
+    },
+    {
+     "name": "24/7 Wall St., das Jahr der großen sieben (Englisch)",
+     "url": "https://247wallst.com/investing/2026/12/21/only-these-3-magnificent-7-stocks-are-up-in-2026/"
+    },
+    {
+     "name": "Schwab, was Privatkunden im November taten (Englisch)",
+     "url": "https://pressroom.aboutschwab.com/news-details/2026/Schwab-Trading-Activity-Index-STAX-Score-Declines-Sharply-in-November-Amid-Investor-Caution/default.aspx"
+    },
+    {
+     "name": "Freetrade, meistgekaufte Aktien im November (Englisch)",
+     "url": "https://freetrade.io/news/top-stocks-december"
+    }
+   ]
+  },
+  "a-microsoft": {
+   "paar": "ki-ausgaben",
+   "vergleich": "tech-riesen",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        77.7
+       ],
+       [
+        "Dez 25",
+        81.3
+       ],
+       [
+        "Mär 26",
+        82.9
+       ],
+       [
+        "Jun 26",
+        90.0
+       ],
+       [
+        "Sep 26",
+        92.3
+       ],
+       [
+        "Dez 26",
+        96.6,
+        "firma",
+        0.6
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt waren es 19 Prozent mehr als ein Jahr davor. Das meiste Wachstum kam von Azure, den gemieteten Rechenzentren. Sie wuchsen um 48 Prozent auf 33,2 Milliarden. Windows und Geräte verkauften sich schlechter."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        27.7
+       ],
+       [
+        "Dez 25",
+        38.5
+       ],
+       [
+        "Mär 26",
+        31.8
+       ],
+       [
+        "Jun 26",
+        35.8
+       ],
+       [
+        "Sep 26",
+        36.6
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Der hohe Wert im Dezember 2025 hat einen Sondergrund: Damals wurde der Anteil an der KI-Firma OpenAI neu bewertet. Ohne solche Sprünge steigt der Gewinn gleichmäßiger."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (Bruttomarge)",
+      "werte": [
+       [
+        "Sep 25",
+        69
+       ],
+       [
+        "Dez 25",
+        68
+       ],
+       [
+        "Mär 26",
+        68
+       ],
+       [
+        "Jun 26",
+        67
+       ],
+       [
+        "Sep 26",
+        68
+       ]
+      ],
+      "satz": "Die Bruttomarge zeigt, was nach den direkten Kosten übrig bleibt. Rechenzentren für KI kosten viel, deshalb sinkt sie langsam. Mit rund 68 Prozent ist sie immer noch hoch."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2025",
+        281.7
+       ],
+       [
+        "2026",
+        331.8
+       ],
+       [
+        "2027",
+        391.6,
+        "markt"
+       ],
+       [
+        "2028",
+        468.6,
+        "markt"
+       ]
+      ],
+      "satz": "Das Geschäftsjahr von Microsoft endet im Juni. Die gestreiften Jahre sind Schätzungen des Marktes von Ende Oktober, kurz vor den letzten Zahlen."
+     }
+    ]
+   },
+   "ausblick": {
+    "zuletzt": {
+     "erwartet": 90.7,
+     "gemeldet": 92.3
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "96,0 bis 97,1",
+     "markt": "95,6",
+     "marktHinweis": "Stand Oktober, vor der Ankündigung"
+    },
+    "satz": "Microsoft hat mehr angekündigt, als der Markt vorher erwartet hatte. Azure soll um 49 bis 50 Prozent wachsen. Damit liegt die Latte jetzt höher.",
+    "fragen": [
+     [
+      "Wächst Azure weiter so schnell?",
+      "Die Finanzchefin sagt, dass mehr Kunden Rechenleistung wollen, als Microsoft liefern kann."
+     ],
+     [
+      "Wie hoch steigen die Ausgaben?",
+      "Zuletzt gingen 45 Milliarden Dollar in Rechenzentren, wenn man gemietete mitzählt. Im laufenden Quartal sollen es über 50 sein."
+     ],
+     [
+      "Zahlen Firmen für Copilot?",
+      "Die Zahl der Nutzer wächst schnell. Wie viele bezahlen, hat Microsoft nicht gesagt."
+     ]
+    ],
+    "andere": "Gibt Microsoft viel für Rechenzentren aus, verdienen Nvidia, AMD und TSMC daran. Wächst Azure schneller als die Konkurrenz, kann das Amazon und Alphabet Kunden kosten. Beim letzten Mal wuchsen aber alle drei."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Es bleibt noch Geld übrig",
+      "Trotz der hohen Ausgaben nahm Microsoft zuletzt 18,6 Milliarden Dollar mehr ein, als es ausgab. Bei Alphabet und Meta war es ein Minus."
+     ],
+     [
+      "KI steckt in Programmen, die Firmen schon nutzen",
+      "Wer zuversichtlich ist, sagt: Office und Azure sind in vielen Firmen gesetzt. Neue KI-Funktionen lassen sich dort leichter verkaufen."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Die Ausgaben wachsen schneller als das, was übrig bleibt",
+      "Das freie Geld sank zuletzt um 27 Prozent. Wer skeptisch ist, fragt, wann sich die Rechenzentren rechnen."
+     ],
+     [
+      "Viel hängt an wenigen KI-Kunden",
+      "Mitte Dezember fiel die Aktie auch aus Sorge um die Ausgaben für KI und um OpenAI."
+     ]
+    ],
+    "privat": "Private Anleger sind sich nicht einig. Kunden der US-Bank Schwab haben im November mehr Microsoft-Aktien verkauft als gekauft. Beim britischen Anbieter Freetrade war Microsoft dagegen die Nummer vier bei den Käufen.",
+    "privatHinweis": "Das zeigt nur die Kunden dieser Anbieter und nur einen Monat. Wie es weitergeht, zeigt es nicht."
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=789019&type=10-Q"
+    },
+    {
+     "name": "SiliconAngle zu Microsoft (Englisch)",
+     "url": "https://siliconangle.com/2026/10/28/microsofts-stock-rises-on-solid-earnings-and-revenue-beat-with-azure-growing-48/"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/MSFT/analysis"
+    },
+    {
+     "name": "FX Leaders, Stärken und Sorgen im Dezember (Englisch)",
+     "url": "https://www.fxleaders.com/news/2026/12/23/microsoft-msft-extends-four-day-rally-to-459-as-ai-spending-debate-intensifies/"
+    },
+    {
+     "name": "Capital Brief zu OpenAI im Gewinn (Englisch)",
+     "url": "https://www.capitalbrief.com/briefing/microsoft-profit-jumps-as-openai-lifts-earnings-shares-fall-on-ai-spend-05e4111c-e048-4d72-a6f3-787dc2e535c3/"
+    },
+    {
+     "name": "24/7 Wall St., das Jahr der großen sieben (Englisch)",
+     "url": "https://247wallst.com/investing/2026/12/21/only-these-3-magnificent-7-stocks-are-up-in-2026/"
+    },
+    {
+     "name": "Schwab, was Privatkunden im November taten (Englisch)",
+     "url": "https://pressroom.aboutschwab.com/news-details/2026/Schwab-Trading-Activity-Index-STAX-Score-Declines-Sharply-in-November-Amid-Investor-Caution/default.aspx"
+    },
+    {
+     "name": "Freetrade, meistgekaufte Aktien im November (Englisch)",
+     "url": "https://freetrade.io/news/top-stocks-december"
+    }
+   ]
+  },
+  "a-alphabet": {
+   "paar": "ki-ausgaben",
+   "vergleich": "tech-riesen",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        102.3
+       ],
+       [
+        "Dez 25",
+        113.8
+       ],
+       [
+        "Mär 26",
+        109.9
+       ],
+       [
+        "Jun 26",
+        119.8
+       ],
+       [
+        "Sep 26",
+        127.6
+       ],
+       [
+        "Dez 26",
+        142.7,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt waren es 25 Prozent mehr als ein Jahr davor. Die Suche brachte 63,4 Milliarden und wuchs um 12 Prozent. Die Cloud, also gemietete Rechenzentren, hat sich auf 30,7 Milliarden verdoppelt."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        35.0
+       ],
+       [
+        "Dez 25",
+        34.5
+       ],
+       [
+        "Mär 26",
+        62.6
+       ],
+       [
+        "Jun 26",
+        112.2
+       ],
+       [
+        "Sep 26",
+        26.5
+       ]
+      ],
+      "satz": "Hier ist Vorsicht nötig: Alphabet gehören Teile von SpaceX und Anthropic. Als deren Wert stieg, kamen im Frühjahr rund 98 Milliarden Dollar dazu, nur auf dem Papier. Im Herbst fiel der Wert, das kostete 8,7 Milliarden."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (operative Marge)",
+      "werte": [
+       [
+        "Sep 25",
+        31
+       ],
+       [
+        "Dez 25",
+        32
+       ],
+       [
+        "Mär 26",
+        36
+       ],
+       [
+        "Jun 26",
+        34
+       ],
+       [
+        "Sep 26",
+        32
+       ]
+      ],
+      "satz": "Die operative Marge zeigt, was vom normalen Geschäft übrig bleibt, ohne die Beteiligungen. Sie liegt recht stabil bei rund einem Drittel. Das sagt hier mehr als der Gewinn."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2024",
+        350.0
+       ],
+       [
+        "2025",
+        402.8
+       ],
+       [
+        "2026",
+        500.1,
+        "markt"
+       ],
+       [
+        "2027",
+        626.8,
+        "markt"
+       ]
+      ],
+      "satz": "Die gestreiften Jahre sind Schätzungen des Marktes von Ende Oktober, kurz vor den letzten Zahlen."
+     }
+    ]
+   },
+   "ausblick": {
+    "zuletzt": {
+     "erwartet": 127.9,
+     "gemeldet": 127.6
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "markt": "142,7",
+     "marktHinweis": "Stand Ende Oktober, vor den letzten Zahlen"
+    },
+    "satz": "Alphabet nennt keine Prognose für den Umsatz. Zuletzt lag er ganz knapp unter der Erwartung, und die Aktie verlor an einem Tag 12,6 Prozent. Das zeigt, wie hoch die Latte lag.",
+    "fragen": [
+     [
+      "Wächst die Suche wieder schneller?",
+      "Sie wuchs zuletzt um 12 Prozent, der Markt hatte mehr erwartet. Viele fragen, ob KI-Antworten weniger Werbung bringen."
+     ],
+     [
+      "Wie lange fließt mehr Geld ab als herein?",
+      "Zuletzt waren es 9,1 Milliarden Dollar Minus. Darin steckt auch eine alte Strafe der EU von 5,2 Milliarden."
+     ],
+     [
+      "Wie viel wird 2027 gebaut?",
+      "Für 2026 sind 195 bis 205 Milliarden Dollar geplant. 2027 soll es deutlich mehr sein, eine Zahl fehlt noch."
+     ]
+    ],
+    "andere": "Google entwickelt eigene KI-Chips zusammen mit Broadcom. Wächst die Cloud, bekommt Broadcom mehr Aufträge. Schwache Werbung bei Google kann ein Hinweis für Meta sein, muss es aber nicht: Meta wuchs im selben Quartal schneller."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Die Cloud wächst schneller als bei allen anderen Großen",
+      "Sie wuchs um 103 Prozent. Dazu gibt es feste Aufträge über 561 Milliarden Dollar, gut die Hälfte davon für die nächsten zwei Jahre."
+     ],
+     [
+      "Eigene Chips",
+      "Wer zuversichtlich ist, sagt: Alphabet muss weniger teure Chips von Nvidia einkaufen als andere."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Die Suche verdient das meiste Geld",
+      "Wächst sie langsamer, fehlt das Geld für den Ausbau. Genau das hat im Oktober viele erschreckt."
+     ],
+     [
+      "Der Gewinn ist schwer zu lesen",
+      "Beteiligungen lassen ihn stark schwanken. Wer nur auf den Gewinn je Aktie schaut, kann sich täuschen."
+     ]
+    ],
+    "privat": "Nach dem Rückgang haben viele zugegriffen. Im November kauften Kunden der US-Bank Schwab mehr Alphabet-Aktien, als sie verkauften. Beim britischen Anbieter Freetrade lag Alphabet bei den Käufen auf Platz zwei hinter Nvidia.",
+    "privatHinweis": "Das zeigt nur die Kunden dieser Anbieter und nur einen Monat. Wie es weitergeht, zeigt es nicht."
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044&type=10-Q"
+    },
+    {
+     "name": "Kaohoon zu Alphabet (Englisch)",
+     "url": "https://www.kaohooninternational.com/markets/593457"
+    },
+    {
+     "name": "Neoteo zu Alphabet (Englisch)",
+     "url": "https://www.neoteo.com/en/alphabets-q3-2026-results-search-and-cloud-grow-free-cash-flow-is-negative"
+    },
+    {
+     "name": "TheStreet, Gewinne aus Beteiligungen (Englisch)",
+     "url": "https://www.thestreet.com/markets/big-tech-blowout-profits-hide-paper-gains-amazon-microsoft-meta-openai-anthropic-spacex"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/GOOGL/analysis"
+    },
+    {
+     "name": "Schlusskurse vom 29. Oktober (Englisch)",
+     "url": "https://portfolio-terminal.com/markets/stock-market-close/october-29-2026"
+    },
+    {
+     "name": "Schwab, was Privatkunden im November taten (Englisch)",
+     "url": "https://pressroom.aboutschwab.com/news-details/2026/Schwab-Trading-Activity-Index-STAX-Score-Declines-Sharply-in-November-Amid-Investor-Caution/default.aspx"
+    },
+    {
+     "name": "Freetrade, meistgekaufte Aktien im November (Englisch)",
+     "url": "https://freetrade.io/news/top-stocks-december"
+    }
+   ]
+  },
+  "a-amazon": {
+   "paar": "ki-ausgaben",
+   "vergleich": "tech-riesen",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        180.2
+       ],
+       [
+        "Dez 25",
+        213.4
+       ],
+       [
+        "Mär 26",
+        181.5
+       ],
+       [
+        "Jun 26",
+        200.6
+       ],
+       [
+        "Sep 26",
+        201.9
+       ],
+       [
+        "Dez 26",
+        243.5,
+        "firma",
+        3.5
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt waren es 12 Prozent mehr als ein Jahr davor. Das Weihnachtsquartal bis Dezember ist immer das stärkste. Die Rechenzentren von AWS brachten 46 Milliarden und wuchsen um 39 Prozent."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        21.2
+       ],
+       [
+        "Dez 25",
+        21.2
+       ],
+       [
+        "Mär 26",
+        30.3
+       ],
+       [
+        "Jun 26",
+        62.6
+       ],
+       [
+        "Sep 26",
+        20.7
+       ]
+      ],
+      "satz": "Der Sprung im Juni kam kaum aus dem Geschäft: Amazon gehört ein Teil der KI-Firma Anthropic, und deren Wert war stark gestiegen. Ohne diesen Effekt wären es rund 20,8 Milliarden gewesen."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (operative Marge)",
+      "werte": [
+       [
+        "Sep 25",
+        10
+       ],
+       [
+        "Dez 25",
+        12
+       ],
+       [
+        "Mär 26",
+        13
+       ],
+       [
+        "Jun 26",
+        14
+       ],
+       [
+        "Sep 26",
+        14
+       ]
+      ],
+      "satz": "Die operative Marge zeigt, was vom normalen Geschäft übrig bleibt. Beim Verkauf von Waren ist das wenig. Fast zwei Drittel davon kommen aus den Rechenzentren von AWS, obwohl sie nur ein Viertel des Umsatzes bringen."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2024",
+        638.0
+       ],
+       [
+        "2025",
+        716.9
+       ],
+       [
+        "2026",
+        828.7,
+        "markt"
+       ],
+       [
+        "2027",
+        950.0,
+        "markt"
+       ]
+      ],
+      "satz": "Die gestreiften Jahre sind Schätzungen des Marktes von Ende Oktober, kurz vor den letzten Zahlen."
+     }
+    ]
+   },
+   "ausblick": {
+    "zuletzt": {
+     "erwartet": 202.3,
+     "gemeldet": 201.9
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "240 bis 247",
+     "markt": "244,4",
+     "marktHinweis": "Stand Oktober, vor der Ankündigung"
+    },
+    "satz": "Die Mitte der eigenen Prognose liegt etwas unter dem, was der Markt vorher erwartet hatte. Deshalb half das starke Wachstum bei AWS dem Kurs zuerst wenig.",
+    "fragen": [
+     [
+      "Wie lief das Weihnachtsgeschäft?",
+      "Es ist das wichtigste Quartal für den Handel."
+     ],
+     [
+      "Wächst AWS weiter um fast 40 Prozent?",
+      "So schnell wuchs es seit fast fünf Jahren nicht mehr."
+     ],
+     [
+      "Wann kommt das Geld zurück?",
+      "Für 2026 plant Amazon rund 220 Milliarden Dollar für den Ausbau. In den letzten zwölf Monaten flossen 42,4 Milliarden mehr ab als herein."
+     ]
+    ],
+    "andere": "Wächst AWS schnell, wollen viele Firmen KI nutzen. Das ist meist auch für Microsoft, Alphabet und Nvidia ein Zeichen. Ein starkes Weihnachtsgeschäft kann zeigen, dass die Leute in den USA noch gern einkaufen."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Nummer eins bei gemieteten Rechenzentren",
+      "AWS hat rund 26 Prozent des Marktes und wächst wieder schneller. Dort verdient Amazon das meiste Geld."
+     ],
+     [
+      "Der Handel wächst nebenbei mit",
+      "Wer zuversichtlich ist, sieht in Werbung und schnellerer Lieferung noch Platz für mehr Gewinn."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Rekord beim Abfluss",
+      "Noch vor einem Jahr blieben 14,7 Milliarden Dollar übrig, jetzt ist es ein großes Minus. Bringt der Ausbau weniger als gedacht, ist das Geld trotzdem weg."
+     ],
+     [
+      "Der Vorsprung schmilzt",
+      "Google und Microsoft wachsen in der Cloud schneller als Amazon."
+     ]
+    ],
+    "privat": "Private Anleger sind sich nicht einig. Kunden der US-Bank Schwab haben im November mehr Amazon-Aktien verkauft als gekauft. Beim britischen Anbieter Freetrade lag Amazon bei den Käufen auf Platz drei.",
+    "privatHinweis": "Das zeigt nur die Kunden dieser Anbieter und nur einen Monat. Wie es weitergeht, zeigt es nicht."
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724&type=10-Q"
+    },
+    {
+     "name": "Constellation Research zu Amazon (Englisch)",
+     "url": "https://www.constellationr.com/insights/news/aws-q3-revenue-growth-surges-39-capex-stings-amazons-cash-flow"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/AMZN/analysis"
+    },
+    {
+     "name": "TheStreet, Gewinne aus Beteiligungen (Englisch)",
+     "url": "https://www.thestreet.com/markets/big-tech-blowout-profits-hide-paper-gains-amazon-microsoft-meta-openai-anthropic-spacex"
+    },
+    {
+     "name": "Schlusskurse vom 30. Oktober (Englisch)",
+     "url": "https://portfolio-terminal.com/markets/stock-market-close/october-30-2026"
+    },
+    {
+     "name": "24/7 Wall St., das Jahr der großen sieben (Englisch)",
+     "url": "https://247wallst.com/investing/2026/12/21/only-these-3-magnificent-7-stocks-are-up-in-2026/"
+    },
+    {
+     "name": "Schwab, was Privatkunden im November taten (Englisch)",
+     "url": "https://pressroom.aboutschwab.com/news-details/2026/Schwab-Trading-Activity-Index-STAX-Score-Declines-Sharply-in-November-Amid-Investor-Caution/default.aspx"
+    },
+    {
+     "name": "Freetrade, meistgekaufte Aktien im November (Englisch)",
+     "url": "https://freetrade.io/news/top-stocks-december"
+    }
+   ]
+  },
+  "a-meta": {
+   "paar": "ki-ausgaben",
+   "vergleich": "tech-riesen",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        51.2
+       ],
+       [
+        "Dez 25",
+        59.9
+       ],
+       [
+        "Mär 26",
+        56.3
+       ],
+       [
+        "Jun 26",
+        60.8
+       ],
+       [
+        "Sep 26",
+        64.6
+       ],
+       [
+        "Dez 26",
+        74.5,
+        "firma",
+        1.5
+       ]
+      ],
+      "satz": "Umsatz ist hier fast nur Werbung auf Facebook, Instagram und WhatsApp. Zuletzt waren es 26 Prozent mehr als ein Jahr davor. Eine Anzeige kostete im Schnitt 14 Prozent mehr."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        2.7
+       ],
+       [
+        "Dez 25",
+        22.8
+       ],
+       [
+        "Mär 26",
+        26.8
+       ],
+       [
+        "Jun 26",
+        15.8
+       ],
+       [
+        "Sep 26",
+        9.9
+       ]
+      ],
+      "satz": "Zwei Werte fallen aus dem Rahmen. Im September 2025 kostete eine Steueränderung in den USA fast 16 Milliarden Dollar. Im September 2026 waren es 9,9 Milliarden für einen Rechtsstreit mit US-Bundesstaaten."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (operative Marge)",
+      "werte": [
+       [
+        "Sep 25",
+        40
+       ],
+       [
+        "Dez 25",
+        41
+       ],
+       [
+        "Mär 26",
+        41
+       ],
+       [
+        "Jun 26",
+        31
+       ],
+       [
+        "Sep 26",
+        20
+       ]
+      ],
+      "satz": "Die operative Marge zeigt, was vom normalen Geschäft übrig bleibt. Ohne den Rechtsstreit wären es zuletzt rund 35 Prozent gewesen. Auch dann ist sie gesunken, weil Meta sehr viel für KI ausgibt."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2024",
+        164.5
+       ],
+       [
+        "2025",
+        201.0
+       ],
+       [
+        "2026",
+        256.9,
+        "markt"
+       ],
+       [
+        "2027",
+        313.0,
+        "markt"
+       ]
+      ],
+      "satz": "Die gestreiften Jahre sind Schätzungen des Marktes vom 21. November."
+     }
+    ]
+   },
+   "ausblick": {
+    "zuletzt": {
+     "erwartet": 63.3,
+     "gemeldet": 64.6
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "73 bis 76",
+     "markt": "75,1",
+     "marktHinweis": "Stand 21. November"
+    },
+    "satz": "Der Markt erwartet etwas mehr als die Mitte der eigenen Prognose. Für das Jahr 2027 hat Meta noch keine Zahl zum Umsatz genannt.",
+    "fragen": [
+     [
+      "Wie viel gibt Meta 2027 aus?",
+      "Für 2026 sind 135 bis 145 Milliarden Dollar für den Ausbau geplant. Viele rechnen 2027 mit deutlich mehr."
+     ],
+     [
+      "Kommt der KI-Helfer Muse an?",
+      "In den ersten sechs Wochen sollen ihn mehr als 10 Millionen Menschen genutzt haben."
+     ],
+     [
+      "Gibt es weitere Urteile?",
+      "Es laufen weitere Verfahren zum Schutz von Jugendlichen."
+     ]
+    ],
+    "andere": "Bestellt Meta viele Chips, hilft das Nvidia, AMD und Broadcom. Wächst die Werbung bei Meta schneller als bei Google, kann das heißen, dass Firmen ihr Werbegeld verschieben."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Die Werbung wächst schneller als bei Google",
+      "Wer zuversichtlich ist, sagt: Die KI von Meta macht Anzeigen treffender. Dafür zahlen Kunden mehr."
+     ],
+     [
+      "Ohne den Rechtsstreit sah es anders aus",
+      "Der operative Gewinn wäre dann um 11 Prozent gestiegen statt zu fallen."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Kein eigenes Geschäft mit Rechenzentren",
+      "Andere vermieten ihre Rechenleistung. Bei Meta muss sich alles über Werbung und neue Angebote lohnen. Zuletzt flossen 2,1 Milliarden Dollar mehr ab als herein."
+     ],
+     [
+      "Teure Verfahren",
+      "Vergleiche zum Schutz von Jugendlichen haben schon über 18 Milliarden Dollar gekostet. Weitere Verfahren stehen an."
+     ]
+    ],
+    "privat": "Kunden der US-Bank Schwab haben im November mehr Meta-Aktien verkauft als gekauft. Beim britischen Anbieter Freetrade lag Meta bei den Käufen auf Platz sieben. Im Dezember stieg der Kurs dann kräftig.",
+    "privatHinweis": "Das zeigt nur die Kunden dieser Anbieter und nur einen Monat. Wie es weitergeht, zeigt es nicht."
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801&type=10-Q"
+    },
+    {
+     "name": "investingLive zu Meta (Englisch)",
+     "url": "https://investinglive.com/stocks/meta-q3-beats-on-revenue-and-eps-as-9-9b-legal-charge-lifts-full-year-expense-outlook/"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/META/analysis"
+    },
+    {
+     "name": "24/7 Wall St. zu Meta (Englisch)",
+     "url": "https://247wallst.com/investing/2026/12/17/meta-has-55-buy-ratings-and-just-one-sell-and-its-up-10-in-a-month-heres-what-wall-street-expects/"
+    },
+    {
+     "name": "BothCases, Stärken und Schwächen (Englisch)",
+     "url": "https://bothcases.com/examples/META"
+    },
+    {
+     "name": "Variety zur Steuer 2025 (Englisch)",
+     "url": "https://variety.com/2025/digital/news/meta-q3-2025-earnings-tax-charge-trump-one-big-beautiful-bill-1236564932/"
+    },
+    {
+     "name": "Schwab, was Privatkunden im November taten (Englisch)",
+     "url": "https://pressroom.aboutschwab.com/news-details/2026/Schwab-Trading-Activity-Index-STAX-Score-Declines-Sharply-in-November-Amid-Investor-Caution/default.aspx"
+    },
+    {
+     "name": "Freetrade, meistgekaufte Aktien im November (Englisch)",
+     "url": "https://freetrade.io/news/top-stocks-december"
+    }
+   ]
+  },
+  "a-broadcom": {
+   "paar": "nvidia-amd",
+   "vergleich": "ki-chips",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Okt 25",
+        18.0
+       ],
+       [
+        "Jan 26",
+        19.3
+       ],
+       [
+        "Apr 26",
+        22.2
+       ],
+       [
+        "Jul 26",
+        29.6
+       ],
+       [
+        "Okt 26",
+        35.4
+       ],
+       [
+        "Jan 27",
+        38.7,
+        "firma"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt war es fast doppelt so viel wie ein Jahr davor. 22,3 Milliarden kamen von Chips für KI. Der Rest sind andere Chips und Programme für Firmen."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Okt 25",
+        8.5
+       ],
+       [
+        "Jan 26",
+        7.3
+       ],
+       [
+        "Apr 26",
+        9.3
+       ],
+       [
+        "Jul 26",
+        13.1
+       ],
+       [
+        "Okt 26",
+        15.7
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt waren es 85 Prozent mehr als ein Jahr davor. Der Umsatz wuchs noch etwas schneller."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (Bruttomarge)",
+      "werte": [
+       [
+        "Okt 25",
+        68
+       ],
+       [
+        "Jan 26",
+        68
+       ],
+       [
+        "Apr 26",
+        69
+       ],
+       [
+        "Jul 26",
+        69
+       ],
+       [
+        "Okt 26",
+        68
+       ]
+      ],
+      "satz": "Die Bruttomarge zeigt, was nach den Kosten der Herstellung übrig bleibt. Zuletzt waren es 68 Prozent. Bei Nvidia sind es rund 75, bei AMD rund 54."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2025",
+        63.9
+       ],
+       [
+        "2026",
+        106.5
+       ],
+       [
+        "2027",
+        174.9,
+        "markt"
+       ]
+      ],
+      "satz": "Das Geschäftsjahr von Broadcom endet Anfang November. Das gestreifte Jahr ist eine Schätzung des Marktes vom 21. November, also vor den letzten Zahlen."
+     }
+    ]
+   },
+   "ausblick": {
+    "zuletzt": {
+     "erwartet": 34.9,
+     "gemeldet": 35.4
+    },
+    "naechstes": {
+     "quartal": "bis Januar 2027",
+     "firma": "rund 38,7",
+     "markt": "37,0",
+     "marktHinweis": "Stand 21. November, vor der Ankündigung"
+    },
+    "satz": "Broadcom hat mehr angekündigt, als der Markt vorher erwartet hatte. Für das ganze Geschäftsjahr rechnet es mit 125 Milliarden Dollar aus KI-Chips, vorher waren es 115.",
+    "fragen": [
+     [
+      "Bleiben die großen Kunden?",
+      "Google ist der größte. Dazu kommen Meta und Anthropic."
+     ],
+     [
+      "Gibt es genug Teile?",
+      "Broadcom sagt, dass die Nachfrage größer ist als das, was es liefern kann. Es hängt dabei an TSMC."
+     ],
+     [
+      "Wie hoch ist das Risiko bei gemieteten Rechnern?",
+      "Broadcom steht bei Kunden zum Teil dafür gerade, was die Geräte später noch wert sind."
+     ]
+    ],
+    "andere": "Broadcom baut Chips nach Maß für Google, Meta und andere. Jeder davon kann einen Chip von Nvidia oder AMD ersetzen. Gute Zahlen bei Broadcom sind deshalb nicht für alle Chipfirmen gleich gut. TSMC fertigt für alle."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Chips nach Maß sind gefragt",
+      "Wer zuversichtlich ist, sagt: Die größten Kunden wollen nicht nur von Nvidia abhängen und lassen eigene Chips bauen. Broadcom ist dafür die erste Adresse."
+     ],
+     [
+      "Starker Ausblick",
+      "Der Umsatz soll sich im laufenden Quartal noch einmal verdoppeln."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Wenige Kunden bringen viel Geld",
+      "Die fünf größten Endkunden stehen für rund 55 Prozent des Umsatzes. Kürzt einer davon, spürt Broadcom das sofort."
+     ],
+     [
+      "Alles hängt am Ausbau der Rechenzentren",
+      "Sparen die großen Tech-Firmen, trifft das Broadcom direkt. Die Aktie lag vor den Zahlen im Dezember rund ein Drittel unter ihrem Hoch vom Juni."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Broadcom bei der SEC (Englisch)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+    },
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1730168&type=10-Q"
+    },
+    {
+     "name": "Constellation Research zu Broadcom (Englisch)",
+     "url": "https://www.constellationr.com/insights/news/broadcom-q4-shines-chip-revenue-surges-254"
+    },
+    {
+     "name": "Cestrian Capital, Stärken und Schwächen (Englisch)",
+     "url": "https://seekingalpha.com/instablog/40844025-cestrian-capital-research/6371386-broadcom-avgo-q4-earnings-ai-revenue-up-245-percent-a-125bn-ai-target-yet-the-stock-fell-with"
+    },
+    {
+     "name": "Morningstar zu Broadcom (Englisch)",
+     "url": "https://www.morningstar.com/stocks/broadcom-earnings-review-strong-ai-chip-growth-drives-2027-guidance-higher"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/AVGO/analysis"
+    }
+   ]
+  },
+  "a-intel": {
+   "paar": "speicher",
+   "vergleich": "ki-chips",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        13.7
+       ],
+       [
+        "Dez 25",
+        13.7
+       ],
+       [
+        "Mär 26",
+        13.6
+       ],
+       [
+        "Jun 26",
+        16.1
+       ],
+       [
+        "Sep 26",
+        16.5
+       ],
+       [
+        "Dez 26",
+        15.5,
+        "firma",
+        0.5
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt waren es 21 Prozent mehr als ein Jahr davor. Chips für Rechenzentren wuchsen um 78 Prozent auf 7,3 Milliarden. Chips für PCs gingen um 5 Prozent zurück."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        4.1
+       ],
+       [
+        "Dez 25",
+        -0.6
+       ],
+       [
+        "Mär 26",
+        -3.7
+       ],
+       [
+        "Jun 26",
+        -11.0
+       ],
+       [
+        "Sep 26",
+        3.3
+       ]
+      ],
+      "satz": "Die großen Verluste sind zum Teil ein Rechenspiel: Dem Staat stehen noch Aktien von Intel zu. Steigt der Kurs, muss Intel das als Verlust buchen, ohne dass Geld fließt. Im Juni waren das 12,5 Milliarden Dollar."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (Bruttomarge)",
+      "werte": [
+       [
+        "Sep 25",
+        38
+       ],
+       [
+        "Dez 25",
+        36
+       ],
+       [
+        "Mär 26",
+        39
+       ],
+       [
+        "Jun 26",
+        40
+       ],
+       [
+        "Sep 26",
+        43
+       ]
+      ],
+      "satz": "Die Bruttomarge zeigt, was nach den Kosten der Herstellung übrig bleibt. Hier steht der Wert nach strengen Buchhaltungsregeln. Intel nennt meist einen etwas höheren und erwartet dort einen Rückgang von 44 auf rund 38 Prozent."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2024",
+        53.1
+       ],
+       [
+        "2025",
+        52.9
+       ],
+       [
+        "2026",
+        63.2,
+        "markt"
+       ],
+       [
+        "2027",
+        73.1,
+        "markt"
+       ]
+      ],
+      "satz": "Die gestreiften Jahre sind Schätzungen des Marktes von Ende Oktober. Danach hat Intel einen schwächeren Ausblick gegeben. Die Schätzungen dürften heute niedriger sein."
+     }
+    ]
+   },
+   "ausblick": {
+    "zuletzt": {
+     "erwartet": 16.5,
+     "gemeldet": 16.5
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "15 bis 16",
+     "markt": "17,1",
+     "marktHinweis": "Stand Ende Oktober, vor der Ankündigung"
+    },
+    "satz": "Intel hat deutlich weniger angekündigt, als der Markt erwartet hatte. Am Tag danach fiel die Aktie um 28,6 Prozent. Die guten Zahlen des letzten Quartals halfen nicht: An der Börse zählt vor allem, was kommt.",
+    "fragen": [
+     [
+      "Wie schwach wird der PC-Markt?",
+      "Intel rechnet 2026 mit 12 Prozent weniger verkauften PCs und 2027 noch einmal mit 10 Prozent weniger."
+     ],
+     [
+      "Kann Intel genug Chips für Rechenzentren liefern?",
+      "Dort ist die Nachfrage größer als das, was Intel bauen kann."
+     ],
+     [
+      "Kommen fremde Kunden in die Fabriken?",
+      "Intel will in den nächsten zwei Quartalen Namen nennen."
+     ]
+    ],
+    "andere": "Schwache PCs treffen auch AMD. Gewinnt Intel fremde Kunden für seine Fabriken, wäre das neue Konkurrenz für TSMC. Teurer Speicher, der Intel schadet, ist für Micron ein gutes Geschäft."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Rechenzentren laufen",
+      "Das Geschäft damit wuchs so schnell wie seit 15 Jahren nicht."
+     ],
+     [
+      "Eigene Fabriken in den USA",
+      "Viele Kunden wollen nicht nur von Taiwan abhängen. Wer zuversichtlich ist, sieht darin die Chance von Intel."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Die Fabriken kosten noch viel Geld",
+      "Die Sparte machte zuletzt 1,9 Milliarden Dollar Verlust. Auch 2027 erwartet Intel, dass mehr Geld abfließt als hereinkommt."
+     ],
+     [
+      "Zwei Sorgen zugleich",
+      "PCs werden teurer und verkaufen sich schlechter. Dazu fiel eine Fabrik in Israel nach einem Unfall länger aus."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=50863&type=10-Q"
+    },
+    {
+     "name": "24/7 Wall St. zu Intel (Englisch)",
+     "url": "https://247wallst.com/investing/2026/10/30/intel-plunges-25-as-weak-outlook-and-pc-slump-overshadow-earnings-beat-dell-tumbles-13-amd-sinks-10-nvidia-falls-3/"
+    },
+    {
+     "name": "Wccftech zu Intel (Englisch)",
+     "url": "https://wccftech.com/intel-q3-2026-earnings-data-center-nearly-matches-pc-business/"
+    },
+    {
+     "name": "XenoSpectrum zum Verlust im Juni (Englisch)",
+     "url": "https://xenospectrum.com/en/intel-escrowed-shares-earnings-loss/"
+    },
+    {
+     "name": "Intel, Mitteilung bei Finviz (Englisch)",
+     "url": "https://finviz.com/news/412059/intel-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Schlusskurse vom 30. Oktober (Englisch)",
+     "url": "https://portfolio-terminal.com/markets/stock-market-close/october-30-2026"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/INTC/analysis"
+    }
+   ]
+  },
+  "a-micron": {
+   "paar": "speicher",
+   "vergleich": "ki-chips",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Nov 25",
+        13.6
+       ],
+       [
+        "Feb 26",
+        23.9
+       ],
+       [
+        "Mai 26",
+        41.5
+       ],
+       [
+        "Aug 26",
+        54.2
+       ],
+       [
+        "Nov 26",
+        63.6
+       ],
+       [
+        "Mär 27",
+        68.0,
+        "firma",
+        1.5
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Vor einem Jahr waren es 13,6 Milliarden, jetzt 63,6. Speicher ist knapp und viel teurer geworden, weil Rechenzentren für KI so viel davon brauchen."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Nov 25",
+        5.2
+       ],
+       [
+        "Feb 26",
+        13.8
+       ],
+       [
+        "Mai 26",
+        28.2
+       ],
+       [
+        "Aug 26",
+        37.7
+       ],
+       [
+        "Nov 26",
+        47.2
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Steigen die Preise, wächst der Gewinn noch schneller als der Umsatz, denn die Fabriken kosten fast gleich viel. In die andere Richtung gilt das genauso."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (Bruttomarge)",
+      "werte": [
+       [
+        "Nov 25",
+        56
+       ],
+       [
+        "Feb 26",
+        74
+       ],
+       [
+        "Mai 26",
+        85
+       ],
+       [
+        "Aug 26",
+        87
+       ],
+       [
+        "Nov 26",
+        87
+       ]
+      ],
+      "satz": "Die Bruttomarge zeigt, was nach den Kosten der Herstellung übrig bleibt. Sie stieg in einem Jahr von 56 auf 87 Prozent. Das ist mehr als bei Nvidia und für einen Speicherhersteller sehr ungewöhnlich."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2025",
+        37.4
+       ],
+       [
+        "2026",
+        133.2
+       ]
+      ],
+      "satz": "Das Geschäftsjahr von Micron endet Anfang September. Der Umsatz hat sich 2026 mehr als verdreifacht. Eine geprüfte Schätzung für 2027 haben wir nicht."
+     }
+    ]
+   },
+   "ausblick": {
+    "zuletzt": {
+     "erwartet": 62.1,
+     "gemeldet": 63.6
+    },
+    "naechstes": {
+     "quartal": "bis Anfang März 2027",
+     "firma": "66,5 bis 69,5",
+     "markt": "67,6",
+     "marktHinweis": "kurz vor der Ankündigung"
+    },
+    "satz": "Micron hat etwas mehr angekündigt, als der Markt im Schnitt erwartet hatte. Einige hatten auf über 70 Milliarden gehofft. Nach Börsenschluss gab die Aktie deshalb nach.",
+    "fragen": [
+     [
+      "Bleibt Speicher knapp?",
+      "Micron erwartet das für 2027 und 2028. Der besondere Speicher für KI-Chips ist für 2027 ausverkauft."
+     ],
+     [
+      "Wie viel wird neu gebaut?",
+      "Im ersten Halbjahr fließen rund 24 Milliarden Dollar in Fabriken. Neue Fabriken können später die Preise drücken."
+     ],
+     [
+      "Wie schwach sind Handys und PCs?",
+      "Dort erwartet Micron deutlich weniger verkaufte Geräte."
+     ]
+    ],
+    "andere": "Teurer Speicher ist gut für Micron und schlecht für alle, die ihn einkaufen, etwa Apple, Xiaomi oder die Hersteller von PCs. Nvidia braucht den Speicher für seine KI-Chips."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Verträge bis 2031",
+      "Kunden sichern sich Speicher auf Jahre hinaus. Wer zuversichtlich ist, erwartet deshalb weniger starke Schwankungen als früher."
+     ],
+     [
+      "Viel Geld kommt herein",
+      "Micron will eigene Aktien für bis zu 36 Milliarden Dollar zurückkaufen."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Bisher folgte auf jeden Boom ein Rückgang",
+      "Speicher ist ein Geschäft mit starkem Auf und Ab. Fallen die Preise, schrumpft der Gewinn sehr schnell."
+     ],
+     [
+      "Selbst Rekorde reichen nicht immer",
+      "Der Kurs hat sich im Jahr 2026 fast verdreifacht. Dann muss jede Zahl noch besser sein als gedacht."
+     ]
+    ],
+    "privat": "Kunden der US-Bank Schwab haben im November mehr Micron-Aktien gekauft als verkauft. Auch bei deutschen Anbietern gehörte Micron 2026 zu den meistgehandelten Aktien.",
+    "privatHinweis": "Das zeigt nur die Kunden dieser Anbieter und nur einen Monat. Wie es weitergeht, zeigt es nicht."
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=723125&type=10-Q"
+    },
+    {
+     "name": "mlq.ai zu Micron (Englisch)",
+     "url": "https://mlq.ai/news/micron-q1-revenue-more-than-quadruples-to-6361b-as-net-income-hits-472b/"
+    },
+    {
+     "name": "BigGo Finance zu Micron (Englisch)",
+     "url": "https://finance.biggo.com/news/df76369d-0829-46b0-abbd-ad74d51f9acf"
+    },
+    {
+     "name": "AktienCheck, meistgehandelte Aktien 2026",
+     "url": "https://aktiencheck.de/artikel/meistgehandelte-aktien-2026-neobroker"
+    },
+    {
+     "name": "Schwab, was Privatkunden im November taten (Englisch)",
+     "url": "https://pressroom.aboutschwab.com/news-details/2026/Schwab-Trading-Activity-Index-STAX-Score-Declines-Sharply-in-November-Amid-Investor-Caution/default.aspx"
+    },
+    {
+     "name": "Freetrade, meistgekaufte Aktien im November (Englisch)",
+     "url": "https://freetrade.io/news/top-stocks-december"
+    }
+   ]
+  },
+  "a-tsmc": {
+   "paar": "nvidia-amd",
+   "vergleich": "ki-chips",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        33.1
+       ],
+       [
+        "Dez 25",
+        33.7
+       ],
+       [
+        "Mär 26",
+        35.9
+       ],
+       [
+        "Jun 26",
+        40.2
+       ],
+       [
+        "Sep 26",
+        46.7
+       ],
+       [
+        "Dez 26",
+        53.3,
+        "firma",
+        1.0
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt waren es 41 Prozent mehr als ein Jahr davor. Gut zwei Drittel kamen von Chips für Rechenzentren und andere sehr schnelle Rechner."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Taiwan-Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        452
+       ],
+       [
+        "Dez 25",
+        506
+       ],
+       [
+        "Mär 26",
+        572
+       ],
+       [
+        "Jun 26",
+        707
+       ],
+       [
+        "Sep 26",
+        763
+       ]
+      ],
+      "satz": "TSMC nennt den Gewinn in Taiwan-Dollar. 100 davon sind rund 3 US-Dollar. Der Gewinn wuchs in einem Jahr um 69 Prozent, also schneller als der Umsatz."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (Bruttomarge)",
+      "werte": [
+       [
+        "Sep 25",
+        60
+       ],
+       [
+        "Dez 25",
+        62
+       ],
+       [
+        "Mär 26",
+        66
+       ],
+       [
+        "Jun 26",
+        68
+       ],
+       [
+        "Sep 26",
+        66
+       ]
+      ],
+      "satz": "Die Bruttomarge zeigt, was nach den Kosten der Herstellung übrig bleibt. Für eine Firma mit so teuren Fabriken ist das sehr viel. Für das nächste Quartal rechnet TSMC mit 65 bis 67 Prozent."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2024",
+        90.1
+       ],
+       [
+        "2025",
+        122.4
+       ],
+       [
+        "2026",
+        176.3,
+        "firma"
+       ]
+      ],
+      "satz": "Für 2026 rechnet TSMC mit rund 44 Prozent mehr Umsatz. Daraus haben wir den gestreiften Wert berechnet."
+     }
+    ]
+   },
+   "ausblick": {
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "52,3 bis 54,3"
+    },
+    "satz": "TSMC rechnet mit einem weiteren deutlichen Plus. Weil fast alle KI-Chips aus diesen Fabriken kommen, gilt der Ausblick vielen als Zeichen für die ganze Branche. Eine geprüfte Schätzung des Marktes haben wir nicht.",
+    "fragen": [
+     [
+      "Wie viel wird 2027 gebaut?",
+      "2026 fließen 60 bis 64 Milliarden Dollar in neue Fabriken und Maschinen."
+     ],
+     [
+      "Wie läuft die neueste Technik?",
+      "Die kleinsten Chips brachten zuletzt schon 8 Prozent des Umsatzes mit fertigen Scheiben."
+     ],
+     [
+      "Bleibt es um Taiwan ruhig?",
+      "Die wichtigsten Fabriken stehen dort. China sieht die Insel als eigenes Gebiet."
+     ]
+    ],
+    "andere": "Baut TSMC mehr Fabriken, bekommt ASML Aufträge, denn die Maschinen dafür kommen von dort. Wächst TSMC, ist das oft auch ein Zeichen, dass Nvidia, AMD, Broadcom und Apple viele Chips bestellen."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Verdient mit, egal wer gewinnt",
+      "Nvidia, AMD, Broadcom und Apple lassen alle hier bauen. Wechselt ein Kunde vom einen zum anderen, bleibt der Auftrag oft bei TSMC."
+     ],
+     [
+      "Hohe Marge trotz hoher Ausgaben",
+      "Von 100 Dollar Umsatz bleiben nach allen laufenden Kosten rund 59 übrig."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Alles hängt an Taiwan",
+      "Ein Streit mit China könnte die Fabriken treffen. Neue Werke in anderen Ländern brauchen Jahre und sind teurer."
+     ],
+     [
+      "Der KI-Boom trägt das Wachstum",
+      "78 Prozent des Umsatzes kamen im Frühjahr von Kunden aus Nordamerika. Sparen die großen Tech-Firmen, spürt TSMC das."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "TSMC, Quartal bis September 2026 (Englisch)",
+     "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf"
+    },
+    {
+     "name": "TSMC, Bericht zum 2. Quartal 2026 (Englisch)",
+     "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/qr/phase4_reports/2026-07/bf09036349a253e83f78155099133806cad0320b/2Q26%20ManagementReport.pdf"
+    },
+    {
+     "name": "TSMC, Bericht zum Jahr 2025 (Englisch)",
+     "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-01/00fe50f72b38d74e6b9b066398f020f337cd4e9d/4Q25%20Management%20Report.pdf"
+    },
+    {
+     "name": "Ajay Kumar zum 3. Quartal (Englisch)",
+     "url": "https://www.ajayk.sh/blog/tsmc-q3-2026-earnings-ai-hpc-revenue/"
+    }
+   ]
   }
+ },
+ "achten": {
+  "a-nvidia": [
+   [
+    "Ausgaben der großen Kunden",
+    "Gutes Zeichen: Microsoft, Amazon, Alphabet und Meta planen mehr Geld für Rechenzentren ein.",
+    "Schlechtes Zeichen: Einer von ihnen kürzt oder verschiebt."
+   ],
+   [
+    "Marge",
+    "Gutes Zeichen: Von jedem Verkauf bleiben weiter rund drei Viertel übrig.",
+    "Schlechtes Zeichen: Die Marge sinkt mehrere Quartale hintereinander."
+   ],
+   [
+    "Eigene Chips der Kunden",
+    "Gutes Zeichen: Neue Chips von Nvidia sind lange im Voraus ausverkauft.",
+    "Schlechtes Zeichen: Große Kunden ersetzen sie durch eigene."
+   ]
+  ],
+  "a-amd": [
+   [
+    "Chips für KI",
+    "Gutes Zeichen: Neue große Kunden bestellen und die Auslieferung läuft nach Plan.",
+    "Schlechtes Zeichen: Kunden verschieben Bestellungen."
+   ],
+   [
+    "Das eigene Ziel für 2027",
+    "Gutes Zeichen: AMD bestätigt oder erhöht sein Ziel.",
+    "Schlechtes Zeichen: Das Ziel wird gesenkt."
+   ],
+   [
+    "Geschäft mit PCs",
+    "Gutes Zeichen: Es stabilisiert sich trotz teurem Speicher.",
+    "Schlechtes Zeichen: Es fällt stärker als erwartet."
+   ]
+  ],
+  "a-microsoft": [
+   [
+    "Wachstum von Azure",
+    "Gutes Zeichen: Es bleibt so hoch, wie die Firma ankündigt, oder höher.",
+    "Schlechtes Zeichen: Es wird langsamer, obwohl viel gebaut wurde."
+   ],
+   [
+    "Freies Geld",
+    "Gutes Zeichen: Nach allen Ausgaben bleibt genug übrig.",
+    "Schlechtes Zeichen: Es schrumpft weiter, weil Rechenzentren immer mehr kosten."
+   ],
+   [
+    "Bezahlte KI in Office",
+    "Gutes Zeichen: Firmen kaufen mehr Zugänge zu Copilot.",
+    "Schlechtes Zeichen: Viele probieren es aus, aber wenige bezahlen."
+   ]
+  ],
+  "a-amazon": [
+   [
+    "Wachstum von AWS",
+    "Gutes Zeichen: Die Rechenzentren wachsen schneller als im Quartal davor.",
+    "Schlechtes Zeichen: Google und Microsoft ziehen immer weiter davon."
+   ],
+   [
+    "Freies Geld",
+    "Gutes Zeichen: Der Abfluss wird kleiner.",
+    "Schlechtes Zeichen: Er wächst noch weiter."
+   ],
+   [
+    "Gewinn im Handel",
+    "Gutes Zeichen: Es bleibt etwas mehr von jedem Verkauf übrig.",
+    "Schlechtes Zeichen: Löhne, Zölle oder Lieferkosten fressen den Gewinn auf."
+   ]
+  ],
+  "a-apple": [
+   [
+    "iPhone im Weihnachtsquartal",
+    "Gutes Zeichen: Es wächst, auch in China.",
+    "Schlechtes Zeichen: Kunden warten länger, bevor sie ein neues Gerät kaufen."
+   ],
+   [
+    "Dienste",
+    "Gutes Zeichen: App Store, Cloud und Musik wachsen weiter, dort bleibt am meisten übrig.",
+    "Schlechtes Zeichen: Gerichte oder Behörden zwingen Apple, Gebühren zu senken."
+   ],
+   [
+    "Marge",
+    "Gutes Zeichen: Sie bleibt trotz teurem Speicher stabil.",
+    "Schlechtes Zeichen: Sie fällt unter die eigene Ankündigung."
+   ]
+  ],
+  "a-alphabet": [
+   [
+    "Wachstum der Suche",
+    "Gutes Zeichen: Sie wächst zweistellig, auch mit KI-Antworten.",
+    "Schlechtes Zeichen: Sie wird mehrere Quartale hintereinander langsamer."
+   ],
+   [
+    "Google Cloud",
+    "Gutes Zeichen: Umsatz und Aufträge steigen weiter stark.",
+    "Schlechtes Zeichen: Aufträge kommen, werden aber nicht zu Umsatz."
+   ],
+   [
+    "Freies Geld",
+    "Gutes Zeichen: Es kommt wieder mehr herein, als abfließt.",
+    "Schlechtes Zeichen: Das Minus wird größer."
+   ]
+  ],
+  "a-allianz": [
+   [
+    "Schaden-Kosten-Quote",
+    "Gutes Zeichen: Sie bleibt deutlich unter 100 Prozent. Dann verdient die Allianz an Versicherungen.",
+    "Schlechtes Zeichen: Sie nähert sich 100, etwa nach großen Unwettern."
+   ],
+   [
+    "Vermögensverwaltung",
+    "Gutes Zeichen: Kunden legen bei Pimco und Allianz Global Investors mehr Geld an.",
+    "Schlechtes Zeichen: Sie ziehen Geld ab."
+   ],
+   [
+    "Eigenes Ziel",
+    "Gutes Zeichen: Das Ziel für den Gewinn wird bestätigt oder erhöht.",
+    "Schlechtes Zeichen: Es wird gesenkt."
+   ]
+  ],
+  "a-tesla": [
+   [
+    "Ausgelieferte Autos",
+    "Gutes Zeichen: Die Zahl steigt, ohne dass Preise gesenkt werden.",
+    "Schlechtes Zeichen: Sie fällt oder steigt nur durch Rabatte."
+   ],
+   [
+    "Marge bei Autos",
+    "Gutes Zeichen: Es bleibt pro Auto mehr übrig.",
+    "Schlechtes Zeichen: Es bleibt immer weniger übrig."
+   ],
+   [
+    "Fahren ohne Fahrer",
+    "Gutes Zeichen: Behörden erlauben es in mehr Städten.",
+    "Schlechtes Zeichen: Termine werden wieder verschoben."
+   ]
+  ],
+  "a-novo": [
+   [
+    "Verkäufe von Wegovy und Ozempic",
+    "Gutes Zeichen: Die Menge steigt stärker, als die Preise fallen.",
+    "Schlechtes Zeichen: Eli Lilly gewinnt weiter Patienten hinzu."
+   ],
+   [
+    "Neue Mittel",
+    "Gutes Zeichen: Studien zu neuen Wirkstoffen gelingen.",
+    "Schlechtes Zeichen: Eine große Studie enttäuscht."
+   ],
+   [
+    "Preise in den USA",
+    "Gutes Zeichen: Es gibt Klarheit, was Kassen zahlen.",
+    "Schlechtes Zeichen: Der Staat drückt die Preise weiter."
+   ]
+  ],
+  "a-cocacola": [
+   [
+    "Verkaufte Menge",
+    "Gutes Zeichen: Die Leute trinken mehr, nicht nur teurer.",
+    "Schlechtes Zeichen: Der Umsatz steigt nur, weil die Preise steigen."
+   ],
+   [
+    "Eigene Prognose",
+    "Gutes Zeichen: Sie wird bestätigt oder erhöht.",
+    "Schlechtes Zeichen: Sie wird gesenkt."
+   ]
+  ],
+  "a-paypal": [
+   [
+    "Bezahlen mit dem PayPal-Knopf",
+    "Gutes Zeichen: Das Geschäft im Online-Handel wächst wieder schneller.",
+    "Schlechtes Zeichen: Apple Pay und andere nehmen weiter Kunden weg."
+   ],
+   [
+    "Gewinn je Zahlung",
+    "Gutes Zeichen: Von jeder Zahlung bleibt mehr hängen.",
+    "Schlechtes Zeichen: Es wird mehr bezahlt, aber weniger verdient."
+   ]
+  ],
+  "a-realty": [
+   [
+    "Vermietete Gebäude",
+    "Gutes Zeichen: Fast alle Gebäude bleiben vermietet.",
+    "Schlechtes Zeichen: Mehr Mieter ziehen aus oder können nicht zahlen."
+   ],
+   [
+    "Zinsen",
+    "Gutes Zeichen: Sinkende Zinsen machen neue Käufe leichter.",
+    "Schlechtes Zeichen: Steigende Zinsen machen Kredite teurer."
+   ]
+  ],
+  "a-sap": [
+   [
+    "Aufträge für die Cloud",
+    "Gutes Zeichen: Der Bestand wächst weiter um mehr als 20 Prozent.",
+    "Schlechtes Zeichen: Er wächst mehrere Quartale hintereinander langsamer."
+   ],
+   [
+    "Eigene Prognose",
+    "Gutes Zeichen: Sie wird erhöht.",
+    "Schlechtes Zeichen: Sie wird gesenkt, wie beim Gewinn im Juli."
+   ],
+   [
+    "KI als Hilfe oder Rivale",
+    "Gutes Zeichen: Kunden zahlen für KI-Funktionen von SAP.",
+    "Schlechtes Zeichen: Firmen ersetzen Programme durch günstigere KI-Lösungen."
+   ]
+  ],
+  "a-meta": [
+   [
+    "Wachstum der Werbung",
+    "Gutes Zeichen: Anzeigen bringen mehr ein und werden öfter gezeigt.",
+    "Schlechtes Zeichen: Das Wachstum wird langsamer."
+   ],
+   [
+    "Ausgaben für KI",
+    "Gutes Zeichen: Sie bleiben im angekündigten Rahmen.",
+    "Schlechtes Zeichen: Sie werden immer weiter erhöht, ohne dass klar ist, was sie bringen."
+   ],
+   [
+    "Gerichte",
+    "Gutes Zeichen: Verfahren zum Schutz von Jugendlichen enden ohne neue große Kosten.",
+    "Schlechtes Zeichen: Weitere hohe Strafen kommen dazu."
+   ]
+  ],
+  "a-basf": [
+   [
+    "Auslastung der Chemie",
+    "Gutes Zeichen: Kunden aus der Industrie bestellen wieder mehr.",
+    "Schlechtes Zeichen: Anlagen laufen auf Sparflamme."
+   ],
+   [
+    "Gaspreis",
+    "Gutes Zeichen: Er sinkt, das macht die Herstellung in Europa günstiger.",
+    "Schlechtes Zeichen: Er steigt stark."
+   ]
+  ],
+  "a-mercedes": [
+   [
+    "Verkäufe in China",
+    "Gutes Zeichen: Sie fallen nicht weiter.",
+    "Schlechtes Zeichen: Chinesische Marken nehmen weiter Kunden weg."
+   ],
+   [
+    "Marge bei Autos",
+    "Gutes Zeichen: Es bleibt von jedem Auto mehr übrig.",
+    "Schlechtes Zeichen: Rabatte und Zölle drücken sie."
+   ]
+  ],
+  "a-telekom": [
+   [
+    "Geschäft in den USA",
+    "Gutes Zeichen: T-Mobile US gewinnt weiter viele Kunden.",
+    "Schlechtes Zeichen: Konkurrenten locken sie mit Rabatten weg."
+   ],
+   [
+    "Eigene Prognose",
+    "Gutes Zeichen: Sie wird erhöht.",
+    "Schlechtes Zeichen: Sie wird gesenkt."
+   ]
+  ],
+  "a-asml": [
+   [
+    "Neue Aufträge",
+    "Gutes Zeichen: Chipfirmen bestellen mehr Maschinen.",
+    "Schlechtes Zeichen: Aufträge gehen zurück oder werden verschoben."
+   ],
+   [
+    "Verkauf nach China",
+    "Gutes Zeichen: Die Regeln bleiben, wie sie sind.",
+    "Schlechtes Zeichen: Die USA oder die Niederlande verbieten mehr."
+   ]
+  ],
+  "a-mcdonalds": [
+   [
+    "Umsatz je Restaurant",
+    "Gutes Zeichen: Er steigt, weil mehr Gäste kommen.",
+    "Schlechtes Zeichen: Er steigt nur wegen höherer Preise oder fällt."
+   ],
+   [
+    "Gäste mit wenig Geld",
+    "Gutes Zeichen: Günstige Menüs bringen sie zurück.",
+    "Schlechtes Zeichen: Sie essen öfter zu Hause."
+   ]
+  ],
+  "a-byd": [
+   [
+    "Verkäufe außerhalb von China",
+    "Gutes Zeichen: Sie wachsen weiter schnell, vor allem in Europa.",
+    "Schlechtes Zeichen: Neue Zölle bremsen sie."
+   ],
+   [
+    "Preise in China",
+    "Gutes Zeichen: Der Preiskampf wird schwächer.",
+    "Schlechtes Zeichen: Er geht weiter und frisst den Gewinn auf."
+   ]
+  ],
+  "a-lvmh": [
+   [
+    "Mode und Taschen",
+    "Gutes Zeichen: Das größte Geschäft wächst wieder.",
+    "Schlechtes Zeichen: Es schrumpft weiter."
+   ],
+   [
+    "Kunden aus China",
+    "Gutes Zeichen: Sie kaufen wieder mehr.",
+    "Schlechtes Zeichen: Sie sparen weiter bei Luxus."
+   ]
+  ],
+  "a-nike": [
+   [
+    "Verkäufe an Händler und online",
+    "Gutes Zeichen: Beides wächst, ohne große Rabatte.",
+    "Schlechtes Zeichen: Lager sind voll und Ware wird billig verkauft."
+   ],
+   [
+    "China",
+    "Gutes Zeichen: Das Geschäft dort erholt sich.",
+    "Schlechtes Zeichen: Es fällt weiter."
+   ]
+  ],
+  "a-rheinmetall": [
+   [
+    "Aus Aufträgen wird Umsatz",
+    "Gutes Zeichen: Bestellungen werden pünktlich ausgeliefert.",
+    "Schlechtes Zeichen: Große Projekte verzögern sich, wie zuletzt."
+   ],
+   [
+    "Eigene Prognose",
+    "Gutes Zeichen: Sie wird eingehalten.",
+    "Schlechtes Zeichen: Sie wird noch einmal gesenkt."
+   ],
+   [
+    "Freies Geld",
+    "Gutes Zeichen: Es kommt wieder mehr herein, als abfließt.",
+    "Schlechtes Zeichen: Anzahlungen kommen später als geplant."
+   ]
+  ],
+  "a-palantir": [
+   [
+    "Kunden aus der Wirtschaft in den USA",
+    "Gutes Zeichen: Dieses Geschäft wächst weiter sehr schnell.",
+    "Schlechtes Zeichen: Es wird deutlich langsamer."
+   ],
+   [
+    "Große neue Verträge",
+    "Gutes Zeichen: Behörden und Firmen unterschreiben mehr.",
+    "Schlechtes Zeichen: Verträge laufen aus oder werden kleiner."
+   ]
+  ],
+  "a-pepsi": [
+   [
+    "Verkaufte Menge",
+    "Gutes Zeichen: Bei Snacks und Getränken greifen wieder mehr Leute zu.",
+    "Schlechtes Zeichen: Kunden wechseln zu billigeren Marken."
+   ],
+   [
+    "Marge",
+    "Gutes Zeichen: Sparen im eigenen Haus hilft dem Gewinn.",
+    "Schlechtes Zeichen: Zutaten und Zölle werden teurer."
+   ]
+  ],
+  "a-munichre": [
+   [
+    "Große Schäden",
+    "Gutes Zeichen: Schwere Unwetter und Erdbeben bleiben selten.",
+    "Schlechtes Zeichen: Mehrere große Schäden kommen in einem Jahr zusammen."
+   ],
+   [
+    "Preise für neue Verträge",
+    "Gutes Zeichen: Sie bleiben stabil. Die wichtigste Runde ist im Januar.",
+    "Schlechtes Zeichen: Sie fallen, weil viele Anbieter um Kunden werben."
+   ]
+  ],
+  "a-xiaomi": [
+   [
+    "Preis für Speicherchips",
+    "Gutes Zeichen: Er sinkt, das macht Handys günstiger.",
+    "Schlechtes Zeichen: Er bleibt hoch und drückt Verkäufe und Gewinn."
+   ],
+   [
+    "Autos",
+    "Gutes Zeichen: Es werden mehr ausgeliefert und es bleibt etwas übrig.",
+    "Schlechtes Zeichen: Lieferungen stocken oder kosten Geld."
+   ]
+  ],
+  "a-pg": [
+   [
+    "Verkaufte Menge",
+    "Gutes Zeichen: Kunden kaufen mehr, obwohl es teurer wurde.",
+    "Schlechtes Zeichen: Sie wechseln zu Eigenmarken."
+   ],
+   [
+    "Kosten",
+    "Gutes Zeichen: Zutaten und Transport werden günstiger.",
+    "Schlechtes Zeichen: Zölle und Rohstoffe werden teurer."
+   ]
+  ],
+  "a-dhl": [
+   [
+    "Pakete aus aller Welt",
+    "Gutes Zeichen: Es werden wieder mehr verschickt.",
+    "Schlechtes Zeichen: Neue Zölle bremsen den Handel."
+   ],
+   [
+    "Sparprogramm",
+    "Gutes Zeichen: Es senkt die Kosten wie geplant.",
+    "Schlechtes Zeichen: Lohn und Treibstoff steigen schneller."
+   ]
+  ],
+  "a-bayer": [
+   [
+    "Glyphosat-Klagen in den USA",
+    "Gutes Zeichen: Gerichte oder ein Vergleich schaffen Klarheit.",
+    "Schlechtes Zeichen: Neue hohe Urteile kommen dazu."
+   ],
+   [
+    "Neue Medikamente",
+    "Gutes Zeichen: Sie ersetzen den Umsatz von Xarelto.",
+    "Schlechtes Zeichen: Studien scheitern."
+   ]
+  ],
+  "a-berkshire": [
+   [
+    "Kasse",
+    "Gutes Zeichen: Das viele Geld wird für etwas Neues genutzt.",
+    "Schlechtes Zeichen: Es findet sich lange nichts Passendes."
+   ],
+   [
+    "Versicherungen",
+    "Gutes Zeichen: Sie verdienen Geld und zahlen wenig für Schäden.",
+    "Schlechtes Zeichen: Große Schäden drücken den Gewinn."
+   ]
+  ],
+  "a-netflix": [
+   [
+    "Werbung",
+    "Gutes Zeichen: Das Abo mit Werbung bringt immer mehr ein.",
+    "Schlechtes Zeichen: Es wächst langsamer als versprochen."
+   ],
+   [
+    "Operative Marge",
+    "Gutes Zeichen: Es bleibt von jedem Euro mehr übrig.",
+    "Schlechtes Zeichen: Filme und Sport werden teurer als gedacht."
+   ]
+  ],
+  "a-biontech": [
+   [
+    "Studien zu Krebs",
+    "Gutes Zeichen: Große Studien gelingen. Daran hängt fast alles.",
+    "Schlechtes Zeichen: Ein wichtiger Wirkstoff enttäuscht."
+   ],
+   [
+    "Kasse",
+    "Gutes Zeichen: Das Geld reicht noch viele Jahre.",
+    "Schlechtes Zeichen: Es wird schneller verbraucht als geplant."
+   ]
+  ],
+  "a-vw": [
+   [
+    "China",
+    "Gutes Zeichen: Neue Modelle kommen dort an.",
+    "Schlechtes Zeichen: Die Verkäufe fallen weiter."
+   ],
+   [
+    "Umbau und Kosten",
+    "Gutes Zeichen: Einsparungen kommen im Gewinn an.",
+    "Schlechtes Zeichen: Es fallen neue Milliardenkosten an."
+   ],
+   [
+    "Marge",
+    "Gutes Zeichen: Sie steigt wieder über null und bleibt dort.",
+    "Schlechtes Zeichen: Es kommen weitere Quartale mit Verlust."
+   ]
+  ],
+  "a-bat": [
+   [
+    "Produkte ohne Rauch",
+    "Gutes Zeichen: Sie wachsen und verdienen Geld.",
+    "Schlechtes Zeichen: Illegale Wegwerf-Geräte nehmen Kunden weg."
+   ],
+   [
+    "Zigaretten",
+    "Gutes Zeichen: Höhere Preise gleichen aus, dass weniger geraucht wird.",
+    "Schlechtes Zeichen: Die Menge fällt schneller als die Preise steigen."
+   ]
+  ],
+  "a-jnj": [
+   [
+    "Neue Medikamente",
+    "Gutes Zeichen: Sie ersetzen den Umsatz von Stelara.",
+    "Schlechtes Zeichen: Studien scheitern oder Zulassungen verzögern sich."
+   ],
+   [
+    "Klagen wegen Babypuder",
+    "Gutes Zeichen: Es gibt eine Lösung mit klaren Kosten.",
+    "Schlechtes Zeichen: Es kommen neue hohe Urteile dazu."
+   ]
+  ],
+  "a-siemensenergy": [
+   [
+    "Aufträge für Netze und Gasturbinen",
+    "Gutes Zeichen: Der Bestand wächst zu guten Preisen.",
+    "Schlechtes Zeichen: Kunden sagen Plätze in der Fertigung wieder ab."
+   ],
+   [
+    "Windräder",
+    "Gutes Zeichen: Die Sparte Gamesa macht keinen Verlust mehr.",
+    "Schlechtes Zeichen: Es gibt neue Probleme mit der Qualität."
+   ]
+  ],
+  "a-visa": [
+   [
+    "Zahlungen mit Karte",
+    "Gutes Zeichen: Sie wachsen, auch auf Reisen im Ausland.",
+    "Schlechtes Zeichen: Die Leute geben weniger aus."
+   ],
+   [
+    "Regeln für Gebühren",
+    "Gutes Zeichen: Gerichte und Politik lassen sie, wie sie sind.",
+    "Schlechtes Zeichen: Gebühren werden gedeckelt."
+   ]
+  ],
+  "a-intel": [
+   [
+    "Fremde Kunden für die Fabriken",
+    "Gutes Zeichen: Eine große Firma unterschreibt.",
+    "Schlechtes Zeichen: Es bleibt bei Ankündigungen."
+   ],
+   [
+    "Chips für Rechenzentren",
+    "Gutes Zeichen: Intel kann mehr liefern.",
+    "Schlechtes Zeichen: Knappe Teile bremsen weiter."
+   ],
+   [
+    "Freies Geld",
+    "Gutes Zeichen: Der Abfluss wird kleiner.",
+    "Schlechtes Zeichen: Er bleibt auch 2027 hoch."
+   ]
+  ],
+  "a-alibaba": [
+   [
+    "Cloud und KI",
+    "Gutes Zeichen: Das Geschäft wächst weiter schnell.",
+    "Schlechtes Zeichen: Es fehlen Chips, weil die USA den Verkauf beschränken."
+   ],
+   [
+    "Handel in China",
+    "Gutes Zeichen: Es bleibt wieder mehr vom Umsatz übrig.",
+    "Schlechtes Zeichen: Der Kampf um schnelle Lieferung kostet zu viel."
+   ]
+  ],
+  "a-shell": [
+   [
+    "Ölpreis und Gaspreis",
+    "Gutes Zeichen: Sie steigen, dann verdient Shell mehr.",
+    "Schlechtes Zeichen: Sie fallen länger."
+   ],
+   [
+    "Rückkauf eigener Aktien",
+    "Gutes Zeichen: Er läuft im gleichen Umfang weiter.",
+    "Schlechtes Zeichen: Er wird gekürzt."
+   ]
+  ],
+  "a-unilever": [
+   [
+    "Verkaufte Menge",
+    "Gutes Zeichen: Sie wächst, nicht nur der Preis.",
+    "Schlechtes Zeichen: Kunden wechseln zu Eigenmarken."
+   ],
+   [
+    "Umbau",
+    "Gutes Zeichen: Nach der Trennung vom Eis wächst der Rest schneller.",
+    "Schlechtes Zeichen: Der Umbau bringt weniger als geplant."
+   ]
+  ],
+  "a-siemens": [
+   [
+    "Aufträge",
+    "Gutes Zeichen: Es kommt mehr herein, als abgearbeitet wird.",
+    "Schlechtes Zeichen: Fabriken bestellen weniger."
+   ],
+   [
+    "Automatisierung",
+    "Gutes Zeichen: Das Geschäft mit Fabriktechnik wächst wieder.",
+    "Schlechtes Zeichen: Kunden in China und Deutschland warten ab."
+   ]
+  ],
+  "a-disney": [
+   [
+    "Streaming",
+    "Gutes Zeichen: Es verdient jedes Quartal mehr.",
+    "Schlechtes Zeichen: Kunden kündigen nach höheren Preisen."
+   ],
+   [
+    "Freizeitparks",
+    "Gutes Zeichen: Besucher geben mehr aus.",
+    "Schlechtes Zeichen: Es kommen weniger Gäste."
+   ]
+  ],
+  "a-vonovia": [
+   [
+    "Zinsen",
+    "Gutes Zeichen: Sie sinken, dann werden Kredite günstiger.",
+    "Schlechtes Zeichen: Sie steigen, dann werden Schulden teurer."
+   ],
+   [
+    "Wert der Wohnungen",
+    "Gutes Zeichen: Er steigt wieder.",
+    "Schlechtes Zeichen: Er wird nach unten korrigiert."
+   ]
+  ],
+  "a-unitedhealth": [
+   [
+    "Kosten für Behandlungen",
+    "Gutes Zeichen: Sie steigen langsamer als die Beiträge.",
+    "Schlechtes Zeichen: Sie steigen schneller, dann bleibt weniger übrig."
+   ],
+   [
+    "Politik in den USA",
+    "Gutes Zeichen: Der Staat zahlt mehr für ältere Versicherte.",
+    "Schlechtes Zeichen: Zahlungen werden gekürzt oder Regeln strenger."
+   ]
+  ],
+  "a-pfizer": [
+   [
+    "Neue Medikamente",
+    "Gutes Zeichen: Zukäufe gegen Krebs und Übergewicht bringen Umsatz.",
+    "Schlechtes Zeichen: Studien scheitern."
+   ],
+   [
+    "Auslaufender Schutz",
+    "Gutes Zeichen: Einsparungen gleichen aus, was wegfällt.",
+    "Schlechtes Zeichen: Billige Kopien nehmen schneller Umsatz weg als gedacht."
+   ]
+  ],
+  "a-lufthansa": [
+   [
+    "Preise für Tickets",
+    "Gutes Zeichen: Sie steigen stärker als die Kosten.",
+    "Schlechtes Zeichen: Billigflieger drücken sie."
+   ],
+   [
+    "Treibstoff und Streiks",
+    "Gutes Zeichen: Beides bleibt ruhig.",
+    "Schlechtes Zeichen: Kerosin wird teurer oder es wird gestreikt."
+   ]
+  ],
+  "a-riotinto": [
+   [
+    "Preis für Eisenerz",
+    "Gutes Zeichen: Er bleibt stabil oder steigt.",
+    "Schlechtes Zeichen: China baut weniger, dann fällt er."
+   ],
+   [
+    "Kupfer",
+    "Gutes Zeichen: Neue Minen liefern mehr zu guten Preisen.",
+    "Schlechtes Zeichen: Projekte werden teurer oder später fertig."
+   ]
+  ],
+  "a-3m": [
+   [
+    "Umsatz ohne Zukäufe",
+    "Gutes Zeichen: Er wächst schneller als die Wirtschaft.",
+    "Schlechtes Zeichen: Er steht still."
+   ],
+   [
+    "Klagen",
+    "Gutes Zeichen: Es kommen keine neuen großen Kosten dazu.",
+    "Schlechtes Zeichen: Neue Verfahren zu Chemikalien im Wasser kosten Geld."
+   ]
+  ],
+  "a-broadcom": [
+   [
+    "Umsatz mit KI-Chips",
+    "Gutes Zeichen: Er erreicht das eigene Ziel für das Jahr oder mehr.",
+    "Schlechtes Zeichen: Ein großer Kunde bestellt weniger."
+   ],
+   [
+    "Neue Kunden",
+    "Gutes Zeichen: Weitere Firmen lassen Chips nach Maß bauen.",
+    "Schlechtes Zeichen: Google oder andere wechseln den Partner."
+   ]
+  ],
+  "a-infineon": [
+   [
+    "Strom für Rechenzentren",
+    "Gutes Zeichen: Dieses Geschäft wächst wie geplant.",
+    "Schlechtes Zeichen: Kunden verschieben Bestellungen."
+   ],
+   [
+    "Autos",
+    "Gutes Zeichen: Hersteller bestellen wieder mehr Chips.",
+    "Schlechtes Zeichen: Lager bleiben voll und Preise fallen."
+   ]
+  ],
+  "a-bmw": [
+   [
+    "Neue Klasse",
+    "Gutes Zeichen: Die neuen Elektroautos verkaufen sich gut.",
+    "Schlechtes Zeichen: Der Start kostet viel und bringt wenig."
+   ],
+   [
+    "Marge bei Autos",
+    "Gutes Zeichen: Sie bleibt im angekündigten Rahmen.",
+    "Schlechtes Zeichen: Zölle und China drücken sie darunter."
+   ]
+  ],
+  "a-nel": [
+   [
+    "Neue Aufträge",
+    "Gutes Zeichen: Große Kunden bestellen Anlagen für Wasserstoff.",
+    "Schlechtes Zeichen: Projekte werden abgesagt."
+   ],
+   [
+    "Kasse",
+    "Gutes Zeichen: Das Geld reicht, ohne neue Aktien auszugeben.",
+    "Schlechtes Zeichen: Neue Aktien verkleinern den Anteil der bisherigen Besitzer."
+   ]
+  ],
+  "a-airbus": [
+   [
+    "Ausgelieferte Flugzeuge",
+    "Gutes Zeichen: Das Ziel für das Jahr wird erreicht.",
+    "Schlechtes Zeichen: Es fehlen Triebwerke oder andere Teile."
+   ],
+   [
+    "Freies Geld",
+    "Gutes Zeichen: Es steigt mit jedem fertigen Flugzeug.",
+    "Schlechtes Zeichen: Fertige Rümpfe warten auf Teile und binden Geld."
+   ]
+  ],
+  "a-mainstreet": [
+   [
+    "Kredite, die nicht bezahlt werden",
+    "Gutes Zeichen: Ihr Anteil bleibt klein.",
+    "Schlechtes Zeichen: Mehr Firmen geraten in Not."
+   ],
+   [
+    "Zinsen",
+    "Gutes Zeichen: Sie bleiben höher, dann bringen Kredite mehr ein.",
+    "Schlechtes Zeichen: Sie fallen schnell, dann sinken die Einnahmen."
+   ]
+  ],
+  "a-rwe": [
+   [
+    "Neue Windparks und Speicher",
+    "Gutes Zeichen: Sie gehen pünktlich ans Netz.",
+    "Schlechtes Zeichen: Projekte werden teurer oder gestoppt."
+   ],
+   [
+    "Strompreis",
+    "Gutes Zeichen: Er bleibt stabil oder steigt.",
+    "Schlechtes Zeichen: Er fällt länger."
+   ]
+  ],
+  "a-eon": [
+   [
+    "Ausbau der Netze",
+    "Gutes Zeichen: Er läuft nach Plan und wird bezahlt.",
+    "Schlechtes Zeichen: Leitungen werden später fertig."
+   ],
+   [
+    "Regeln der Netzagentur",
+    "Gutes Zeichen: E.ON darf mit dem Netz genug verdienen.",
+    "Schlechtes Zeichen: Der erlaubte Gewinn wird gesenkt."
+   ]
+  ],
+  "a-spacex": [
+   [
+    "Starlink",
+    "Gutes Zeichen: Die Zahl der Kunden wächst und es bleibt mehr übrig.",
+    "Schlechtes Zeichen: Das Wachstum wird langsamer."
+   ],
+   [
+    "Starship",
+    "Gutes Zeichen: Tests gelingen und die Rakete fliegt regelmäßig.",
+    "Schlechtes Zeichen: Rückschläge verschieben die Pläne."
+   ],
+   [
+    "Ausgaben für KI",
+    "Gutes Zeichen: Sie bringen neuen Umsatz.",
+    "Schlechtes Zeichen: Sie verbrauchen mehr Geld, als hereinkommt."
+   ]
+  ],
+  "a-altria": [
+   [
+    "Verkaufte Zigaretten",
+    "Gutes Zeichen: Die Menge fällt langsamer.",
+    "Schlechtes Zeichen: Sie fällt schneller, als die Preise steigen."
+   ],
+   [
+    "Produkte ohne Rauch",
+    "Gutes Zeichen: Nikotinbeutel gewinnen Kunden.",
+    "Schlechtes Zeichen: Die Konkurrenz ist schneller."
+   ]
+  ],
+  "a-micron": [
+   [
+    "Preis für Speicherchips",
+    "Gutes Zeichen: Er bleibt hoch oder steigt.",
+    "Schlechtes Zeichen: Er fällt. Das zeigt sich oft vor den Quartalszahlen."
+   ],
+   [
+    "Neue Fabriken aller Hersteller",
+    "Gutes Zeichen: Es wird nur so viel gebaut, wie gebraucht wird.",
+    "Schlechtes Zeichen: Alle bauen zugleich, dann gibt es später zu viel."
+   ]
+  ],
+  "a-tsmc": [
+   [
+    "Umsatz jeden Monat",
+    "Gutes Zeichen: TSMC meldet ihn um den 10. herum. Er wächst weiter.",
+    "Schlechtes Zeichen: Er fällt mehrere Monate."
+   ],
+   [
+    "Ausgaben für Fabriken",
+    "Gutes Zeichen: Sie steigen, weil Kunden mehr bestellen.",
+    "Schlechtes Zeichen: Sie werden gekürzt."
+   ],
+   [
+    "Lage um Taiwan",
+    "Gutes Zeichen: Es bleibt ruhig.",
+    "Schlechtes Zeichen: Der Streit mit China wird schärfer."
+   ]
+  ],
+  "a-hensoldt": [
+   [
+    "Aufträge und Lieferungen",
+    "Gutes Zeichen: Radare werden pünktlich geliefert.",
+    "Schlechtes Zeichen: Umzüge und neue Technik bremsen die Fertigung."
+   ],
+   [
+    "Geld vom Bund",
+    "Gutes Zeichen: Der Haushalt für Verteidigung wird schnell zu Bestellungen.",
+    "Schlechtes Zeichen: Beschlüsse verschieben sich."
+   ]
+  ],
+  "a-renk": [
+   [
+    "Aufträge und Lieferungen",
+    "Gutes Zeichen: Getriebe für Panzer gehen pünktlich raus.",
+    "Schlechtes Zeichen: Fehlende Genehmigungen halten Lieferungen auf."
+   ],
+   [
+    "Marge",
+    "Gutes Zeichen: Sie steigt mit der Menge.",
+    "Schlechtes Zeichen: Neue Hallen und Leute kosten mehr als gedacht."
+   ]
+  ],
+  "a-droneshield": [
+   [
+    "Neue Aufträge",
+    "Gutes Zeichen: Es kommen größere Verträge mit mehreren Armeen.",
+    "Schlechtes Zeichen: Der Umsatz hängt an wenigen Bestellungen."
+   ],
+   [
+    "Kasse",
+    "Gutes Zeichen: Das Geschäft trägt sich selbst.",
+    "Schlechtes Zeichen: Es werden neue Aktien ausgegeben."
+   ]
+  ],
+  "a-dwave": [
+   [
+    "Zahlende Kunden",
+    "Gutes Zeichen: Aus Tests werden feste Verträge.",
+    "Schlechtes Zeichen: Der Umsatz bleibt winzig und schwankt stark."
+   ],
+   [
+    "Kasse",
+    "Gutes Zeichen: Das Geld reicht für mehrere Jahre.",
+    "Schlechtes Zeichen: Es werden viele neue Aktien ausgegeben."
+   ]
+  ],
+  "a-walmart": [
+   [
+    "Umsatz in bestehenden Läden",
+    "Gutes Zeichen: Er wächst, weil mehr Kunden kommen.",
+    "Schlechtes Zeichen: Er wird langsamer, wie zuletzt in den USA."
+   ],
+   [
+    "Werbung und Online-Handel",
+    "Gutes Zeichen: Dort bleibt mehr übrig als an der Kasse. Beides wächst schnell.",
+    "Schlechtes Zeichen: Das Wachstum lässt nach."
+   ]
+  ],
+  "a-jpmorgan": [
+   [
+    "Kredite, die ausfallen",
+    "Gutes Zeichen: Kunden zahlen pünktlich zurück.",
+    "Schlechtes Zeichen: Die Bank legt viel mehr Geld für Ausfälle zurück."
+   ],
+   [
+    "Handel und Firmenübernahmen",
+    "Gutes Zeichen: Es ist viel los, das bringt Gebühren.",
+    "Schlechtes Zeichen: Firmen warten ab."
+   ]
+  ]
  }
 }

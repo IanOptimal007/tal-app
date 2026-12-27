@@ -101,6 +101,7 @@ Morgens um 8 Uhr, passend zu den eigenen Anlagen und nur, wenn für sie „Heute
 - `rueckblick.json` enthält belegte Ereignisse der letzten 60 Tage mit Datum, Satz und Quelle. Die Seite einer Anlage zeigt daraus und aus den Nachrichten höchstens fünf. `abend.py` erneuert ihn mit. Nach Änderungen von Hand einmal `python3 werkzeug/rueckblick.py` starten: Es übernimmt neue Nachrichten und entfernt Altes. Gibt es kein Ereignis, steht dort `zuletzt`.
 - `gruppe`: welt, region, dividende, thema, zins, rohstoff, krypto, aktie-de, aktie-eu, aktie-us oder aktie-asien, darin nach dem Alphabet. `bei` ist der Name im Satz zur Lage („beim DAX“). `vielLos` nur bei wichtigen Nachrichten oder starken Schwankungen.
 - `suche` enthält weitere Wörter für das Suchfeld. `kennungen` nennt ISIN, WKN und Kürzel. Verschiedene ETFs auf denselben Index stehen bei einer Anlage und führen zur selben Seite. Fehlt WKN oder Kürzel, ist es nicht belegt.
+- Wählbar sind die 100 Anlagen, die private Anleger besonders oft haben. Alles andere trägt `"ruht": true`: Es ist nicht mehr zu finden, bleibt aber bei allen, die es schon gewählt haben. Nichts davon löschen. Zurückholen heißt `ruht` entfernen. Für Ruhendes wird abends keine Lage mehr geschrieben, `wirkung` muss aber weiter alle nennen.
 - Neue Anlage: Eintrag in `anlagen.json` mit `themen`, dazu `lage` in `inhalt.json`. Passende Nachrichten und Termine findet die App über die Themen.
 - „Wer hängt noch dran?“ auf einer Nachricht zeigt bis zu drei Einzelaktien aus `fuer`, die man nicht ausgewählt hat. Die Reihenfolge in `fuer` zählt. Deshalb Rivalen und Zulieferer mit eigenem Satz nach vorn stellen.
 - `wichtig` bei Terminen ist `true` (für alle betroffenen Anlagen) oder eine Liste wie bei Nachrichten. Quartalszahlen sind für die Firma selbst wichtig: `"wichtig": ["a-sap"], "ueber": ["a-sap"]`.
@@ -109,7 +110,10 @@ Morgens um 8 Uhr, passend zu den eigenen Anlagen und nur, wenn für sie „Heute
 ### Mehr Tiefe je Firma
 
 - `tiefe.json` hat drei Teile. `anlagen` enthält je Firma `zahlen`, `ausblick`, `meinungen` und `quellen` und verweist auf ein `paar` und einen `vergleich`. `paare` zeigt zwei Rivalen an denselben Tagen (Schlusskurse in Prozent, mit Quelle). `vergleiche` ist die Tabelle einer Branche und gilt für alle Firmen darin.
-- Eine Zahl mit `firma` ist eine Prognose der Firma, mit `markt` eine Schätzung des Marktes. Beides erscheint gestreift. Die vierte Stelle ist die Spanne nach oben und unten.
+- Eine Zahl mit `firma` ist eine Prognose der Firma, mit `markt` eine Schätzung des Marktes. Beides erscheint gestreift. Die vierte Stelle ist die Spanne nach oben und unten. Verluste stehen als negative Zahl.
+- `achten` nennt je Aktie zwei bis drei Dinge, an denen man merkt, ob es gut oder schlecht läuft: Überschrift, gutes Zeichen, schlechtes Zeichen. Pflicht für jede wählbare Aktie.
+- Was nicht sicher belegt ist, bleibt weg. Fehlen dürfen: `ereignisse` (leere Liste), `anteil`, `zuletzt`, `naechstes.firma`, `naechstes.markt`, `privat` und in der Tabelle jede Zahl (`null` wird ein Strich).
+- `einheit` in `ausblick` und `vergleiche` ist „Umsatz in Milliarden Dollar“, wenn nichts anderes dasteht.
 - Ein Termin mit `firma` zeigt die Erwartungen auch auf seiner Seite.
 - Nach neuen Quartalszahlen anpassen: `zahlen`, `ausblick` und die Zeile der Firma im `vergleich`. Fehlt eine Firma, bleibt ihre Seite einfach kürzer.
 

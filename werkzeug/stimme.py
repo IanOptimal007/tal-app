@@ -61,10 +61,11 @@ def texte():
     tf = json.load(open(os.path.join(W, 'tiefe.json'), encoding='utf-8'))
     for x in tf['paare'].values():
         T += [x['intro'], x['merke']] + [y for e in x['ereignisse'] for y in (datum(e['datum'])[:-5], e['titel'], e['satz'])] + [y for e in x['kette'] for y in (e['titel'], e['text'])]
-    for x in tf['vergleiche'].values(): T += [y for l in x['lesen'] for y in l] + [x['anteil']['titel'], x['anteil']['satz']]
+    for x in tf['vergleiche'].values(): T += [y for l in x['lesen'] for y in l] + ([x['anteil']['titel'], x['anteil']['satz']] if x.get('anteil') else [])
+    T += [y for l in (tf.get('achten') or {}).values() for e in l for y in e]
     for x in tf['anlagen'].values():
         a, m = x['ausblick'], x['meinungen']
-        T += [r['satz'] for r in x['zahlen']['reihen']] + [a['satz'], a['andere'], m['privat'], m['privatHinweis']] + [y for l in a['fragen'] + m['dafuer'] + m['dagegen'] for y in l]
+        T += [r['satz'] for r in x['zahlen']['reihen']] + [a['satz'], a['andere'], m.get('privat'), m.get('privatHinweis')] + [y for l in a['fragen'] + m['dafuer'] + m['dagegen'] for y in l]
     return {summe(t): glatt(t) for t in T if t and glatt(t)}
 def main():
     T = texte(); os.makedirs(Z, exist_ok=True); da = {f[:-4] for f in os.listdir(Z) if f.endswith('.mp3')}

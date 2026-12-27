@@ -72,11 +72,12 @@ if d:
         if g not in GRUPPEN: fehler(f'anlagen: Gruppe "{g}" gibt es nicht')
         r = [a['titel'].lower() for a in d['anlagen'] if a['gruppe'] == g]
         if r != sorted(r): fehler(f'anlagen/{g}: Reihenfolge ist nicht alphabetisch')
+    if sum(not a.get('ruht') for a in d['anlagen']) != 100: hinweis(f"{sum(not a.get('ruht') for a in d['anlagen'])} Anlagen sind waehlbar, gedacht sind 100")
     for a in d['anlagen']:
         if not a['gruppe'].startswith('aktie') and not a.get('kosten'): fehler(f'{a["id"]}: kosten fehlt')
         meine = set(a.get('themen') or []) | {'g-' + a['gruppe']}
         if meine - THEMEN: fehler(f'{a["id"]}: unbekanntes Thema {meine - THEMEN}')
-        if a['gruppe'].startswith('aktie') and not any(a['id'] in t['fuer'] for t in d['termine']): hinweis(f'{a["id"]}: kein eigener Termin')
+        if a['gruppe'].startswith('aktie') and not a.get('ruht') and not any(a['id'] in t['fuer'] for t in d['termine']): hinweis(f'{a["id"]}: kein eigener Termin')
         for k in a.get('kennungen') or []:
             if not isin_ok(k['isin']): fehler(f'{a["id"]}: ISIN {k["isin"]} hat eine falsche Pruefziffer')
             if k.get('wkn') and not re.fullmatch('[A-Z0-9]{6}', k['wkn']): fehler(f'{a["id"]}: WKN {k["wkn"]} ist falsch')
@@ -160,6 +161,7 @@ if d:
             if w is wo[0]:   # aeltere Wochen duerfen auf etwas zeigen, das es nicht mehr gibt, die App laesst es dann weg
                 for i in b.get('anlagen') or []:
                     if i not in da: fehler(f'{m}: Anlage "{i}" gibt es nicht')
+                    elif any(a['id'] == i and a.get('ruht') for a in d['anlagen']): fehler(f'{m}: Anlage "{i}" ruht und steht nicht mehr zur Auswahl')
     for t in d['termine']: tag(t['datum'], 'termine/' + t['id'])
     if s:
         k = [t for t in d['termine'] if t['datum'] > str(s)]
@@ -227,12 +229,16 @@ tf = lade(os.path.join(W, 'tiefe.json'))
 if tf and d:  # Zahlen, Zusammenhaenge, Konkurrenz und Meinungen je Firma
     for i, x in tf['anlagen'].items():
         if i not in da: fehler(f'tiefe.json: "{i}" gibt es nicht')
-        if x['paar'] not in tf['paare'] or x['vergleich'] not in tf['vergleiche']: fehler(f'tiefe/{i}: paar oder vergleich fehlt')
-        elif i not in [z['id'] for z in tf['vergleiche'][x['vergleich']]['zeilen']]: fehler(f'tiefe/{i}: steht nicht im eigenen Vergleich')
+        if x.get('paar') and x['paar'] not in tf['paare'] or x.get('vergleich') and x['vergleich'] not in tf['vergleiche']: fehler(f'tiefe/{i}: paar oder vergleich fehlt')
+        elif x.get('vergleich') and i not in [z['id'] for z in tf['vergleiche'][x['vergleich']]['zeilen']]: fehler(f'tiefe/{i}: steht nicht im eigenen Vergleich')
         if not x['meinungen']['dafuer'] or not x['meinungen']['dagegen']: fehler(f'tiefe/{i}: beide Seiten muessen zu Wort kommen')
+        if x['meinungen'].get('privatHinweis') and not x['meinungen'].get('privat'): fehler(f'tiefe/{i}: Hinweis zu privaten Anlegern ohne Aussage')
+        if not x['ausblick']['naechstes'].get('firma') and not x['ausblick']['naechstes'].get('markt'): hinweis(f'tiefe/{i}: keine Erwartung fuer das naechste Quartal')
         for r in x['zahlen']['reihen']:
             for w in r['werte']:
                 if len(w) > 2 and w[2] not in ('firma', 'markt'): fehler(f'tiefe/{i}/{r["name"]}: Prognose von wem?')
+    for a in d['anlagen']:
+        if a['gruppe'].startswith('aktie') and not a.get('ruht') and not 2 <= len(tf.get('achten', {}).get(a['id'], [])) <= 3: fehler(f'tiefe/achten/{a["id"]}: zwei bis drei Punkte')
     for n, x in [*tf['paare'].items(), *tf['vergleiche'].items(), *tf['anlagen'].items()]:
         if not x.get('quellen'): fehler(f'tiefe/{n}: Quellen fehlen')
     for x in tf['paare'].values():

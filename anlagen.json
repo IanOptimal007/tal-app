@@ -108,7 +108,8 @@
      "name": "extraETF",
      "url": "https://extraetf.com/de/etf-profile/IE000VAHT5T0"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-acwi",
@@ -352,7 +353,8 @@
      "name": "justETF, Xtrackers",
      "url": "https://www.justetf.com/de/etf-profile.html?isin=IE0006WW1TQ4"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-momentum",
@@ -390,7 +392,8 @@
      "name": "justETF, Vergleich Momentum",
      "url": "https://www.justetf.com/de/how-to/invest-in-momentum-etfs.html"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-smallcap",
@@ -545,7 +548,8 @@
      "name": "justETF, Vergleich Value",
      "url": "https://www.justetf.com/at/how-to/invest-in-value-etfs.html"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-multi",
@@ -574,7 +578,8 @@
      "name": "EZB, Leitzinsen (Englisch)",
      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-lifestrategy",
@@ -642,7 +647,8 @@
      "name": "justETF, LifeStrategy 60",
      "url": "https://www.justetf.com/de/etf-profile.html?isin=IE00BMVB5P51"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-dax",
@@ -826,7 +832,8 @@
      "name": "justETF, Vergleich MDAX",
      "url": "https://www.justetf.com/de/how-to/mdax-etfs.html"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-china",
@@ -882,7 +889,8 @@
      "name": "justETF, Vergleich China",
      "url": "https://www.justetf.com/de/how-to/invest-in-china.html"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-indien",
@@ -930,7 +938,8 @@
      "name": "justETF, Vergleich Indien",
      "url": "https://www.justetf.com/de/how-to/invest-in-india.html"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-japan",
@@ -978,7 +987,8 @@
      "name": "justETF, Vergleich Japan",
      "url": "https://www.justetf.com/de/how-to/msci-japan-etfs.html"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-pazifik",
@@ -1007,7 +1017,8 @@
      "name": "justETF, iShares Pacific ex Japan",
      "url": "https://www.justetf.com/de/etf-profile.html?isin=IE00B52MJY50"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-nasdaq",
@@ -1116,7 +1127,8 @@
      "name": "justETF (Englisch)",
      "url": "https://www.justetf.com/en/how-to/russell-2000-etfs.html"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-sp500",
@@ -1446,7 +1458,8 @@
      "name": "justETF, Dividenden-ETFs",
      "url": "https://www.justetf.com/at/how-to/dividend-etfs-world.html"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-highdiv",
@@ -1610,7 +1623,8 @@
      "name": "justETF, L&G Batterie",
      "url": "https://www.justetf.com/de/etf-profile.html?isin=IE00BF0M2Z96"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-cyber",
@@ -1732,7 +1746,8 @@
      "name": "justETF, Xtrackers",
      "url": "https://www.justetf.com/de/etf-profile.html?isin=IE00BM67HK77"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-goldminen",
@@ -1788,7 +1803,8 @@
      "name": "justETF, VanEck Gold Miners",
      "url": "https://www.justetf.com/de/etf-profile.html?isin=IE00BQQP9F84"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-halbleiter",
@@ -1906,7 +1922,8 @@
      "name": "justETF, HSBC Immobilien",
      "url": "https://www.justetf.com/de/etf-profile.html?isin=IE00B5L01S80"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-kietf",
@@ -1990,7 +2007,8 @@
      "name": "justETF, VanEck Space",
      "url": "https://www.justetf.com/de/etf-profile.html?isin=IE000YU9K6K2"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-robotik",
@@ -2260,7 +2278,8 @@
      "name": "justETF, VanEck Uran",
      "url": "https://www.justetf.com/de/etf-profile.html?isin=IE000M7V94E1"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-wasser",
@@ -2318,7 +2337,8 @@
      "name": "justETF, iShares Water",
      "url": "https://www.justetf.com/de/etf-profile.html?isin=IE00B1TXK627"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-globalagg",
@@ -2366,7 +2386,8 @@
      "name": "justETF, iShares-ETF",
      "url": "https://www.justetf.com/de/etf-profile.html?isin=IE00BDBRDM35"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-eurofirmen",
@@ -2416,7 +2437,8 @@
      "name": "Finanzfluss, Xtrackers-ETF",
      "url": "https://www.finanzfluss.de/informer/etf/lu0478205379/"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-eurostaat",
@@ -2466,7 +2488,8 @@
      "name": "Finanzfluss, iShares-ETF",
      "url": "https://www.finanzfluss.de/informer/etf/ie00b4wxjj64/"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-geldmarkt",
@@ -2570,7 +2593,8 @@
      "name": "Finanzfluss, Amundi-ETF",
      "url": "https://www.finanzfluss.de/informer/etf/lu1650491282/"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-laufzeit",
@@ -2618,7 +2642,8 @@
      "name": "justETF, Laufzeit-ETFs (Englisch)",
      "url": "https://www.justetf.com/en/how-to/invest-in-maturity-bonds.html"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-overnight",
@@ -2710,7 +2735,8 @@
      "name": "justETF, iShares-ETF (Englisch)",
      "url": "https://www.justetf.com/en-de/etf-profile.html?isin=IE00BD8PGZ49"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-gold",
@@ -2819,7 +2845,8 @@
      "name": "boerse.de, Contango",
      "url": "https://www.boerse.de/boersenlexikon/Contango"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-rohstoffe",
@@ -2867,7 +2894,8 @@
      "name": "boerse.de, Contango",
      "url": "https://www.boerse.de/boersenlexikon/Contango"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-silber",
@@ -2958,7 +2986,8 @@
      "name": "boerse.de, Contango",
      "url": "https://www.boerse.de/boersenlexikon/Contango"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-bitcoin",
@@ -3069,6 +3098,82 @@
    ]
   },
   {
+   "id": "a-solana",
+   "gruppe": "krypto",
+   "titel": "Solana",
+   "bei": "bei Solana",
+   "kurz": "Digitales Netzwerk mit der Kryptowährung SOL",
+   "suche": "solana sol krypto kryptowährung coin etp etn staking 21shares coinshares vaneck",
+   "themen": [
+    "krypto"
+   ],
+   "kennungen": [
+    {
+     "name": "21shares Solana Staking ETP",
+     "isin": "CH1114873776"
+    },
+    {
+     "name": "CoinShares Physical Staked Solana",
+     "isin": "GB00BNRRFY34"
+    }
+   ],
+   "was": "Solana ist ein Netzwerk aus vielen Computern. Seine digitale Währung heißt SOL. Es ist auf schnelle und billige Zahlungen ausgelegt. Keine Bank führt es.",
+   "drin": "Du kannst SOL direkt halten. Oder über ein Börsenpapier, etwa ein ETP oder ETN. Das ist rechtlich eine Schuldverschreibung: Du leihst dem Anbieter Geld.",
+   "kosten": "Börsenpapiere auf Solana kosten laufend bis rund 2,50 Prozent im Jahr. Was dein Papier kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "SOL zahlt von allein keine Zinsen. Manche Börsenpapiere nutzen Staking: Die Coins werden für den Betrieb des Netzes eingesetzt, dafür gibt es eine Vergütung.",
+   "schwankt": "Der Preis schwankt sehr stark, auch ein Totalverlust ist möglich. Es gibt keine Einlagensicherung. Wer selbst verwahrt und sein Passwort verliert, kommt nicht mehr an sein Geld.",
+   "quellen": [
+    {
+     "name": "Verbraucherzentrale, Risiken",
+     "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354"
+    },
+    {
+     "name": "Verbraucherzentrale, Grundlagen",
+     "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptowaehrungen-hohe-rendite-oder-nur-gluecksspiel-104161"
+    },
+    {
+     "name": "justETF, Solana (Englisch)",
+     "url": "https://www.justetf.com/en/etf-profile.html?isin=CH1114873776"
+    }
+   ]
+  },
+  {
+   "id": "a-xrp",
+   "gruppe": "krypto",
+   "titel": "XRP",
+   "bei": "bei XRP",
+   "kurz": "Kryptowährung für Zahlungen, bekannt durch Ripple",
+   "suche": "xrp ripple krypto kryptowährung coin etp etn 21shares",
+   "themen": [
+    "krypto"
+   ],
+   "kennungen": [
+    {
+     "name": "21shares XRP ETP",
+     "isin": "CH0454664043"
+    }
+   ],
+   "was": "XRP ist eine digitale Währung für schnelle Zahlungen, auch ins Ausland. Die Firma Ripple nutzt sie und hält selbst viele davon. Keine Bank führt sie.",
+   "drin": "Du kannst XRP direkt halten. Oder über ein Börsenpapier, etwa ein ETP oder ETN. Das ist rechtlich eine Schuldverschreibung: Du leihst dem Anbieter Geld.",
+   "kosten": "Börsenpapiere auf XRP kosten laufend bis rund 2,50 Prozent im Jahr. Was dein Papier kostet, steht in seinem Datenblatt.",
+   "ausschuettung": "XRP bringt von allein keine Zinsen und keine Dividende.",
+   "schwankt": "Der Preis schwankt sehr stark, auch ein Totalverlust ist möglich. Es gibt keine Einlagensicherung. Wer selbst verwahrt und sein Passwort verliert, kommt nicht mehr an sein Geld.",
+   "quellen": [
+    {
+     "name": "Verbraucherzentrale, Risiken",
+     "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354"
+    },
+    {
+     "name": "Verbraucherzentrale, Grundlagen",
+     "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptowaehrungen-hohe-rendite-oder-nur-gluecksspiel-104161"
+    },
+    {
+     "name": "justETF, XRP (Englisch)",
+     "url": "https://www.justetf.com/en/etf-profile.html?isin=CH0454664043"
+    }
+   ]
+  },
+  {
    "id": "a-adidas",
    "gruppe": "aktie-de",
    "titel": "adidas",
@@ -3097,7 +3202,8 @@
      "name": "finanzen.net, Termine",
      "url": "https://www.finanzen.net/termine/adidas"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-allianz",
@@ -3300,7 +3406,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/DE000CBK1001"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-daimlertruck",
@@ -3332,7 +3439,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/DE000DTR0CK8"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-deutschebank",
@@ -3363,7 +3471,8 @@
      "name": "Deutsche Bank, Termine",
      "url": "https://investor-relations.db.com/reports-and-events/financial-calendar?language_id=3&kid=ir-de-finanzkalender-htm.redirect-en.shortcut"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-telekom",
@@ -3493,7 +3602,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/DE000FRE5EN2"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-hensoldt",
@@ -3696,7 +3806,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/DE000PAG9113"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-porschese",
@@ -3727,7 +3838,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/DE000PAH0038"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-renk",
@@ -4191,7 +4303,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/NL0015002MS2"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-nel",
@@ -4254,7 +4367,8 @@
      "name": "marketscreener (Englisch)",
      "url": "https://www.marketscreener.com/quote/stock/NESTLE-S-A-9365334/calendar/"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-novo",
@@ -4453,7 +4567,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US00287Y1091"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-adobe",
@@ -4489,7 +4604,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US00724F1012"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-alphabet",
@@ -4682,7 +4798,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US00206R1023"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-berkshire",
@@ -4744,7 +4861,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US09290D1019"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-block",
@@ -4776,7 +4894,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US8522341036"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-broadcom",
@@ -4842,7 +4961,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US17275R1023"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-cocacola",
@@ -4910,7 +5030,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US19260Q1076"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-crowdstrike",
@@ -4942,7 +5063,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US22788C1053"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-dwave",
@@ -5006,7 +5128,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US4330001060"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-ibm",
@@ -5038,7 +5161,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US4592001014"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-intel",
@@ -5169,7 +5293,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/IE000S9YS762"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-mainstreet",
@@ -5230,7 +5355,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US57636Q1040"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-mcdonalds",
@@ -5494,7 +5620,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US68389X1054"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-palantir",
@@ -5658,7 +5785,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US72919P2020"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-pg",
@@ -5759,7 +5887,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US79466L3024"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-servicenow",
@@ -5796,7 +5925,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US81762P1021"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-solventum",
@@ -5828,7 +5958,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US83444M1018"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-spacex",
@@ -5895,7 +6026,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US8552441094"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-strategy",
@@ -5927,7 +6059,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US5949724083"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-tesla",
@@ -6022,7 +6155,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US92343V1044"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-visa",
@@ -6053,6 +6187,37 @@
     {
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/US92826C8394"
+    }
+   ]
+  },
+  {
+   "id": "a-walmart",
+   "gruppe": "aktie-us",
+   "titel": "Walmart",
+   "bei": "bei Walmart",
+   "kurz": "Einzelne Aktie, Supermärkte in den USA",
+   "suche": "walmart wmt supermarkt einzelhandel sams club flipkart konsum usa",
+   "themen": [
+    "konsum"
+   ],
+   "kennungen": [
+    {
+     "name": "Walmart",
+     "isin": "US9311421039",
+     "wkn": "860853",
+     "kuerzel": [
+      "WMT"
+     ]
+    }
+   ],
+   "was": "Walmart ist der größte Einzelhändler der Welt, gemessen am Umsatz. Die meisten Läden stehen in den USA.",
+   "drin": "Das Geld kommt vor allem aus Lebensmitteln und Dingen für den Alltag. Dazu kommen Online-Handel, Werbung und die Märkte von Sam’s Club.",
+   "ausschuettung": "Walmart zahlt eine Dividende, also einen Teil vom Gewinn. Das kann sich ändern.",
+   "schwankt": "Preise, Löhne und die Kauflaune in den USA wirken auf den Gewinn. Du hast hier eine einzelne Firma. Eigene Probleme gleicht keine andere Aktie aus.",
+   "quellen": [
+    {
+     "name": "onvista",
+     "url": "https://www.onvista.de/aktien/US9311421039"
     }
    ]
   },
@@ -6218,7 +6383,8 @@
      "name": "onvista",
      "url": "https://www.onvista.de/aktien/KYG875721634"
     }
-   ]
+   ],
+   "ruht": true
   },
   {
    "id": "a-tsmc",

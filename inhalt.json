@@ -5403,6 +5403,36 @@
      "url": "https://de.marketscreener.com/kurs/aktie/XIAOMI-CORPORATION-45271958/termine/"
     }
    ]
+  },
+  "a-solana": {
+   "zeile": "Seit Jahresbeginn rund die Hälfte verloren.",
+   "zuletzt": "Am 21. Dezember lag der Preis bei rund 59 Dollar. Das waren 52 Prozent weniger als am Anfang des Jahres.",
+   "quellen": [
+    {
+     "name": "AktienCheck, 21. Dezember",
+     "url": "https://aktiencheck.de/artikel/solana-kurs-etf-zufluesse-xrp-etf-abfluesse-21-12-2026"
+    }
+   ]
+  },
+  "a-xrp": {
+   "zeile": "Im Dezember zogen Anleger Geld aus US-Fonds ab.",
+   "zuletzt": "Am 21. Dezember lag der Preis bei rund 0,77 Dollar. In der ersten Dezemberhälfte zogen Anleger 36 Millionen Dollar aus US-Fonds auf XRP ab.",
+   "quellen": [
+    {
+     "name": "AktienCheck, 21. Dezember",
+     "url": "https://aktiencheck.de/artikel/solana-kurs-etf-zufluesse-xrp-etf-abfluesse-21-12-2026"
+    }
+   ]
+  },
+  "a-walmart": {
+   "zeile": "Im Herbst mehr verkauft als erwartet.",
+   "zuletzt": "Am 19. November meldete die Firma 5,2 Prozent mehr Umsatz. Das war etwas mehr als erwartet. Für das ganze Jahr rechnet sie nun mit mehr als vorher.",
+   "quellen": [
+    {
+     "name": "Yahoo Finance zu Walmart (Englisch)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-beats-third-quarter-expectations-124112923.html"
+    }
+   ]
   }
  },
  "wochen": [
@@ -5498,8 +5528,7 @@
      "dagegen": "Der größte Teil dieser Aufträge hat also nichts mit KI zu tun. Die US-Bank JPMorgan glaubt, dass die Bestellungen beim Konkurrenten GE Vernova ihren Höhepunkt wohl erreicht haben. Zweifel an KI drückten bis November auch den Kurs von Siemens Energy.",
      "achten": "Geben große Technikfirmen 2027 noch mehr für Rechenzentren aus oder weniger? Hinweise darauf stehen in ihren Quartalszahlen. Und werden aus geplanten Kraftwerken wirklich gebaute?",
      "anlagen": [
-      "a-siemensenergy",
-      "a-uran"
+      "a-siemensenergy"
      ]
     },
     {

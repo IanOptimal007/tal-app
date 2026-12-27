@@ -65,13 +65,14 @@ def lesen(andere=None):
     f = []
     for i, x in d['lage'].items():
         art = 'aktie' if A[i]['gruppe'].startswith('aktie') else 'andere'
+        if A[i].get('ruht'): continue   # nicht mehr wählbar, wird nicht mehr erneuert
         if not x['zeile'].startswith('Keine eigenen') and tage(vom(x), h) > ALT[art]: f.append((art == 'aktie', vom(x), i, x['zeile']))
     print(f'\nLAGE, älteste zuerst ({len(f)} fällig, höchstens 12 gezeigt): neu schreiben, wo es Belegtes gibt')
     for _, v, i, z in sorted(f)[:12]: print(' ', i, '|', v, '|', z)
     woche_lesen(d, h)
     print('\nLetzter Satz im Tagebuch:', json.dumps(d['tagebuch'][0], ensure_ascii=False))
     print('\nALLE ANLAGEN (Gruppe: Kennung = Themen)')
-    for g in dict.fromkeys(a['gruppe'] for a in A.values()): print(f' g-{g}:', ', '.join(f"{a['id']} ({' '.join(a.get('themen') or [])})" for a in A.values() if a['gruppe'] == g))
+    for g in dict.fromkeys(a['gruppe'] for a in A.values()): print(f' g-{g}:', ', '.join(f"{a['id']} ({' '.join(a.get('themen') or [])}{' RUHT' if a.get('ruht') else ''})" for a in A.values() if a['gruppe'] == g))
     if not andere: return
     m = lies(andere); print(f'\n\nSCHON GEPRÜFT IN DER ANDEREN SEITE, Stand {m["stand"]}' + ('' if m['stand'] == str(h) else ' (NICHT VON HEUTE, selbst suchen)'))
     # Nur Sachliches. Alles, was sich dort an eine bestimmte Person richtet, bleibt draußen

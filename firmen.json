@@ -1278,6 +1278,20 @@
     "a-gesundheit",
     "a-exusa"
    ]
+  },
+  {
+   "name": "Walmart",
+   "was": "Supermärkte in den USA",
+   "in": [
+    "a-sp500",
+    "a-nasdaq",
+    "a-world",
+    "a-acwi",
+    "a-allworld",
+    "a-allcap",
+    "a-acwiimi"
+   ],
+   "aktie": "a-walmart"
   }
  ],
  "paare": [

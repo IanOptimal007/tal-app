@@ -375,6 +375,8 @@ html:not(.breit) #detail>.zurueck{top:12px}
 .kennungen ul{list-style:none;margin:12px 0 0;padding:0}
 .kennungen li{padding:11px 0;border-top:1px solid #e2e5e9}
 .kennungen li b{display:block;font-weight:600;line-height:1.35}
+.achten ul{margin-top:14px}.achten li span{display:block}.achten li span+span{margin-top:6px}
+.ruht{margin:10px 0 20px;font-size:.9375rem;line-height:1.45}
 .kennungen li span{display:block;margin-top:2px;font-size:.9375rem;color:var(--grau);user-select:text;-webkit-user-select:text}
 .wahl .fehlt{margin-top:18px;color:var(--ink);font-weight:500}
 .wahl .hinweis{margin-top:26px;padding:18px 20px;border-radius:22px;background:var(--flaeche);color:var(--grau)}.wahl .hinweis b{font-size:1.0625rem;color:var(--ink)}.wahl .hinweis p{margin-top:2px;line-height:1.42}
@@ -465,6 +467,7 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
 .saeulen div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:5px}
 .saeulen b{font-size:.9375rem;font-weight:600;font-variant-numeric:tabular-nums}
 .saeulen i{width:100%;max-width:46px;height:calc(150px * var(--h));border-radius:5px 5px 0 0;background:var(--f0)}
+.saeulen i{margin-bottom:calc(150px * var(--u,0))}.saeulen .minus{border-radius:0 0 5px 5px;background:var(--f1)}
 .saeulen .plan i,.legende i{background:repeating-linear-gradient(135deg,var(--f0) 0 3px,#cfe3e5 3px 8px)}
 .saeulen small{font-size:.8125rem;color:var(--grau);white-space:nowrap}
 .tief .legende{display:flex;align-items:center;gap:8px;margin-bottom:12px;font-size:.9375rem;color:var(--grau)}

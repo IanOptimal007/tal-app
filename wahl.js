@@ -2,7 +2,7 @@
    Verschiedene ETFs auf denselben Index führen zur selben Seite. Alles passiert auf dem Gerät */
 const Wahl = (() => {
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  let anlagen = [], gruppen = {}, gewaehlt = () => [], fertig = () => {}, entwurf = new Set(), auf = new Set(), register = [];
+  let alle = [], anlagen = [], gruppen = {}, gewaehlt = () => [], fertig = () => {}, entwurf = new Set(), auf = new Set(), register = [];
 
   /* ---- Suche ---- */
   // ä und ae, ß und ss gelten als gleich, Satzzeichen zählen nicht
@@ -81,7 +81,7 @@ const Wahl = (() => {
     <div class="deine">${chips()}</div>
     <p class="fehlt" role="status" hidden></p><div class="liste ergebnis" hidden></div>
     <div class="gruppen">${Object.entries(gruppen).filter(([g]) => anlagen.some(a => a.gruppe === g)).map(gruppe).join('')}</div>
-    <p class="leise">Die App kennt bisher ${anlagen.length} Anlagen. Deine Auswahl bleibt auf diesem Gerät${Post.gibtEs ? ', solange du keine Mitteilungen einschaltest,' : ''} und lässt sich jederzeit ändern. Die Reihenfolge ist alphabetisch und sagt nichts über Qualität.</p>
+    <p class="leise">Hier stehen die ${alle.filter(a => !a.ruht).length} Anlagen, die private Anleger besonders oft haben: Aktien, ETFs, Gold und Krypto. Deine Auswahl bleibt auf diesem Gerät${Post.gibtEs ? ', solange du keine Mitteilungen einschaltest,' : ''} und lässt sich jederzeit ändern. Die Reihenfolge ist alphabetisch und sagt nichts über Qualität.</p>
     <div class="fuss"><button type="button" class="fertig" data-wahl-fertig ${entwurf.size ? '' : 'disabled'}>${knopf()}</button></div></div>`;
   /* Nach jedem Tippen nur das ändern, was sich geändert hat. So bleibt alles an seinem Platz */
   function zeichne(w) {
@@ -118,7 +118,8 @@ const Wahl = (() => {
     return `<div class="block box kennungen"><h2>${aktie ? 'Kennungen' : 'Dazu gehören zum Beispiel'}</h2>${aktie ? '' : `<p>Für ${l.length === 1 ? 'dieses Produkt' : 'diese Produkte'} gilt die Erklärung auf dieser Seite. Die Liste ist nicht vollständig und keine Empfehlung.</p>`}<ul>${l.map(eine).join('')}</ul></div>`;
   }
   return {
-    laden(o) { ({ anlagen, gruppen, gewaehlt, fertig } = o); bereite(); this.neu(); },
-    neu() { entwurf = new Set(gewaehlt()); auf = new Set(); }, html, kennungen, suche
+    laden(o) { ({ anlagen: alle, gruppen, gewaehlt, fertig } = o); this.neu(); },
+    // Was ruht, kann man nicht neu wählen. Wer es schon hat, behält es und findet es hier
+    neu() { entwurf = new Set(gewaehlt()); auf = new Set(); anlagen = alle.filter(a => !a.ruht || entwurf.has(a.id)); bereite(); }, html, kennungen, suche
   };
 })();
