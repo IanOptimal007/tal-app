@@ -56,6 +56,15 @@ Dafür gibt es `werkzeug/abend.py`. Niemand muss dabei die ganze `inhalt.json` l
 
 `bis` in `ausblick` ist der letzte Tag des Quartals, das als Nächstes gemeldet wird. Daran erkennt das Werkzeug, was fehlt. Es muss deshalb jedes Mal weiterrücken.
 
+#### Zahlen ohne Quartalsbericht, einmal im Monat
+
+ETFs, Zinsen, Gold, Silber und Krypto melden keine Quartalszahlen. Ihre Ersatz-Zahlen erneuert eine eigene Aufgabe am 5. jedes Monats, unabhängig von der Ausgabe am Abend.
+
+1. `python3 werkzeug/ersatz.py lesen` zeigt nur die Themen, die in diesem Monat dran sind: alte Zahlen, Sätze mit Zahlen oder Daten und woher sie kommen. Welches Thema wann dran ist, steht in `werkzeug/ersatz.json`. Zinsen, Krypto und Edelmetalle kommen jeden Monat, der Rest dann, wenn neue Berichte erscheinen.
+2. Nur eintragen, was belegt ist. Ohne sichere Quelle bleibt der alte Wert mit seinem alten Datum stehen. Nichts schätzen, nichts fortschreiben. Jede erneuerte Zahl, die sich schnell ändert, nennt ihren Stand im Satz.
+3. Sätze, die zu einer neuen Zahl gehören, ändern sich mit. Vergangene Termine werden durch den nächsten belegten ersetzt.
+4. Aufbau der kleinen Datei: oben in `ersatz.py`. `python3 werkzeug/ersatz.py einbauen <Datei>` prüft und baut ein, bei einem Fehler ändert sich nichts. Danach prüfen und Stimme wie immer. Hochgeladen werden `tiefe.json`, `werkzeug/ersatz.json` und `stimme/`.
+
 ### Nachrichten
 
 - `kurz` ist genau ein Satz. Es steht auf der Karte. Die Seite zeigt `passiert`, `bedeutet`, die Sätze zu den eigenen Anlagen und `quellen`. Es gibt nur eine Länge.

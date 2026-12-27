@@ -1,0 +1,26 @@
+{
+ "hinweis": "Zahlen für Anlagen ohne Quartalszahlen. monate: in welchen Monaten das Thema dran ist. geprueft setzt ersatz.py.",
+ "themen": {
+  "zinsen": {"anlagen": ["a-geldmarkt", "a-overnight"], "monate": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "geprueft": "2026-12-27",
+   "was": "€STR im Schnitt je Quartal (Reihe ETF) und je Jahr, Einlagenzins, nächste EZB-Sitzung, Inflation im Euroraum, was die Börse bis wann erwartet",
+   "quellen": ["https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?startPeriod=2022-01-01&format=csvdata", "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?startPeriod=2022-01-01&detail=dataonly&format=csvdata", "Suche: EZB Zinsentscheid, Inflation Euroraum"]},
+  "krypto": {"anlagen": ["a-bitcoin", "a-ethereum", "a-solana", "a-xrp"], "monate": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "geprueft": "2026-12-27",
+   "was": "Geld in US-Fonds im laufenden Jahr, Abstand zum Hoch, Stimmungsmesser, nächster Fed-Termin, Stand beim US-Gesetz, geplante Umbauten, Freigabe bei Ripple",
+   "quellen": ["Suche: spot Bitcoin ETF net flows year to date Farside", "Suche: crypto market today Fear and Greed all-time high below percent", "Suche: Glamsterdam mainnet date, Solana post-quantum, Ripple escrow"]},
+  "edelmetalle": {"anlagen": ["a-gold", "a-silber"], "monate": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "geprueft": "2026-12-27",
+   "was": "Gold und Dollar seit Jahresanfang, nächster Fed-Termin. Käufer und Notenbanken nur, wenn ein neuer Quartalsbericht da ist (meist Ende Januar, April, Juli, Oktober). Silber: Bericht im April und November",
+   "quellen": ["https://www.gold.org/goldhub/research/gold-demand-trends", "Suche: World Gold Council Gold Demand Trends press release", "Suche: Silver Institute World Silver Survey deficit"]},
+  "gewinne": {"anlagen": ["a-sp500", "a-dax", "a-world", "a-allworld", "a-acwi", "a-acwiimi", "a-smallcap", "a-worldsri", "a-nasdaq", "a-em", "a-eurostoxx", "a-europa"], "monate": [2, 5, 8, 11], "geprueft": "2026-12-27",
+   "was": "Gewinne der Firmen zusammen: zuletzt gemeldet, für das laufende und nächste Jahr erwartet, Preis je Dollar Gewinn. Je Reihe bei derselben Quelle bleiben",
+   "quellen": ["Suche: FactSet Earnings Insight PDF", "Suche: Allianz Research economic outlook earnings growth", "Suche: Ashmore emerging view earnings growth", "Suche: DAX Gewinne je Aktie Erwartung", "Suche: STOXX 600 earnings growth LSEG"]},
+  "dividenden": {"anlagen": ["a-aristokraten", "a-highdiv", "a-dividende", "a-select100", "a-jgpi"], "monate": [3, 6, 9, 12], "geprueft": "2026-12-27",
+   "was": "Auszahlung der letzten zwölf Monate (alle ETFs und All-World aus derselben Quelle, auch in der Tabelle), Dividenden weltweit",
+   "quellen": ["https://www.dividenden.com/etf/vanguard-ftse-all-world/", "https://www.dividenden.com/etf/spdr-sp-us-dividend-aristocrats/", "https://www.dividenden.com/etf/vanguard-ftse-all-world-high-dividend-yield/", "https://www.dividenden.com/etf/vaneck-morningstar-developed-markets-dividend-leaders/", "https://www.dividenden.com/etf/ishares-stoxx-global-select-dividend-100/", "https://www.dividenden.com/etf/jpmorgan-global-equity-premium-income/", "Suche: Janus Henderson global dividend index press release"]},
+  "technik": {"anlagen": ["a-halbleiter", "a-kietf", "a-tech"], "monate": [2, 6, 8, 12], "geprueft": "2026-12-27",
+   "was": "Chipmarkt laut WSTS (neue Prognose im Juni und Dezember), Ausgaben für Rechenzentren nach den Quartalszahlen im Februar und August, Gewinne der Technikfirmen",
+   "quellen": ["Suche: WSTS semiconductor market forecast press release", "Suche: hyperscaler capex Amazon Alphabet Microsoft Meta total", "Suche: FactSet information technology sector earnings growth"]},
+  "branchen": {"anlagen": ["a-cyber", "a-robotik", "a-ruestung", "a-cleanenergy"], "monate": [4, 10], "geprueft": "2026-12-27",
+   "was": "Berichte, die ein- bis zweimal im Jahr kommen: Gartner (Sicherheit), IFR (Roboter, September), NATO und Bundeshaushalt, Energieagentur IEA (Oktober)",
+   "quellen": ["Suche: Gartner information security spending forecast", "Suche: IFR World Robotics press release", "Suche: NATO defence expenditure report", "Suche: IEA Renewables report share electricity"]}
+ }
+}
