@@ -1716,7 +1716,8 @@
    ],
    "ueber": [
     "a-tesla"
-   ]
+   ],
+   "firma": "a-tesla"
   },
   {
    "id": "t-microsoft",
@@ -1747,7 +1748,8 @@
    ],
    "ueber": [
     "a-microsoft"
-   ]
+   ],
+   "firma": "a-microsoft"
   },
   {
    "id": "t-sap",
@@ -1773,7 +1775,8 @@
    ],
    "ueber": [
     "a-sap"
-   ]
+   ],
+   "firma": "a-sap"
   },
   {
    "id": "t-apple",
@@ -1801,7 +1804,8 @@
    ],
    "ueber": [
     "a-apple"
-   ]
+   ],
+   "firma": "a-apple"
   },
   {
    "id": "t-alphabet",
@@ -1828,7 +1832,8 @@
    ],
    "ueber": [
     "a-alphabet"
-   ]
+   ],
+   "firma": "a-alphabet"
   },
   {
    "id": "t-amazon",
@@ -1855,7 +1860,8 @@
    ],
    "ueber": [
     "a-amazon"
-   ]
+   ],
+   "firma": "a-amazon"
   },
   {
    "id": "t-ezb",
@@ -1955,7 +1961,8 @@
    ],
    "ueber": [
     "a-allianz"
-   ]
+   ],
+   "firma": "a-allianz"
   },
   {
    "id": "t-china",
@@ -2027,7 +2034,8 @@
    ],
    "ueber": [
     "a-basf"
-   ]
+   ],
+   "firma": "a-basf"
   },
   {
    "id": "t-mercedes",
@@ -2054,7 +2062,8 @@
    ],
    "ueber": [
     "a-mercedes"
-   ]
+   ],
+   "firma": "a-mercedes"
   },
   {
    "id": "t-telekom",
@@ -2081,7 +2090,8 @@
    ],
    "ueber": [
     "a-telekom"
-   ]
+   ],
+   "firma": "a-telekom"
   },
   {
    "id": "t-rheinmetall",
@@ -2108,7 +2118,8 @@
    ],
    "ueber": [
     "a-rheinmetall"
-   ]
+   ],
+   "firma": "a-rheinmetall"
   },
   {
    "id": "t-munichre",
@@ -2133,7 +2144,8 @@
    ],
    "ueber": [
     "a-munichre"
-   ]
+   ],
+   "firma": "a-munichre"
   },
   {
    "id": "t-dhl",
@@ -2158,7 +2170,8 @@
    ],
    "ueber": [
     "a-dhl"
-   ]
+   ],
+   "firma": "a-dhl"
   },
   {
    "id": "t-bayer",
@@ -2185,7 +2198,8 @@
    ],
    "ueber": [
     "a-bayer"
-   ]
+   ],
+   "firma": "a-bayer"
   },
   {
    "id": "t-biontech",
@@ -2210,7 +2224,8 @@
    ],
    "ueber": [
     "a-biontech"
-   ]
+   ],
+   "firma": "a-biontech"
   },
   {
    "id": "t-vw",
@@ -2237,7 +2252,8 @@
    ],
    "ueber": [
     "a-vw"
-   ]
+   ],
+   "firma": "a-vw"
   },
   {
    "id": "t-siemens",
@@ -2264,7 +2280,8 @@
    ],
    "ueber": [
     "a-siemens"
-   ]
+   ],
+   "firma": "a-siemens"
   },
   {
    "id": "t-siemensenergy",
@@ -2290,7 +2307,8 @@
    ],
    "ueber": [
     "a-siemensenergy"
-   ]
+   ],
+   "firma": "a-siemensenergy"
   },
   {
    "id": "t-vonovia",
@@ -2315,7 +2333,8 @@
    ],
    "ueber": [
     "a-vonovia"
-   ]
+   ],
+   "firma": "a-vonovia"
   },
   {
    "id": "t-lufthansa",
@@ -2340,7 +2359,8 @@
    ],
    "ueber": [
     "a-lufthansa"
-   ]
+   ],
+   "firma": "a-lufthansa"
   },
   {
    "id": "t-infineon",
@@ -2365,7 +2385,8 @@
    ],
    "ueber": [
     "a-infineon"
-   ]
+   ],
+   "firma": "a-infineon"
   },
   {
    "id": "t-bmw",
@@ -2391,7 +2412,8 @@
    ],
    "ueber": [
     "a-bmw"
-   ]
+   ],
+   "firma": "a-bmw"
   },
   {
    "id": "t-deutschebank",
@@ -2442,7 +2464,8 @@
    ],
    "ueber": [
     "a-eon"
-   ]
+   ],
+   "firma": "a-eon"
   },
   {
    "id": "t-rwe",
@@ -2467,7 +2490,8 @@
    ],
    "ueber": [
     "a-rwe"
-   ]
+   ],
+   "firma": "a-rwe"
   },
   {
    "id": "t-adidas",
@@ -2518,7 +2542,8 @@
    ],
    "ueber": [
     "a-hensoldt"
-   ]
+   ],
+   "firma": "a-hensoldt"
   },
   {
    "id": "t-novo",
@@ -2545,7 +2570,8 @@
    ],
    "ueber": [
     "a-novo"
-   ]
+   ],
+   "firma": "a-novo"
   },
   {
    "id": "t-asml",
@@ -2572,7 +2598,8 @@
    ],
    "ueber": [
     "a-asml"
-   ]
+   ],
+   "firma": "a-asml"
   },
   {
    "id": "t-lvmh",
@@ -2599,7 +2626,8 @@
    ],
    "ueber": [
     "a-lvmh"
-   ]
+   ],
+   "firma": "a-lvmh"
   },
   {
    "id": "t-bat",
@@ -2626,7 +2654,8 @@
    ],
    "ueber": [
     "a-bat"
-   ]
+   ],
+   "firma": "a-bat"
   },
   {
    "id": "t-shell",
@@ -2651,7 +2680,8 @@
    ],
    "ueber": [
     "a-shell"
-   ]
+   ],
+   "firma": "a-shell"
   },
   {
    "id": "t-unilever",
@@ -2678,7 +2708,8 @@
    ],
    "ueber": [
     "a-unilever"
-   ]
+   ],
+   "firma": "a-unilever"
   },
   {
    "id": "t-airbus",
@@ -2705,7 +2736,8 @@
    ],
    "ueber": [
     "a-airbus"
-   ]
+   ],
+   "firma": "a-airbus"
   },
   {
    "id": "t-nestle",
@@ -2759,7 +2791,8 @@
    ],
    "ueber": [
     "a-byd"
-   ]
+   ],
+   "firma": "a-byd"
   },
   {
    "id": "t-xiaomi",
@@ -2786,7 +2819,8 @@
    ],
    "ueber": [
     "a-xiaomi"
-   ]
+   ],
+   "firma": "a-xiaomi"
   },
   {
    "id": "t-alibaba",
@@ -2813,7 +2847,8 @@
    ],
    "ueber": [
     "a-alibaba"
-   ]
+   ],
+   "firma": "a-alibaba"
   },
   {
    "id": "t-spacex",
@@ -2839,7 +2874,8 @@
    ],
    "ueber": [
     "a-spacex"
-   ]
+   ],
+   "firma": "a-spacex"
   },
   {
    "id": "t-att",
@@ -2890,7 +2926,8 @@
    ],
    "ueber": [
     "a-nel"
-   ]
+   ],
+   "firma": "a-nel"
   },
   {
    "id": "t-commerzbank",
@@ -2968,7 +3005,8 @@
    ],
    "ueber": [
     "a-renk"
-   ]
+   ],
+   "firma": "a-renk"
   },
   {
    "id": "t-cocacola",
@@ -2995,7 +3033,8 @@
    ],
    "ueber": [
     "a-cocacola"
-   ]
+   ],
+   "firma": "a-cocacola"
   },
   {
    "id": "t-paypal",
@@ -3022,7 +3061,8 @@
    ],
    "ueber": [
     "a-paypal"
-   ]
+   ],
+   "firma": "a-paypal"
   },
   {
    "id": "t-realty",
@@ -3049,7 +3089,8 @@
    ],
    "ueber": [
     "a-realty"
-   ]
+   ],
+   "firma": "a-realty"
   },
   {
    "id": "t-meta",
@@ -3076,7 +3117,8 @@
    ],
    "ueber": [
     "a-meta"
-   ]
+   ],
+   "firma": "a-meta"
   },
   {
    "id": "t-mcdonalds",
@@ -3103,7 +3145,8 @@
    ],
    "ueber": [
     "a-mcdonalds"
-   ]
+   ],
+   "firma": "a-mcdonalds"
   },
   {
    "id": "t-nike",
@@ -3130,7 +3173,8 @@
    ],
    "ueber": [
     "a-nike"
-   ]
+   ],
+   "firma": "a-nike"
   },
   {
    "id": "t-palantir",
@@ -3157,7 +3201,8 @@
    ],
    "ueber": [
     "a-palantir"
-   ]
+   ],
+   "firma": "a-palantir"
   },
   {
    "id": "t-pepsi",
@@ -3184,7 +3229,8 @@
    ],
    "ueber": [
     "a-pepsi"
-   ]
+   ],
+   "firma": "a-pepsi"
   },
   {
    "id": "t-amd",
@@ -3237,7 +3283,8 @@
    ],
    "ueber": [
     "a-pg"
-   ]
+   ],
+   "firma": "a-pg"
   },
   {
    "id": "t-berkshire",
@@ -3264,7 +3311,8 @@
    ],
    "ueber": [
     "a-berkshire"
-   ]
+   ],
+   "firma": "a-berkshire"
   },
   {
    "id": "t-netflix",
@@ -3289,7 +3337,8 @@
    ],
    "ueber": [
     "a-netflix"
-   ]
+   ],
+   "firma": "a-netflix"
   },
   {
    "id": "t-jnj",
@@ -3316,7 +3365,8 @@
    ],
    "ueber": [
     "a-jnj"
-   ]
+   ],
+   "firma": "a-jnj"
   },
   {
    "id": "t-visa",
@@ -3343,7 +3393,8 @@
    ],
    "ueber": [
     "a-visa"
-   ]
+   ],
+   "firma": "a-visa"
   },
   {
    "id": "t-intel",
@@ -3370,7 +3421,8 @@
    ],
    "ueber": [
     "a-intel"
-   ]
+   ],
+   "firma": "a-intel"
   },
   {
    "id": "t-disney",
@@ -3397,7 +3449,8 @@
    ],
    "ueber": [
     "a-disney"
-   ]
+   ],
+   "firma": "a-disney"
   },
   {
    "id": "t-unitedhealth",
@@ -3424,7 +3477,8 @@
    ],
    "ueber": [
     "a-unitedhealth"
-   ]
+   ],
+   "firma": "a-unitedhealth"
   },
   {
    "id": "t-pfizer",
@@ -3451,7 +3505,8 @@
    ],
    "ueber": [
     "a-pfizer"
-   ]
+   ],
+   "firma": "a-pfizer"
   },
   {
    "id": "t-3m",
@@ -3478,7 +3533,8 @@
    ],
    "ueber": [
     "a-3m"
-   ]
+   ],
+   "firma": "a-3m"
   },
   {
    "id": "t-broadcom",
@@ -3505,7 +3561,8 @@
    ],
    "ueber": [
     "a-broadcom"
-   ]
+   ],
+   "firma": "a-broadcom"
   },
   {
    "id": "t-mastercard",

@@ -1414,6 +1414,1001 @@
      "url": "https://stockanalysis.com/news/novo-nordisk-q3-2026-profit-beats-raises-outlook/"
     }
    ]
+  },
+  "oel": {
+   "von": [
+    "a-lufthansa",
+    "a-shell",
+    "a-dhl",
+    "a-airbus",
+    "a-basf"
+   ],
+   "namen": [
+    "Lufthansa",
+    "Shell"
+   ],
+   "intro": "Am Ölpreis sieht man besonders gut, dass dieselbe Nachricht für die eine Firma gut und für die andere schlecht sein kann. Shell verkauft Öl und Gas, die Lufthansa muss Treibstoff kaufen.",
+   "ereignisse": [
+    {
+     "datum": "2026-04-08",
+     "titel": "Eine Waffenruhe, zwei Richtungen",
+     "werte": [
+      11.8,
+      -7.1
+     ],
+     "satz": "Der US-Präsident verkündete eine Feuerpause von zwei Wochen mit dem Iran. Der Ölpreis fiel zeitweise um 13,5 Prozent. Für die Lufthansa hieß das billigeres Kerosin, für Shell weniger Geld je Fass. Das sind Werte vom frühen Handel."
+    },
+    {
+     "datum": "2026-12-11",
+     "titel": "Öl wird billiger, Shell gibt nach",
+     "werte": [
+      -4.5
+     ],
+     "satz": "Der Ölpreis fiel um fast 6 Prozent. An den Börsen wurde wieder auf ein Ende der Kämpfe gehofft. Der Wert ist vom Mittag.",
+     "namen": [
+      "Shell"
+     ]
+    }
+   ],
+   "merke": "Frag bei Nachrichten zum Öl immer: Verkauft die Firma Energie, oder kauft sie Energie ein? Danach richtet sich oft, ob eine Nachricht hilft oder schadet.",
+   "kette": [
+    {
+     "titel": "Kerosin ist bei der Lufthansa ein riesiger Posten",
+     "text": "2026 rechnet die Lufthansa mit 9,3 Milliarden Euro für Treibstoff. Das sind rund zwei Milliarden mehr als im Jahr davor.",
+     "ids": [
+      "a-lufthansa"
+     ]
+    },
+    {
+     "titel": "Airbus spürt es über Umwege",
+     "text": "Teurer Treibstoff macht sparsame neue Flugzeuge interessanter. Geht es den Fluglinien aber schlecht, können sie Bestellungen verschieben.",
+     "ids": [
+      "a-airbus",
+      "a-lufthansa"
+     ]
+    },
+    {
+     "titel": "BASF und DHL sind mittendrin",
+     "text": "BASF braucht Öl und Gas als Rohstoff. 2026 half es sogar, dass Konkurrenten in Asien noch stärker unter den fehlenden Lieferungen litten. Auch DHL fliegt viel, profitierte zuletzt aber von der knappen Luftfracht.",
+     "ids": [
+      "a-basf",
+      "a-dhl"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "ms-aktuell, Lufthansa am 8. April",
+     "url": "https://ms-aktuell.de/welt/lufthansa-legt-an-der-boerse/"
+    },
+    {
+     "name": "City A.M., Shell am 8. April (Englisch)",
+     "url": "https://www.cityam.com/shell-and-bp-plummet-after-trump-declares-ceasefire-with-iran/"
+    },
+    {
+     "name": "Idéal Investisseur, Shell am 11. Dezember (Englisch)",
+     "url": "https://www.ideal-investisseur.fr/en/stock-news/shell-shares-drop-4-5-as-oil-prices-fall/31544.html"
+    },
+    {
+     "name": "Cash.Online zu den Zahlen der Lufthansa",
+     "url": "https://www.cash-online.de/a/warum-lufthansa-trotz-rekordumsatz-das-gewinnziel-senkt-729320/"
+    },
+    {
+     "name": "Kapitalmarktexperten zu BASF, 28. Oktober",
+     "url": "https://www.kapitalmarktexperten.de/basf-aktie-gute-zahlen-skeptischer-markt/"
+    }
+   ]
+  },
+  "gesundheit": {
+   "von": [
+    "a-jnj",
+    "a-unitedhealth",
+    "a-pfizer",
+    "a-bayer"
+   ],
+   "namen": [
+    "Johnson & Johnson",
+    "UnitedHealth"
+   ],
+   "intro": "Diese Firmen leben alle von der Gesundheit, verdienen aber sehr verschieden. Die einen verkaufen Medikamente, UnitedHealth ist vor allem eine Krankenversicherung. Dazu kommen Gerichtsverfahren, die alles überlagern können.",
+   "ereignisse": [
+    {
+     "datum": "2026-10-13",
+     "titel": "Beide heben das Ziel an, eine fällt trotzdem",
+     "werte": [
+      -5.1,
+      -0.2
+     ],
+     "satz": "Bei Johnson & Johnson fraß eine Sonderlast wegen der Klagen um Babypuder fast den ganzen Gewinn auf. Der Wert ist aus dem laufenden Handel. UnitedHealth startete stark und schloss dann fast unverändert."
+    },
+    {
+     "datum": "2026-11-03",
+     "titel": "Neue Medikamente helfen Bayer",
+     "werte": [
+      4
+     ],
+     "satz": "Bayer hob den Ausblick an, weil neuere Mittel gut laufen. Dass unter dem Strich ein Verlust stand, trat dahinter zurück. Der Wert ist vom späten Vormittag.",
+     "namen": [
+      "Bayer"
+     ]
+    }
+   ],
+   "merke": "Schau bei Medizinfirmen auf zwei Zahlen: den Gewinn mit und ohne Sonderlasten. Der Abstand zeigt, wie viel Klagen oder Abschreibungen gerade kosten.",
+   "kette": [
+    {
+     "titel": "Versicherung und Hersteller sind Gegenspieler",
+     "text": "UnitedHealth bezahlt Medikamente und Behandlungen. Werden sie teurer oder öfter gebraucht, bleibt bei der Versicherung weniger, bei den Herstellern kann es mehr werden.",
+     "ids": [
+      "a-unitedhealth",
+      "a-pfizer",
+      "a-jnj"
+     ]
+    },
+    {
+     "titel": "Klagen kosten Jahre",
+     "text": "Johnson & Johnson ringt um Babypuder, Bayer um einen Unkrautvernichter. Solche Verfahren sagen wenig darüber, wie gut sich neue Medikamente verkaufen.",
+     "ids": [
+      "a-jnj",
+      "a-bayer"
+     ]
+    },
+    {
+     "titel": "Patente laufen ab",
+     "text": "Nach einigen Jahren dürfen andere ein Mittel nachbauen, dann fällt der Preis stark. Deshalb brauchen alle Hersteller ständig Nachschub.",
+     "ids": [
+      "a-pfizer",
+      "a-bayer",
+      "a-novo"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "RTTNews zu Johnson & Johnson (Englisch)",
+     "url": "https://www.rttnews.com/3698614/johnson-johnson-stock-falls-5-after-q3-profit-plunges.aspx"
+    },
+    {
+     "name": "Gotrade, Kurs von UnitedHealth am 13. Oktober (Englisch)",
+     "url": "https://www.heygotrade.com/en/news/unitedhealth-unh-stock-news-october-14-2026/"
+    },
+    {
+     "name": "Finviz, Johnson & Johnson und UnitedHealth (Englisch)",
+     "url": "https://finviz.com/news/402152/unitedhealth-vs-johnson-johnson-which-stock-is-the-better-buy-after-q3-earnings"
+    },
+    {
+     "name": "dpa-AFX, Bayer am 3. November",
+     "url": "https://live.deutsche-boerse.com/nachrichten/dpa-AFX-Ueberblick-UNTERNEHMEN-vom-03112026---1515-Uhr-d5bbd574-c436-4f12-9eb0-78dcb5e48fc4"
+    },
+    {
+     "name": "stock3 zu Bayer",
+     "url": "https://stock3.com/news/bayer-prognose-angehoben-pharmageschaeft-stark-17369502"
+    }
+   ]
+  },
+  "haushalt": {
+   "von": [
+    "a-pg",
+    "a-unilever"
+   ],
+   "namen": [
+    "Procter & Gamble",
+    "S&P 500"
+   ],
+   "intro": "Waschmittel, Zahnpasta und Duschgel kaufen die Leute fast immer. Deshalb gelten diese Aktien als ruhig. An unruhigen Tagen kann das gerade gefragt sein.",
+   "ereignisse": [
+    {
+     "datum": "2026-10-22",
+     "titel": "Der Markt fällt, Waschmittel steigt",
+     "werte": [
+      5.6,
+      -1.2
+     ],
+     "satz": "An der Börse ging die Angst um, dass Firmen zu viel Geld in KI stecken. Procter & Gamble meldete am selben Tag solide Zahlen und stieg deutlich."
+    },
+    {
+     "datum": "2026-10-21",
+     "titel": "Unilever verkauft mehr und gibt nach",
+     "werte": [
+      -2.2
+     ],
+     "satz": "Unilever hob das Ziel für die verkaufte Menge an. Die Aktie stand am Morgen trotzdem im Minus. In Europa und Nordamerika lief es nämlich schwächer.",
+     "namen": [
+      "Unilever"
+     ]
+    }
+   ],
+   "merke": "Frag bei diesen Firmen: Haben sie mehr verkauft oder nur die Preise erhöht? Höhere Preise allein funktionieren nicht ewig, weil es überall billige Eigenmarken gibt.",
+   "kette": [
+    {
+     "titel": "Teure Rohstoffe treffen beide",
+     "text": "Waschmittel und Verpackungen bestehen zum Teil aus Öl. Wird es teurer, bleibt weniger übrig oder die Preise steigen.",
+     "ids": [
+      "a-pg",
+      "a-unilever",
+      "a-shell"
+     ]
+    },
+    {
+     "titel": "Wo die Leute mehr kaufen",
+     "text": "Unilever wächst vor allem in Indien, Lateinamerika und Südostasien. Procter & Gamble hängt stärker an den USA.",
+     "ids": [
+      "a-unilever",
+      "a-pg"
+     ]
+    },
+    {
+     "titel": "Der Supermarkt sitzt dazwischen",
+     "text": "Walmart ist für solche Marken einer der wichtigsten Läden. Seine Eigenmarken sind zugleich Konkurrenz.",
+     "ids": [
+      "a-walmart",
+      "a-pg"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Überblick zum 22. Oktober mit Daten von Reuters (Englisch)",
+     "url": "https://news.ifyouspent.com/en/news/earnings-thursday-pg-lockheed-union-pacific-spotify-october-22-2026"
+    },
+    {
+     "name": "Procter & Gamble, Mitteilung (Englisch)",
+     "url": "https://us.pg.com/newsroom/news-releases/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/"
+    },
+    {
+     "name": "AJ Bell zu Unilever (Englisch)",
+     "url": "https://www.ajbell.co.uk/news/articles/unilever-upgrades-expected-volume-growth-strong-third-quarter"
+    }
+   ]
+  },
+  "rauchen": {
+   "von": [
+    "a-altria",
+    "a-bat"
+   ],
+   "namen": [
+    "Altria",
+    "S&P 500"
+   ],
+   "intro": "Altria verkauft Marlboro in den USA, BAT Marken wie Lucky Strike in der ganzen Welt. Beide haben dasselbe Problem: Jedes Jahr rauchen weniger Menschen. Trotzdem verdienen sie sehr viel.",
+   "ereignisse": [
+    {
+     "datum": "2026-07-30",
+     "titel": "Weniger Zigaretten, ein großer Rutsch",
+     "werte": [
+      -9.3,
+      1.3
+     ],
+     "satz": "Altria verkaufte 4,5 Prozent weniger Zigaretten als ein Jahr davor. Das neue Ziel lag unter den Hoffnungen. Die Werte sind vom Mittag."
+    },
+    {
+     "datum": "2026-10-29",
+     "titel": "Drei Monate später dreht es sich",
+     "werte": [
+      5.2,
+      -0.3
+     ],
+     "satz": "Umsatz und Gewinn lagen über den Erwartungen, und Altria hob das Ziel an."
+    },
+    {
+     "datum": "2026-12-08",
+     "titel": "BAT bleibt am unteren Rand",
+     "werte": [
+      -2.7
+     ],
+     "satz": "BAT rechnet für 2026 nur mit dem unteren Ende seiner Ziele. Auch der Rückkauf eigener Aktien fiel kleiner aus als gedacht. Der Wert ist vom Morgen.",
+     "namen": [
+      "BAT"
+     ]
+    }
+   ],
+   "merke": "Frag bei Tabakfirmen: Wie viel weniger wird geraucht, und wie stark steigen dafür die Preise? Und wächst das Geschäft ohne Zigaretten schnell genug?",
+   "kette": [
+    {
+     "titel": "Höhere Preise gleichen weniger Raucher aus",
+     "text": "Das klappt seit vielen Jahren. Wird es zu teuer, wechseln Kunden aber zu Billigmarken.",
+     "ids": [
+      "a-altria",
+      "a-bat"
+     ]
+    },
+    {
+     "titel": "Beutel statt Zigaretten",
+     "text": "Beide setzen auf kleine Nikotinbeutel, BAT mit Velo und Altria mit on!. Der Markt wächst schnell, aber auch die Konkurrenz ist groß.",
+     "ids": [
+      "a-bat",
+      "a-altria"
+     ]
+    },
+    {
+     "titel": "Regeln entscheiden mit",
+     "text": "Neue Steuern oder Verbote können ein ganzes Land auf einmal verändern. BAT ist in vielen Ländern tätig, Altria fast nur in den USA.",
+     "ids": [
+      "a-bat",
+      "a-altria"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "The Motley Fool zu Altria, 30. Juli (Englisch)",
+     "url": "https://www.fool.com/investing/2026/07/30/why-altria-stock-is-sinking-today/"
+    },
+    {
+     "name": "Trefis zu Altria, 29. Oktober (Englisch)",
+     "url": "https://www.trefis.com/stock/mo/articles2/621602/what-just-happened-to-altria-stock/2026-10-30"
+    },
+    {
+     "name": "AJ Bell zu BAT (Englisch)",
+     "url": "https://www.ajbell.co.uk/news/articles/bat-backs-2026-guidance-new-share-buyback-falls-short-consensus"
+    },
+    {
+     "name": "AskTraders, Kurs von BAT am 8. Dezember (Englisch)",
+     "url": "https://www.asktraders.com/analysis/bat-shares-fall-as-2026-growth-hits-low-end-of-guidance/"
+    }
+   ]
+  },
+  "strom": {
+   "von": [
+    "a-eon",
+    "a-rwe"
+   ],
+   "namen": [
+    "E.ON",
+    "RWE"
+   ],
+   "intro": "E.ON und RWE haben sich die Arbeit geteilt. RWE macht den Strom, E.ON bringt ihn über die Netze zu den Leuten. Deshalb verdienen sie an ganz verschiedenen Dingen.",
+   "ereignisse": [
+    {
+     "datum": "2026-11-11",
+     "titel": "Beide melden Zahlen am selben Tag",
+     "werte": [
+      -3.6,
+      1
+     ],
+     "satz": "E.ON lag genau auf den Erwartungen, wollte aber nicht mehr investieren als geplant. Das enttäuschte. RWE verdiente mit dem Handel von Strom und Gas viel mehr als gedacht. Der Wert von RWE ist vom Vormittag."
+    },
+    {
+     "datum": "2026-11-13",
+     "titel": "Eine Idee der Regierung hebt beide",
+     "werte": [
+      2.5,
+      0.9
+     ],
+     "satz": "Nach einem Bericht will der Bund den Anteil von E.ON und RWE an der Firma Urenco kaufen. Dafür könnten bis zu 4 Milliarden Euro fließen. Beschlossen war das nicht. Der Wert von RWE ist aus dem laufenden Handel."
+    }
+   ],
+   "merke": "Bei E.ON zählt, wie viel ins Netz gebaut werden darf und was der Staat dafür erlaubt. Bei RWE zählen Wind, Wetter und der Strompreis.",
+   "kette": [
+    {
+     "titel": "Wer am Strompreis hängt",
+     "text": "Steigt der Preis, kann RWE mehr verdienen. E.ON bekommt für die Netze feste Entgelte und spürt es viel weniger.",
+     "ids": [
+      "a-rwe",
+      "a-eon"
+     ]
+    },
+    {
+     "titel": "Rechenzentren brauchen Strom",
+     "text": "Bauen Firmen wie Amazon oder Microsoft mehr davon, werden Kraftwerke und Netze gebraucht. Das hilft auch Siemens Energy.",
+     "ids": [
+      "a-rwe",
+      "a-eon",
+      "a-siemensenergy"
+     ]
+    },
+    {
+     "titel": "Beide bauen auf Schulden",
+     "text": "Leitungen und Windräder kosten zuerst Milliarden. Steigen die Zinsen, wird das teurer.",
+     "ids": [
+      "a-eon",
+      "a-rwe",
+      "a-vonovia"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "AktienCheck zu E.ON",
+     "url": "https://aktiencheck.de/artikel/eon-aktie-quartalszahlen-q3-2026-treffen-die-erwartungen-punktgenau-warum-die"
+    },
+    {
+     "name": "AktienCheck zu E.ON und RWE, 13. November",
+     "url": "https://aktiencheck.de/artikel/dax-gewinner-eon-245-auf-1943-euro-urenco-milliarden-locken"
+    },
+    {
+     "name": "cash.ch zu RWE, 11. November",
+     "url": "https://www.cash.ch/news/dank-energiehandel-rwe-uberrascht-positiv-aktie-im-plus-984340"
+    },
+    {
+     "name": "Börsen-Zeitung zu RWE",
+     "url": "https://www.boersen-zeitung.de/unternehmen-branchen/rwe-schlaegt-erwartungen"
+    }
+   ]
+  },
+  "zinsen": {
+   "von": [
+    "a-vonovia"
+   ],
+   "namen": [
+    "Vonovia",
+    "DAX"
+   ],
+   "intro": "Vonovia besitzt sehr viele Wohnungen und hat dafür viel Geld geliehen. Deshalb hängt die Aktie oft mehr an den Zinsen als an den Mieten.",
+   "ereignisse": [
+    {
+     "datum": "2026-12-11",
+     "titel": "Die Zinsen am Markt sinken, Vonovia steigt",
+     "werte": [
+      0.8,
+      -1.1
+     ],
+     "satz": "Der Ölpreis fiel, und viele Anleger kauften Bundesanleihen. Dadurch sanken die Zinsen für zehn Jahre von 3,16 auf 3,11 Prozent. Vonovia stieg an einem schwachen Tag, ohne eigene Neuigkeit."
+    }
+   ],
+   "merke": "Schau nicht nur auf die Zinsen der Notenbank. Für Vonovia zählt mehr, was Geld für zehn Jahre kostet. Das kann sogar sinken, während die Notenbank erhöht.",
+   "kette": [
+    {
+     "titel": "Höhere Zinsen fressen höhere Mieten auf",
+     "text": "Die Mieten stiegen zuletzt um 3,8 Prozent. Trotzdem sank der Gewinn vor Steuern, weil neue Kredite teurer sind.",
+     "ids": [
+      "a-vonovia"
+     ]
+    },
+    {
+     "titel": "Auch der Wert der Häuser hängt daran",
+     "text": "Sind Zinsen hoch, zahlen Käufer weniger für Häuser. Dann sinkt auf dem Papier auch das Vermögen von Vonovia.",
+     "ids": [
+      "a-vonovia"
+     ]
+    },
+    {
+     "titel": "Andere spüren es ähnlich",
+     "text": "Realty Income vermietet Läden in den USA und lebt ebenfalls von geliehenem Geld. Bei Banken wie JPMorgan können höhere Zinsen dagegen helfen.",
+     "ids": [
+      "a-realty",
+      "a-jpmorgan"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "AktienCheck, Vonovia am 11. Dezember",
+     "url": "https://aktiencheck.de/artikel/vonovia-aktie-dax-gewinner-des-tages-2026-12-11"
+    },
+    {
+     "name": "AktienCheck zu Immobilienaktien und Zinsen",
+     "url": "https://aktiencheck.de/artikel/immobilienaktien-vonovia-leg-tag-aroundtown-zinsen-erholung-seit-oktober"
+    },
+    {
+     "name": "Börse Express zu Vonovia",
+     "url": "https://www.boerse-express.com/news/articles/vonovia-aktie-zinslast-frisst-mietplus-957118"
+    }
+   ]
+  },
+  "china": {
+   "von": [
+    "a-alibaba",
+    "a-xiaomi"
+   ],
+   "namen": [
+    "Alibaba",
+    "Tencent"
+   ],
+   "intro": "Bei Firmen aus China kommt oft Politik dazu. Eine Regel aus den USA kann an einem Tag mehr bewegen als ein ganzes Quartal. Dazu kommt, wie viel die Menschen in China gerade ausgeben.",
+   "ereignisse": [
+    {
+     "datum": "2026-11-12",
+     "titel": "Neue Regeln für Chips treffen Alibaba stärker",
+     "werte": [
+      -5,
+      -1.5
+     ],
+     "satz": "Laut einem Bericht wollen die USA verbieten, dass Firmen aus China gute Chips im Ausland mieten. Genau das macht Alibaba. Zeitweise stand die Aktie sogar 7,3 Prozent im Minus."
+    },
+    {
+     "datum": "2026-11-18",
+     "titel": "Xiaomi springt hoch und fällt zurück",
+     "werte": [
+      0.2
+     ],
+     "satz": "Am Morgen stand die Aktie mehr als 8 Prozent im Plus, weil die Handys teurer verkauft wurden. Dann schauten viele auf den eingebrochenen Gewinn, und am Abend blieb fast nichts übrig.",
+     "namen": [
+      "Xiaomi"
+     ]
+    }
+   ],
+   "merke": "Frag bei einer Nachricht aus China: Geht es um das Geschäft oder um Politik? Und trifft es alle Firmen dort oder nur eine?",
+   "kette": [
+    {
+     "titel": "Ohne Chips keine KI",
+     "text": "Alibaba wächst vor allem mit Rechenzentren für KI. Fehlen gute Chips von Nvidia, kann es dort langsamer gehen.",
+     "ids": [
+      "a-alibaba",
+      "a-nvidia"
+     ]
+    },
+    {
+     "titel": "Teurer Speicher trifft Handys",
+     "text": "In jedem Handy steckt Speicher. Die KI-Firmen kaufen ihn gerade weg, deshalb steigt der Preis. Micron freut das, Xiaomi zahlt drauf.",
+     "ids": [
+      "a-xiaomi",
+      "a-micron"
+     ]
+    },
+    {
+     "titel": "Sparsame Kunden",
+     "text": "Geben die Leute in China wenig aus, spüren es Alibaba und Xiaomi. Es trifft aber auch Firmen aus Europa wie LVMH.",
+     "ids": [
+      "a-alibaba",
+      "a-xiaomi",
+      "a-lvmh"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "TIKR, Alibaba am 12. November (Englisch)",
+     "url": "https://www.tikr.com/blog/alibaba-slides-7-as-wus-promise-to-accelerate-further-runs-into-u-s-chip-curbs"
+    },
+    {
+     "name": "Börsen-Zeitung, Xiaomi am 18. November",
+     "url": "https://www.boersen-zeitung.de/unternehmen-branchen/xiaomi-aktie-geht-auf-achterbahnfahrt"
+    },
+    {
+     "name": "The Next Web zu Xiaomi (Englisch)",
+     "url": "https://thenextweb.com/news/xiaomi-q3-2026-earnings-profit-falls-memory-costs-ev-ai-loss"
+    },
+    {
+     "name": "Börse Express zu Alibaba",
+     "url": "https://www.boerse-express.com/news/articles/alibaba-aktie-ki-cloud-waechst-um-53-prozent-964781"
+    }
+   ]
+  },
+  "luxus": {
+   "von": [
+    "a-lvmh"
+   ],
+   "namen": [
+    "LVMH",
+    "Luxus-Index"
+   ],
+   "intro": "Zu LVMH gehören Louis Vuitton, Dior und Sephora. Die Firma ist so groß, dass ihre Zahlen als Zeichen für die ganze Luxusbranche gelten.",
+   "ereignisse": [
+    {
+     "datum": "2026-10-13",
+     "titel": "China kauft weniger Taschen",
+     "werte": [
+      -1.3,
+      -1
+     ],
+     "satz": "Mode und Leder brachten 5 Prozent weniger, der Markt hatte mit knapp 2 gerechnet. In China brachen die Verkäufe zweistellig ein. Die Werte sind aus dem laufenden Handel, der breite Markt in Europa stieg."
+    },
+    {
+     "datum": "2026-07-28",
+     "titel": "Erst Freude, dann Zweifel",
+     "werte": [
+      -2.6
+     ],
+     "satz": "Die Verkäufe wuchsen wie erwartet um 3 Prozent. Die Aktie stieg zuerst um 2 Prozent und drehte dann ins Minus. Der Wert ist aus dem laufenden Handel.",
+     "namen": [
+      "LVMH"
+     ]
+    }
+   ],
+   "merke": "Schau bei Luxus zuerst auf China und die USA. Dort entscheidet sich, ob die Branche wächst.",
+   "kette": [
+    {
+     "titel": "Luxus braucht gute Laune",
+     "text": "Teure Taschen kauft man eher, wenn man sich reich fühlt. Fallen Börse oder Hauspreise, merken es solche Firmen schnell.",
+     "ids": [
+      "a-lvmh"
+     ]
+    },
+    {
+     "titel": "China zeigt die Richtung",
+     "text": "Sparen die Leute dort, trifft es nicht nur LVMH. Auch Nike und Mercedes haben 2026 über schwache Verkäufe in China geklagt.",
+     "ids": [
+      "a-lvmh",
+      "a-nike",
+      "a-mercedes"
+     ]
+    },
+    {
+     "titel": "Nicht jeder Bereich hängt an Reichen",
+     "text": "Sephora verkauft Schminke an viele Menschen und wuchs zuletzt kräftig. Das gleicht einen Teil aus.",
+     "ids": [
+      "a-lvmh"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Börse Express zu LVMH, 13. Oktober",
+     "url": "https://www.boerse-express.com/news/articles/lvmh-aktie-china-bremst-vuitton-und-dior-952794"
+    },
+    {
+     "name": "Invezz, LVMH am 28. Juli (Englisch)",
+     "url": "https://invezz.com/news/2026/07/28/lvmh-shares-drop-2-56-after-second-quarter-sales-report/"
+    },
+    {
+     "name": "AWP zu LVMH (Englisch)",
+     "url": "https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/lvmh-third-quarter-growth-slows-china-weighs-fashion-sales"
+    }
+   ]
+  },
+  "metalle": {
+   "von": [
+    "a-riotinto"
+   ],
+   "namen": [
+    "Rio Tinto",
+    "Bergbau-Index"
+   ],
+   "intro": "Rio Tinto holt Eisenerz, Kupfer und Aluminium aus der Erde. Die Firma kann vieles gut machen, den Preis der Metalle bestimmt sie aber nicht.",
+   "ereignisse": [
+    {
+     "datum": "2026-10-30",
+     "titel": "Kupfer fällt, alle Bergbaufirmen fallen mit",
+     "werte": [
+      -1.8,
+      -2.9
+     ],
+     "satz": "Von Rio Tinto selbst gab es keine Neuigkeit. Die Preise für Metalle gaben nach, und die ganze Gruppe rutschte ab. Rio Tinto hielt sich etwas besser als die anderen."
+    }
+   ],
+   "merke": "Schau bei Bergbaufirmen zuerst auf den Preis von Eisenerz und Kupfer. Er erklärt oft mehr als die Meldungen der Firma.",
+   "kette": [
+    {
+     "titel": "Eisenerz hängt an China",
+     "text": "Aus Eisenerz wird Stahl, und kein Land macht mehr Stahl als China. Wird dort weniger gebaut, sinkt oft der Preis.",
+     "ids": [
+      "a-riotinto"
+     ]
+    },
+    {
+     "titel": "Kupfer hängt am Strom",
+     "text": "Rechenzentren, Netze und E-Autos brauchen viel Kupfer. Bauen Firmen wie E.ON oder Amazon mehr, stützt das den Preis.",
+     "ids": [
+      "a-riotinto",
+      "a-eon",
+      "a-amazon"
+     ]
+    },
+    {
+     "titel": "Teures Metall trifft die Käufer",
+     "text": "Was Rio Tinto freut, macht Autos und Maschinen teurer.",
+     "ids": [
+      "a-riotinto",
+      "a-vw",
+      "a-siemens"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Kalkine, Rio Tinto am 30. Oktober (Englisch)",
+     "url": "https://kalkine.co.uk/news/mining/why-rio-tinto-lserio-dropped-on-the-ftse-100-lower-copper-prices-weighed-on-miners"
+    },
+    {
+     "name": "Rio Tinto, Halbjahreszahlen (Englisch)",
+     "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-step-change-in-performance-delivering-higher-shareholder-returns"
+    }
+   ]
+  },
+  "biontech": {
+   "von": [
+    "a-biontech"
+   ],
+   "namen": [
+    "BioNTech",
+    "Moderna"
+   ],
+   "intro": "BioNTech wurde mit dem Impfstoff gegen Corona berühmt. Heute steckt fast die ganze Hoffnung in neuen Mitteln gegen Krebs. Deshalb bewegen Studien die Aktie mehr als Verkäufe.",
+   "ereignisse": [
+    {
+     "datum": "2026-10-26",
+     "titel": "Eine Studie der Konkurrenz drückt den Kurs",
+     "werte": [
+      -3
+     ],
+     "satz": "Moderna zeigte Daten zu einer Impfung gegen Hautkrebs. Viele fanden sie weniger überzeugend als gehofft. BioNTech forscht an ähnlicher Technik und gab deshalb mit nach.",
+     "namen": [
+      "BioNTech"
+     ]
+    }
+   ],
+   "merke": "Frag bei einer Studie: Wie viele Patienten waren dabei, und wie weit ist das Mittel? Gute Daten aus einer kleinen Studie sind ein Anfang und noch kein Medikament.",
+   "kette": [
+    {
+     "titel": "Corona schrumpft für beide Partner",
+     "text": "Den Impfstoff verkauft BioNTech zusammen mit Pfizer. Sinkt die Nachfrage, trifft es beide, BioNTech aber viel stärker.",
+     "ids": [
+      "a-biontech",
+      "a-pfizer"
+     ]
+    },
+    {
+     "titel": "Partner zahlen mit",
+     "text": "Der US-Konzern Bristol Myers Squibb entwickelt ein Krebsmittel gemeinsam mit BioNTech. Im letzten Quartal kam fast die Hälfte des Umsatzes aus einer Zahlung von dort.",
+     "ids": [
+      "a-biontech"
+     ]
+    },
+    {
+     "titel": "Viel Geld als Polster",
+     "text": "Auch wenn eine Studie scheitert, kann BioNTech lange weiterforschen. Dafür liegen 16,2 Milliarden Euro bereit.",
+     "ids": [
+      "a-biontech"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Börse Express, BioNTech am 26. Oktober",
+     "url": "https://www.boerse-express.com/news/articles/biontech-aktie-moderna-kostet-sie-3--958112"
+    },
+    {
+     "name": "Börse Express zur Brustkrebs-Studie",
+     "url": "https://www.boerse-express.com/news/articles/biontech-aktie-brustkrebs-studie-enttaeuscht-956355"
+    },
+    {
+     "name": "Finviz zu den Zahlen von BioNTech (Englisch)",
+     "url": "https://finviz.com/news/414443/biontech-crushes-estimates-on-a-bms-boosted-quarter-but-late-stage-setbacks-leave-shares-near-their-lows"
+    }
+   ]
+  },
+  "wasserstoff": {
+   "von": [
+    "a-nel"
+   ],
+   "namen": [
+    "Nel",
+    "Siemens Energy"
+   ],
+   "intro": "Nel baut Geräte, die mit Strom aus Wasser Wasserstoff machen. Die Idee ist groß, das Geschäft ist noch klein. Deshalb zählt jede Bestellung.",
+   "ereignisse": [
+    {
+     "datum": "2026-10-15",
+     "titel": "Viele Bestellungen, wenig Umsatz",
+     "werte": [
+      -7.6
+     ],
+     "satz": "Nel bekam mehr als viermal so viele Bestellungen wie ein Jahr davor. Der Umsatz lag aber weit unter der Erwartung. Der Markt schaute auf das, was schon verdient wird.",
+     "namen": [
+      "Nel"
+     ]
+    }
+   ],
+   "merke": "Unterscheide Bestellungen und Umsatz. Eine Bestellung ist ein Versprechen, Umsatz gibt es erst bei der Lieferung. Dazwischen können Jahre liegen.",
+   "kette": [
+    {
+     "titel": "Ohne billigen Strom rechnet es sich kaum",
+     "text": "Für Wasserstoff braucht man sehr viel Strom. Ist er teuer, werden Projekte verschoben.",
+     "ids": [
+      "a-nel",
+      "a-rwe"
+     ]
+    },
+    {
+     "titel": "Der Staat entscheidet mit",
+     "text": "Viele Projekte gibt es nur mit Zuschüssen. Kürzt eine Regierung sie, fehlen Nel die Kunden.",
+     "ids": [
+      "a-nel"
+     ]
+    },
+    {
+     "titel": "Große Konkurrenz",
+     "text": "Auch Siemens Energy baut solche Geräte, verdient sein Geld aber mit Netzen und Turbinen. Eine schwache Zeit trifft Nel deshalb viel härter.",
+     "ids": [
+      "a-siemensenergy",
+      "a-nel"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Börse Express, Nel am 15. Oktober",
+     "url": "https://www.boerse-express.com/news/articles/nel-asa-aktie-kurs-faellt-76-nach-zahlen-953414"
+    },
+    {
+     "name": "Börse Express zu Nel und den Aufträgen",
+     "url": "https://www.boerse-express.com/news/articles/nel-asa-aktie-chefwechsel-im-hintergrund-957221"
+    }
+   ]
+  },
+  "drohnen": {
+   "von": [
+    "a-droneshield"
+   ],
+   "namen": [
+    "DroneShield",
+    "Rheinmetall"
+   ],
+   "intro": "DroneShield aus Australien baut Technik, die feindliche Drohnen stört. Der Bedarf ist groß, die Aktie schwankt aber stärker als fast jede andere in der App.",
+   "ereignisse": [
+    {
+     "datum": "2026-12-07",
+     "titel": "Ein Plus von einer Woche, an einem Tag halb weg",
+     "werte": [
+      -11.3
+     ],
+     "satz": "In der Woche davor war die Aktie um 21,4 Prozent gestiegen. Einen klaren Grund für den Rutsch gab es nicht. In Australien wetten viele auf fallende Kurse, das macht die Sprünge größer.",
+     "namen": [
+      "DroneShield"
+     ]
+    }
+   ],
+   "merke": "Bei kleinen Firmen bewegt oft wenig Geld den Kurs. Ein großer Sprung heißt deshalb nicht immer, dass etwas Wichtiges passiert ist.",
+   "kette": [
+    {
+     "titel": "Krieg und Frieden",
+     "text": "Berichte über Waffenruhen drücken Rüstungsaktien oft gemeinsam. Das trifft auch Rheinmetall und Hensoldt.",
+     "ids": [
+      "a-droneshield",
+      "a-rheinmetall",
+      "a-hensoldt"
+     ]
+    },
+    {
+     "titel": "Große Firmen wollen mitmachen",
+     "text": "Auch Rheinmetall und Hensoldt arbeiten an der Abwehr von Drohnen. Sie haben mehr Geld und kennen die Ministerien.",
+     "ids": [
+      "a-rheinmetall",
+      "a-hensoldt",
+      "a-droneshield"
+     ]
+    },
+    {
+     "titel": "Einzelne Aufträge zählen viel",
+     "text": "Ein großer Vertrag kann ein halbes Jahr verändern. Fehlt er, sieht das nächste Jahr schnell leer aus.",
+     "ids": [
+      "a-droneshield"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Börse Express, DroneShield am 7. Dezember",
+     "url": "https://www.boerse-express.com/news/articles/droneshield-aktie-das-ist-die-prognose-969964"
+    },
+    {
+     "name": "Börse Express zu DroneShield, November",
+     "url": "https://www.boerse-express.com/news/articles/droneshield-aktie-es-braucht-ein-wunder-958913"
+    }
+   ]
+  },
+  "quanten": {
+   "von": [
+    "a-dwave"
+   ],
+   "namen": [
+    "D-Wave",
+    "IonQ"
+   ],
+   "intro": "Quantencomputer sollen eines Tages Aufgaben lösen, an denen normale Computer scheitern. Noch verdient damit kaum jemand Geld. Die Aktien bewegen sich deshalb mit der Stimmung.",
+   "ereignisse": [
+    {
+     "datum": "2026-11-24",
+     "titel": "Gestern beliebt, heute verkauft",
+     "werte": [
+      -9,
+      -5
+     ],
+     "satz": "Am Tag davor waren alle Quanten-Aktien gesprungen. Dann nahmen viele ihren Gewinn mit, auch andere Technikaktien fielen. Das sind Werte vom Nachmittag."
+    },
+    {
+     "datum": "2026-12-01",
+     "titel": "Alle steigen, ohne eigene Nachricht",
+     "werte": [
+      9,
+      7
+     ],
+     "satz": "D-Wave selbst hatte nichts gemeldet. Am Tag davor war bekannt geworden, dass Nvidia und AMD Geld in eine britische Quantenfirma stecken. Auch andere stark gefallene Technikaktien waren wieder gefragt."
+    }
+   ],
+   "merke": "Steigen vier sehr verschiedene Firmen am selben Tag, kaufen die Leute ein Thema und keine einzelne Firma. Das kann sich am nächsten Tag drehen.",
+   "kette": [
+    {
+     "titel": "Nvidia gibt den Takt vor",
+     "text": "Äußert sich Nvidia zu Quantencomputern, springen oft alle kleinen Firmen der Branche, nach oben oder nach unten.",
+     "ids": [
+      "a-dwave",
+      "a-nvidia"
+     ]
+    },
+    {
+     "titel": "Die Großen forschen auch",
+     "text": "Alphabet und Microsoft bauen eigene Quantencomputer. Sie können sich viele Jahre ohne Einnahmen leisten, D-Wave nicht so leicht.",
+     "ids": [
+      "a-alphabet",
+      "a-microsoft",
+      "a-dwave"
+     ]
+    },
+    {
+     "titel": "Andere Technik, anderes Rennen",
+     "text": "D-Wave setzt auf eine besondere Bauart, die vor allem Planungsaufgaben löst. Welche Bauart gewinnt, ist offen.",
+     "ids": [
+      "a-dwave"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Webull, Quanten-Aktien am 24. November (Englisch)",
+     "url": "https://www.webull.com/news/15980021806818304"
+    },
+    {
+     "name": "TIKR, Quanten-Aktien am 1. Dezember (Englisch)",
+     "url": "https://www.tikr.com/blog/rigetti-soars-11-d-wave-up-9-as-quantum-stocks-extend-rebound-in-tech-rally"
+    },
+    {
+     "name": "The Motley Fool zu Quanten-Aktien, 22. Dezember (Englisch)",
+     "url": "https://www.fool.com/investing/2026/12/22/quantum-computing-stocks-sold-off-are-they-buys-for-2027/"
+    }
+   ]
+  },
+  "monatszahler": {
+   "von": [
+    "a-realty",
+    "a-mainstreet"
+   ],
+   "namen": [
+    "Immobilienfirmen",
+    "US-Aktien"
+   ],
+   "intro": "Realty Income und Main Street zahlen jeden Monat eine Dividende. Das macht sie beliebt. Ihr Geschäft ist aber verschieden: Die eine vermietet Läden, die andere verleiht Geld an kleinere Firmen.",
+   "ereignisse": [
+    {
+     "datum": "2026-09-30",
+     "titel": "Ein harter September",
+     "werte": [
+      -5.7,
+      -0.6
+     ],
+     "satz": "Das sind die Werte für den ganzen Monat. Die Zinsen für zehn Jahre stiegen in den USA auf 5,27 Prozent, und die Notenbank erhöhte ebenfalls. Immobilienfirmen verloren viel mehr als der übrige Markt."
+    }
+   ],
+   "merke": "Vergleiche die Dividende mit den Zinsen für sichere Anleihen. Steigen diese, müssen solche Aktien mehr bieten, und ihr Kurs fällt oft.",
+   "kette": [
+    {
+     "titel": "Höhere Zinsen treffen Realty Income",
+     "text": "Neue Häuser werden zum großen Teil mit geliehenem Geld gekauft. Wird das teurer, bleibt von der Miete weniger übrig.",
+     "ids": [
+      "a-realty",
+      "a-vonovia"
+     ]
+    },
+    {
+     "titel": "Bei Main Street wirkt es in zwei Richtungen",
+     "text": "Höhere Zinsen bringen mehr Einnahmen aus Krediten. Sie machen es den Firmen aber auch schwerer, das Geld zurückzuzahlen.",
+     "ids": [
+      "a-mainstreet"
+     ]
+    },
+    {
+     "titel": "Die Mieter zählen",
+     "text": "Realty Income vermietet vor allem an Läden für den Alltag. Geht es Ketten wie Walmart gut, kommt die Miete zuverlässig.",
+     "ids": [
+      "a-realty",
+      "a-walmart"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "CRE Daily, Immobilienfirmen im September (Englisch)",
+     "url": "https://www.credaily.com/briefs/reits-fall-5-7-in-september-as-10-year-yield-hits-5-27/"
+    },
+    {
+     "name": "Mitrade zu Realty Income und den Zinsen (Englisch)",
+     "url": "https://www.mitrade.com/insights/news/live-news/article-8-2306700-20261210"
+    },
+    {
+     "name": "AktienCheck zu Immobilienaktien und Zinsen",
+     "url": "https://aktiencheck.de/artikel/immobilienaktien-vonovia-leg-tag-aroundtown-zinsen-erholung-seit-oktober"
+    }
+   ]
   }
  },
  "vergleiche": {
@@ -2132,6 +3127,122 @@
     {
      "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=19617&type=10-Q"
+    }
+   ]
+  },
+  "luftfahrt": {
+   "stand": "Quartal bis Ende September 2026.",
+   "einheit": "Umsatz in Milliarden Euro",
+   "zeilen": [
+    {
+     "id": "a-lufthansa",
+     "name": "Lufthansa",
+     "umsatz": 12.2,
+     "plus": 9,
+     "bleibt": 11,
+     "kgv": null
+    },
+    {
+     "id": "a-airbus",
+     "name": "Airbus",
+     "umsatz": 17.5,
+     "plus": -2,
+     "bleibt": 10,
+     "kgv": null
+    },
+    {
+     "id": "a-dhl",
+     "name": "DHL",
+     "umsatz": 22.7,
+     "plus": 13,
+     "bleibt": 8,
+     "kgv": null
+    }
+   ],
+   "lesen": [
+    [
+     "Bleibt übrig",
+     "So viel bleibt von 100 Euro Umsatz nach den laufenden Kosten, ohne einmalige Effekte. Der Sommer ist bei der Lufthansa die beste Zeit. Über das ganze Jahr ist es deutlich weniger."
+    ],
+    [
+     "Plus im Jahr",
+     "Umsatz im Vergleich zum selben Quartal ein Jahr davor. Airbus lieferte weniger Flugzeuge aus, DHL verdiente an eiligen Paketen und Luftfracht."
+    ]
+   ],
+   "quellen": [
+    {
+     "name": "Cash.Online zu den Zahlen der Lufthansa",
+     "url": "https://www.cash-online.de/a/warum-lufthansa-trotz-rekordumsatz-das-gewinnziel-senkt-729320/"
+    },
+    {
+     "name": "ms-aktuell zum 3. Quartal von Airbus",
+     "url": "https://ms-aktuell.de/?p=172758"
+    },
+    {
+     "name": "Retail-News zu DHL",
+     "url": "https://retail-news.de/dhl-group-quartalszahlen-q3-2026-umsatz-gewinn/"
+    }
+   ]
+  },
+  "pharma": {
+   "stand": "Quartal bis Ende September 2026.",
+   "einheit": "Umsatz in Milliarden Dollar, bei Bayer in Euro und bei Novo in dänischen Kronen",
+   "zeilen": [
+    {
+     "id": "a-jnj",
+     "name": "Johnson & Johnson",
+     "umsatz": 25.4,
+     "plus": 6,
+     "bleibt": 1,
+     "kgv": null
+    },
+    {
+     "id": "a-pfizer",
+     "name": "Pfizer",
+     "umsatz": 16.6,
+     "plus": 0,
+     "bleibt": 20,
+     "kgv": null
+    },
+    {
+     "id": "a-bayer",
+     "name": "Bayer (Euro)",
+     "umsatz": 10.1,
+     "plus": 4,
+     "bleibt": -7,
+     "kgv": null
+    },
+    {
+     "id": "a-novo",
+     "name": "Novo Nordisk (Kronen)",
+     "umsatz": 79.2,
+     "plus": 6,
+     "bleibt": 21,
+     "kgv": null
+    }
+   ],
+   "lesen": [
+    [
+     "Bleibt übrig",
+     "So viel bleibt von 100 Dollar Umsatz nach allen Kosten und Steuern. Bei Johnson & Johnson drückt eine einmalige Last. Ohne sie wären es rund 25. Bei Bayer kommen Klagen und Abschreibungen dazu."
+    ],
+    [
+     "Plus im Jahr",
+     "Umsatz im Vergleich zum selben Quartal ein Jahr davor. Bei Pfizer wachsen neue Mittel, dafür bricht das Geschäft rund um Corona weg."
+    ]
+   ],
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=200406&type=10-Q"
+    },
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=78003&type=10-Q"
+    },
+    {
+     "name": "stock3 zu Bayer",
+     "url": "https://stock3.com/news/bayer-prognose-angehoben-pharmageschaeft-stark-17369502"
     }
    ]
   }
@@ -9369,6 +10480,4003 @@
     {
      "name": "Goldesel zu Renk und den Waffenruhen",
      "url": "https://goldesel.de/aktien/news/renk-grounpv-aktie-trump-meldet-zwei-ukraine-waffenruhen"
+    }
+   ]
+  },
+  "a-shell": {
+   "paar": "oel",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        68.2
+       ],
+       [
+        "Dez 25",
+        64.1
+       ],
+       [
+        "Mär 26",
+        69.7
+       ],
+       [
+        "Jun 26",
+        94.7
+       ],
+       [
+        "Sep 26",
+        92.9
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt waren es rund 36 Prozent mehr als ein Jahr davor. Das liegt vor allem an den höheren Preisen für Öl und Gas, seit im Persischen Golf Lieferungen ausfallen."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        5.3
+       ],
+       [
+        "Dez 25",
+        4.1
+       ],
+       [
+        "Mär 26",
+        5.7
+       ],
+       [
+        "Jun 26",
+        10.8
+       ],
+       [
+        "Sep 26",
+        12.1
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Der Gewinn hat sich in einem Jahr mehr als verdoppelt. Bei einer Ölfirma schwankt er viel stärker als der Umsatz."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Gewinn ohne einmalige Effekte, in Milliarden Dollar",
+    "zuletzt": {
+     "erwartet": 10.3,
+     "gemeldet": 10.8
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026"
+    },
+    "satz": "Eine geprüfte Schätzung für den Umsatz haben wir nicht. Entscheidend ist der Ölpreis: Er ist im Dezember deutlich gefallen. Das kann den Gewinn im nächsten Quartal drücken.",
+    "fragen": [
+     [
+      "Wie entwickelt sich der Ölpreis?",
+      "Von Anfang bis Mitte Dezember fiel er um fast 10 Prozent."
+     ],
+     [
+      "Bleiben die Raffinerien so stark?",
+      "Aus Öl Benzin und Diesel zu machen, brachte zuletzt so viel ein wie noch nie."
+     ],
+     [
+      "Kauft Shell weiter so viele eigene Aktien?",
+      "Für das laufende Quartal sind es 5 Milliarden Dollar."
+     ]
+    ],
+    "andere": "Läuft es bei Shell besonders gut, ist Energie meist teuer. Das spüren Firmen wie die Lufthansa oder BASF bei ihren Kosten."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Viel Geld kommt herein",
+      "Der Gewinn ohne einmalige Effekte lag bei 10,8 Milliarden Dollar. Erwartet waren 10,3."
+     ],
+     [
+      "Geld geht an die Aktionäre",
+      "Shell hat den Rückkauf eigener Aktien erhöht."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Alles hängt am Ölpreis",
+      "Am 8. April reichte eine Waffenruhe für ein Minus von rund 7 Prozent am Morgen."
+     ],
+     [
+      "Der hohe Gewinn ist kein Normalzustand",
+      "Er kam durch eine Krise. Kommen die Lieferungen zurück, fallen auch die Preise wieder."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "AJ Bell zu Shell (Englisch)",
+     "url": "https://www.ajbell.co.uk/news/articles/shell-raises-share-buyback-quarterly-earnings-beat-expectations"
+    },
+    {
+     "name": "StockAnalysis, Quartalszahlen von Shell (Englisch)",
+     "url": "https://stockanalysis.com/stocks/shel/financials/?p=quarterly"
+    },
+    {
+     "name": "City A.M., Shell am 8. April (Englisch)",
+     "url": "https://www.cityam.com/shell-and-bp-plummet-after-trump-declares-ceasefire-with-iran/"
+    },
+    {
+     "name": "Idéal Investisseur, Shell am 11. Dezember (Englisch)",
+     "url": "https://www.ideal-investisseur.fr/en/stock-news/shell-shares-drop-4-5-as-oil-prices-fall/31544.html"
+    }
+   ]
+  },
+  "a-lufthansa": {
+   "paar": "oel",
+   "vergleich": "luftfahrt",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        11.2
+       ],
+       [
+        "Dez 25",
+        10.1
+       ],
+       [
+        "Mär 26",
+        8.7
+       ],
+       [
+        "Jun 26",
+        11.1
+       ],
+       [
+        "Sep 26",
+        12.2
+       ],
+       [
+        "Dez 26",
+        11.5,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was mit Tickets, Fracht und Wartung hereinkam. Zuletzt waren es 9 Prozent mehr als ein Jahr davor und so viel wie noch nie in einem Quartal. Im Winter fliegen weniger Leute, deshalb schwanken die Balken."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        0.97
+       ],
+       [
+        "Dez 25",
+        0.25
+       ],
+       [
+        "Mär 26",
+        -0.67
+       ],
+       [
+        "Jun 26",
+        0.12
+       ],
+       [
+        "Sep 26",
+        1.26
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt waren es 30 Prozent mehr als ein Jahr davor. Am Jahresanfang macht die Lufthansa oft Verlust, im Sommer verdient sie das meiste."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Euro Umsatz je Jahr",
+      "werte": [
+       [
+        "2026",
+        42.9,
+        "markt"
+       ],
+       [
+        "2027",
+        45.4,
+        "markt"
+       ]
+      ],
+      "satz": "Beide Jahre sind Schätzungen des Marktes von Anfang Dezember. Mehr Umsatz heißt hier nicht automatisch mehr Gewinn, denn auch der Treibstoff ist teurer geworden."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Umsatz in Milliarden Euro",
+    "zuletzt": {
+     "erwartet": 12.1,
+     "gemeldet": 12.2
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "1,7 bis 2,0",
+     "firmaHinweis": "Gewinn aus dem laufenden Geschäft 2026, in Milliarden Euro",
+     "markt": "11,5",
+     "marktHinweis": "Stand 10. Dezember"
+    },
+    "satz": "Der Winter ist für Fluglinien schwächer als der Sommer. Für das ganze Jahr rechnet die Lufthansa mit 1,7 bis 2,0 Milliarden Euro Gewinn aus dem laufenden Geschäft. Vorher waren bis zu 2,2 möglich. 2025 waren es knapp 2,0.",
+    "fragen": [
+     [
+      "Was kostet das Kerosin?",
+      "Im dritten Quartal waren es 543 Millionen Euro mehr als ein Jahr davor."
+     ],
+     [
+      "Zahlen die Kunden höhere Preise?",
+      "Bisher blieb die Nachfrage hoch. Das hat die teureren Kosten ausgeglichen."
+     ],
+     [
+      "Verdient auch das Kerngeschäft?",
+      "Fracht und Technik liefen gut, bei den Passagieren sank das Ergebnis."
+     ]
+    ],
+    "andere": "Klagt die Lufthansa über teures Kerosin, trifft das auch andere Fluglinien. Starke Fracht bei der Lufthansa passt dagegen gut zu starken Zahlen von DHL."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Rekord beim Umsatz",
+      "12,2 Milliarden Euro in einem Quartal gab es vorher nie."
+     ],
+     [
+      "Der Gewinn lag über der Erwartung",
+      "Aus dem laufenden Geschäft kamen 1,41 Milliarden Euro. Erwartet waren rund 1,37."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Das Jahresziel wurde zweimal gesenkt",
+      "Im August und noch einmal mit den letzten Zahlen, zuletzt wegen des teuren Treibstoffs."
+     ],
+     [
+      "Vieles liegt nicht in der eigenen Hand",
+      "Ölpreis, Kriege und Streiks können ein gutes Quartal schnell verderben."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "StockAnalysis, Quartalszahlen von Lufthansa (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/LHA/financials/?p=quarterly"
+    },
+    {
+     "name": "Cash.Online zu den Zahlen der Lufthansa",
+     "url": "https://www.cash-online.de/a/warum-lufthansa-trotz-rekordumsatz-das-gewinnziel-senkt-729320/"
+    },
+    {
+     "name": "stock3 zur Lufthansa",
+     "url": "https://stock3.com/news/lufthansa-verdient-mehr-als-erwartet-17369939"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/LHA.DE/analysis"
+    }
+   ]
+  },
+  "a-dhl": {
+   "paar": "oel",
+   "vergleich": "luftfahrt",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        20.1
+       ],
+       [
+        "Dez 25",
+        22.7
+       ],
+       [
+        "Mär 26",
+        20.7
+       ],
+       [
+        "Jun 26",
+        22.4
+       ],
+       [
+        "Sep 26",
+        22.7
+       ],
+       [
+        "Dez 26",
+        24.3,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was mit Paketen, Briefen und Fracht hereinkam. Zuletzt waren es rund 13 Prozent mehr als ein Jahr davor. Das letzte Quartal ist wegen Weihnachten meist das stärkste."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        0.84
+       ],
+       [
+        "Dez 25",
+        1.06
+       ],
+       [
+        "Mär 26",
+        0.81
+       ],
+       [
+        "Jun 26",
+        1.01
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Für das letzte Quartal haben wir hier noch keinen geprüften Wert. Vor Zinsen und Steuern waren es rund 1,7 Milliarden Euro, 16 Prozent mehr als ein Jahr davor."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Euro Umsatz je Jahr",
+      "werte": [
+       [
+        "2026",
+        89.9,
+        "markt"
+       ],
+       [
+        "2027",
+        93.6,
+        "markt"
+       ]
+      ],
+      "satz": "Beide Jahre sind Schätzungen des Marktes vom 22. Dezember."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Umsatz in Milliarden Euro",
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "mehr als 7",
+     "firmaHinweis": "Gewinn vor Zinsen und Steuern 2026, in Milliarden Euro",
+     "markt": "24,3",
+     "marktHinweis": "Stand 22. Dezember"
+    },
+    "satz": "Der Markt rechnet mit rund 7 Prozent mehr Umsatz als ein Jahr davor. DHL hat sein Ziel im Oktober angehoben: Vor Zinsen und Steuern sollen 2026 mehr als 7 Milliarden Euro bleiben, vorher waren es mehr als 6,5.",
+    "fragen": [
+     [
+      "Bleibt das Geschäft mit eiligen Paketen so stark?",
+      "Express verdiente zuletzt 1,04 Milliarden Euro, 50 Prozent mehr als ein Jahr davor."
+     ],
+     [
+      "Wie lange bleibt Luftfracht knapp?",
+      "Knapper Platz in Flugzeugen heißt höhere Preise. Das hilft DHL, muss aber nicht so bleiben."
+     ],
+     [
+      "Was wird aus Briefen und Paketen in Deutschland?",
+      "Dort sank der Gewinn von 218 auf 150 Millionen Euro."
+     ]
+    ],
+    "andere": "DHL bewegt Waren in der ganzen Welt. Gute Zahlen gelten deshalb als Zeichen, dass der Handel läuft. Läuft es schlecht, schauen viele auch auf andere Firmen, die viel exportieren."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Das Ziel wurde angehoben",
+      "DHL erwartet für 2026 deutlich mehr Gewinn als noch im Sommer."
+     ],
+     [
+      "Express verdient kräftig",
+      "Rund 60 Prozent des Gewinns kamen zuletzt aus diesem Bereich."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Ein Teil des Glücks ist geliehen",
+      "Knappe Luftfracht treibt die Preise. Entspannt sich die Lage, fällt dieser Vorteil weg."
+     ],
+     [
+      "Der Brief wird seltener",
+      "In Deutschland werden immer weniger Briefe verschickt, das Netz kostet aber weiter Geld."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Retail-News zu DHL",
+     "url": "https://retail-news.de/dhl-group-quartalszahlen-q3-2026-umsatz-gewinn/"
+    },
+    {
+     "name": "Stock-World zur neuen Prognose von DHL",
+     "url": "https://www.stock-world.de/dhl-group-aktie-express-treibt-jahreshoch/"
+    },
+    {
+     "name": "StockAnalysis, Quartalszahlen von DHL (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/DHL/financials/?p=quarterly"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/DHL.DE/analysis"
+    }
+   ]
+  },
+  "a-airbus": {
+   "paar": "oel",
+   "vergleich": "luftfahrt",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        17.8
+       ],
+       [
+        "Dez 25",
+        26.0
+       ],
+       [
+        "Mär 26",
+        12.7
+       ],
+       [
+        "Jun 26",
+        20.5
+       ],
+       [
+        "Sep 26",
+        17.5
+       ]
+      ],
+      "satz": "Umsatz gibt es bei Airbus vor allem dann, wenn ein Flugzeug übergeben wird. Zuletzt waren es 2 Prozent weniger als ein Jahr davor. Am Jahresende werden immer besonders viele Flugzeuge fertig."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        1.1
+       ],
+       [
+        "Dez 25",
+        2.6
+       ],
+       [
+        "Mär 26",
+        0.6
+       ],
+       [
+        "Jun 26",
+        1.7
+       ],
+       [
+        "Sep 26",
+        1.3
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt waren es 20 Prozent mehr als ein Jahr davor. Rechnet man einmalige Effekte heraus, lief das Geschäft aber 9 Prozent schwächer."
+     },
+     {
+      "name": "Flugzeuge",
+      "einheit": "ausgelieferte Flugzeuge, Januar bis September und Ziel für das Jahr",
+      "werte": [
+       [
+        "2025",
+        507
+       ],
+       [
+        "2026",
+        547
+       ],
+       [
+        "Ziel 2026",
+        870,
+        "firma"
+       ]
+      ],
+      "satz": "Bis Ende September waren es 547. Im Oktober kamen 74 dazu. Für das Ziel müssen also im November und Dezember rund 249 Flugzeuge übergeben werden. Das ist sehr viel."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Ausgelieferte Flugzeuge im Jahr 2026",
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "rund 870",
+     "firmaHinweis": "im Oktober bestätigt, bis Ende Oktober waren es 621"
+    },
+    "satz": "Alles hängt am Endspurt. Schafft Airbus die 870 Flugzeuge, passt auch das Gewinnziel von rund 7,5 Milliarden Euro. Wie viele es wurden, meldet Airbus Anfang Januar.",
+    "fragen": [
+     [
+      "Werden es 870 Flugzeuge?",
+      "2025 lag Airbus nach neun Monaten bei 507, jetzt waren es 547."
+     ],
+     [
+      "Kommen genug Teile an?",
+      "Airbus baut inzwischen auch Teile selbst, die vorher der Zulieferer Spirit lieferte. Das kostet zuerst Geld."
+     ],
+     [
+      "Wie läuft es mit Rüstung und Raumfahrt?",
+      "Dieser Bereich verdiente zuletzt mehr und fing einen Teil der Schwäche auf."
+     ]
+    ],
+    "andere": "Liefert Airbus spät, bekommen Fluglinien wie die Lufthansa ihre sparsamen neuen Flugzeuge später. Der größte Konkurrent ist Boeing aus den USA."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Aufträge für viele Jahre",
+      "9.310 Flugzeuge sind bestellt und noch nicht geliefert."
+     ],
+     [
+      "Die Ziele stehen noch",
+      "Airbus hat sie im Oktober bestätigt."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Es fehlt nicht an Bestellungen, sondern an Tempo",
+      "Im Oktober waren es 74 Flugzeuge, ein Jahr davor 78."
+     ],
+     [
+      "Der Dollar spielt mit",
+      "Flugzeuge werden in Dollar bezahlt, viele Kosten fallen in Euro an. Ein schwacher Dollar drückt den Umsatz."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "StockAnalysis, Quartalszahlen von Airbus (Englisch)",
+     "url": "https://stockanalysis.com/quote/epa/AIR/financials/?p=quarterly"
+    },
+    {
+     "name": "aeroTelegraph zu Airbus",
+     "url": "https://www.aerotelegraph.com/ticker/airbus-steigert-umsatz-und-gewinn-in-den-ersten-neun-monaten/hhlqbqs"
+    },
+    {
+     "name": "ms-aktuell zum 3. Quartal von Airbus",
+     "url": "https://ms-aktuell.de/?p=172758"
+    },
+    {
+     "name": "boerse-global zu Airbus, November",
+     "url": "https://www.boerse-global.de/airbus-aktie-jahresendspurt-zweifel/840486"
+    }
+   ]
+  },
+  "a-basf": {
+   "paar": "oel",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        14.3
+       ],
+       [
+        "Dez 25",
+        14.0
+       ],
+       [
+        "Mär 26",
+        16.0
+       ],
+       [
+        "Jun 26",
+        17.2
+       ],
+       [
+        "Sep 26",
+        16.4
+       ],
+       [
+        "Dez 26",
+        16.2,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt waren es 14 Prozent mehr als ein Jahr davor. BASF verkaufte mehr und konnte zugleich höhere Preise nehmen."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        0.2
+       ],
+       [
+        "Dez 25",
+        0.6
+       ],
+       [
+        "Mär 26",
+        0.9
+       ],
+       [
+        "Jun 26",
+        4.1
+       ],
+       [
+        "Sep 26",
+        0.2
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Der hohe Wert vom Juni 2026 ist eine Ausnahme und passt nicht zum normalen Geschäft. Zuletzt drückten Kosten für den Abbau von Stellen."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Euro Umsatz je Jahr",
+      "werte": [
+       [
+        "2026",
+        64.6,
+        "markt"
+       ],
+       [
+        "2027",
+        65.3,
+        "markt"
+       ]
+      ],
+      "satz": "Beide Jahre sind Schätzungen des Marktes vom 26. Dezember. Viel Wachstum erwartet der Markt also nicht."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Milliarden Euro",
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "7,4 bis 7,8",
+     "firmaHinweis": "Gewinn vor Zinsen, Steuern und Abschreibungen 2026, in Milliarden Euro",
+     "markt": "16,2",
+     "marktHinweis": "Umsatz, Stand 26. Dezember"
+    },
+    "satz": "BASF hat das Ziel für 2026 auf 7,4 bis 7,8 Milliarden Euro Gewinn vor Zinsen, Steuern und Abschreibungen angehoben. Der Markt hatte aber schon mit 7,6 gerechnet. Manche lasen daraus sogar ein schwaches letztes Quartal.",
+    "fragen": [
+     [
+      "Kauft BASF den Konkurrenten Evonik?",
+      "BASF will ihn übernehmen, Evonik hat ein erstes Angebot abgelehnt."
+     ],
+     [
+      "Hält der Vorteil gegenüber Asien?",
+      "Dort fehlten Öl und Gas aus der Golfregion. Deshalb kauften manche Kunden wieder in Europa."
+     ],
+     [
+      "Kommt die Agrarsparte an die Börse?",
+      "BASF bereitet das vor. Dann wäre sie ein eigenes Unternehmen."
+     ]
+    ],
+    "andere": "BASF beliefert fast jede Branche. Bestellen die Autofirmen weniger Lack und Kunststoff, spürt BASF das früh. Mehr Bestellungen können umgekehrt ein erstes gutes Zeichen für die Industrie sein."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Das Geschäft lief besser",
+      "Vor Zinsen, Steuern und Abschreibungen waren es zuletzt 1,64 Milliarden Euro, ein Jahr davor 1,43."
+     ],
+     [
+      "Es wird gespart",
+      "8.600 Stellen fallen weg. Das kostet erst Geld und soll später helfen."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Ein Teil des Schubs kommt aus einer Krise",
+      "Liefert Asien wieder normal, wird der Wettbewerb wieder härter."
+     ],
+     [
+      "Ein großer Kauf ist ein Risiko",
+      "Evonik würde gut elf Milliarden Euro kosten. Ob sich das auszahlt, weiß vorher niemand."
+     ]
+    ],
+    "privat": "Am Tag der Zahlen hob BASF das Ziel an, und die Aktie stand mittags trotzdem 0,7 Prozent im Minus. Der Markt schaute mehr auf den Rest des Jahres als auf das gute Quartal.",
+    "privatHinweis": "Das zeigt der Kurs. Eine Umfrage unter Anlegern gibt es dazu nicht."
+   },
+   "quellen": [
+    {
+     "name": "StockAnalysis, Quartalszahlen von BASF (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/BAS/financials/?p=quarterly"
+    },
+    {
+     "name": "Goldesel zu BASF",
+     "url": "https://goldesel.de/aktien/news/basf-aktie-hohere-gewinnprognose-doch-der-q4-ausblick-bremst"
+    },
+    {
+     "name": "Kapitalmarktexperten zu BASF, 28. Oktober",
+     "url": "https://www.kapitalmarktexperten.de/basf-aktie-gute-zahlen-skeptischer-markt/"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/BAS.DE/analysis"
+    }
+   ]
+  },
+  "a-jnj": {
+   "paar": "gesundheit",
+   "vergleich": "pharma",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        24.0
+       ],
+       [
+        "Dez 25",
+        24.6
+       ],
+       [
+        "Mär 26",
+        24.1
+       ],
+       [
+        "Jun 26",
+        25.3
+       ],
+       [
+        "Sep 26",
+        25.4
+       ],
+       [
+        "Dez 26",
+        26.6,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt waren es 6 Prozent mehr als ein Jahr davor. Medikamente wuchsen um 7,7 Prozent, Medizintechnik nur um 2,5."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        5.2
+       ],
+       [
+        "Dez 25",
+        5.1
+       ],
+       [
+        "Mär 26",
+        5.2
+       ],
+       [
+        "Jun 26",
+        5.5
+       ],
+       [
+        "Sep 26",
+        0.2
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt waren es nur 0,2 Milliarden, weil eine große Summe für die Klagen um Babypuder eingeplant wurde. Ohne solche Sonderlasten wären es 6,3 Milliarden gewesen."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (Bruttomarge)",
+      "werte": [
+       [
+        "Sep 25",
+        70
+       ],
+       [
+        "Dez 25",
+        68
+       ],
+       [
+        "Mär 26",
+        66
+       ],
+       [
+        "Jun 26",
+        68
+       ],
+       [
+        "Sep 26",
+        68
+       ]
+      ],
+      "satz": "Die Bruttomarge zeigt, was nach den Kosten der Herstellung übrig bleibt. Hier sieht man gut: Das Geschäft selbst ist fast unverändert. Der Einbruch beim Gewinn kommt nicht von den Produkten."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2024",
+        88.8
+       ],
+       [
+        "2025",
+        94.2
+       ],
+       [
+        "2026",
+        101.2,
+        "firma"
+       ],
+       [
+        "2027",
+        108.6,
+        "markt"
+       ]
+      ],
+      "satz": "Das Jahr 2026 ist das Ziel der Firma, es liegt zwischen 101,0 und 101,4 Milliarden. Das Jahr 2027 ist eine Schätzung des Marktes von Ende September."
+     }
+    ]
+   },
+   "ausblick": {
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "101,0 bis 101,4",
+     "firmaHinweis": "Umsatz im ganzen Jahr 2026",
+     "markt": "26,6",
+     "marktHinweis": "Stand Ende September"
+    },
+    "satz": "Der Markt rechnet mit rund 8 Prozent mehr Umsatz. Fast wichtiger ist, ob der Vorschlag im Streit um Babypuder durchkommt. Dann wäre eine große offene Frage geklärt.",
+    "fragen": [
+     [
+      "Wird der Streit um Babypuder beendet?",
+      "Im Juli hat die Firma dafür einen neuen Vorschlag gemacht."
+     ],
+     [
+      "Wächst die Medizintechnik wieder schneller?",
+      "2,5 Prozent waren weniger, als der Markt erwartet hatte."
+     ],
+     [
+      "Wie gut laufen neue Medikamente?",
+      "Sie müssen ältere ersetzen, deren Verkäufe sinken."
+     ]
+    ],
+    "andere": "Johnson & Johnson ist bei Medikamenten und Medizintechnik zugleich groß. Schwache Technik kann heißen, dass Kliniken weniger operieren. Das hätte auch mit Versicherungen wie UnitedHealth zu tun."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Das Geschäft wächst",
+      "Umsatz und Jahresziel sind gestiegen, trotz der Sonderlast."
+     ],
+     [
+      "Mehrere Standbeine",
+      "Medikamente bringen rund zwei Drittel, Medizintechnik ein Drittel."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Die Klagen",
+      "Niemand weiß sicher, wie teuer sie am Ende werden."
+     ],
+     [
+      "Der Gewinn ohne Sonderlasten sank auch",
+      "Je Aktie waren es 2,59 Dollar, ein Jahr davor 2,80."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=200406&type=10-Q"
+    },
+    {
+     "name": "RTTNews zu Johnson & Johnson (Englisch)",
+     "url": "https://www.rttnews.com/3698614/johnson-johnson-stock-falls-5-after-q3-profit-plunges.aspx"
+    },
+    {
+     "name": "IfYouSpent zu Johnson & Johnson (Englisch)",
+     "url": "https://news.ifyouspent.com/en/news/johnson-and-johnson-earnings-results-october-2026"
+    },
+    {
+     "name": "Finviz, Johnson & Johnson und UnitedHealth (Englisch)",
+     "url": "https://finviz.com/news/402152/unitedhealth-vs-johnson-johnson-which-stock-is-the-better-buy-after-q3-earnings"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/JNJ/analysis"
+    }
+   ]
+  },
+  "a-pfizer": {
+   "paar": "gesundheit",
+   "vergleich": "pharma",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        16.7
+       ],
+       [
+        "Dez 25",
+        17.6
+       ],
+       [
+        "Mär 26",
+        14.5
+       ],
+       [
+        "Jun 26",
+        15.0
+       ],
+       [
+        "Sep 26",
+        16.6
+       ],
+       [
+        "Dez 26",
+        16.9,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt war es fast genau so viel wie ein Jahr davor. Rechnet man die Mittel gegen Corona heraus, waren es 7 Prozent mehr."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        3.5
+       ],
+       [
+        "Dez 25",
+        -1.6
+       ],
+       [
+        "Mär 26",
+        2.7
+       ],
+       [
+        "Jun 26",
+        -0.2
+       ],
+       [
+        "Sep 26",
+        3.2
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. In zwei der fünf Quartale stand ein Minus. Bei Arzneifirmen kommt das vor, wenn sie Forschung oder Zukäufe auf dem Papier abschreiben müssen."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2024",
+        63.6
+       ],
+       [
+        "2025",
+        62.6
+       ],
+       [
+        "2026",
+        62.2,
+        "markt"
+       ],
+       [
+        "2027",
+        59.9,
+        "markt"
+       ]
+      ],
+      "satz": "Die gestreiften Jahre sind Schätzungen des Marktes von Ende Oktober, also noch vor den letzten Zahlen. Für 2027 erwartet der Markt etwas weniger Umsatz, unter anderem weil Patente ablaufen."
+     }
+    ]
+   },
+   "ausblick": {
+    "zuletzt": {
+     "erwartet": 15.9,
+     "gemeldet": 16.6
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "markt": "16,9",
+     "marktHinweis": "Stand Ende Oktober"
+    },
+    "satz": "Pfizer hat das Ziel für Umsatz und Gewinn 2026 im November angehoben. Jetzt schauen viele auf 2027: Reichen die neuen Mittel, um die alten zu ersetzen?",
+    "fragen": [
+     [
+      "Wachsen die neuen Mittel weiter so stark?",
+      "Neu eingeführte und zugekaufte Mittel legten zuletzt um 32 Prozent zu."
+     ],
+     [
+      "Wie tief fällt das Geschäft rund um Corona?",
+      "Die Pille Paxlovid brachte 63 Prozent weniger, der Impfstoff 29 Prozent weniger."
+     ],
+     [
+      "Was kommt gegen Übergewicht?",
+      "Auch Pfizer forscht daran. Novo Nordisk und Eli Lilly sind dort weit voraus."
+     ]
+    ],
+    "andere": "Den Impfstoff verkauft Pfizer zusammen mit BioNTech. Sinkt die Nachfrage, trifft das beide. Pfizer hat aber viele andere Mittel, BioNTech bisher kaum."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Besser als gedacht",
+      "Der Umsatz lag zuletzt rund 0,7 Milliarden über der Erwartung."
+     ],
+     [
+      "Der Blutverdünner Eliquis läuft",
+      "Er brachte 25 Prozent mehr als ein Jahr davor, vor allem durch höhere Preise in den USA."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Patente laufen aus",
+      "Der Markt rechnet für 2027 mit weniger Umsatz als für 2026."
+     ],
+     [
+      "Corona fehlt",
+      "Was in der Pandemie viel Geld brachte, wird jedes Jahr kleiner."
+     ]
+    ],
+    "privat": "Vom 3. August bis Anfang November stieg die Aktie um rund 22 Prozent. Ein großer Teil davon kam also schon vor den neuen Zahlen.",
+    "privatHinweis": "Kurse sagen nur, was war, nicht was kommt."
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=78003&type=10-Q"
+    },
+    {
+     "name": "Pulse 2.0 zu Pfizer (Englisch)",
+     "url": "https://pulse2.com/pfizer-16-6-billion-q3-revenue-supports-higher-2026-guidance-as-newer-medicines-grow-32/"
+    },
+    {
+     "name": "AskTraders zu Pfizer (Englisch)",
+     "url": "https://www.asktraders.com/analysis/pfizer-lifts-2026-guidance-and-names-new-cfo/"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/PFE/analysis"
+    }
+   ]
+  },
+  "a-unitedhealth": {
+   "paar": "gesundheit",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        113.2
+       ],
+       [
+        "Dez 25",
+        113.2
+       ],
+       [
+        "Mär 26",
+        111.7
+       ],
+       [
+        "Jun 26",
+        112.0
+       ],
+       [
+        "Sep 26",
+        112.7
+       ],
+       [
+        "Dez 26",
+        112.2,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz sind hier vor allem die Beiträge der Versicherten. Zuletzt war es fast genau so viel wie ein Jahr davor. Die Firma hat sich absichtlich von Kunden getrennt, an denen sie nichts verdiente."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        2.3
+       ],
+       [
+        "Dez 25",
+        0.0
+       ],
+       [
+        "Mär 26",
+        6.3
+       ],
+       [
+        "Jun 26",
+        5.5
+       ],
+       [
+        "Sep 26",
+        4.1
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt waren es 75 Prozent mehr als ein Jahr davor. Ende 2025 blieb fast nichts übrig, davon erholt sich die Firma gerade."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (operative Marge)",
+      "werte": [
+       [
+        "Sep 25",
+        4
+       ],
+       [
+        "Dez 25",
+        0
+       ],
+       [
+        "Mär 26",
+        8
+       ],
+       [
+        "Jun 26",
+        7
+       ],
+       [
+        "Sep 26",
+        6
+       ]
+      ],
+      "satz": "So viel bleibt vom Umsatz nach den laufenden Kosten. Von 100 Dollar Beiträgen gingen zuletzt 88,40 Dollar für Behandlungen weg, ein Jahr davor waren es 89,90. Dieser kleine Unterschied macht hier Milliarden aus."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2024",
+        400.3
+       ],
+       [
+        "2025",
+        447.6
+       ],
+       [
+        "2026",
+        448.7,
+        "markt"
+       ],
+       [
+        "2027",
+        457,
+        "firma"
+       ]
+      ],
+      "satz": "Das Jahr 2026 ist eine Schätzung des Marktes von Mitte Oktober. Das Jahr 2027 ist die eigene Untergrenze der Firma. Der Markt hatte mit 463 Milliarden gerechnet."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Gewinn je Aktie in Dollar, ohne einmalige Effekte",
+    "stellen": 2,
+    "zuletzt": {
+     "erwartet": 4.12,
+     "gemeldet": 4.69
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "rund 20,75",
+     "firmaHinweis": "für das ganze Jahr 2026"
+    },
+    "satz": "Beim Umsatz erwartet kaum jemand Wachstum. Es geht um den Gewinn: Die Firma rechnet 2026 mit rund 20,75 Dollar je Aktie und 2027 mit mehr als 23,50.",
+    "fragen": [
+     [
+      "Wie viel kosten die Behandlungen?",
+      "Je weniger von den Beiträgen dafür weggeht, desto mehr bleibt übrig."
+     ],
+     [
+      "Wie viele Kunden gehen?",
+      "In den Plänen für ältere Menschen waren es zuletzt 935.000 weniger."
+     ],
+     [
+      "Was zahlt der Staat?",
+      "Die US-Regierung legt fest, wie viel es für die Versicherung älterer Menschen gibt."
+     ]
+    ],
+    "andere": "Meldet UnitedHealth hohe Kosten, fallen oft auch andere Versicherungen. Für Hersteller von Medikamenten und Technik kann es dagegen heißen, dass viel behandelt wird."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Die Erholung kommt voran",
+      "Der Gewinn je Aktie lag mit 4,69 Dollar deutlich über den erwarteten 4,12."
+     ],
+     [
+      "Das Ziel wurde wieder erhöht",
+      "Für 2026 rechnet die Firma mit rund einem Viertel mehr Gewinn je Aktie als im Jahr davor."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Die Firma schrumpft bei den Kunden",
+      "Das hilft jetzt dem Gewinn. Irgendwann muss sie aber wieder wachsen."
+     ],
+     [
+      "Politik",
+      "Neue Regeln für Preise oder Zuschüsse können den Plan schnell ändern."
+     ]
+    ],
+    "privat": "Am Tag der Zahlen startete die Aktie mit mehr als 5 Prozent im Plus und schloss leicht im Minus. Es wurden mehr als doppelt so viele Aktien gehandelt wie sonst.",
+    "privatHinweis": "Wer gekauft und wer verkauft hat, verrät der Handel nicht."
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=731766&type=10-Q"
+    },
+    {
+     "name": "Finviz, Johnson & Johnson und UnitedHealth (Englisch)",
+     "url": "https://finviz.com/news/402152/unitedhealth-vs-johnson-johnson-which-stock-is-the-better-buy-after-q3-earnings"
+    },
+    {
+     "name": "StockAnalysis, Ausblick von UnitedHealth auf 2027 (Englisch)",
+     "url": "https://stockanalysis.com/news/unitedhealth-2027-outlook-profit-beats-revenue-trails/"
+    },
+    {
+     "name": "Gotrade, Kurs von UnitedHealth am 13. Oktober (Englisch)",
+     "url": "https://www.heygotrade.com/en/news/unitedhealth-unh-stock-news-october-14-2026/"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/UNH/analysis"
+    }
+   ]
+  },
+  "a-bayer": {
+   "paar": "gesundheit",
+   "vergleich": "pharma",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        9.7
+       ],
+       [
+        "Dez 25",
+        11.4
+       ],
+       [
+        "Mär 26",
+        13.4
+       ],
+       [
+        "Jun 26",
+        10.9
+       ],
+       [
+        "Sep 26",
+        10.1
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt waren es 4 Prozent mehr als ein Jahr davor. Am Jahresanfang ist es meist am meisten, weil Bauern dann Saatgut und Pflanzenschutz kaufen."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        -1.0
+       ],
+       [
+        "Dez 25",
+        -3.8
+       ],
+       [
+        "Mär 26",
+        2.8
+       ],
+       [
+        "Jun 26",
+        0.2
+       ],
+       [
+        "Sep 26",
+        -0.7
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt stand wieder ein Minus. Gründe waren Rechtsstreitigkeiten und Abschreibungen auf zwei Mittel, also Wertverluste auf dem Papier."
+     },
+     {
+      "name": "Laufendes Geschäft",
+      "einheit": "Milliarden Euro, vor Zinsen, Steuern und Abschreibungen",
+      "werte": [
+       [
+        "Sep 25",
+        1.5
+       ],
+       [
+        "Sep 26",
+        1.6
+       ]
+      ],
+      "satz": "Diese Zahl lässt die Sonderlasten weg. Hier waren es 7 Prozent mehr als ein Jahr davor. Das war auch mehr, als der Markt erwartet hatte."
+     }
+    ]
+   },
+   "ausblick": {
+    "naechstes": {
+     "firma": "angehoben",
+     "firmaHinweis": "Ausblick für 2026, Stand 3. November"
+    },
+    "satz": "Bayer hat den Ausblick im November angehoben. Eine geprüfte Schätzung des Marktes für das nächste Quartal haben wir nicht. Viele achten ohnehin mehr auf die Klagen in den USA als auf ein einzelnes Quartal.",
+    "fragen": [
+     [
+      "Was wird aus den Klagen in den USA?",
+      "Es geht um den Unkrautvernichter Glyphosat. Er kam mit dem Kauf von Monsanto zu Bayer."
+     ],
+     [
+      "Tragen die neuen Medikamente?",
+      "Der Chef spricht von einem Wendepunkt bei den Medikamenten."
+     ],
+     [
+      "Wie läuft es auf den Feldern?",
+      "Preise für Getreide und Pflanzenschutz bestimmen das Agrargeschäft."
+     ]
+    ],
+    "andere": "Bayer ist halb Arzneifirma und halb Agrarfirma. Eine Nachricht über Medikamente sagt deshalb nur etwas über einen Teil. Beim Pflanzenschutz ist auch BASF ein Konkurrent."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Neue Medikamente wachsen",
+      "Sie sind der Grund für den besseren Ausblick."
+     ],
+     [
+      "Das laufende Geschäft lag über der Erwartung",
+      "Beim Umsatz und beim Gewinn ohne Sonderlasten."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Unter dem Strich steht oft ein Minus",
+      "In drei der letzten fünf Quartale machte Bayer Verlust."
+     ],
+     [
+      "Rechtsstreit",
+      "Solange die Klagen laufen, kann niemand die Kosten sicher ausrechnen."
+     ]
+    ],
+    "privat": "Am 3. November stand die Aktie bei gut 52 Euro und damit nahe am höchsten Stand seit Jahren.",
+    "privatHinweis": "Kurse sagen nur, was war, nicht was kommt."
+   },
+   "quellen": [
+    {
+     "name": "StockAnalysis, Quartalszahlen von Bayer (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/BAYN/financials/?p=quarterly"
+    },
+    {
+     "name": "stock3 zu Bayer",
+     "url": "https://stock3.com/news/bayer-prognose-angehoben-pharmageschaeft-stark-17369502"
+    },
+    {
+     "name": "dpa-AFX, Bayer am 3. November",
+     "url": "https://live.deutsche-boerse.com/nachrichten/dpa-AFX-Ueberblick-UNTERNEHMEN-vom-03112026---1515-Uhr-d5bbd574-c436-4f12-9eb0-78dcb5e48fc4"
+    }
+   ]
+  },
+  "a-pg": {
+   "paar": "haushalt",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        22.4
+       ],
+       [
+        "Dez 25",
+        22.2
+       ],
+       [
+        "Mär 26",
+        21.2
+       ],
+       [
+        "Jun 26",
+        21.2
+       ],
+       [
+        "Sep 26",
+        23.3
+       ],
+       [
+        "Dez 26",
+        22.9,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt waren es 4 Prozent mehr als ein Jahr davor. Rund die Hälfte davon kam, weil die Leute mehr kauften. Höhere Preise spielten kaum eine Rolle."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        4.8
+       ],
+       [
+        "Dez 25",
+        4.3
+       ],
+       [
+        "Mär 26",
+        3.9
+       ],
+       [
+        "Jun 26",
+        3.0
+       ],
+       [
+        "Sep 26",
+        4.7
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt war es fast genau so viel wie ein Jahr davor. Mehr Umsatz brachte also keinen höheren Gewinn, weil auch die Kosten stiegen."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (operative Marge)",
+      "werte": [
+       [
+        "Sep 25",
+        26
+       ],
+       [
+        "Dez 25",
+        24
+       ],
+       [
+        "Mär 26",
+        22
+       ],
+       [
+        "Jun 26",
+        19
+       ],
+       [
+        "Sep 26",
+        26
+       ]
+      ],
+      "satz": "So viel bleibt vom Umsatz nach den laufenden Kosten. Rohstoffe sind teurer geworden, dafür wurde an anderen Stellen gespart."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2025",
+        84.3
+       ],
+       [
+        "2026",
+        87.0
+       ],
+       [
+        "2027",
+        89.8,
+        "markt"
+       ],
+       [
+        "2028",
+        92.7,
+        "markt"
+       ]
+      ],
+      "satz": "Das Geschäftsjahr endet im Juni. Die gestreiften Jahre sind Schätzungen des Marktes von Ende Oktober. Sie zeigen ein langsames, gleichmäßiges Wachstum."
+     }
+    ]
+   },
+   "ausblick": {
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "1 bis 3 % mehr",
+     "firmaHinweis": "Umsatz aus eigener Kraft, Geschäftsjahr bis Juni 2027",
+     "markt": "22,9",
+     "marktHinweis": "Umsatz bis Dezember, Stand Ende Oktober"
+    },
+    "satz": "Der Markt rechnet mit rund 3 Prozent mehr Umsatz. Procter & Gamble selbst erwartet für das Geschäftsjahr bis Juni 2027 aus eigener Kraft 1 bis 3 Prozent mehr. Der Anfang war mit 4 Prozent besser.",
+    "fragen": [
+     [
+      "Kaufen die Leute weiter mehr?",
+      "Zuletzt stieg die Menge um rund 2 Prozent."
+     ],
+     [
+      "Was kosten die Rohstoffe?",
+      "Sie drückten zuletzt spürbar darauf, was nach der Herstellung übrig bleibt."
+     ],
+     [
+      "Greifen Kunden zu Eigenmarken?",
+      "Dann müsste die Firma mehr Rabatt geben."
+     ]
+    ],
+    "andere": "Verkauft Procter & Gamble mehr und nicht nur teurer, ist das auch für Unilever ein gutes Zeichen. Es kann aber auch heißen, dass Kunden die Marke gewechselt haben."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Solide in unruhigen Zeiten",
+      "Gewaschen und geputzt wird immer."
+     ],
+     [
+      "Viel Geld für Aktionäre",
+      "In einem Quartal flossen 3,9 Milliarden Dollar über Dividenden und den Rückkauf eigener Aktien."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Das Wachstum ist klein",
+      "Der Gewinn je Aktie stieg zuletzt nur um 1 Prozent."
+     ],
+     [
+      "Die Kosten steigen",
+      "Von 100 Dollar Umsatz blieben nach der Herstellung 49,80 übrig, 1,60 weniger als ein Jahr davor."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=80424&type=10-Q"
+    },
+    {
+     "name": "Procter & Gamble, Mitteilung (Englisch)",
+     "url": "https://us.pg.com/newsroom/news-releases/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/"
+    },
+    {
+     "name": "Überblick zum 22. Oktober mit Daten von Reuters (Englisch)",
+     "url": "https://news.ifyouspent.com/en/news/earnings-thursday-pg-lockheed-union-pacific-spotify-october-22-2026"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/PG/analysis"
+    }
+   ]
+  },
+  "a-unilever": {
+   "paar": "haushalt",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Euro je Jahr",
+      "werte": [
+       [
+        "2024",
+        52.5
+       ],
+       [
+        "2025",
+        50.5
+       ]
+      ],
+      "satz": "Unilever nennt für die einzelnen Quartale nur wenige Zahlen, deshalb stehen hier Jahre. Im dritten Quartal 2026 waren es 13,3 Milliarden Euro, rund 7 Prozent mehr als ein Jahr davor."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Euro je Jahr",
+      "werte": [
+       [
+        "2024",
+        5.7
+       ],
+       [
+        "2025",
+        9.5
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Unilever trennt sich von ganzen Bereichen wie Eis und Lebensmitteln. Solche Schritte verändern den Gewinn stark. Vergleiche ihn deshalb vorsichtig."
+     },
+     {
+      "name": "Bereiche",
+      "einheit": "Prozent Wachstum im 3. Quartal 2026, ohne Zukäufe und Wechselkurse",
+      "werte": [
+       [
+        "Haushalt",
+        9.1
+       ],
+       [
+        "Pflege",
+        6.3
+       ],
+       [
+        "Schönheit",
+        5.7
+       ],
+       [
+        "Essen",
+        0
+       ]
+      ],
+      "satz": "Waschmittel und Putzmittel wuchsen am stärksten. Bei Lebensmitteln tat sich fast nichts. Genau diesen Bereich will Unilever mit der US-Firma McCormick zusammenlegen."
+     }
+    ]
+   },
+   "ausblick": {
+    "naechstes": {
+     "firma": "4 bis 6 % mehr",
+     "firmaHinweis": "Umsatz aus eigener Kraft im Jahr 2026"
+    },
+    "satz": "Unilever hat das Ziel für die verkaufte Menge angehoben: 2026 sollen es mindestens 3 Prozent mehr sein. Beim Umsatz aus eigener Kraft bleibt es bei 4 bis 6 Prozent. Einen Gewinn für das Quartal nennt die Firma nicht.",
+    "fragen": [
+     [
+      "Wächst Unilever auch in Europa und den USA?",
+      "In den reichen Ländern sank der Umsatz zuletzt um 0,9 Prozent."
+     ],
+     [
+      "Klappt der Zusammenschluss mit McCormick?",
+      "Behörden müssen zustimmen, auch in Großbritannien wird geprüft."
+     ],
+     [
+      "Bleibt Indien so stark?",
+      "Ärmere, wachsende Länder brachten zuletzt 9,5 Prozent mehr."
+     ]
+    ],
+    "andere": "Unilever und Procter & Gamble stehen oft im selben Regal. Schwache Verkäufe in Europa können beide treffen. In Indien ist Unilever viel stärker."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Die Leute kaufen mehr",
+      "2,9 Prozent mehr Menge und 2,3 Prozent höhere Preise, das ist eine gesunde Mischung."
+     ],
+     [
+      "Die Firma wird einfacher",
+      "Ohne Eis und Lebensmittel bleiben Pflege, Schönheit und Haushalt."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Reiche Länder schwächeln",
+      "Dort gibt es viele billige Eigenmarken."
+     ],
+     [
+      "Ein großer Umbau kostet Kraft",
+      "Solange er läuft, sind die Zahlen schwer zu vergleichen."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "AJ Bell zu Unilever (Englisch)",
+     "url": "https://www.ajbell.co.uk/news/articles/unilever-upgrades-expected-volume-growth-strong-third-quarter"
+    },
+    {
+     "name": "StockAnalysis, Jahreszahlen von Unilever (Englisch)",
+     "url": "https://stockanalysis.com/quote/lon/ULVR/financials/"
+    },
+    {
+     "name": "Interactive Investor zu Unilever (Englisch)",
+     "url": "https://www.ii.co.uk/analysis-commentary/region-powering-unilevers-q3-growth-ii540701"
+    }
+   ]
+  },
+  "a-altria": {
+   "paar": "rauchen",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        6.1
+       ],
+       [
+        "Dez 25",
+        5.8
+       ],
+       [
+        "Mär 26",
+        5.4
+       ],
+       [
+        "Jun 26",
+        6.1
+       ],
+       [
+        "Sep 26",
+        6.1
+       ]
+      ],
+      "satz": "In diesem Umsatz steckt noch die Tabaksteuer, die Altria nur weiterreicht. Zuletzt waren es 1 Prozent mehr als ein Jahr davor. Ohne die Steuer waren es 5,4 Milliarden Dollar."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        2.4
+       ],
+       [
+        "Dez 25",
+        1.1
+       ],
+       [
+        "Mär 26",
+        2.2
+       ],
+       [
+        "Jun 26",
+        2.3
+       ],
+       [
+        "Sep 26",
+        2.5
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt waren es rund 6 Prozent mehr als ein Jahr davor. Obwohl weniger geraucht wird, steigt der Gewinn also noch."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (operative Marge)",
+      "werte": [
+       [
+        "Sep 25",
+        53
+       ],
+       [
+        "Dez 25",
+        28
+       ],
+       [
+        "Mär 26",
+        54
+       ],
+       [
+        "Jun 26",
+        51
+       ],
+       [
+        "Sep 26",
+        54
+       ]
+      ],
+      "satz": "So viel bleibt vom Umsatz nach den laufenden Kosten, meist rund die Hälfte. Das schaffen nur wenige Firmen. Ende 2025 war es eine Ausnahme."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2024",
+        24.0
+       ],
+       [
+        "2025",
+        23.3
+       ]
+      ],
+      "satz": "Der Umsatz sinkt langsam. Altria nennt für den Umsatz kein Ziel, sondern nur für den Gewinn je Aktie."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Umsatz ohne Tabaksteuer, in Milliarden Dollar",
+    "stellen": 2,
+    "zuletzt": {
+     "erwartet": 5.31,
+     "gemeldet": 5.44
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "5,66 bis 5,74",
+     "firmaHinweis": "Gewinn je Aktie 2026, in Dollar"
+    },
+    "satz": "Altria erwartet für 2026 zwischen 5,66 und 5,74 Dollar Gewinn je Aktie. Das sind 4,5 bis 6 Prozent mehr als im Jahr davor. Eine geprüfte Schätzung für das nächste Quartal haben wir nicht.",
+    "fragen": [
+     [
+      "Wie stark sinkt die Zahl der Zigaretten?",
+      "Im zweiten Quartal waren es 4,5 Prozent weniger als ein Jahr davor."
+     ],
+     [
+      "Wachsen die Beutel „on!“?",
+      "Sie sollen ersetzen, was bei Zigaretten wegfällt."
+     ],
+     [
+      "Halten die höheren Preise?",
+      "Nur so steigt der Gewinn trotz weniger Raucher."
+     ]
+    ],
+    "andere": "Altria und BAT treffen in den USA direkt aufeinander. Rauchen dort weniger Leute, spüren es beide. Bei BAT gleichen andere Länder das zum Teil aus."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Sehr viel bleibt übrig",
+      "Mehr als die Hälfte vom Umsatz bleibt nach den laufenden Kosten."
+     ],
+     [
+      "Das Ziel wurde angehoben",
+      "Schon zum zweiten Mal in diesem Jahr."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Das Kerngeschäft schrumpft",
+      "Jedes Jahr werden weniger Zigaretten verkauft."
+     ],
+     [
+      "Fast alles hängt an einem Land",
+      "Ändern sich die Regeln in den USA, gibt es kaum einen Ausgleich."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=764180&type=10-Q"
+    },
+    {
+     "name": "Trefis zu Altria, 29. Oktober (Englisch)",
+     "url": "https://www.trefis.com/stock/mo/articles2/621602/what-just-happened-to-altria-stock/2026-10-30"
+    },
+    {
+     "name": "The Motley Fool zu Altria, 30. Juli (Englisch)",
+     "url": "https://www.fool.com/investing/2026/07/30/why-altria-stock-is-sinking-today/"
+    }
+   ]
+  },
+  "a-bat": {
+   "paar": "rauchen",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Pfund je Jahr",
+      "werte": [
+       [
+        "2024",
+        25.9
+       ],
+       [
+        "2025",
+        25.6
+       ]
+      ],
+      "satz": "BAT nennt nur zweimal im Jahr volle Zahlen, deshalb stehen hier Jahre. 1 Pfund ist etwas mehr als 1 Euro. Ein Teil des kleinen Rückgangs kommt von Wechselkursen."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Pfund je Jahr",
+      "werte": [
+       [
+        "2024",
+        3.0
+       ],
+       [
+        "2025",
+        7.7
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Der Sprung sieht größer aus, als das Geschäft gewachsen ist. Bei BAT schwankt der Gewinn durch einmalige Lasten stark."
+     }
+    ]
+   },
+   "ausblick": {
+    "naechstes": {
+     "firma": "rund 3 % mehr",
+     "firmaHinweis": "Umsatz 2026 ohne Wechselkurse, unteres Ende von 3 bis 5 Prozent"
+    },
+    "satz": "BAT rechnet mit dem unteren Ende seiner Ziele, also rund 3 Prozent mehr Umsatz ohne Wechselkurse. Für 2027 erwartet die Firma ein ähnliches Jahr. Die Zahlen kommen Anfang 2027.",
+    "fragen": [
+     [
+      "Wächst „Velo“ weiter so schnell?",
+      "Die Nikotinbeutel legen stark zweistellig zu."
+     ],
+     [
+      "Wie läuft es in den USA?",
+      "Nach einem sehr starken ersten Halbjahr erwartet BAT dort weniger Schwung."
+     ],
+     [
+      "Steigt der Gewinn mit neuen Produkten?",
+      "Bisher verdient BAT das meiste Geld noch mit Zigaretten."
+     ]
+    ],
+    "andere": "Verkauft BAT viele Nikotinbeutel, wächst der ganze Markt. Davon kann auch Altria etwas haben. Es heißt aber auch mehr Konkurrenz für deren Marke."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Neue Produkte wachsen",
+      "Beutel und E-Zigaretten bringen 2026 zusammen rund 15 Prozent mehr Umsatz."
+     ],
+     [
+      "BAT kauft eigene Aktien zurück",
+      "2027 sollen es 1,5 Milliarden Pfund sein, 2026 waren es 1,3."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Das Wachstum bleibt klein",
+      "BAT landet 2026 am unteren Rand der eigenen Ziele."
+     ],
+     [
+      "Der Rückkauf enttäuschte",
+      "Der Markt hatte mit rund 1,8 Milliarden Pfund gerechnet."
+     ]
+    ],
+    "privat": "BAT ist wegen der hohen Dividende bei privaten Anlegern bekannt. Die Aktie lag am 8. Dezember rund 8 Prozent höher als am Jahresanfang, an diesem Tag gab sie nach.",
+    "privatHinweis": "Kurse sagen nur, was war, nicht was kommt."
+   },
+   "quellen": [
+    {
+     "name": "AJ Bell zu BAT (Englisch)",
+     "url": "https://www.ajbell.co.uk/news/articles/bat-backs-2026-guidance-new-share-buyback-falls-short-consensus"
+    },
+    {
+     "name": "AskTraders, Kurs von BAT am 8. Dezember (Englisch)",
+     "url": "https://www.asktraders.com/analysis/bat-shares-fall-as-2026-growth-hits-low-end-of-guidance/"
+    },
+    {
+     "name": "StockAnalysis, Jahreszahlen von BAT (Englisch)",
+     "url": "https://stockanalysis.com/quote/lon/BATS/financials/"
+    }
+   ]
+  },
+  "a-3m": {
+   "paar": null,
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        6.5
+       ],
+       [
+        "Dez 25",
+        6.1
+       ],
+       [
+        "Mär 26",
+        6.0
+       ],
+       [
+        "Jun 26",
+        6.5
+       ],
+       [
+        "Sep 26",
+        6.6
+       ],
+       [
+        "Dez 26",
+        6.3,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt war es 1 Prozent mehr als ein Jahr davor. 3M verkauft Klebeband und Post-it, aber vor allem Material für Fabriken, Autos und Rechenzentren."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        0.8
+       ],
+       [
+        "Dez 25",
+        0.6
+       ],
+       [
+        "Mär 26",
+        0.7
+       ],
+       [
+        "Jun 26",
+        0.9
+       ],
+       [
+        "Sep 26",
+        1.4
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt waren es rund 65 Prozent mehr als ein Jahr davor. Damals hatten einmalige Lasten gedrückt."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (operative Marge)",
+      "werte": [
+       [
+        "Sep 25",
+        22
+       ],
+       [
+        "Dez 25",
+        13
+       ],
+       [
+        "Mär 26",
+        23
+       ],
+       [
+        "Jun 26",
+        15
+       ],
+       [
+        "Sep 26",
+        24
+       ]
+      ],
+      "satz": "So viel bleibt vom Umsatz nach den laufenden Kosten. Zuletzt waren es 24 Prozent. 3M spart seit Jahren und hat viele Abläufe vereinfacht."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2024",
+        24.6
+       ],
+       [
+        "2025",
+        24.9
+       ],
+       [
+        "2026",
+        25.4,
+        "markt"
+       ],
+       [
+        "2027",
+        26.6,
+        "markt"
+       ]
+      ],
+      "satz": "Die gestreiften Jahre sind Schätzungen des Marktes von Mitte Oktober. Der Umsatz wächst langsam."
+     }
+    ]
+   },
+   "ausblick": {
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "9,10 bis 9,15",
+     "firmaHinweis": "Gewinn je Aktie 2026, in Dollar",
+     "markt": "6,3",
+     "marktHinweis": "Umsatz bis Dezember in Milliarden Dollar, Stand Mitte Oktober"
+    },
+    "satz": "3M rechnet für 2026 mit 9,10 bis 9,15 Dollar Gewinn je Aktie ohne einmalige Effekte. Dieses Ziel wurde im Oktober angehoben. Ein Teil davon kommt aber daher, dass 3M jetzt etwas anders rechnet.",
+    "fragen": [
+     [
+      "Wie groß wird das Geschäft mit Rechenzentren?",
+      "3M liefert Amazon Technik für schnelle Verbindungen. In sieben Jahren sollen 6 Milliarden Dollar an Verkäufen zusammenkommen."
+     ],
+     [
+      "Wächst der Rest auch?",
+      "Ohne Sondereffekte waren es zuletzt 3,3 Prozent mehr."
+     ],
+     [
+      "Was kosten alte Klagen noch?",
+      "3M zahlt über Jahre für Ohrstöpsel und Chemikalien, für die es verklagt wurde."
+     ]
+    ],
+    "andere": "3M verkauft an fast jede Industrie. Bestellen Fabriken weniger, sieht man es dort früh, ähnlich wie bei BASF. Baut Amazon mehr Rechenzentren, hilft das inzwischen auch 3M."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Es bleibt mehr übrig",
+      "Der Anteil am Umsatz stieg in einem Jahr um 1,5 Punkte."
+     ],
+     [
+      "Ein neuer großer Kunde",
+      "Der Vertrag mit Amazon gibt 3M einen Platz beim Ausbau der Rechenzentren."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Das Wachstum ist dünn",
+      "Mehr Gewinn kommt bisher vor allem durch Sparen und kaum durch mehr Verkäufe."
+     ],
+     [
+      "Amazon kann Aktien bekommen",
+      "Kauft Amazon genug ein, darf es bis zu 3,2 Millionen Aktien von 3M erwerben. Für die anderen Aktionäre wird der Anteil dann etwas kleiner."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=66740&type=10-Q"
+    },
+    {
+     "name": "3M, Mitteilung vom 20. Oktober (Englisch)",
+     "url": "https://finviz.com/news/404345/3m-reports-third-quarter-2026-results-raises-full-year-eps-guidance"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/MMM/analysis"
+    }
+   ]
+  },
+  "a-eon": {
+   "paar": "strom",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        16.0
+       ],
+       [
+        "Dez 25",
+        21.2
+       ],
+       [
+        "Mär 26",
+        21.8
+       ],
+       [
+        "Jun 26",
+        16.3
+       ],
+       [
+        "Sep 26",
+        17.0
+       ]
+      ],
+      "satz": "Umsatz ist alles, was mit Strom, Gas und Netzen hereinkam. Im Winter wird mehr verbraucht, deshalb sind diese Balken höher. Er schwankt auch mit dem Strompreis und sagt bei E.ON wenig über den Gewinn."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        -0.05
+       ],
+       [
+        "Dez 25",
+        0.8
+       ],
+       [
+        "Mär 26",
+        2.2
+       ],
+       [
+        "Jun 26",
+        0.4
+       ],
+       [
+        "Sep 26",
+        1.0
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Verträge für Strom und Gas werden auf dem Papier ständig neu bewertet, deshalb springt diese Zahl. In neun Monaten blieben ohne solche Effekte 2,2 Milliarden, 4 Prozent mehr."
+     },
+     {
+      "name": "Jahr 2026",
+      "einheit": "Milliarden Euro, vor Zinsen, Steuern und Abschreibungen",
+      "werte": [
+       [
+        "Jan–Sep",
+        7.1
+       ],
+       [
+        "Ganzes Jahr",
+        9.5,
+        "firma"
+       ]
+      ],
+      "satz": "Bis September waren es 7,1 Milliarden, so viel wie im Jahr davor. Für das ganze Jahr erwartet E.ON 9,4 bis 9,6 Milliarden. Der größte Teil kommt aus den Netzen."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Gewinn vor Zinsen, Steuern und Abschreibungen 2026, in Milliarden Euro",
+    "naechstes": {
+     "firma": "9,4 bis 9,6",
+     "firmaHinweis": "im November bestätigt"
+    },
+    "satz": "E.ON hat seine Ziele bestätigt, für 2026 und bis 2030. Überraschungen sind hier selten. Bewegung kommt eher durch Regeln, Zinsen oder die Frage, ob E.ON mehr in Netze investiert.",
+    "fragen": [
+     [
+      "Was dürfen Netze kosten?",
+      "Eine Behörde legt fest, wie viel E.ON für die Netze bekommt."
+     ],
+     [
+      "Investiert E.ON doch mehr?",
+      "In neun Monaten waren es 5,2 Milliarden Euro, davon 4,2 in Stromnetze."
+     ],
+     [
+      "Kauft der Bund den Anteil an Urenco?",
+      "Dann bekämen E.ON und RWE viel Geld auf einmal."
+     ]
+    ],
+    "andere": "Schlechte Nachrichten für RWE, etwa wenig Wind, betreffen E.ON kaum. Neue Regeln für Stromnetze treffen umgekehrt vor allem E.ON."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Planbare Einnahmen",
+      "Netze werden immer gebraucht, und ihre Entgelte sind geregelt."
+     ],
+     [
+      "Es wird viel gebaut",
+      "Wärmepumpen, E-Autos und Rechenzentren brauchen stärkere Leitungen."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Ohne mehr Investitionen fehlt der Schwung",
+      "Genau das enttäuschte am 11. November."
+     ],
+     [
+      "Der Staat redet mit",
+      "Senkt die Behörde die Entgelte, verdient E.ON weniger, auch wenn alles gut läuft."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "StockAnalysis, Quartalszahlen von E.ON (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/EOAN/financials/?p=quarterly"
+    },
+    {
+     "name": "AktienCheck zu E.ON",
+     "url": "https://aktiencheck.de/artikel/eon-aktie-quartalszahlen-q3-2026-treffen-die-erwartungen-punktgenau-warum-die"
+    },
+    {
+     "name": "AktienCheck zu E.ON und RWE, 13. November",
+     "url": "https://aktiencheck.de/artikel/dax-gewinner-eon-245-auf-1943-euro-urenco-milliarden-locken"
+    }
+   ]
+  },
+  "a-rwe": {
+   "paar": "strom",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        3.2
+       ],
+       [
+        "Dez 25",
+        4.5
+       ],
+       [
+        "Mär 26",
+        4.3
+       ],
+       [
+        "Jun 26",
+        3.3
+       ]
+      ],
+      "satz": "Umsatz ist alles, was mit Strom und Gas hereinkam. Er schwankt mit Preis und Wetter. Für das Quartal bis September 2026 haben wir noch keinen geprüften Wert."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        0.8
+       ],
+       [
+        "Dez 25",
+        0.8
+       ],
+       [
+        "Mär 26",
+        0.02
+       ],
+       [
+        "Jun 26",
+        1.5
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Auch hier springen die Werte, weil Verträge auf dem Papier neu bewertet werden. Besser vergleichen lässt sich die Reihe „Neun Monate“."
+     },
+     {
+      "name": "Neun Monate",
+      "einheit": "Milliarden Euro, vor Zinsen, Steuern und Abschreibungen, Januar bis September",
+      "werte": [
+       [
+        "2025",
+        3.4
+       ],
+       [
+        "2026",
+        4.6
+       ]
+      ],
+      "satz": "Das sind 35 Prozent mehr als ein Jahr davor. Geholfen haben der Handel mit Energie, neue Windparks und besserer Wind in Europa. Der Markt hatte mit 4,4 Milliarden gerechnet."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Gewinn vor Zinsen, Steuern und Abschreibungen, in Milliarden Euro",
+    "zuletzt": {
+     "erwartet": 4.4,
+     "gemeldet": 4.6
+    },
+    "naechstes": {
+     "firma": "5,75 bis 6,35",
+     "firmaHinweis": "RWE rechnet mit dem oberen Ende"
+    },
+    "satz": "RWE erwartet jetzt das obere Ende seiner Spanne von 5,75 bis 6,35 Milliarden Euro. Dafür fehlen nach neun Monaten noch rund 1,8 Milliarden.",
+    "fragen": [
+     [
+      "Wiederholt sich das Glück im Handel?",
+      "Kriege und fehlendes Gas ließen die Preise stark schwanken. Daran verdiente RWE, planbar ist das nicht."
+     ],
+     [
+      "Wie weht der Wind?",
+      "Bei wenig Wind liefern die Windparks weniger Strom."
+     ],
+     [
+      "Kommen neue Kraftwerke?",
+      "Rechenzentren und der Ausstieg aus der Kohle machen Strom knapper."
+     ]
+    ],
+    "andere": "RWE und E.ON werden oft zusammen genannt. Hohe Strompreise helfen aber vor allem RWE. Bei Regeln für Netze ist es umgekehrt."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Weit über der Erwartung",
+      "Der Gewinn ohne einmalige Effekte lag nach neun Monaten bei 1,85 Milliarden Euro, erwartet waren 1,71."
+     ],
+     [
+      "Viele neue Anlagen",
+      "Jeder neue Wind- und Solarpark bringt über Jahre Einnahmen."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Handel ist kein sicheres Geschäft",
+      "Was 2026 viel brachte, kann im nächsten Jahr fehlen."
+     ],
+     [
+      "Der Kurs ist schon gestiegen",
+      "Bis zum 11. November waren es 2026 knapp 30 Prozent."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "StockAnalysis, Quartalszahlen von RWE (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/RWE/financials/?p=quarterly"
+    },
+    {
+     "name": "cash.ch zu RWE, 11. November",
+     "url": "https://www.cash.ch/news/dank-energiehandel-rwe-uberrascht-positiv-aktie-im-plus-984340"
+    },
+    {
+     "name": "Börsen-Zeitung zu RWE",
+     "url": "https://www.boersen-zeitung.de/unternehmen-branchen/rwe-schlaegt-erwartungen"
+    },
+    {
+     "name": "Börse Express zu RWE",
+     "url": "https://www.boerse-express.com/news/articles/rwe-mit-starken-9-monatszahlen-968732"
+    }
+   ]
+  },
+  "a-vonovia": {
+   "paar": "zinsen",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        1.4
+       ],
+       [
+        "Dez 25",
+        1.5
+       ],
+       [
+        "Mär 26",
+        1.5
+       ],
+       [
+        "Jun 26",
+        1.6
+       ],
+       [
+        "Sep 26",
+        1.4
+       ]
+      ],
+      "satz": "Umsatz sind vor allem Mieten, dazu Dienste rund ums Wohnen und verkaufte Wohnungen. Er schwankt wenig, denn Miete kommt jeden Monat."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        2.3
+       ],
+       [
+        "Dez 25",
+        0.6
+       ],
+       [
+        "Mär 26",
+        0.2
+       ],
+       [
+        "Jun 26",
+        0.7
+       ],
+       [
+        "Sep 26",
+        0.2
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Hier zählt auch mit, ob die Häuser auf dem Papier mehr oder weniger wert sind. Deshalb springt die Zahl, obwohl die Mieten gleichmäßig kommen."
+     },
+     {
+      "name": "Neun Monate",
+      "einheit": "Milliarden Euro Gewinn vor Steuern, Januar bis September",
+      "werte": [
+       [
+        "2025",
+        1.46
+       ],
+       [
+        "2026",
+        1.41
+       ]
+      ],
+      "satz": "Diese Zahl lässt die Bewertung der Häuser weg. Sie sank leicht, weil Kredite teurer wurden."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Gewinn vor Zinsen, Steuern und Abschreibungen 2026, in Milliarden Euro",
+    "naechstes": {
+     "firma": "2,95 bis 3,05",
+     "firmaHinweis": "Vonovia rechnet mit der unteren Hälfte"
+    },
+    "satz": "Vonovia hat im November vorsichtiger geplant. Vor Zinsen, Steuern und Abschreibungen soll es nur noch die untere Hälfte der Spanne werden. Auch bis 2028 rechnet die Firma mit weniger als vorher.",
+    "fragen": [
+     [
+      "Was machen die langen Zinsen?",
+      "Sie bestimmen, wie teuer neue Kredite werden."
+     ],
+     [
+      "Was passiert in Berlin?",
+      "Dort wird über ein Gesetz gesprochen, große Wohnungsfirmen zu enteignen. Es soll frühestens 2028 kommen."
+     ],
+     [
+      "Wie schnell sinken die Schulden?",
+      "Vonovia nennt das die wichtigste Aufgabe."
+     ]
+    ],
+    "andere": "Bewegt sich Vonovia wegen der Zinsen, bewegen sich andere Immobilienfirmen meist mit. Bei Nachrichten aus Berlin trifft es vor allem Firmen mit vielen Wohnungen dort."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Wohnungen sind gefragt",
+      "Bezahlbare Wohnungen sind knapp, deshalb stehen wenige leer."
+     ],
+     [
+      "An der Börse billiger als auf dem Papier",
+      "Die Aktie kostet nur gut die Hälfte von dem, was die Häuser abzüglich der Schulden in den Büchern wert sind."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Hohe Schulden",
+      "Jeder Kredit, der ausläuft, muss zu heutigen Zinsen ersetzt werden."
+     ],
+     [
+      "Der Markt glaubt den Buchwerten nicht ganz",
+      "Vom Hoch im Februar bis Ende Oktober verlor die Aktie 44 Prozent."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "StockAnalysis, Quartalszahlen von Vonovia (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/VNA/financials/?p=quarterly"
+    },
+    {
+     "name": "Börse Express zu Vonovia",
+     "url": "https://www.boerse-express.com/news/articles/vonovia-aktie-zinslast-frisst-mietplus-957118"
+    },
+    {
+     "name": "Börsen-Zeitung zu Vonovia",
+     "url": "https://www.boersen-zeitung.de/unternehmen-branchen/hoehere-zinsen-bremsen-vonovia"
+    },
+    {
+     "name": "AktienCheck, Vonovia am 11. Dezember",
+     "url": "https://aktiencheck.de/artikel/vonovia-aktie-dax-gewinner-des-tages-2026-12-11"
+    },
+    {
+     "name": "AktienCheck zu Immobilienaktien und Zinsen",
+     "url": "https://aktiencheck.de/artikel/immobilienaktien-vonovia-leg-tag-aroundtown-zinsen-erholung-seit-oktober"
+    }
+   ]
+  },
+  "a-alibaba": {
+   "paar": "china",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Yuan je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        247.8
+       ],
+       [
+        "Dez 25",
+        284.8
+       ],
+       [
+        "Mär 26",
+        243.4
+       ],
+       [
+        "Jun 26",
+        269.0
+       ],
+       [
+        "Sep 26",
+        271.5
+       ],
+       [
+        "Dez 26",
+        310.5,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was hereinkam. 1.500 Yuan sind gut 200 Euro. Zuletzt waren es 10 Prozent mehr als ein Jahr davor. Im letzten Quartal des Jahres sind große Rabatttage, deshalb ist es am stärksten."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Yuan je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        21.0
+       ],
+       [
+        "Dez 25",
+        16.3
+       ],
+       [
+        "Mär 26",
+        25.5
+       ],
+       [
+        "Jun 26",
+        10.5
+       ],
+       [
+        "Sep 26",
+        64.5
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Der große Sprung zuletzt kam vor allem durch Beteiligungen an anderen Firmen. Ohne solche Effekte waren es 19,9 Milliarden, der Markt hatte 26,6 erwartet."
+     },
+     {
+      "name": "Laufendes Geschäft",
+      "einheit": "Milliarden Yuan, vor Zinsen und Steuern",
+      "werte": [
+       [
+        "Sep 25",
+        5.4
+       ],
+       [
+        "Dez 25",
+        20.2
+       ],
+       [
+        "Mär 26",
+        2.5
+       ],
+       [
+        "Jun 26",
+        19.6
+       ],
+       [
+        "Sep 26",
+        29.1
+       ]
+      ],
+      "satz": "Diese Zahl zeigt besser, wie das Geschäft läuft. Vor einem Jahr gab Alibaba sehr viel Geld aus, um Kunden für schnelle Lieferungen zu gewinnen. Das ist jetzt deutlich weniger."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Billionen Yuan Umsatz je Geschäftsjahr",
+      "werte": [
+       [
+        "2027",
+        1.12,
+        "markt"
+       ],
+       [
+        "2028",
+        1.26,
+        "markt"
+       ]
+      ],
+      "satz": "Das Geschäftsjahr endet im März. Beide Jahre sind Schätzungen des Marktes von Ende Oktober."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Umsatz in Milliarden Yuan",
+    "zuletzt": {
+     "erwartet": 269.8,
+     "gemeldet": 271.5
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "markt": "310,5",
+     "marktHinweis": "Stand Ende Oktober"
+    },
+    "satz": "Der Markt rechnet mit rund 9 Prozent mehr Umsatz. Offen ist, wie hart die neuen US-Regeln für Chips ausfallen. Alibaba prüft selbst noch, was sie für das nächste Jahr bedeuten.",
+    "fragen": [
+     [
+      "Wächst das Geschäft mit KI weiter so schnell?",
+      "Zuletzt waren es 53 Prozent mehr als ein Jahr davor."
+     ],
+     [
+      "Verdienen die Händler auf der Plattform noch genug?",
+      "Ihre Gebühren an Alibaba sanken zuletzt um 5 Prozent."
+     ],
+     [
+      "Was wird aus der eigenen Chipfirma?",
+      "Alibaba will sie getrennt an die Börse bringen und dabei die Mehrheit behalten."
+     ]
+    ],
+    "andere": "Baut Alibaba viele Rechenzentren, zeigt das: Auch in China ist KI gefragt. Mehr eigene Chips von Alibaba wären dagegen Konkurrenz für Nvidia."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "KI-Rechenzentren wachsen stark",
+      "Dieser Bereich brachte zuletzt 61 Milliarden Yuan."
+     ],
+     [
+      "Schnelle Lieferungen kosten weniger",
+      "Der Verlust dort ist stark gesunken. Das hilft dem ganzen Konzern."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Politik",
+      "Neue Regeln aus den USA können den Zugang zu Chips begrenzen."
+     ],
+     [
+      "Es wird sehr viel ausgegeben",
+      "In einem Quartal waren es 50 Milliarden Yuan für Rechenzentren und Technik, 60 Prozent mehr als ein Jahr davor."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "StockAnalysis, Quartalszahlen von Alibaba (Englisch)",
+     "url": "https://stockanalysis.com/stocks/baba/financials/?p=quarterly"
+    },
+    {
+     "name": "StockAnalysis zu den Zahlen von Alibaba (Englisch)",
+     "url": "https://stockanalysis.com/news/baba-q2-fy2027-earnings-revenue-beat/"
+    },
+    {
+     "name": "Finviz zu Alibaba (Englisch)",
+     "url": "https://finviz.com/news/425055/alibaba-ai-cloud-revenue-surges-53-as-quarterly-earnings-miss-analyst-forecasts"
+    },
+    {
+     "name": "Börse Express zu Alibaba",
+     "url": "https://www.boerse-express.com/news/articles/alibaba-aktie-ki-cloud-waechst-um-53-prozent-964781"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/BABA/analysis"
+    }
+   ]
+  },
+  "a-xiaomi": {
+   "paar": "china",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Yuan je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        113.1
+       ],
+       [
+        "Dez 25",
+        116.9
+       ],
+       [
+        "Mär 26",
+        99.1
+       ],
+       [
+        "Jun 26",
+        108.9
+       ],
+       [
+        "Sep 26",
+        107.2
+       ],
+       [
+        "Dez 26",
+        117.5,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. 1.500 Yuan sind gut 200 Euro. Zuletzt waren es 5 Prozent weniger als ein Jahr davor. Xiaomi verkaufte 29 Prozent weniger Handys, dafür kostete jedes im Schnitt rund 40 Prozent mehr."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Yuan je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        12.3
+       ],
+       [
+        "Dez 25",
+        6.5
+       ],
+       [
+        "Mär 26",
+        4.7
+       ],
+       [
+        "Jun 26",
+        9.5
+       ],
+       [
+        "Sep 26",
+        3.9
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt waren es 68 Prozent weniger als ein Jahr davor. Speicher für Handys wurde viel teurer, und Autos und KI kosten noch mehr, als sie bringen."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Yuan Umsatz je Jahr",
+      "werte": [
+       [
+        "2026",
+        435.5,
+        "markt"
+       ],
+       [
+        "2027",
+        518.1,
+        "markt"
+       ]
+      ],
+      "satz": "Beide Jahre sind Schätzungen des Marktes vom November. Für 2027 hofft der Markt also auf deutlich mehr, vor allem durch Autos."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Umsatz in Milliarden Yuan",
+    "zuletzt": {
+     "erwartet": 105.6,
+     "gemeldet": 107.2
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "markt": "117,5",
+     "marktHinweis": "Stand 18. November"
+    },
+    "satz": "Der Markt rechnet mit ungefähr so viel Umsatz wie vor einem Jahr. Speicher könnte bis Mitte 2027 teuer bleiben. Dann bleibt bei jedem Handy weiter wenig übrig.",
+    "fragen": [
+     [
+      "Wann wird Speicher wieder billiger?",
+      "Viele rechnen mit hohen Preisen bis ins erste Halbjahr 2027."
+     ],
+     [
+      "Verdient Xiaomi mit Autos Geld?",
+      "Autos und KI brachten zuletzt ein Minus von 3,4 Milliarden Yuan."
+     ],
+     [
+      "Kaufen die Leute teurere Handys?",
+      "Der durchschnittliche Preis stieg auf den Rekord von fast 1.500 Yuan."
+     ]
+    ],
+    "andere": "Klagt Xiaomi über teuren Speicher, verdienen Firmen wie Micron daran gut. Auch Apple braucht für seine Geräte viel Speicher."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Teurere Handys verkaufen sich",
+      "Der Umsatz mit Handys blieb fast gleich, obwohl viel weniger verkauft wurden."
+     ],
+     [
+      "Ein zweites großes Geschäft",
+      "Xiaomi lieferte im dritten Quartal rund 101.000 Autos aus."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Der Gewinn ist eingebrochen",
+      "Auch ohne einmalige Effekte waren es 57 Prozent weniger."
+     ],
+     [
+      "Viel Konkurrenz bei Autos",
+      "In China kämpfen BYD, Tesla und viele andere mit niedrigen Preisen."
+     ]
+    ],
+    "privat": "Bis zum 18. November hatte die Aktie 2026 rund ein Drittel verloren. Der Tag der Zahlen zeigte, wie uneinig sich alle sind: erst mehr als 8 Prozent rauf, dann fast alles wieder weg.",
+    "privatHinweis": "Kurse sagen nur, was war, nicht was kommt."
+   },
+   "quellen": [
+    {
+     "name": "StockAnalysis, Quartalszahlen von Xiaomi (Englisch)",
+     "url": "https://stockanalysis.com/quote/hkg/1810/financials/?p=quarterly"
+    },
+    {
+     "name": "The Next Web zu Xiaomi (Englisch)",
+     "url": "https://thenextweb.com/news/xiaomi-q3-2026-earnings-profit-falls-memory-costs-ev-ai-loss"
+    },
+    {
+     "name": "Börsen-Zeitung, Xiaomi am 18. November",
+     "url": "https://www.boersen-zeitung.de/unternehmen-branchen/xiaomi-aktie-geht-auf-achterbahnfahrt"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/1810.HK/analysis"
+    }
+   ]
+  },
+  "a-lvmh": {
+   "paar": "luxus",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Euro je Jahr",
+      "werte": [
+       [
+        "2023",
+        86.2
+       ],
+       [
+        "2024",
+        84.7
+       ],
+       [
+        "2025",
+        80.8
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Er sinkt seit zwei Jahren. In den ersten neun Monaten 2026 waren es 57,2 Milliarden. Ohne Wechselkurse und Verkäufe von Firmenteilen sind das 2 Prozent mehr."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Euro je Jahr",
+      "werte": [
+       [
+        "2023",
+        15.2
+       ],
+       [
+        "2024",
+        12.6
+       ],
+       [
+        "2025",
+        10.9
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. LVMH nennt den Gewinn nur zweimal im Jahr, deshalb stehen hier Jahre."
+     },
+     {
+      "name": "Bereiche",
+      "einheit": "Prozent Wachstum im 3. Quartal 2026, ohne Zukäufe und Wechselkurse",
+      "werte": [
+       [
+        "Mode",
+        -5
+       ],
+       [
+        "Uhren",
+        6
+       ],
+       [
+        "Handel",
+        8
+       ],
+       [
+        "Wein",
+        6
+       ],
+       [
+        "Parfüm",
+        1
+       ]
+      ],
+      "satz": "Mode und Leder ist der größte Bereich, und genau dort hakt es. Alles andere ist gewachsen. „Handel“ ist vor allem Sephora."
+     }
+    ]
+   },
+   "ausblick": {
+    "naechstes": {
+     "firma": "zuversichtlich",
+     "firmaHinweis": "ohne Zahl, Stand 12. Oktober"
+    },
+    "satz": "LVMH nennt keine Zahl als Ziel. Die Jahreszahlen kommen Ende Januar. Dann sieht man, wie viel im Weihnachtsgeschäft verkauft wurde.",
+    "fragen": [
+     [
+      "Kaufen die Kunden in China wieder mehr?",
+      "In Mode und Leder sanken die Verkäufe dort zuletzt zweistellig."
+     ],
+     [
+      "Bleiben die USA stark?",
+      "Dort lief es zuletzt gut, auch in Europa und Japan."
+     ],
+     [
+      "Kommen die neuen Kollektionen von Dior an?",
+      "Der erste Eindruck war laut LVMH gut."
+     ]
+    ],
+    "andere": "Schwache Zahlen von LVMH ziehen meist die ganze Branche mit, zum Beispiel Hermès und Kering. Wächst nur Sephora, sagt das über teure Taschen wenig."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Fünf Bereiche statt einem",
+      "Vier davon wuchsen zuletzt."
+     ],
+     [
+      "Starke Marken",
+      "Louis Vuitton und Dior kennt fast jeder. Solche Marken lassen sich kaum nachmachen."
+     ]
+    ],
+    "dagegen": [
+     [
+      "China schwächelt schon länger",
+      "Wann das dreht, weiß niemand."
+     ],
+     [
+      "Der wichtigste Bereich schrumpft",
+      "Mode und Leder bringt fast die Hälfte des Umsatzes."
+     ]
+    ],
+    "privat": "Im Herbst lag der Kurs rund 28 Prozent tiefer als ein Jahr davor und nahe am niedrigsten Stand seit Jahren.",
+    "privatHinweis": "Kurse sagen nur, was war, nicht was kommt."
+   },
+   "quellen": [
+    {
+     "name": "StockAnalysis, Quartalszahlen von LVMH (Englisch)",
+     "url": "https://stockanalysis.com/quote/epa/MC/financials/?p=quarterly"
+    },
+    {
+     "name": "AWP zu LVMH (Englisch)",
+     "url": "https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/lvmh-third-quarter-growth-slows-china-weighs-fashion-sales"
+    },
+    {
+     "name": "Börse Express zu LVMH, 13. Oktober",
+     "url": "https://www.boerse-express.com/news/articles/lvmh-aktie-china-bremst-vuitton-und-dior-952794"
+    },
+    {
+     "name": "Idéal Investisseur, Kurs von LVMH (Englisch)",
+     "url": "https://www.ideal-investisseur.fr/en/stock-news/lvmh-stock-down-28-over-one-year-rebounds-1-5-with-hermes-and-kering/27084.html"
+    }
+   ]
+  },
+  "a-riotinto": {
+   "paar": "metalle",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar, Januar bis Juni",
+      "werte": [
+       [
+        "2025",
+        26.9
+       ],
+       [
+        "2026",
+        31.0
+       ]
+      ],
+      "satz": "Rio Tinto nennt nur zweimal im Jahr volle Zahlen. Im ersten Halbjahr 2026 waren es 15 Prozent mehr als ein Jahr davor. Geholfen haben höhere Preise und eine etwas größere Menge."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar, Januar bis Juni",
+      "werte": [
+       [
+        "2025",
+        4.5
+       ],
+       [
+        "2026",
+        6.7
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Es sind 47 Prozent mehr als ein Jahr davor. Bei einer Bergbaufirma bleiben die Kosten ähnlich, wenn der Preis steigt. Deshalb wächst der Gewinn viel stärker als der Umsatz."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2024",
+        53.7
+       ],
+       [
+        "2025",
+        57.6
+       ]
+      ],
+      "satz": "2025 stieg der Umsatz um 7 Prozent, obwohl Eisenerz billiger wurde. Kupfer und Aluminium glichen das aus."
+     }
+    ]
+   },
+   "ausblick": {
+    "naechstes": {
+     "firma": "Mengen bestätigt",
+     "firmaHinweis": "kein Ziel für den Umsatz, Stand Oktober"
+    },
+    "satz": "Rio Tinto nennt kein Ziel für den Umsatz, nur für die Mengen. Sie wurden im Oktober bestätigt. Die Jahreszahlen kommen im Februar.",
+    "fragen": [
+     [
+      "Was kostet Eisenerz?",
+      "Es ist immer noch das größte Geschäft."
+     ],
+     [
+      "Wächst die Menge an Kupfer weiter?",
+      "In der Mine Oyu Tolgoi waren es im dritten Quartal 27 Prozent mehr als ein Jahr davor."
+     ],
+     [
+      "Kommt das neue Erz aus Guinea wie geplant?",
+      "Im April wurde das erste Erz aus der Mine Simandou verkauft."
+     ]
+    ],
+    "andere": "Fällt Rio Tinto ohne eigene Neuigkeit, liegt es oft am Kupfer- oder Erzpreis. Dann fallen meist auch die anderen Bergbaufirmen."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Nicht mehr nur Eisenerz",
+      "Kupfer, Aluminium und Lithium bringen inzwischen mehr als die Hälfte des Gewinns vor Zinsen, Steuern und Abschreibungen."
+     ],
+     [
+      "Viel Dividende",
+      "Für das erste Halbjahr waren es 3,4 Milliarden Dollar, 43 Prozent mehr als ein Jahr davor."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Der Preis kann schnell drehen",
+      "Dann fällt der Gewinn genauso stark, wie er vorher stieg."
+     ],
+     [
+      "Neue Minen kosten viel und dauern lange",
+      "Oft vergehen viele Jahre, bis eine Mine Geld bringt."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Rio Tinto, Halbjahreszahlen (Englisch)",
+     "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-step-change-in-performance-delivering-higher-shareholder-returns"
+    },
+    {
+     "name": "The Motley Fool Australien zu Rio Tinto (Englisch)",
+     "url": "https://www.fool.com.au/2026/07/29/rio-tinto-posts-strong-h1-2026-earnings-boosts-dividend-as-copper-and-lithium-shine/"
+    },
+    {
+     "name": "AskTraders zu Rio Tinto im Oktober (Englisch)",
+     "url": "https://www.asktraders.com/analysis/rio-tinto-holds-2026-guidance-as-iron-ore-sales-rise-3/"
+    },
+    {
+     "name": "Hargreaves Lansdown zu den Jahreszahlen 2025 (Englisch)",
+     "url": "https://www.hl.co.uk/shares/share-research/rio-tinto-fy-results-copper-shines"
+    }
+   ]
+  },
+  "a-biontech": {
+   "paar": "biontech",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Millionen Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        1519
+       ],
+       [
+        "Dez 25",
+        907
+       ],
+       [
+        "Mär 26",
+        118
+       ],
+       [
+        "Jun 26",
+        106
+       ],
+       [
+        "Sep 26",
+        1290
+       ]
+      ],
+      "satz": "Umsatz ist alles, was hereinkam. Der größte Teil kommt im Herbst, wenn gegen Corona geimpft wird. Zuletzt steckten 613 Millionen von einem Partner darin. Das ist kein Verkauf von Medikamenten."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Millionen Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        -29
+       ],
+       [
+        "Dez 25",
+        -305
+       ],
+       [
+        "Mär 26",
+        -532
+       ],
+       [
+        "Jun 26",
+        -821
+       ],
+       [
+        "Sep 26",
+        185
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Meist steht ein Minus, weil die Forschung viel kostet. Das Plus zuletzt kam vor allem durch die Zahlung des Partners."
+     },
+     {
+      "name": "Forschung",
+      "einheit": "Millionen Euro im 3. Quartal, ohne Sondereffekte",
+      "werte": [
+       [
+        "2025",
+        479
+       ],
+       [
+        "2026",
+        579
+       ]
+      ],
+      "satz": "So viel gab BioNTech in einem Quartal für neue Mittel aus. Das Geld fließt vor allem in große Studien gegen Krebs."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Umsatz 2026 in Milliarden Euro",
+    "naechstes": {
+     "firma": "1,7 bis 1,9",
+     "firmaHinweis": "im November etwas angehoben, im Sommer stark gesenkt"
+    },
+    "satz": "BioNTech rechnet für 2026 mit 1,7 bis 1,9 Milliarden Euro Umsatz. Im Sommer war das Ziel stark gesenkt worden, im November stieg nur die Untergrenze wieder etwas. Für 2027 gibt es noch keinen Ausblick.",
+    "fragen": [
+     [
+      "Was zeigen die nächsten Studien?",
+      "Am wichtigsten ist das Krebsmittel Pumitamig, das gemeinsam mit Bristol Myers Squibb entwickelt wird."
+     ],
+     [
+      "Kommt ein erstes Krebsmittel auf den Markt?",
+      "Bisher verkauft BioNTech noch keines."
+     ],
+     [
+      "Wie schnell sinkt das Geld in der Kasse?",
+      "Ende 2025 waren es 17,2 Milliarden Euro, zuletzt 16,2."
+     ]
+    ],
+    "andere": "Fällt BioNTech nach einer Studie von Moderna, geht es um die gemeinsame Technik mRNA. Pfizer bewegt sich bei solchen Nachrichten kaum, weil es viele andere Mittel hat."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Sehr viel Geld in der Kasse",
+      "Das gibt Zeit für lange Studien."
+     ],
+     [
+      "Viele Versuche gleichzeitig",
+      "Klappt nur einer davon richtig gut, kann das die Firma verändern."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Rückschläge bei Studien",
+      "Ein Mittel gegen Brustkrebs half nur mäßig und hatte Nebenwirkungen an der Lunge."
+     ],
+     [
+      "Der Impfstoff bringt immer weniger",
+      "Und neue Mittel bringen noch kein Geld."
+     ]
+    ],
+    "privat": "Am 21. August stand die Aktie noch bei 120 Dollar, vor den Zahlen im November bei knapp 88. Dazwischen kamen mehrere enttäuschende Studien.",
+    "privatHinweis": "Kurse sagen nur, was war, nicht was kommt."
+   },
+   "quellen": [
+    {
+     "name": "StockAnalysis, Quartalszahlen von BioNTech (Englisch)",
+     "url": "https://stockanalysis.com/stocks/bntx/financials/?p=quarterly"
+    },
+    {
+     "name": "Finviz zu den Zahlen von BioNTech (Englisch)",
+     "url": "https://finviz.com/news/414443/biontech-crushes-estimates-on-a-bms-boosted-quarter-but-late-stage-setbacks-leave-shares-near-their-lows"
+    },
+    {
+     "name": "Börse Express, BioNTech am 26. Oktober",
+     "url": "https://www.boerse-express.com/news/articles/biontech-aktie-moderna-kostet-sie-3--958112"
+    },
+    {
+     "name": "Börse Express zur Brustkrebs-Studie",
+     "url": "https://www.boerse-express.com/news/articles/biontech-aktie-brustkrebs-studie-enttaeuscht-956355"
+    }
+   ]
+  },
+  "a-nel": {
+   "paar": "wasserstoff",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Millionen norwegische Kronen je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        303
+       ],
+       [
+        "Dez 25",
+        330
+       ],
+       [
+        "Mär 26",
+        148
+       ],
+       [
+        "Jun 26",
+        153
+       ],
+       [
+        "Sep 26",
+        112
+       ]
+      ],
+      "satz": "Umsatz ist hier das, was Kunden für gelieferte Geräte zahlten. Zuletzt waren es 63 Prozent weniger als ein Jahr davor."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Millionen norwegische Kronen je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        -85
+       ],
+       [
+        "Dez 25",
+        -870
+       ],
+       [
+        "Mär 26",
+        -144
+       ],
+       [
+        "Jun 26",
+        -189
+       ],
+       [
+        "Sep 26",
+        -141
+       ]
+      ],
+      "satz": "Hier steht in jedem Quartal ein Minus. Nel gibt mehr aus, als hereinkommt. Der sehr hohe Verlust Ende 2025 fällt aus der Reihe."
+     },
+     {
+      "name": "Aufträge",
+      "einheit": "Millionen norwegische Kronen, Stand September 2026",
+      "werte": [
+       [
+        "Neu im Quartal",
+        253
+       ],
+       [
+        "Insgesamt",
+        1314
+       ]
+      ],
+      "satz": "So viel ist bestellt und noch nicht geliefert. Neu kamen zuletzt 253 Millionen dazu. Fast alles davon betrifft eine kleinere Bauart der Geräte, die PEM heißt."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Umsatz in Millionen norwegischen Kronen",
+    "stellen": 0,
+    "zuletzt": {
+     "erwartet": 202,
+     "gemeldet": 112
+    },
+    "naechstes": {},
+    "satz": "Eine geprüfte Schätzung für das nächste Quartal haben wir nicht. Entscheidend ist, wann aus den Bestellungen Umsatz wird. Erst dann kann der Verlust kleiner werden.",
+    "fragen": [
+     [
+      "Wie schnell wird geliefert?",
+      "Im letzten Quartal waren es nur 112 Millionen Kronen, bei 1.314 Millionen in den Auftragsbüchern."
+     ],
+     [
+      "Wie lange reicht das Geld?",
+      "In der Kasse lagen zuletzt 1.078 Millionen Kronen."
+     ],
+     [
+      "Kommen große Bestellungen?",
+      "Bei der größeren Bauart fehlen zurzeit neue Aufträge."
+     ]
+    ],
+    "andere": "Gute Nachrichten zu Wasserstoff bewegen oft die ganze Branche. Für Siemens Energy ist das nur ein kleiner Teil, für Nel ist es alles."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Die Bestellungen steigen wieder",
+      "Zuletzt waren es 339 Prozent mehr als ein Jahr davor."
+     ],
+     [
+      "Eine Bauart wächst",
+      "Der Umsatz mit den PEM-Geräten stieg um 65 Prozent."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Jedes Quartal kostet Geld",
+      "In allen fünf Quartalen stand ein Minus. Reicht das Geld einmal nicht, könnte Nel neue Aktien ausgeben."
+     ],
+     [
+      "Der Umsatz ist eingebrochen",
+      "112 Millionen waren wenig mehr als die Hälfte der erwarteten 202 Millionen."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "StockAnalysis, Quartalszahlen von Nel (Englisch)",
+     "url": "https://stockanalysis.com/quote/osl/NEL/financials/?p=quarterly"
+    },
+    {
+     "name": "Börse Express, Nel am 15. Oktober",
+     "url": "https://www.boerse-express.com/news/articles/nel-asa-aktie-kurs-faellt-76-nach-zahlen-953414"
+    },
+    {
+     "name": "Börse Express zu Nel und den Aufträgen",
+     "url": "https://www.boerse-express.com/news/articles/nel-asa-aktie-chefwechsel-im-hintergrund-957221"
+    }
+   ]
+  },
+  "a-droneshield": {
+   "paar": "drohnen",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Millionen australische Dollar je Jahr",
+      "werte": [
+       [
+        "2024",
+        58.0
+       ],
+       [
+        "2025",
+        216.8
+       ],
+       [
+        "2026",
+        260,
+        "firma"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was geliefert wurde. 2025 hat er sich fast vervierfacht. Für 2026 erwartet die Firma 250 bis 270 Millionen. Davon waren 261 im Herbst schon vertraglich zugesagt."
+     },
+     {
+      "name": "Halbjahr",
+      "einheit": "Millionen australische Dollar Umsatz, Januar bis Juni",
+      "werte": [
+       [
+        "2025",
+        72.3
+       ],
+       [
+        "2026",
+        125.8
+       ]
+      ],
+      "satz": "Im ersten Halbjahr 2026 waren es 74 Prozent mehr als ein Jahr davor."
+     },
+     {
+      "name": "Ergebnis",
+      "einheit": "Millionen australische Dollar im Halbjahr, vor Zinsen, Steuern und Abschreibungen",
+      "werte": [
+       [
+        "2025",
+        8.0
+       ],
+       [
+        "2026",
+        -12.4
+       ]
+      ],
+      "satz": "Obwohl der Umsatz stark stieg, wurde aus einem kleinen Plus ein Minus. Die laufenden Ausgaben haben sich mehr als verdoppelt, von 42 auf 103 Millionen."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Umsatz 2026 in Millionen australischen Dollar",
+    "naechstes": {
+     "firma": "250 bis 270",
+     "firmaHinweis": "261 davon sind schon zugesagt"
+    },
+    "satz": "Das Ziel für 2026 ist fast sicher erreicht. Alle schauen deshalb auf 2027. Dafür waren im Herbst erst 29 Millionen fest zugesagt.",
+    "fragen": [
+     [
+      "Kommen neue Aufträge für 2027?",
+      "Ein Rahmenvertrag mit den USA über bis zu 500 Millionen US-Dollar ist möglich, aber nicht garantiert."
+     ],
+     [
+      "Sinken die Kosten wieder?",
+      "Sonst hilft auch mehr Umsatz wenig."
+     ],
+     [
+      "Was findet die Börsenaufsicht?",
+      "Sie prüft, ob die Firma 2025 wichtige Nachrichten richtig gemeldet hat."
+     ]
+    ],
+    "andere": "Bekommt DroneShield einen großen Auftrag, zeigt das: Staaten geben Geld für die Abwehr von Drohnen aus. Das kann auch für Hensoldt und Rheinmetall ein gutes Zeichen sein."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Der Bedarf wächst",
+      "Drohnen spielen in Kriegen und an Flughäfen eine immer größere Rolle."
+     ],
+     [
+      "Schnell gewachsen",
+      "Von 58 auf rund 217 Millionen in einem Jahr."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Es wird wieder Geld verloren",
+      "Von 100 Dollar Umsatz blieben nach der Herstellung noch 60, ein Jahr davor waren es 65."
+     ],
+     [
+      "Für 2027 ist noch wenig sicher",
+      "Die Zusagen reichten im Herbst nur für einen kleinen Teil eines Jahres."
+     ]
+    ],
+    "privat": "Die Aktie ist bei privaten Anlegern bekannt und wird viel gehandelt. Bis Anfang Dezember verlor sie 2026 rund 53 Prozent, in einzelnen Wochen stieg sie trotzdem um mehr als 20.",
+    "privatHinweis": "Kurse sagen nur, was war, nicht was kommt."
+   },
+   "quellen": [
+    {
+     "name": "StockAnalysis, Quartalszahlen von DroneShield (Englisch)",
+     "url": "https://stockanalysis.com/quote/asx/DRO/financials/?p=quarterly"
+    },
+    {
+     "name": "Börse Express zu DroneShield, November",
+     "url": "https://www.boerse-express.com/news/articles/droneshield-aktie-es-braucht-ein-wunder-958913"
+    },
+    {
+     "name": "Börse Express, DroneShield am 7. Dezember",
+     "url": "https://www.boerse-express.com/news/articles/droneshield-aktie-das-ist-die-prognose-969964"
+    },
+    {
+     "name": "Capital Brief zum Halbjahr von DroneShield (Englisch)",
+     "url": "https://www.capitalbrief.com/briefing/droneshield-shares-tank-following-first-half-trading-update-new-contract-package-84154d52-d952-4ec7-8438-7c011155ff52/"
+    }
+   ]
+  },
+  "a-dwave": {
+   "paar": "quanten",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Millionen Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        3.7
+       ],
+       [
+        "Dez 25",
+        2.8
+       ],
+       [
+        "Mär 26",
+        2.9
+       ],
+       [
+        "Jun 26",
+        3.1
+       ],
+       [
+        "Sep 26",
+        4.5
+       ]
+      ],
+      "satz": "Umsatz ist alles, was hereinkam. Zuletzt waren es 21 Prozent mehr als ein Jahr davor. Das klingt nach viel, sind aber nur 4,5 Millionen Dollar. Der Konkurrent IonQ kam im selben Quartal auf 174 Millionen."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Millionen Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        -140.0
+       ],
+       [
+        "Dez 25",
+        -42.3
+       ],
+       [
+        "Mär 26",
+        -18.4
+       ],
+       [
+        "Jun 26",
+        -48.0
+       ],
+       [
+        "Sep 26",
+        -48.2
+       ]
+      ],
+      "satz": "Hier steht in jedem Quartal ein Minus. D-Wave gibt viel mehr aus, als hereinkommt. Der hohe Verlust Ende September 2025 kam vor allem durch eine Bewertung auf dem Papier."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Millionen Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2024",
+        8.8
+       ],
+       [
+        "2025",
+        24.6
+       ]
+      ],
+      "satz": "Der Umsatz hängt an wenigen großen Verkäufen. Wird ein einziger Computer verkauft, sieht ein ganzes Jahr anders aus."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Umsatz in Millionen Dollar",
+    "stellen": 2,
+    "zuletzt": {
+     "erwartet": 4.34,
+     "gemeldet": 4.51
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026"
+    },
+    "satz": "Eine geprüfte Schätzung für das nächste Quartal haben wir nicht. Viel hängt an einem Computer für 20 Millionen Dollar für eine Universität in Florida.",
+    "fragen": [
+     [
+      "Wann wird der Computer für Florida geliefert?",
+      "Er ist mehr wert als der Umsatz von mehreren Quartalen."
+     ],
+     [
+      "Kommen neue Bestellungen?",
+      "Zuletzt waren es 1,9 Millionen Dollar, 19 Prozent weniger als ein Jahr davor."
+     ],
+     [
+      "Wie lange reicht das Geld?",
+      "In der Kasse lagen zuletzt 503 Millionen Dollar."
+     ]
+    ],
+    "andere": "Steigt D-Wave stark, steigen oft auch IonQ und Rigetti. Für Alphabet oder Microsoft spielen Quantencomputer im Geschäft noch kaum eine Rolle."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Genug Geld für einige Jahre",
+      "Beim jetzigen Verlust reichen die 503 Millionen noch eine Weile."
+     ],
+     [
+      "Große Bestellungen 2026",
+      "In neun Monaten waren es 37,4 Millionen Dollar, rund siebenmal so viel wie ein Jahr davor."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Der Kurs ist weit weg vom Geschäft",
+      "Ende Dezember kostete die ganze Firma rund 275 Mal so viel, wie sie in einem Jahr umsetzt."
+     ],
+     [
+      "Der Nutzen ist noch nicht bewiesen",
+      "Wirklich starke Quantencomputer erwarten viele erst um 2029 oder später."
+     ]
+    ],
+    "privat": "Quanten-Aktien sind bei vielen privaten Anlegern beliebt. D-Wave lag Ende November rund 74 Prozent tiefer als am Jahresanfang.",
+    "privatHinweis": "Kurse sagen nur, was war, nicht was kommt."
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1907982&type=10-Q"
+    },
+    {
+     "name": "Webull, Quanten-Aktien am 24. November (Englisch)",
+     "url": "https://www.webull.com/news/15980021806818304"
+    },
+    {
+     "name": "TIKR, Quanten-Aktien am 1. Dezember (Englisch)",
+     "url": "https://www.tikr.com/blog/rigetti-soars-11-d-wave-up-9-as-quantum-stocks-extend-rebound-in-tech-rally"
+    },
+    {
+     "name": "The Motley Fool zu Quanten-Aktien, 22. Dezember (Englisch)",
+     "url": "https://www.fool.com/investing/2026/12/22/quantum-computing-stocks-sold-off-are-they-buys-for-2027/"
+    }
+   ]
+  },
+  "a-realty": {
+   "paar": "monatszahler",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        1.47
+       ],
+       [
+        "Dez 25",
+        1.49
+       ],
+       [
+        "Mär 26",
+        1.55
+       ],
+       [
+        "Jun 26",
+        1.55
+       ],
+       [
+        "Sep 26",
+        1.62
+       ]
+      ],
+      "satz": "Umsatz ist hier vor allem Miete für mehr als 15.500 Häuser und Läden. Zuletzt waren es 10 Prozent mehr als ein Jahr davor. Das meiste kommt durch neu gekaufte Häuser. Bei bestehenden stieg die Miete nur um 1,1 Prozent."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        0.32
+       ],
+       [
+        "Dez 25",
+        0.3
+       ],
+       [
+        "Mär 26",
+        0.32
+       ],
+       [
+        "Jun 26",
+        0.37
+       ],
+       [
+        "Sep 26",
+        0.43
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Bei Immobilienfirmen ist diese Zahl oft zu klein, weil Häuser auf dem Papier jedes Jahr an Wert verlieren. Deshalb schauen viele lieber auf das Geld, das wirklich übrig bleibt."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2024",
+        5.3
+       ],
+       [
+        "2025",
+        5.7
+       ]
+      ],
+      "satz": "Der Umsatz wächst, weil Realty Income ständig neue Häuser kauft. 2026 sollen es 10 Milliarden Dollar sein."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Verfügbares Geld je Aktie im Quartal, in Dollar",
+    "stellen": 2,
+    "zuletzt": {
+     "erwartet": 1.11,
+     "gemeldet": 1.12
+    },
+    "naechstes": {
+     "firma": "4,45 bis 4,46",
+     "firmaHinweis": "für das ganze Jahr 2026, dreimal erhöht"
+    },
+    "satz": "Realty Income hat das Ziel zum dritten Mal erhöht. Je Aktie sollen 2026 zwischen 4,45 und 4,46 Dollar an verfügbarem Geld übrig bleiben. Davon wird die Dividende bezahlt.",
+    "fragen": [
+     [
+      "Was machen die Zinsen?",
+      "Zuletzt kosteten sie 334 Millionen Dollar im Quartal, 13 Prozent mehr als ein Jahr davor."
+     ],
+     [
+      "Findet die Firma gute Häuser?",
+      "Ein Kauf bringt nur etwas, wenn die Miete höher ist als die Zinsen."
+     ],
+     [
+      "Zahlen alle Mieter?",
+      "Rund drei Viertel der Miete kommen aus einzelnen Läden."
+     ]
+    ],
+    "andere": "Fällt Realty Income wegen der Zinsen, fallen meist auch andere Immobilienfirmen. Auch Vonovia in Deutschland kennt dieses Problem."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Lange Verträge",
+      "Die Mieter zahlen die meisten Kosten des Hauses selbst. Das macht die Einnahmen planbar."
+     ],
+     [
+      "Das Ziel steigt",
+      "2026 wurde es dreimal erhöht."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Geld ist teurer geworden",
+      "Das macht neue Käufe schwieriger."
+     ],
+     [
+      "Ohne Zukäufe kaum Wachstum",
+      "Die Mieten allein steigen nur wenig."
+     ]
+    ],
+    "privat": "Viele private Anleger halten Realty Income wegen der monatlichen Dividende. Die Aktie lag Anfang Dezember rund 3 Prozent höher als am Jahresanfang.",
+    "privatHinweis": "Eine Dividende ist nie garantiert."
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=726728&type=10-Q"
+    },
+    {
+     "name": "Webull zu Realty Income (Englisch)",
+     "url": "https://webull.com/news/15863767438760960"
+    },
+    {
+     "name": "24/7 Wall St. zu Realty Income und Main Street (Englisch)",
+     "url": "https://247wallst.com/investing/2026/12/05/5-monthly-dividend-stocks-to-buy-in-december/"
+    },
+    {
+     "name": "Mitrade zu Realty Income und den Zinsen (Englisch)",
+     "url": "https://www.mitrade.com/insights/news/live-news/article-8-2306700-20261210"
+    }
+   ]
+  },
+  "a-mainstreet": {
+   "paar": "monatszahler",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Millionen Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        139.8
+       ],
+       [
+        "Dez 25",
+        145.5
+       ],
+       [
+        "Mär 26",
+        140.1
+       ],
+       [
+        "Jun 26",
+        149.6
+       ],
+       [
+        "Sep 26",
+        142.5
+       ]
+      ],
+      "satz": "Umsatz sind hier vor allem Zinsen und Dividenden von Firmen, denen Main Street Geld gegeben hat. Zuletzt waren es 2 Prozent mehr als ein Jahr davor."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Millionen Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        124
+       ],
+       [
+        "Dez 25",
+        131
+       ],
+       [
+        "Mär 26",
+        49
+       ],
+       [
+        "Jun 26",
+        148
+       ],
+       [
+        "Sep 26",
+        117
+       ]
+      ],
+      "satz": "Hier zählt auch mit, ob die Beteiligungen auf dem Papier mehr oder weniger wert sind. Deshalb springt die Zahl. Im März 2026 war es besonders wenig."
+     },
+     {
+      "name": "Wert je Aktie",
+      "einheit": "Dollar, was nach Abzug der Schulden in den Büchern steht",
+      "werte": [
+       [
+        "Dez 25",
+        33.33
+       ],
+       [
+        "Jun 26",
+        33.92
+       ],
+       [
+        "Sep 26",
+        34.22
+       ]
+      ],
+      "satz": "So viel gehört rechnerisch zu jeder Aktie. Steigt diese Zahl trotz der Dividenden, wächst die Firma wirklich."
+     }
+    ]
+   },
+   "ausblick": {
+    "naechstes": {
+     "firma": "0,27",
+     "firmaHinweis": "Dollar Dividende je Aktie und Monat ab Januar 2027"
+    },
+    "satz": "Eine geprüfte Schätzung für das nächste Quartal haben wir nicht. Bei der Dividende ist mehr bekannt: Ab Januar gibt es jeden Monat 0,27 Dollar je Aktie, dazu im Dezember einmal 0,30 extra.",
+    "fragen": [
+     [
+      "Zahlen alle Firmen ihre Kredite zurück?",
+      "Bei 3,5 Prozent des verliehenen Geldes kommen zurzeit keine Zinsen herein."
+     ],
+     [
+      "Bleibt die Extra-Dividende?",
+      "Sie hängt davon ab, wie gut das Quartal lief."
+     ],
+     [
+      "Wächst der Wert je Aktie weiter?",
+      "Im letzten Quartal waren es 0,9 Prozent mehr."
+     ]
+    ],
+    "andere": "Main Street hängt an kleineren Firmen in den USA. Geht es denen schlecht, merkt man es dort früher als bei großen Konzernen. Auch Banken wie JPMorgan achten auf solche Ausfälle."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Die Dividende ist gedeckt",
+      "Im letzten Quartal kamen 0,96 Dollar je Aktie herein, 0,795 kostet die normale Dividende im Quartal."
+     ],
+     [
+      "Der Wert je Aktie steigt",
+      "Seit Dezember 2025 waren es 2,7 Prozent mehr."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Kleine Firmen sind anfälliger",
+      "In einer Wirtschaftskrise können mehr Kredite ausfallen."
+     ],
+     [
+      "Der Gewinn schwankt",
+      "Ein Teil besteht nur aus Bewertungen auf dem Papier."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "StockAnalysis, Quartalszahlen von Main Street (Englisch)",
+     "url": "https://stockanalysis.com/stocks/main/financials/?p=quarterly"
+    },
+    {
+     "name": "Main Street, Mitteilung vom 5. November (Englisch)",
+     "url": "https://finviz.com/news/417807/main-street-announces-third-quarter-2026-results"
+    },
+    {
+     "name": "24/7 Wall St. zu Realty Income und Main Street (Englisch)",
+     "url": "https://247wallst.com/investing/2026/12/05/5-monthly-dividend-stocks-to-buy-in-december/"
     }
    ]
   }
