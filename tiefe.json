@@ -788,7 +788,7 @@
     },
     {
      "titel": "Der Staat ist ein großer Kunde",
-     "text": "Fast die Hälfte des Umsatzes kommt von US-Behörden wie dem Militär. Streitet die Politik über Ausgaben, kann das Aufträge bremsen.",
+     "text": "Rund 40 Prozent des Umsatzes kommen von US-Behörden wie dem Militär. Streitet die Politik über Ausgaben, kann das Aufträge bremsen.",
      "ids": [
       "a-palantir"
      ]
@@ -9878,8 +9878,8 @@
       "satz": "Das blieb nach allen Kosten und Steuern. Walmart hält Anteile an anderen Firmen. Deren Kurse schwanken und verändern den Gewinn. Mit den Läden hat das nichts zu tun."
      },
      {
-      "name": "Laufendes Geschäft",
-      "einheit": "Milliarden Dollar je Quartal, vor Zinsen und Steuern",
+      "name": "Laufend",
+      "einheit": "Laufendes Geschäft in Milliarden Dollar je Quartal, vor Zinsen und Steuern",
       "werte": [
        [
         "Okt 25",
@@ -10955,8 +10955,8 @@
       "satz": "Dieser Gewinn schwankt stark, weil er Kursänderungen der eigenen Aktien enthält. Berkshire selbst nennt diese Zahl für ein einzelnes Quartal meist bedeutungslos."
      },
      {
-      "name": "Laufendes Geschäft",
-      "einheit": "Milliarden Dollar je Quartal, ohne Kursänderungen",
+      "name": "Laufend",
+      "einheit": "Laufendes Geschäft in Milliarden Dollar je Quartal, ohne Kursänderungen",
       "werte": [
        [
         "Sep 25",
@@ -11467,8 +11467,8 @@
       "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt drückten 8,7 Milliarden Kronen an Abschreibungen, vor allem weil ein Herzmittel in Studien enttäuschte. Dieses Geld ist nicht jetzt abgeflossen."
      },
      {
-      "name": "Laufendes Geschäft",
-      "einheit": "Milliarden dänische Kronen, vor Zinsen und Steuern",
+      "name": "Laufend",
+      "einheit": "Laufendes Geschäft in Milliarden dänische Kronen, vor Zinsen und Steuern",
       "werte": [
        [
         "Sep 25",
@@ -13223,8 +13223,8 @@
       "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt stand wieder ein Minus. Gründe waren Rechtsstreitigkeiten und Abschreibungen auf zwei Mittel, also Wertverluste auf dem Papier."
      },
      {
-      "name": "Laufendes Geschäft",
-      "einheit": "Milliarden Euro, vor Zinsen, Steuern und Abschreibungen",
+      "name": "Laufend",
+      "einheit": "Laufendes Geschäft in Milliarden Euro, vor Zinsen, Steuern und Abschreibungen",
       "werte": [
        [
         "Sep 25",
@@ -14541,8 +14541,8 @@
       "satz": "Das blieb nach allen Kosten und Steuern. Der große Sprung zuletzt kam vor allem durch Beteiligungen an anderen Firmen. Ohne solche Effekte waren es 19,9 Milliarden, der Markt hatte 26,6 erwartet."
      },
      {
-      "name": "Laufendes Geschäft",
-      "einheit": "Milliarden Yuan, vor Zinsen und Steuern",
+      "name": "Laufend",
+      "einheit": "Laufendes Geschäft in Milliarden Yuan, vor Zinsen und Steuern",
       "werte": [
        [
         "Sep 25",
@@ -16671,7 +16671,7 @@
      ]
     ],
     "privat": "Bei neuen Sparplänen der Consorsbank lag 2026 erstmals der FTSE All-World vorn. Die Bank erklärt das mit der Kritik am hohen US-Anteil im MSCI World.",
-    "privatHinweis": "Eine Bank, nicht alle Anleger"
+    "privatHinweis": "Eine Bank, nicht alle Anleger."
    },
    "quellen": [
     {
@@ -21341,7 +21341,7 @@
      ]
     ],
     "privat": "Ein bekannter Stimmungsmesser stand am 26. Dezember bei 15 von 100. Das heißt „extreme Angst“. Anfang Dezember war er noch tiefer. Aus US-Fonds auf Bitcoin und Ether zogen Anleger 2026 unterm Strich Geld ab.",
-    "privatHinweis": "Diese Stimmung sagt nicht, wohin der Preis geht"
+    "privatHinweis": "Diese Stimmung sagt nicht, wohin der Preis geht."
    },
    "quellen": [
     {
@@ -21543,7 +21543,7 @@
      ]
     ],
     "privat": "Ein bekannter Stimmungsmesser stand am 26. Dezember bei 15 von 100. Das heißt „extreme Angst“. Anfang Dezember war er noch tiefer. Aus US-Fonds auf Bitcoin und Ether zogen Anleger 2026 unterm Strich Geld ab.",
-    "privatHinweis": "Diese Stimmung sagt nicht, wohin der Preis geht"
+    "privatHinweis": "Diese Stimmung sagt nicht, wohin der Preis geht."
    },
    "quellen": [
     {
@@ -21719,7 +21719,7 @@
      ]
     ],
     "privat": "Ein bekannter Stimmungsmesser stand am 26. Dezember bei 15 von 100. Das heißt „extreme Angst“. Anfang Dezember war er noch tiefer. Aus US-Fonds auf Bitcoin und Ether zogen Anleger 2026 unterm Strich Geld ab.",
-    "privatHinweis": "Diese Stimmung sagt nicht, wohin der Preis geht"
+    "privatHinweis": "Diese Stimmung sagt nicht, wohin der Preis geht."
    },
    "quellen": [
     {
@@ -21890,7 +21890,7 @@
      ]
     ],
     "privat": "Ein bekannter Stimmungsmesser stand am 26. Dezember bei 15 von 100. Das heißt „extreme Angst“. Anfang Dezember war er noch tiefer. Aus US-Fonds auf Bitcoin und Ether zogen Anleger 2026 unterm Strich Geld ab.",
-    "privatHinweis": "Diese Stimmung sagt nicht, wohin der Preis geht"
+    "privatHinweis": "Diese Stimmung sagt nicht, wohin der Preis geht."
    },
    "quellen": [
     {

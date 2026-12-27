@@ -12,6 +12,7 @@
     "name": "The Eastern Herald, 27. Dezember (Englisch)",
     "url": "https://easternherald.com/2026/12/27/irgc-two-tankers-mines-hormuz-ghanam-southern-route-warning/"
    },
+   "seit": "2026-12-27",
    "themen": [
     "oel"
    ]
@@ -34,7 +35,8 @@
    "quelle": {
     "name": "ARIVA mit dpa-AFX, 27. Dezember",
     "url": "https://www.ariva.de/news/gewinne-in-chinas-autobranche-brechen-um-fast-30-prozent-ein-12252096"
-   }
+   },
+   "seit": "2026-12-27"
   },
   {
    "id": "n-usboerse",
@@ -191,7 +193,8 @@
    "quelle": {
     "name": "TIKR bei Yahoo, 23. Dezember (Englisch)",
     "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-reportedly-plans-buy-250-022911923.html"
-   }
+   },
+   "seit": "2026-12-27"
   },
   {
    "id": "n-oel",

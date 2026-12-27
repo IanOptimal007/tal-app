@@ -451,6 +451,8 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
 .box .auf-t summary>h3:last-child{margin:0}
 .z{display:grid;grid-template-columns:4em 1fr 4.6em;align-items:center;gap:8px;min-height:26px;font-size:.9375rem}
 .z small{font-size:inherit;color:var(--ink)}
+/* Die Spalte mit den Namen richtet sich nach dem längsten Namen, damit nichts in den Balken läuft */
+@supports(grid-template-columns:subgrid){.schau:has(>.z){display:grid;grid-template-columns:fit-content(8.4em) 1fr 4.6em;column-gap:8px;font-size:.9375rem}.schau>.z{grid-column:1/-1;grid-template-columns:subgrid;font-size:inherit}.z small{min-width:4em}}
 .box .z b{display:block;text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
 .bahn{position:relative;height:14px;background:linear-gradient(#b9c0c5,#b9c0c5) 50% 0/1px 100% no-repeat}
 .bahn i{position:absolute;top:0;bottom:0;width:calc(50% * var(--w));background:var(--f0)}
@@ -460,8 +462,8 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
 .bahn .offen{border-radius:0;-webkit-mask:linear-gradient(90deg,#000 78%,transparent 78% 82%,#000 82% 90%,transparent 90% 94%,#000 94%);mask:linear-gradient(90deg,#000 78%,transparent 78% 82%,#000 82% 90%,transparent 90% 94%,#000 94%)}
 .merke{padding:18px 20px;border-radius:20px;background:var(--petrol);color:#fff}
 .box .merke h3{margin:0 0 4px;color:#fff}.box .merke p{color:#e3ebee}
-.wahlleiste{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;margin-top:12px;padding:4px;border-radius:99px;background:#e4e8eb}
-.wahlleiste button{min-height:44px;border-radius:99px;text-align:center;font-size:1rem;font-weight:600;color:#3a3a3e;transition:background .25s,color .25s}
+.wahlleiste{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(max-content,1fr);margin-top:12px;padding:4px;border-radius:99px;background:#e4e8eb}
+.wahlleiste button{min-height:44px;padding:0 6px;border-radius:99px;text-align:center;font-size:1rem;font-weight:600;color:#3a3a3e;transition:background .25s,color .25s}
 .wahlleiste [aria-selected=true]{background:#fff;color:var(--petrol);box-shadow:0 1px 5px rgba(20,35,45,.14)}
 .tief .einheit{margin-top:14px;font-size:.9375rem;line-height:1.4;color:var(--grau)}
 .saeulen{display:flex;gap:8px;height:210px;margin:12px 0 10px}
@@ -500,7 +502,8 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
 .belegbox{margin-top:4px;padding:0 22px}
 .breit .sprung button:hover,.breit .wege.allein a:hover{background:#dbe6ea}
 #detail:has(.liest) :is(.tief h3,.wann-t):not(.liest){opacity:.5}
-@media(max-width:360px){.tief.box{padding:20px 16px}.tief table{font-size:.9375rem}.tief thead th{font-size:.75rem}.tief th,.tief td{padding-left:3px}.tief th:last-child,.tief td:last-child{padding-left:6px;padding-right:4px}.tief .ich th{padding-left:4px}.wahlleiste button{font-size:.9375rem}.saeulen{gap:5px}.saeulen small{font-size:.6875rem}.saeulen b{font-size:.8125rem}}
+@media(max-width:430px){.tief :is(th,td){padding-left:4px}.tief :is(th,td):last-child{padding-left:8px;padding-right:6px}.tief th:first-child{padding-left:0}.tief .ich th{padding-left:6px}.wahlleiste button{font-size:.9375rem}.tief .aehnlich{font-size:.9375rem;line-height:1.35}.tief .aehnlich :is(th,td){hyphens:auto;overflow-wrap:break-word}}
+@media(max-width:360px){.tief.box{padding:20px 16px}.tief table{font-size:.9375rem}.tief thead th{font-size:.75rem}.tief th,.tief td{padding-left:3px}.tief th:last-child,.tief td:last-child{padding-left:6px;padding-right:4px}.tief .ich th{padding-left:4px}.wahlleiste button{padding:0 3px;font-size:.875rem}.tief .aehnlich{font-size:.875rem}.saeulen{gap:5px}.saeulen small{font-size:.6875rem}.saeulen b{font-size:.8125rem}}
 
 /* ---------- Mitteilungen ---------- */
 section.bescheid{margin-top:22px;padding:20px;border-radius:24px;background:#e9f0f3}section.bescheid h3{margin:0 0 6px}section.bescheid p{color:var(--grau)}
