@@ -43,6 +43,8 @@ def texte():
         a, b = datum(w['von'])[:-5], datum(w['bis'])[:-5]
         T += [w['titel'], w.get('ruhig'), f"{a.split()[0] if w['von'][5:7] == w['bis'][5:7] else a} bis {b}"] + [e[k] for e in w['ereignisse'] for k in ('titel', 'satz')] + [z[k] for z in w['zusammen'] for k in ('titel', 'text')]
         T += [x.get(k) for x in w['blick'] for k in ('titel', 'warum', 'bisher', 'dagegen', 'achten')]
+    for e in d.get('daraus') or []:
+        m = e['damals']; T += [m['titel'], m['kurz'], m['bedeutet'], m['langfristig']['satz'], e['kurz'], e['passiert'], e['warum'], f"Nachricht vom {datum(m['datum'])}, nachgesehen am {datum(e['geprueft'])}"] + [w['satz'] for w in m['wirkung']]
     for t in d['termine']:
         import datetime as dt
         T += [t[k] for k in ('titel', 'heute', 'zeile', 'worum', 'gut', 'wenigerGut')]

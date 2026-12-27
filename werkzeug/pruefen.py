@@ -162,6 +162,25 @@ if d:
                 for i in b.get('anlagen') or []:
                     if i not in da: fehler(f'{m}: Anlage "{i}" gibt es nicht')
                     elif any(a['id'] == i and a.get('ruht') for a in d['anlagen']): fehler(f'{m}: Anlage "{i}" ruht und steht nicht mehr zur Auswahl')
+    # Was wurde daraus: erst nach vier Wochen, nur mit Quelle, und was damals hier stand, bleibt woertlich
+    dr = d.get('daraus') or []; vorher = {e['id']: e for e in (alt or {}).get('daraus') or []}
+    if len({e.get('id') for e in dr}) != len(dr): fehler('daraus: eine Nachricht kommt doppelt vor')
+    for e in dr:
+        n, m = f'daraus/{e.get("id")}', e.get('damals') or {}
+        if e.get('id') != f'was-{m.get("id")}': fehler(f'{n}: id und damals setzt abend.py, nicht von Hand')
+        if e.get('fazit') not in ('ja', 'teils', 'nein', 'offen'): fehler(f'{n}: fazit muss ja, teils, nein oder offen sein')
+        lang(n, e, (('kurz', 170), ('passiert', 700), ('warum', 400)))
+        if len(re.findall(r'[.!?](?:\s|$)', re.sub(r'\d\.', '', e.get('kurz') or ''))) != 1: fehler(f'{n}: kurz muss genau ein Satz sein')
+        if not e.get('quellen') or not all(map(quelle_ok, e['quellen'])): fehler(f'{n}: quellen fehlen oder sind unvollstaendig')
+        x, y = tag(e.get('geprueft') or '', n), tag(m.get('datum') or '', n)
+        if x and y and (x - y).days < 28: fehler(f'{n}: zu frueh, es muessen vier Wochen vergangen sein')
+        if x and str(x) > d['stand']: fehler(f'{n}: geprueft liegt nach dem Stand')
+        for f in ('titel', 'kurz', 'bedeutet', 'wirkung', 'langfristig', 'gewicht', 'quellen'):
+            if not m.get(f): fehler(f'{n}: damals.{f} fehlt')
+        if e['id'] in vorher and vorher[e['id']]['damals'] != m: fehler(f'{n}: was damals hier stand, wurde veraendert')
+    for m in (lade(os.path.join(W, 'werkzeug', 'daraus.json')) or {}).get('wartet', []):
+        for f in ('id', 'datum', 'titel', 'kurz', 'bedeutet', 'wirkung', 'langfristig', 'gewicht', 'quellen'):
+            if not m.get(f): fehler(f'werkzeug/daraus.json/{m.get("id")}: {f} fehlt')
     for t in d['termine']: tag(t['datum'], 'termine/' + t['id'])
     if s:
         k = [t for t in d['termine'] if t['datum'] > str(s)]
@@ -188,7 +207,7 @@ if d:
         if re.search(r'€|\b\d[\d.]*\s?(Euro|EUR)\b', t): hinweis(f'{p}: Betrag in Euro? "{t[:70]}"')
         if re.search(r'[—–]', t): hinweis(f'{p}: Gedankenstrich')
         if re.search(r'\bDE\d{2}(\s?\d{4}){4}|\bIBAN\b|Depotnummer|Kontonummer', t): fehler(f'{p}: Kontodaten')
-        if re.match(r'(nachrichten|anlagen|tagebuch|wochen)', p) and re.search(r'\b(gestern|vorgestern|heute früh|am (Montag|Dienstag|Mittwoch|Donnerstag|Freitag))\b', t, re.I): hinweis(f'{p}: lieber ein genaues Datum: "{t[:70]}"')
+        if re.match(r'(nachrichten|anlagen|tagebuch|wochen|daraus)', p) and re.search(r'\b(gestern|vorgestern|heute früh|am (Montag|Dienstag|Mittwoch|Donnerstag|Freitag))\b', t, re.I): hinweis(f'{p}: lieber ein genaues Datum: "{t[:70]}"')
     if alt:
         def nach(x, g): return {e['id']: e for e in x.get(g, [])}
         for i in nach(alt, 'anlagen'):

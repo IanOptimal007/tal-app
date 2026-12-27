@@ -94,6 +94,19 @@ Dafür gibt es `werkzeug/abend.py`. Niemand muss dabei die ganze `inhalt.json` l
 - Themen wachsen über die Wochen. Geht eines weiter, bleibt `thema` gleich, `bisher` sagt, was davor war, und das Werkzeug trägt `seit` weiter. Ein Thema, an dem sich nichts getan hat, fällt weg. War ein früherer Hinweis falsch, steht das da.
 - Gibt die Woche nichts her, bleibt `blick` leer und `ruhig` sagt das in ein bis zwei Sätzen. Nie auffüllen.
 
+### Was wurde daraus?
+
+Rund vier Wochen nach einer wichtigen Nachricht steht hier, was aus ihr geworden ist: was damals hier stand und was seitdem belegt passiert ist. So sieht man, welche Schlagzeilen wirklich etwas geändert haben.
+
+- `abend.py einbauen` hebt jede wichtige Nachricht (Gewicht 3 oder `wichtig`) von selbst in `werkzeug/daraus.json` auf. Was damals hier stand, bleibt wörtlich und wird nie im Nachhinein umgeschrieben. Die App lädt diese Datei nicht.
+- `abend.py lesen` zeigt höchstens eine fällige Nachricht am Abend und höchstens drei in der Woche. Zuerst kommt, was viele Anlagen betraf. Steht dort „nichts zu tun“, ist dieser Teil fertig. Was nach 75 Tagen nicht dran war, fällt weg.
+- Das Ergebnis kommt als `daraus` in die Datei für `einbauen`: `{"nachricht": "n-…", "fazit": "teils", "kurz": "…", "passiert": "…", "warum": "…", "quellen": [{…}]}`. Den Rest setzt das Werkzeug.
+  - `fazit` beantwortet „War das wirklich wichtig?“: `ja`, `teils`, `nein` („Weniger als gedacht“) oder `offen`. Gemeint ist, ob sich für die Firma oder Anlage etwas geändert hat, nicht, was der Kurs gemacht hat. Offenes kommt nach vier Wochen genau einmal wieder.
+  - `kurz` ist genau ein Satz und steht auf der Karte (170 Zeichen). `passiert` sagt mit Datum, was seitdem belegt ist (700). `warum` begründet das Fazit und vergleicht es mit dem, was damals hier stand (400). Lag die Einschätzung daneben, steht das offen da.
+  - Dass etwas nach der Nachricht passiert ist, heißt nicht, dass es ihretwegen passiert ist. Einen Zusammenhang nur nennen, wenn eine Quelle ihn nennt. Kein Rat, keine Vorhersage, kein „hättest du“.
+  - Mindestens eine Quelle aus der Zeit nach der Nachricht. Findet sich nichts Belegtes oder ist die Nachricht längst durch eine neuere überholt: nichts schreiben, sondern die Kennung in `daraus_weg` nennen.
+- `inhalt.json` enthält unter `daraus` die letzten zwölf Ergebnisse, höchstens 90 Tage lang, samt dem Text von damals. Auf der Startseite steht ein Ergebnis eine Woche lang unter den Nachrichten, danach führt der Rückblick der Anlage hin. Man sieht nur, was die eigenen Anlagen betrifft. Tagesstatus und Mitteilungen ändern sich dadurch nie.
+
 ### Mitteilungen
 
 Morgens um 8 Uhr, passend zu den eigenen Anlagen und nur, wenn für sie „Heute wichtig“ gilt. Sonst kommt nichts. Jede Nachricht nur einmal, höchstens eine Mitteilung am Tag. Die Einstufung ist dieselbe wie beim Tagesstatus.

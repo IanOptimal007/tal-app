@@ -443,9 +443,9 @@ const wirkungKurz = n => wirkungen(n).map(e => {
   const m = [...e.gruende.values()].flat().map(a => a.titel);
   return `<span class="wirkung w-${e.lage}">${wirkungZeichen(e.lage)}<span>${WIRKUNG[e.lage][0]} ${esc(m.length > 3 ? `${m.slice(0, 2).join(', ')} und ${m.length - 2} weitere` : reihe(m))}</span></span>`;
 }).join('');
+const namen = m => `<ul class="namen">${m.map((a, i) => `<li data-lies="${esc(a.titel)}">${i && i === m.length - 1 ? 'und ' : ''}${esc(a.titel)}${i < m.length - 2 ? ',' : ''}</li>`).join(' ')}</ul>`;
 function wirkungBox(n) {
   const l = wirkungen(n); if (!l.length) return '';
-  const namen = m => `<ul class="namen">${m.map((a, i) => `<li data-lies="${esc(a.titel)}">${i && i === m.length - 1 ? 'und ' : ''}${esc(a.titel)}${i < m.length - 2 ? ',' : ''}</li>`).join(' ')}</ul>`;
   return `<div class="block box deutung">${l.map(e => `<section class="w-${e.lage}"><div class="wirkung">${wirkungZeichen(e.lage)}<h2>${WIRKUNG[e.lage][0]}</h2></div>${[...e.gruende].map(([w, m]) => `<div class="weshalb">${namen(m)}${p(w.satz)}</div>`).join('')}</section>`).join('')}<p class="klein">Das ist eine Einschätzung. Der Kurs kann sich trotzdem anders bewegen.</p></div>`;
 }
 /* Ändert die Nachricht auf Dauer etwas, oder bewegt sie vor allem kurz den Kurs? Eine Antwort je Nachricht, für alle gleich */
@@ -505,7 +505,7 @@ function zeichne() {
   const gewaehlt = auswahl(), g = D.anlagen.filter(a => gewaehlt.includes(a.id)), k = kommende();
   $('heute-karte').innerHTML = !gewaehlt.length ? `<h2 id="heute-titel" tabindex="-1">Welche Anlagen hast du?</h2>${Wahl.html()}${kiHinweis}<p class="schluss" id="schluss" hidden></p>`
     : `<section id="status" aria-label="Status für heute"></section><div id="dran"></div>${wochenKarte()}
-    <section id="news" aria-label="Nachrichten"></section>${Post.platz('frage')}${stand()}<p class="schluss" id="schluss">${schluss()}</p>`;
+    <section id="news" aria-label="Nachrichten"></section>${darausKarten()}${Post.platz('frage')}${stand()}<p class="schluss" id="schluss">${schluss()}</p>`;
   if (gewaehlt.length) zeichneStatus(); else ueberschrift();
   $('gleich').innerHTML = k[0] ? `<a href="#${esc(k[0].id)}"><small>Als Nächstes</small><b>${k[0].ungefaehr ? esc(k[0].ungefaehr) : `${datum(k[0].datum)}, ${inTagen(k[0].datum).replace(/^./, c => c.toLowerCase())}`}</b><span>${esc(k[0].titel)}</span></a>` : '';
 
@@ -566,6 +566,27 @@ function wocheSeite(w) {
     + quellen(w.quellen);
 }
 
+/* ---------- Was wurde daraus? ---------- */
+/* Rund vier Wochen nach einer wichtigen Nachricht: was damals hier stand, wörtlich, und was seitdem belegt passiert ist.
+   Auf der Startseite steht ein Ergebnis eine Woche lang, danach führt der Rückblick der Anlage hin. In den Tagesstatus kommt es nie */
+const FAZIT = { ja: ['War wirklich wichtig', 'Ja.'], teils: ['War zum Teil wichtig', 'Zum Teil.'], nein: ['War weniger wichtig als gedacht', 'Weniger als gedacht.'], offen: ['Ist noch offen', 'Das ist noch offen.'] };
+const daraus = () => (D.daraus || []).filter(e => FAZIT[e.fazit] && abstand(e.geprueft) <= 0);
+const darausZu = id => daraus().find(e => e.damals.id === id);
+const fazitKurz = e => `<span class="wirkung dauer"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.500 12a7.500 7.500 0 1 0 2.500-5.600M4.500 4.500v4h4M12 8v4.300l2.800 1.700"/></svg></i><span>${FAZIT[e.fazit][0]}</span></span>`;
+function darausKarten() {
+  const l = daraus().filter(e => -abstand(e.geprueft) < 7 && passt(e.damals) && !amRand(e.damals)).slice(0, 2);
+  return l.length ? `<section id="daraus" aria-label="Was wurde daraus?"><h2>Was wurde daraus?</h2><div class="liste">${l.map(e => `<a class="karte news" href="#${esc(e.id)}"><small>Nachricht vom ${datum(e.damals.datum)}</small><h3>${esc(e.damals.titel)}</h3><p>${esc(e.kurz)}</p><span class="trifft">${esc(grund(e.damals))}</span>${fazitKurz(e)}</a>`).join('')}</div></section>` : '';
+}
+function darausSeite(e) {
+  const n = e.damals, frueher = daraus().filter(x => x !== e && passt(x.damals)).slice(0, 5);
+  return `<div class="block box dauer"><h2>War das wirklich wichtig?</h2><p class="antwort">${FAZIT[e.fazit][1]}</p>${p(e.warum)}<p class="klein">Gefragt ist, ob sich für die Firma oder Anlage etwas geändert hat. Wie es weitergeht, sagt das nicht.</p></div>`
+    + block('Was ist seitdem passiert?', e.passiert)
+    + `<div class="block box meins damals"><h2>Das stand damals hier</h2><div>${p(n.kurz)}${p(n.bedeutet)}</div><div><h3>Ändert das langfristig etwas?</h3><p class="antwort">${DAUER[n.langfristig.lage][1]}</p>${p(n.langfristig.satz)}</div>${
+      wirkungen(n).map(w => `<div><h3>${WIRKUNG[w.lage][0]}</h3>${[...w.gruende].map(([g, m]) => namen(m) + p(g.satz)).join('')}</div>`).join('')}</div>`
+    + (frueher.length ? `<div class="block box ansteht"><h2>Auch nachgesehen</h2><div class="verweise">${frueher.map(x => `<a href="#${esc(x.id)}"><small>Nachricht vom ${datum(x.damals.datum)}</small><b>${esc(x.damals.titel)}</b></a>`).join('')}</div></div>` : '')
+    + quellen([...e.quellen, ...n.quellen.filter(q => !e.quellen.some(x => x.url === q.url))]);
+}
+
 /* ---------- Einzelseiten ---------- */
 const block = (t, x) => `<div class="block"><h2>${t}</h2><p>${esc(x)}</p></div>`;
 const box = (t, x) => `<div class="block box"><h2>${t}</h2>${x}</div>`;
@@ -575,7 +596,8 @@ const quellen = q => q?.length ? `<div class="quellen">${q.length > 1 ? 'Quellen
 /* Eine Nachricht: für alle gleich, dazu je eigener Anlage ein Satz */
 function nachricht(n) {
   const k = kette(n), m = meine(n).filter(a => !k.drin.includes(a));   // was in der Kette steht, kommt nicht noch einmal
-  return wirkungBox(n) + dauerBox(n) + block('Was ist passiert?', n.passiert) + block('Was bedeutet das?', n.bedeutet) + k.html
+  const spaeter = darausZu(n.id);
+  return (spaeter ? `<div class="block box ansteht"><h2>Was wurde daraus?</h2><div class="verweise"><a href="#${esc(spaeter.id)}"><small>Nachgesehen am ${datum(spaeter.geprueft)}</small><b>${FAZIT[spaeter.fazit][0]}</b></a></div></div>` : '') + wirkungBox(n) + dauerBox(n) + block('Was ist passiert?', n.passiert) + block('Was bedeutet das?', n.bedeutet) + k.html
     + (k.html && !m.length ? '' : m.length ? `<div class="block box meins"><h2>Für deine Anlagen</h2>${m.map(a => `<div><h3>${esc(a.titel)}</h3>${p(satzFuer(n, a))}</div>`).join('')}</div>` : '<div class="block box"><p>Diese Nachricht betrifft keine der Anlagen, die du ausgewählt hast.</p></div>')
     + haengtDran(n) + quellen(n.quellen);
 }
@@ -614,7 +636,7 @@ function rueckblick(a) {
     .filter(e => trifft(e, a) && tag(D.stand) - tag(e.datum) < 61 * 864e5);
   if (!alle.length) return box('Was war zuletzt?', p(a.zuletzt));
   return box('Was war in den letzten Wochen?', `<ul class="rueck">${alle.sort((x, y) => weite(x) - weite(y) || neueste(x, y)).slice(0, 5).sort(neueste).map(e => `<li><b>${e.stand ? 'Stand ' : ''}${datumJahr(e.datum)}</b><span>${esc(e.satz)}</span>${e.seite
-    ? `<a href="#${esc(e.id)}" aria-label="Mehr dazu: ${esc(e.titel)}">Mehr dazu</a>` : `<a href="${esc(e.quelle.url)}" target="_blank" rel="noopener noreferrer">Quelle: ${esc(e.quelle.name)}</a>`}</li>`).join('')}</ul>`);
+    ? `<a href="#${esc(e.id)}" aria-label="Mehr dazu: ${esc(e.titel)}">Mehr dazu</a>` : `<a href="${esc(e.quelle.url)}" target="_blank" rel="noopener noreferrer">Quelle: ${esc(e.quelle.name)}</a>`}${darausZu(e.id) ? `<a href="#${esc(darausZu(e.id).id)}" aria-label="Was wurde daraus: ${esc(darausZu(e.id).damals.titel)}">Was wurde daraus?</a>` : ''}</li>`).join('')}</ul>`);
 }
 const wannText = t => { const d = tag(t.datum); return (t.ungefaehr || `${WOCHENTAGE[d.getDay()]}, ${datumJahr(t.datum)}${t.uhrzeit ? `, ${t.uhrzeit}` : ''}`) + (t.unbestaetigt ? ' (nicht bestätigt)' : ''); };
 const grundZeile = x => passt(x) ? `<p class="grund">${esc(grund(x))}</p>` : '';
@@ -622,6 +644,8 @@ function seite(id) {
   if (id === 'auswahl') return ['anlagen', 'Welche Anlagen hast du?', Wahl.html()];
   if (id === 'doppelt') return ['anlagen', 'Steckt mehrfach drin', Extra.doppeltSeite(auswahl(), D.anlagen) + quellen(Extra.doppeltQuellen())];
   const w = wochen().find(x => x.id === id); if (w) return ['heute', w.titel, wocheSeite(w), `<p class="wann">${zeitraum(w)}</p>`];
+  const e = daraus().find(x => x.id === id);
+  if (e) { const z = x => `${datum(x)} ${x.slice(0, 4)}`; return ['heute', e.damals.titel, `<div id="was-text">${darausSeite(e)}</div>`, `${grundZeile(e.damals)}<p class="wann">Nachricht vom ${z(e.damals.datum)}, nachgesehen am ${z(e.geprueft)}</p>`]; }
   const n = D.nachrichten.find(x => x.id === id), t = D.termine.find(x => x.id === id), a = D.anlagen.find(x => x.id === id);
   const s = D.wissen.sturm, ki = D.wissen.ki;
   if (n) return ['heute', n.titel, `<div id="n-text">${nachricht(n)}</div>`, `${grundZeile(n)}<p class="wann">${datumJahr(n.datum)}</p>`];

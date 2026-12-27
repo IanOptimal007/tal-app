@@ -520,3 +520,9 @@ section.bescheid div{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}sectio
 #woche{margin-top:30px}#woche .karte{margin-top:14px}
 .ereignisse small{display:block;font-size:.9375rem;color:var(--grau)}
 .blick .art{margin:0 0 2px;font-size:.9375rem}.blick .verweise{margin-top:18px}
+
+/* ---------- Was wurde daraus? ---------- */
+#daraus{margin-top:30px}#daraus .liste{margin-top:14px}
+#was-text .dauer .klein{margin-top:14px;font-size:.9375rem;color:var(--grau)}
+.damals p+p{margin-top:10px}.damals .antwort+p,.damals .namen+p{margin-top:2px}.damals p+.namen{margin-top:14px}
+.damals h2+div{margin-top:10px}

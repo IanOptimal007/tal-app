@@ -1,0 +1,368 @@
+{
+ "wartet": [
+  {
+   "id": "n-china",
+   "datum": "2026-12-23",
+   "gewicht": 3,
+   "titel": "Handelsfrieden verlängert",
+   "kurz": "Die USA und China verzichten bis Juli 2027 weiter auf sehr hohe Zölle.",
+   "bedeutet": "Zölle sind Abgaben auf Waren aus anderen Ländern. Für Firmen, die in beiden Ländern verkaufen, bleibt erst einmal alles, wie es ist.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-apple",
+      "a-tesla",
+      "a-amazon"
+     ],
+     "satz": "Neue hohe Zölle hätten das Geschäft teurer machen können. Sie sind bis Juli 2027 aufgeschoben."
+    },
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-china",
+      "a-em"
+     ],
+     "satz": "Der Handel mit den USA ist für viele Firmen aus China wichtig. Er bleibt bis Juli 2027 besser planbar."
+    },
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-world",
+      "a-allworld",
+      "a-acwi",
+      "a-sp500",
+      "a-nasdaq",
+      "a-multi",
+      "g-welt"
+     ],
+     "satz": "Viele Firmen darin verkaufen in die ganze Welt. Bleiben die Zölle gleich, können sie besser planen."
+    },
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-dax",
+      "auto"
+     ],
+     "satz": "Ein neuer Zollstreit zwischen den USA und China könnte auch deutsche Firmen treffen. Er ist vorerst aufgeschoben."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-europa",
+      "a-eurostoxx",
+      "a-dividende"
+     ],
+     "satz": "Die Abmachung gilt nur zwischen den USA und China. Ruhigerer Handel hilft hier höchstens über Umwege."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-nvidia"
+     ],
+     "satz": "Für Nvidia zählen vor allem die Regeln für Chips. Die sind von dieser Pause getrennt."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "china"
+     ],
+     "satz": "Ruhe im Handel kann Firmen aus China helfen. Wie viel diese Firma davon hat, hängt davon ab, was sie in die USA verkauft."
+    }
+   ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Die Pause verlängert nur, was schon galt, und endet im Juli 2027. Eine Lösung auf Dauer ist das noch nicht."
+   },
+   "quellen": [
+    {
+     "name": "Joyn Newstime",
+     "url": "https://newstime.joyn.de/themen/politik/trump-verlaengert-pause-im-handelsstreit-mit-china-um-sechs-monate-236965"
+    },
+    {
+     "name": "Spectrum News (Englisch)",
+     "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/23/us-china-trade-truce-july-2027"
+    },
+    {
+     "name": "Arab News mit Reuters (Englisch)",
+     "url": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718"
+    },
+    {
+     "name": "onvista mit dpa-AFX, 27. Dezember",
+     "url": "https://www.onvista.de/news/2026/12-27-china-haelt-ergebnisse-zu-us-handelshemmnissen-vorerst-zurueck-0-10-26597286"
+    }
+   ],
+   "fuer": [
+    "a-acwi",
+    "a-allworld",
+    "a-amazon",
+    "a-apple",
+    "a-dax",
+    "a-dividende",
+    "a-em",
+    "a-europa",
+    "a-eurostoxx",
+    "a-multi",
+    "a-nasdaq",
+    "a-nvidia",
+    "a-sp500",
+    "a-tesla",
+    "a-world"
+   ],
+   "themen": [
+    "auto",
+    "china",
+    "g-welt"
+   ]
+  },
+  {
+   "id": "n-spacex-chips",
+   "datum": "2026-12-23",
+   "gewicht": 2,
+   "wichtig": [
+    "a-nvidia",
+    "a-spacex"
+   ],
+   "ueber": [
+    "a-nvidia",
+    "a-spacex"
+   ],
+   "titel": "SpaceX will sehr viele Nvidia-Chips",
+   "kurz": "SpaceX will laut einem Bericht 2027 für rund 250 Milliarden Dollar Chips bei Nvidia kaufen.",
+   "bedeutet": "250 Milliarden Dollar wären ungefähr ein Drittel von dem, was Fachleute für 2027 als Umsatz bei Nvidia erwarten. Umsatz ist alles, was eine Firma verkauft. So ein Kunde bringt viel Geschäft. Zugleich hängt dann viel an einer einzigen Firma.",
+   "wirkung": [
+    {
+     "lage": "gemischt",
+     "fuer": [
+      "a-nvidia"
+     ],
+     "satz": "Ein so großer Kunde bringt viel Umsatz. Rabatte drücken aber den Gewinn je Chip, und die Firma hängt stärker an einem einzigen Käufer."
+    },
+    {
+     "lage": "gemischt",
+     "fuer": [
+      "a-spacex"
+     ],
+     "satz": "Mit den Chips kann SpaceX mehr Rechenleistung vermieten. Der Kauf kostet aber sehr viel Geld, und einen Teil davon leiht sich die Firma."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-tsmc"
+     ],
+     "satz": "TSMC stellt Chips für Nvidia her. Mehr Bestellungen könnten hier ankommen, bestätigt ist die Summe aber nicht."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-amd"
+     ],
+     "satz": "SpaceX nutzt laut dem Bericht fast nur Chips von Nvidia. Ein Test mit Chips von AMD führte nicht zum Wechsel."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-nasdaq",
+      "a-halbleiter",
+      "a-kietf",
+      "a-tech",
+      "a-sp500",
+      "a-world",
+      "a-allworld",
+      "a-acwi"
+     ],
+     "satz": "Nvidia ist hier eine der größten Firmen, aber nur eine von vielen. Der Kauf ist außerdem nicht bestätigt."
+    }
+   ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Käme der Kauf so, würde ein einziger Kunde für Nvidia sehr wichtig. Bestätigt ist er nicht, und Bestellungen können sich ändern."
+   },
+   "quellen": [
+    {
+     "name": "TIKR bei Yahoo, 23. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-reportedly-plans-buy-250-022911923.html"
+    },
+    {
+     "name": "The Next Web, 23. Dezember (Englisch)",
+     "url": "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt"
+    },
+    {
+     "name": "Tribune (Englisch)",
+     "url": "https://tribune.com.pk/story/2647097/spacex-on-track-to-buy-250b-worth-of-nvidia-chips-in-2027-report"
+    }
+   ],
+   "fuer": [
+    "a-acwi",
+    "a-allworld",
+    "a-amd",
+    "a-halbleiter",
+    "a-kietf",
+    "a-nasdaq",
+    "a-nvidia",
+    "a-sp500",
+    "a-spacex",
+    "a-tech",
+    "a-tsmc",
+    "a-world"
+   ],
+   "themen": []
+  },
+  {
+   "id": "n-chips",
+   "datum": "2026-12-24",
+   "gewicht": 3,
+   "wichtig": [
+    "chips"
+   ],
+   "titel": "Neues Chip-Gesetz in den USA",
+   "kurz": "Trump will ein Gesetz unterschreiben, das starke KI-Chips von China fernhält.",
+   "bedeutet": "Firmen, die solche Chips oder Maschinen dafür bauen, könnten weniger nach China verkaufen. China hat Gegenmaßnahmen angekündigt.",
+   "wirkung": [
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-nvidia",
+      "a-amd"
+     ],
+     "satz": "Die stärksten KI-Chips dürften dann nicht mehr an Firmen in China gehen. Damit könnte ein Teil der Verkäufe wegfallen."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-broadcom",
+      "a-tsmc",
+      "a-asml"
+     ],
+     "satz": "Die Firma verdient viel mit Chips oder an deren Herstellung. Gehen weniger KI-Chips nach China, kann das auch hier zu weniger Aufträgen führen."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-halbleiter",
+      "a-kietf",
+      "a-tech",
+      "a-nasdaq",
+      "a-sp500"
+     ],
+     "satz": "Große Chipfirmen haben hier viel Gewicht. Verkaufen sie weniger nach China, kann das alles ein Stück bremsen."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-em"
+     ],
+     "satz": "TSMC ist hier die größte Firma. Gehen weniger KI-Chips nach China, kann das auch TSMC treffen."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-world",
+      "a-allworld",
+      "a-acwi"
+     ],
+     "satz": "Chipfirmen sind hier groß, aber nur ein Teil. Die meisten Firmen darin betrifft das Gesetz nicht direkt."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-europa"
+     ],
+     "satz": "Betroffen sein könnte vor allem ASML. Das ist hier eine von 600 Firmen."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-dax"
+     ],
+     "satz": "China könnte als Antwort weniger seltene Erden liefern. Ob und wie stark das deutsche Fabriken trifft, ist offen."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-amazon",
+      "a-microsoft",
+      "a-alphabet"
+     ],
+     "satz": "Firmen aus China sollen starke Chips auch nicht mehr über solche Anbieter mieten können. Wie viel Geschäft das kostet, ist offen."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "chips"
+     ],
+     "satz": "Die Regeln gelten für besonders starke KI-Chips. Wie viel diese Firma davon nach China verkauft, ist hier nicht belegt."
+    }
+   ],
+   "langfristig": {
+    "lage": "ja",
+    "satz": "Ein Gesetz wirkt über Jahre, nicht nur ein paar Tage. Für Chipfirmen könnte China als Kunde kleiner werden. In Kraft ist es aber noch nicht."
+   },
+   "quellen": [
+    {
+     "name": "ABC News (Englisch)",
+     "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+    },
+    {
+     "name": "Arab News mit Reuters (Englisch)",
+     "url": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718"
+    },
+    {
+     "name": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/international/handel-china-erwaegt-offenbar-exportverbot-fuer-seltene-erden/100279966.html"
+    },
+    {
+     "name": "ntg24, 23. Dezember",
+     "url": "https://www.ntg24.de/Asien-Schluss-Chip-Schock-trifft-Tokio-und-Taipeh-Hongkong-trotzt-23122026-MF"
+    },
+    {
+     "name": "ntg24, 24. Dezember",
+     "url": "https://www.ntg24.de/Asien-Schluss-Chip-Erholung-und-Handelsdeal-treiben-Asien-24122026-MF"
+    },
+    {
+     "name": "24/7 Wall St., 22. Dezember (Englisch)",
+     "url": "https://247wallst.com/investing/2026/12/23/nvidia-fell-4-6-and-amd-dropped-5-8-should-investors-buy-the-ai-chip-sell-off-heading-into-2027/"
+    },
+    {
+     "name": "Anadolu, 22. Dezember (Englisch)",
+     "url": "https://aa.com.tr/en/economy/chip-stocks-tumble-as-us-congress-approves-sweeping-export-restrictions/4167590"
+    },
+    {
+     "name": "FinanceFeeds zu TSMC",
+     "url": "https://financefeeds.com/de/tsmc-aktie-fallt-taiex-chip-exportgesetz/"
+    },
+    {
+     "name": "MSCI, Zahl der Firmen (Englisch, PDF)",
+     "url": "https://www.msci.com/documents/10199/255599/msci-world-index.pdf"
+    },
+    {
+     "name": "Spectrum News zu seltenen Erden (Englisch)",
+     "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/23/us-china-trade-truce-july-2027"
+    },
+    {
+     "name": "onvista mit dpa-AFX, 27. Dezember",
+     "url": "https://www.onvista.de/news/2026/12-27-china-haelt-ergebnisse-zu-us-handelshemmnissen-vorerst-zurueck-0-10-26597286"
+    }
+   ],
+   "fuer": [
+    "a-acwi",
+    "a-allworld",
+    "a-alphabet",
+    "a-amazon",
+    "a-amd",
+    "a-broadcom",
+    "a-dax",
+    "a-em",
+    "a-europa",
+    "a-microsoft",
+    "a-nasdaq",
+    "a-nvidia",
+    "a-sp500",
+    "a-world"
+   ],
+   "themen": [
+    "chips"
+   ]
+  }
+ ]
+}

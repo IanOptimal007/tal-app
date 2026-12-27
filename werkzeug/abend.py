@@ -11,12 +11,14 @@ Aufbau von neu.json, alles außer `ueberschrift` und `tageslage` darf fehlen:
  "termine": [{"id": "t-…", nur die geänderten Felder, bei neuen Terminen alle}], "termine_weg": ["t-…"],
  "geaendert": [{…}], "tagebuch": {"datum", "lage", "satz"},
  "woche": {nur sonntags, siehe „Wochenüberblick“ im README: "titel", "kurz", "ereignisse", "zusammen", "blick", "quellen", ohne blick auch "ruhig"},
+ "daraus": {nur wenn `lesen` „WAS WURDE DARAUS: FÄLLIG“ zeigt, siehe README: "nachricht": "n-…", "fazit": "ja" | "teils" | "nein" | "offen", "kurz", "passiert", "warum", "quellen"}, "daraus_weg": ["n-…"],
  "lage": [{"ids": ["a-…", "a-…"], "zeile": "…", "zuletzt": "…", "quellen": [{…}], "vielLos": true}]}
 """
 import datetime as dt, json, os, subprocess, sys
 from zoneinfo import ZoneInfo
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import rueckblick
+WARTET = 'werkzeug/daraus.json'    # wichtige Nachrichten, die noch auf „Was wurde daraus?“ warten. Die App lädt das nicht
 W = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MON = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember']
 WT = ['Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag', 'Sonntag']
@@ -24,6 +26,11 @@ BLEIBT = {1: 5, 2: 12, 3: 21}      # so viele Tage bleibt eine Nachricht je Gewi
 MINDESTENS = 6                     # so viele bleiben immer stehen, auch wenn sie älter sind
 VIEL_LOS = 7                       # so viele Tage steht „Viel los“ an einer Anlage
 WOCHEN = 8                         # so viele Wochenüberblicke bleiben stehen
+REIF = 28                          # so viele Tage nach dem Ereignis wird nachgesehen, was aus einer wichtigen Nachricht wurde
+VERFALLEN = 75                     # so alt darf sie dafür höchstens werden
+JE_WOCHE = 3                       # so oft wird in sieben Tagen höchstens nachgesehen
+DARAUS = (12, 90)                  # so viele Ergebnisse bleiben höchstens stehen, und so viele Tage lang
+DAMALS = ('id', 'datum', 'gewicht', 'wichtig', 'ueber', 'titel', 'kurz', 'bedeutet', 'wirkung', 'langfristig', 'quellen')   # das bleibt wörtlich aufgehoben
 ALT = {'aktie': 30, 'andere': 7}   # so alt darf die Lage werden, bevor sie als fällig gilt
 
 def lies(p): return json.load(open(p, encoding='utf-8'))
@@ -50,6 +57,44 @@ def woche_lesen(d, h):
         for b in w['blick']:
             if b['thema'] not in gezeigt: gezeigt.add(b['thema']); print(f"  {b['thema']} | seit {b['seit']}, zuletzt {w['datum']} | {b['titel']}: {b['warum']} Dagegen: {b['dagegen']} Achten: {b['achten']}")
 
+def damals(n): return {**{k: n[k] for k in DAMALS if k in n}, 'fuer': sorted(n['fuer']), 'themen': sorted(n.get('themen') or {})}
+def daraus_faellig(d, wartet, h):
+    """Was jetzt nachgesehen werden kann. Zuerst, was viele Anlagen betraf, dann das Älteste. Ergebnisse, die offen waren, kommen genau einmal wieder"""
+    if sum(tage(e['geprueft'], h) < 7 for e in d.get('daraus') or []) >= JE_WOCHE: return []
+    l = [n for n in wartet if REIF <= tage(n['datum'], h) <= VERFALLEN]
+    l += [e['damals'] for e in d.get('daraus') or [] if e['fazit'] == 'offen' and not e.get('nochmal') and tage(e['geprueft'], h) >= REIF]
+    return sorted(l, key=lambda n: (-n['gewicht'], -len(n['fuer']) - len(n['themen']), n['datum']))
+def daraus_lesen(d, h):
+    l = daraus_faellig(d, zuletzt_online(WARTET)['wartet'], h)
+    if not l: print('\nWAS WURDE DARAUS: nichts zu tun'); return
+    n = l[0]; e = next((e for e in d.get('daraus') or [] if e['damals']['id'] == n['id']), None)
+    print(f"\nWAS WURDE DARAUS: FÄLLIG, nur diese eine (README, „Was wurde daraus?“): {n['id']} vom {n['datum']}")
+    print('  Damals:', n['titel'], '|', n['kurz'], '|', n['bedeutet'], '| Langfristig:', n['langfristig']['lage'], '|', n['langfristig']['satz'])
+    for w in n['wirkung']: print('  Damals', w['lage'], 'für', *w['fuer'], '|', w['satz'])
+    print('  Quellen damals:', *(q['url'] for q in n['quellen']))
+    if e: print(f"  War am {e['geprueft']} noch offen: {e['passiert']} {e['warum']}")
+    orte = set(n.get('ueber') or n['fuer'] + n['themen']); spaeter = [x for x in zuletzt_online('rueckblick.json')['ereignisse'] if x['datum'] > n['datum'] and orte & {*x['fuer'], *x.get('themen', [])}]
+    print('  Seitdem hier schon geprüft (kann dazugehören, muss aber nicht):' if spaeter else '  Seitdem steht hier nichts Weiteres dazu.')
+    for x in sorted(spaeter, key=lambda x: -len(orte & {*x['fuer'], *x.get('themen', [])}))[:8]: print('   ', x['datum'], '|', x['satz'], '|', x['quelle']['url'])
+def daraus_einbauen(n, d, alt, h):
+    """Hebt wichtige Nachrichten wörtlich auf und baut ein Ergebnis ein. Gibt zurück, was weiter wartet"""
+    probleme, da = [], {e['damals']['id']: e for e in d.get('daraus') or []}
+    wartet = {x['id']: x for x in zuletzt_online(WARTET)['wartet']}
+    for x in alt.values():
+        if hoch(x) == 3 and x['id'] not in da: wartet[x['id']] = damals(x)     # solange sie hier steht, gilt ihre letzte Fassung. Danach ändert sie niemand mehr
+    x = n.get('daraus')
+    if x:
+        i = x.get('nachricht'); frei = {y['id']: y for y in daraus_faellig(d, list(wartet.values()), h)}
+        if i not in frei: probleme.append(f'daraus: {i} ist nicht fällig. Nie früher als {REIF} Tage nach dem Ereignis, höchstens {JE_WOCHE} in der Woche')
+        else:
+            e = {'id': 'was-' + i, 'geprueft': h, **{k: x.get(k) for k in ('fazit', 'kurz', 'passiert', 'warum', 'quellen')}, 'damals': frei[i]}
+            if i in da: e['nochmal'] = True
+            da[i] = e; wartet.pop(i, None)
+    for i in n.get('daraus_weg') or []: wartet.pop(i, None); da.pop(i, None)
+    liste = sorted(da.values(), key=lambda e: (e['geprueft'], e['id']), reverse=True)
+    if liste or 'daraus' in d: d['daraus'] = [e for e in liste if tage(e['geprueft'], h) <= DARAUS[1]][:DARAUS[0]]
+    return probleme, {'wartet': sorted((x for x in wartet.values() if tage(x['datum'], h) <= VERFALLEN), key=lambda x: (x['datum'], x['id']))}
+
 def lesen(andere=None):
     d, h = zuletzt_online('inhalt.json'), ausgabetag(); A = {a['id']: a for a in lies(os.path.join(W, 'anlagen.json'))['anlagen']}
     print(f'AUSGABE FÜR {WT[h.weekday()]}, {h}. Letzter Stand: {d["stand"]}' + (' (schon von heute!)' if d['stand'] == str(h) else ''))
@@ -69,7 +114,7 @@ def lesen(andere=None):
         if not x['zeile'].startswith('Keine eigenen') and tage(vom(x), h) > ALT[art]: f.append((art == 'aktie', vom(x), i, x['zeile']))
     print(f'\nLAGE, älteste zuerst ({len(f)} fällig, höchstens 12 gezeigt): neu schreiben, wo es Belegtes gibt')
     for _, v, i, z in sorted(f)[:12]: print(' ', i, '|', v, '|', z)
-    woche_lesen(d, h)
+    woche_lesen(d, h); daraus_lesen(d, h)
     print('\nLetzter Satz im Tagebuch:', json.dumps(d['tagebuch'][0], ensure_ascii=False))
     print('\nALLE ANLAGEN (Gruppe: Kennung = Themen)')
     for g in dict.fromkeys(a['gruppe'] for a in A.values()): print(f' g-{g}:', ', '.join(f"{a['id']} ({' '.join(a.get('themen') or [])}{' RUHT' if a.get('ruht') else ''})" for a in A.values() if a['gruppe'] == g))
@@ -96,6 +141,7 @@ def einbauen(p):
         a = alt.get(x['id'])
         if a and a['titel'] != x['titel']: probleme.append(f'{x["id"]}: neuer Titel, also etwas Neues. Bitte eine neue Kennung nehmen, sonst gilt es bei manchen schon als gelesen'); continue
         alt[x['id']] = {**x, 'datum': a['datum'], **({'seit': a['seit']} if 'seit' in a else {})} if a else {**x, 'seit': h}
+    p2, wartet = daraus_einbauen(n, d, alt, h); probleme += p2
     weg = set(n.get('nachrichten_weg') or [])
     da = sorted((x for i, x in alt.items() if i not in weg), key=lambda x: (x.get('seit', x['datum']), hoch(x)), reverse=True)
     d['nachrichten'] = [x for i, x in enumerate(da) if i < MINDESTENS or tage(x['datum'], h) <= BLEIBT[hoch(x)]]
@@ -120,7 +166,7 @@ def einbauen(p):
         if x.get('vielLos') and tage(vom(x), h) > VIEL_LOS: del x['vielLos']
     for x in probleme: print('FEHLER  ', x)
     if probleme: sys.exit(1)
-    schreib('inhalt.json', d); schreib('rueckblick.json', rueckblick.neu(d, zuletzt_online('rueckblick.json')))
+    schreib('inhalt.json', d); schreib(WARTET, wartet); schreib('rueckblick.json', rueckblick.neu(d, zuletzt_online('rueckblick.json')))
     neu = [x['id'] for x in d['nachrichten'] if x.get('seit') == h]
     print(f'Stand {h}. Neu: {", ".join(neu) or "nichts, die App zeigt Ruhe"}. {len(d["nachrichten"])} Nachrichten, {len(d["termine"])} Termine.' + (f' Vorbei und entfernt: {", ".join(vorbei)}' if vorbei else ''))
 
