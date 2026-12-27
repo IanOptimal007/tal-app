@@ -9,7 +9,7 @@ Eine Info-App für Menschen, die gerade anfangen, Geld anzulegen. Man wählt aus
 - Nur erklären, nie empfehlen, auch nicht zwischen den Zeilen. Kein Kaufen, Halten oder Verkaufen, keine Kursziele.
 - Pro Anlage ein Text für alle. Gefragt wird nur, welche Anlagen jemand hat. Keine Beträge, kein Konto.
 - Jede Zahl braucht eine geprüfte Quelle. Lieber keine Nachricht als eine falsche.
-- Nie Wörter wie „günstig bewertet“ oder „Einstiegschance“, keine Kaufurteile von Analysten, Ampeln oder Ranglisten.
+- Nie Wörter wie „günstig bewertet“ oder „Einstiegschance“, keine Kaufurteile von Analysten, keine Ranglisten. Erlaubt ist nur die Einstufung einer Nachricht je Anlage („Eher gut für“, siehe `wirkung`).
 - Erlaubt sind belegte Angaben mit Quelle und Datum zu Firmenzahlen, Prognosen der Firma, Erwartungen des Marktes und zur Stimmung, damit man es selbst einschätzen kann. Zuversicht und Zweifel stehen immer nebeneinander.
 - Keine Kurs- und Indextabellen, keine genauen Anteile der Firmen in ETFs. Die Rechte daran sind nicht geklärt.
 - Es bleibt gut sichtbar, dass Texte und Stimme mit KI entstehen.
@@ -52,6 +52,11 @@ Dafür gibt es `werkzeug/abend.py`. Niemand muss dabei die ganze `inhalt.json` l
 - `kurz` ist genau ein Satz. Es steht auf der Karte. Die Seite zeigt `passiert`, `bedeutet`, die Sätze zu den eigenen Anlagen und `quellen`. Es gibt nur eine Länge.
 - `fuer` nennt je betroffener Anlage einen eigenen Satz: `"a-nvidia": "…"`. Man sieht nur die Sätze zu den eigenen Anlagen, jeder denselben Text.
 - `themen` gilt für alle Anlagen mit diesem Thema: `"chips": "…"`. `g-welt`, `g-zins` und so weiter meint eine ganze Gruppe. So reicht ein Satz für viele Anlagen. Ein eigener Satz unter `fuer` geht vor.
+- `wirkung` sagt, ob eine Nachricht für eine Anlage eher gut oder eher schlecht ist, und warum. Pflicht bei jeder Nachricht. Es ist eine Liste: `{"lage": "schlecht", "fuer": ["a-nvidia", "chips"], "satz": "…"}`. Auf der Karte steht „Eher schlecht für Nvidia“, oben auf der Seite dazu der Satz. Jeder sieht nur die eigenen Anlagen, alle denselben Text.
+  - `lage`: `gut`, `schlecht`, `gemischt` (beides, belegt), `unklar` (Wirkung noch offen), `klein` („Kaum spürbar für“). Ist die Wirkung offen oder sehr klein, das ehrlich so sagen und nicht raten.
+  - Jede Anlage einzeln beurteilen. Dasselbe kann für Nvidia schlecht und für den MSCI World kaum spürbar sein. Gemeint ist die Wirkung auf Geschäft oder Wert, nicht was der Kurs morgen tut.
+  - `fuer` nennt Anlagen und Themen aus `fuer` und `themen` der Nachricht, jede genau einmal. Die eigene Kennung geht vor dem Thema. Jede betroffene Anlage braucht eine Einstufung, sonst meldet `pruefen.py` einen Fehler.
+  - `satz` nennt den Grund in einfachen Worten, höchstens 180 Zeichen, nur mit Belegtem aus der Nachricht. Er muss für jede genannte Anlage auch allein stimmen. Nie ein Rat, nie eine Vorhersage. Er ersetzt nichts: `bedeutet`, `fuer`, `themen` und `kette` bleiben so ausführlich wie immer.
 - `kette` zeigt bei wichtigen Nachrichten (Gewicht 3 oder `wichtig`), wie eins zum anderen führt, von der Nachricht bis zu den eigenen Anlagen („So hängt es zusammen“). Es ist eine Liste von Schritten: `id`, `nach` (der Schritt davor), `weil` (ein Satz, warum das eine zum anderen führt), `titel` (höchstens 45 Zeichen), `mehr` (zum Aufklappen, darf fehlen) und `fuer` (Anlagen oder Themen, die hier ankommen). Beispiel: `n-chips`.
   - Der erste Schritt hat nur `id` und `titel`. Haben zwei Schritte dasselbe `nach`, teilt sich der Weg. Der wichtigste steht zuerst. Man sieht nur Wege, die zu den eigenen Anlagen führen. Ein letzter Schritt ohne `fuer` schließt den Weg ab („Im ETF kommt nur ein Teil davon an“).
   - Zu jeder Anlage zeigt die Kette ihren Satz aus `fuer` oder `themen`. `weil` und `mehr` sagen deshalb nicht dasselbe noch einmal. Was in keinem Schritt vorkommt, steht darunter.

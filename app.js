@@ -422,7 +422,33 @@ const nachrichten = () => D.nachrichten.filter(passt).sort((a, b) => neuDrin(b) 
 const frisch = () => -abstand(D.stand) <= 1;       // abends geschrieben, am nächsten Tag gelesen
 const ZEIGE = 3;
 let mehrNews = false;
-const newsKarte = n => `<a class="karte news" href="#${esc(n.id)}"><small>${datum(n.datum)}</small><h3>${esc(n.titel)}</h3><p>${esc(n.kurz)}</p><span class="trifft">${esc(grund(n))}</span></a>`;
+/* Eher gut oder schlecht: `wirkung` stuft jede Nachricht je Anlage ein, mit einem Satz warum. Die eigene Kennung geht vor, sonst gilt das Thema.
+   Auf der Karte stehen nur die Einstufungen, auf der Seite ganz oben auch die Gründe. Der Name steht für das Vorlesen in einem eigenen Teil */
+const WIRKUNG = {
+  gut: ['Eher gut für', '<path d="M4 12.5l5 5L20 6.5"/>'],
+  schlecht: ['Eher schlecht für', '<path d="M12 5v14M5.500 12.500L12 19l6.500-6.500"/>'],
+  gemischt: ['Gut und schlecht für', '<path d="M4 8.500h15M15 4.500l4 4-4 4M20 15.500H5M9 11.500l-4 4 4 4"/>'],
+  unklar: ['Noch unklar für', '<path d="M8.500 9a3.500 3.500 0 1 1 5 3.200c-1 .5-1.500 1.200-1.500 2.300M12 18.600v.1"/>'],
+  klein: ['Kaum spürbar für', '<path d="M6 12h12"/>']
+};
+const wirkungBei = (n, a) => { const l = n.wirkung || [], von = k => l.find(w => w.fuer.includes(k)); return von(a.id) || von(themenVon(a).find(von)); };
+/* Je Einstufung die eigenen Anlagen und die Gründe. Zuerst, wofür die Nachricht am wichtigsten ist, dann in der Reihenfolge oben */
+function wirkungen(n) {
+  const l = {};
+  for (const a of meine(n)) { const w = wirkungBei(n, a); if (WIRKUNG[w?.lage]) { const e = l[w.lage] ??= { lage: w.lage, stufe: 0, gruende: new Map() }; e.stufe = Math.max(e.stufe, stufeBei(n, a)); e.gruende.set(w, [...(e.gruende.get(w) || []), a]); } }
+  return Object.keys(WIRKUNG).map(k => l[k]).filter(Boolean).sort((a, b) => b.stufe - a.stufe);
+}
+const wirkungZeichen = l => `<i aria-hidden="true"><svg viewBox="0 0 24 24">${WIRKUNG[l][1]}</svg></i>`;
+const wirkungKurz = n => wirkungen(n).map(e => {
+  const m = [...e.gruende.values()].flat().map(a => a.titel);
+  return `<span class="wirkung w-${e.lage}">${wirkungZeichen(e.lage)}<span>${WIRKUNG[e.lage][0]} ${esc(m.length > 3 ? `${m.slice(0, 2).join(', ')} und ${m.length - 2} weitere` : reihe(m))}</span></span>`;
+}).join('');
+function wirkungBox(n) {
+  const l = wirkungen(n); if (!l.length) return '';
+  const namen = m => `<ul class="namen">${m.map((a, i) => `<li data-lies="${esc(a.titel)}">${i && i === m.length - 1 ? 'und ' : ''}${esc(a.titel)}${i < m.length - 2 ? ',' : ''}</li>`).join(' ')}</ul>`;
+  return `<div class="block box deutung">${l.map(e => `<section class="w-${e.lage}"><div class="wirkung">${wirkungZeichen(e.lage)}<h2>${WIRKUNG[e.lage][0]}</h2></div>${[...e.gruende].map(([w, m]) => `<div class="weshalb">${namen(m)}${p(w.satz)}</div>`).join('')}</section>`).join('')}<p class="klein">Das ist eine Einschätzung. Der Kurs kann sich trotzdem anders bewegen.</p></div>`;
+}
+const newsKarte = n => `<a class="karte news" href="#${esc(n.id)}"><small>${datum(n.datum)}</small><h3>${esc(n.titel)}</h3><p>${esc(n.kurz)}</p><span class="trifft">${esc(grund(n))}</span>${wirkungKurz(n)}</a>`;
 
 /* ---------- Tagesstatus ---------- */
 /* Sagt nur, ob sich das Lesen heute lohnt, nie, was man mit seinem Geld tun soll.
@@ -448,7 +474,7 @@ function zeichneStatus() {
   const saetze = s.fertig ? ['Das hast du schon gelesen. Mehr brauchst du heute nicht.'] : { 3: ['Nimm dir heute kurz Zeit zum Lesen.'], 2: ['Lies es, wenn du eine Minute hast.'],
     1: ['Du brauchst heute nichts zu lesen.', lageSatz(g)], 0: [`Der letzte Stand ist vom ${datum(D.stand)}.`, 'Ob heute etwas wichtig ist, steht hier, sobald neue Nachrichten geprüft sind.'] }[s.stufe];
   z.innerHTML = `<div class="stufe"><svg viewBox="0 0 24 24" aria-hidden="true">${ZEICHEN[s.fertig ? 1 : s.stufe]}</svg><h2 id="heute-titel" tabindex="-1">${titel}</h2></div>${saetze.map(p).join('')}
-    ${x ? `<a class="karte dunkel ziel" href="#${esc(x.id)}"><h3>${esc(s.termin ? x.heute : x.titel)}</h3><p>${esc(s.termin ? x.zeile : x.kurz)}</p><p class="trifft">${esc(grund(x))}</p><span class="mehrlesen">${s.fertig ? 'Noch einmal lesen' : s.termin ? 'Zum Termin' : 'Zur Nachricht'}</span></a>` : ''}
+    ${x ? `<a class="karte dunkel ziel" href="#${esc(x.id)}"><h3>${esc(s.termin ? x.heute : x.titel)}</h3><p>${esc(s.termin ? x.zeile : x.kurz)}</p><p class="trifft">${esc(grund(x))}</p>${s.termin ? '' : wirkungKurz(x)}<span class="mehrlesen">${s.fertig ? 'Noch einmal lesen' : s.termin ? 'Zum Termin' : 'Zur Nachricht'}</span></a>` : ''}
     <div class="leistung">${Extra.knopf}<a class="ki klein" href="#w-ki">Mit KI gemacht</a></div>`;
   $('dran').innerHTML = heuteDran().filter(t => t !== x).map(t => `<a class="karte heutedran" href="#${esc(t.id)}"><h3>${esc(t.heute)}</h3><p>${esc(t.zeile)}</p><p class="trifft">${esc(grund(t))}</p></a>`).join('');
   ueberschrift(); zeichneNachrichten();
@@ -517,7 +543,7 @@ const quellen = q => q?.length ? `<div class="quellen">${q.length > 1 ? 'Quellen
 /* Eine Nachricht: für alle gleich, dazu je eigener Anlage ein Satz */
 function nachricht(n) {
   const k = kette(n), m = meine(n).filter(a => !k.drin.includes(a));   // was in der Kette steht, kommt nicht noch einmal
-  return block('Was ist passiert?', n.passiert) + block('Was bedeutet das?', n.bedeutet) + k.html
+  return wirkungBox(n) + block('Was ist passiert?', n.passiert) + block('Was bedeutet das?', n.bedeutet) + k.html
     + (k.html && !m.length ? '' : m.length ? `<div class="block box meins"><h2>Für deine Anlagen</h2>${m.map(a => `<div><h3>${esc(a.titel)}</h3>${p(satzFuer(n, a))}</div>`).join('')}</div>` : '<div class="block box"><p>Diese Nachricht betrifft keine der Anlagen, die du ausgewählt hast.</p></div>')
     + haengtDran(n) + quellen(n.quellen);
 }

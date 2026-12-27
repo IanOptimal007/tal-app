@@ -18,6 +18,82 @@
    "kurz": "Trump will ein Gesetz unterschreiben, das starke KI-Chips von China fernhält.",
    "passiert": "Das Parlament der USA hat strengere Regeln für den Verkauf von KI-Chips nach China beschlossen, ohne Gegenstimme. Präsident Trump sagte am 24. Dezember, dass er das Gesetz unterschreiben will. In Kraft ist es noch nicht.",
    "bedeutet": "Firmen, die solche Chips oder Maschinen dafür bauen, könnten weniger nach China verkaufen. China hat Gegenmaßnahmen angekündigt.",
+   "wirkung": [
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-nvidia",
+      "a-amd"
+     ],
+     "satz": "Die stärksten KI-Chips dürften dann nicht mehr an Firmen in China gehen. Damit könnte ein Teil der Verkäufe wegfallen."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-broadcom",
+      "a-tsmc",
+      "a-asml"
+     ],
+     "satz": "Die Firma verdient viel mit Chips oder an deren Herstellung. Gehen weniger KI-Chips nach China, kann das auch hier zu weniger Aufträgen führen."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-halbleiter",
+      "a-kietf",
+      "a-tech",
+      "a-nasdaq",
+      "a-sp500"
+     ],
+     "satz": "Große Chipfirmen haben hier viel Gewicht. Verkaufen sie weniger nach China, kann das alles ein Stück bremsen."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-em"
+     ],
+     "satz": "TSMC ist hier die größte Firma. Gehen weniger KI-Chips nach China, kann das auch TSMC treffen."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-world",
+      "a-allworld",
+      "a-acwi"
+     ],
+     "satz": "Chipfirmen sind hier groß, aber nur ein Teil. Die meisten Firmen darin betrifft das Gesetz nicht direkt."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-europa"
+     ],
+     "satz": "Betroffen sein könnte vor allem ASML. Das ist hier eine von 600 Firmen."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-dax"
+     ],
+     "satz": "China könnte als Antwort weniger seltene Erden liefern. Ob und wie stark das deutsche Fabriken trifft, ist offen."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-amazon",
+      "a-microsoft",
+      "a-alphabet"
+     ],
+     "satz": "Firmen aus China sollen starke Chips auch nicht mehr über solche Anbieter mieten können. Wie viel Geschäft das kostet, ist offen."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "chips"
+     ],
+     "satz": "Die Regeln gelten für besonders starke KI-Chips. Wie viel diese Firma davon nach China verkauft, ist hier nicht belegt."
+    }
+   ],
    "fuer": {
     "a-nvidia": "Nvidia ist direkt betroffen. Die stärksten Chips der Firma dürften dann nicht mehr an Firmen in China gehen. Für ältere Modelle bleibt eine Erlaubnis möglich.",
     "a-amd": "AMD fiel am 22. Dezember um 5,8 Prozent und damit stärker als Nvidia. Das Gesetz gilt für beide. Dass auch der Rivale betroffen ist, half hier nicht.",
@@ -188,6 +264,69 @@
    "kurz": "Die USA und China verzichten bis Juli 2027 weiter auf sehr hohe Zölle.",
    "passiert": "Die USA und China verlängern ihre Pause im Handelsstreit. Das wurde am 23. Dezember bekannt. Eigentlich sollte sie am 10. Januar enden. Jetzt gilt sie bis zum 10. Juli 2027.",
    "bedeutet": "Zölle sind Abgaben auf Waren aus anderen Ländern. Für Firmen, die in beiden Ländern verkaufen, bleibt erst einmal alles, wie es ist.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-apple",
+      "a-tesla",
+      "a-amazon"
+     ],
+     "satz": "Neue hohe Zölle hätten das Geschäft teurer machen können. Sie sind bis Juli 2027 aufgeschoben."
+    },
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-china",
+      "a-em"
+     ],
+     "satz": "Der Handel mit den USA ist für viele Firmen aus China wichtig. Er bleibt bis Juli 2027 besser planbar."
+    },
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-world",
+      "a-allworld",
+      "a-acwi",
+      "a-sp500",
+      "a-nasdaq",
+      "a-multi",
+      "g-welt"
+     ],
+     "satz": "Viele Firmen darin verkaufen in die ganze Welt. Bleiben die Zölle gleich, können sie besser planen."
+    },
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-dax",
+      "auto"
+     ],
+     "satz": "Ein neuer Zollstreit zwischen den USA und China könnte auch deutsche Firmen treffen. Er ist vorerst aufgeschoben."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-europa",
+      "a-eurostoxx",
+      "a-dividende"
+     ],
+     "satz": "Die Abmachung gilt nur zwischen den USA und China. Ruhigerer Handel hilft hier höchstens über Umwege."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-nvidia"
+     ],
+     "satz": "Für Nvidia zählen vor allem die Regeln für Chips. Die sind von dieser Pause getrennt."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "china"
+     ],
+     "satz": "Ruhe im Handel kann Firmen aus China helfen. Wie viel diese Firma davon hat, hängt davon ab, was sie in die USA verkauft."
+    }
+   ],
    "fuer": {
     "a-nvidia": "Für Nvidia zählen vor allem die Regeln für Chips. Die sind von dieser Pause getrennt.",
     "a-apple": "Apple verkauft auch in China und lässt dort Geräte bauen. Neue hohe Zölle hätten die Firma direkt treffen können.",
@@ -300,6 +439,32 @@
    "kurz": "Der Kurs von Nvidia fiel erst um 4,6 Prozent und stieg am nächsten Tag um 4,4 Prozent.",
    "passiert": "Am 22. Dezember fiel Nvidia um 4,6 Prozent, am 23. Dezember stieg die Aktie um 4,4 Prozent. Am 22. Dezember hatte die Prüffirma S&P auch die Kreditnote von Nvidia gesenkt, von AA auf AA-.",
    "bedeutet": "Die Kreditnote sagt, wie sicher eine Firma ihre Schulden zurückzahlen kann. AA- liegt drei Stufen unter der besten Note.",
+   "wirkung": [
+    {
+     "lage": "gemischt",
+     "fuer": [
+      "a-nvidia"
+     ],
+     "satz": "Die Kreditnote ist schlechter geworden, liegt aber weiter nur drei Stufen unter der besten. Der Kurs holte den größten Teil des Rückgangs am nächsten Tag auf."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-amd"
+     ],
+     "satz": "Die gesenkte Kreditnote betrifft nur Nvidia, nicht AMD."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-nasdaq",
+      "a-halbleiter",
+      "a-kietf",
+      "a-tech"
+     ],
+     "satz": "Nvidia hat hier viel Gewicht. Der größte Teil des Rückgangs war aber schon am nächsten Tag wieder aufgeholt."
+    }
+   ],
    "fuer": {
     "a-nvidia": "Bei einer einzelnen Aktie hängt alles an einer Firma. Solche Sprünge gleicht hier nichts aus.",
     "a-amd": "Die gesenkte Kreditnote betrifft nur Nvidia. Trotzdem fiel AMD am selben Tag um 5,8 Prozent, denn das neue Chip-Gesetz traf die ganze Branche.",
@@ -342,6 +507,15 @@
    "kurz": "Deutschland erkennt seit dem 22. Dezember das Assistenzsystem von Tesla an.",
    "passiert": "Das System heißt Tesla Assisted Driving. Bis 130 km/h dürfen die Hände vom Lenkrad. Wer fährt, muss trotzdem auf die Straße schauen, sofort eingreifen können und bleibt verantwortlich.",
    "bedeutet": "Tesla kann das System nun auch hier als Abo verkaufen. Ein selbstfahrendes Auto ist es nicht.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-tesla"
+     ],
+     "satz": "Tesla kann das System nun auch in Deutschland als Abo verkaufen. Wie viele es nehmen, ist noch offen."
+    }
+   ],
    "fuer": {
     "a-tesla": "Für Tesla kommt mit Deutschland ein großer Automarkt dazu. Was das im Geschäft ausmacht, zeigen erst spätere Zahlen."
    },
@@ -367,6 +541,23 @@
    "kurz": "SAP verhandelt über den Kauf von Pigment, einer Firma für Planungsprogramme aus Frankreich.",
    "passiert": "SAP und Pigment haben am 22. Dezember bekannt gegeben, dass sie nur noch miteinander verhandeln. Mit dem Programm von Pigment planen Firmen zum Beispiel ihre Ausgaben und ihr Personal. Es nutzt künstliche Intelligenz.",
    "bedeutet": "Noch ist nichts unterschrieben. Klappt es, will SAP das Programm in die eigenen Angebote einbauen.",
+   "wirkung": [
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-sap"
+     ],
+     "satz": "SAP könnte sein Angebot erweitern, müsste dafür aber erst Geld ausgeben. Unterschrieben ist noch nichts."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-dax",
+      "a-europa"
+     ],
+     "satz": "Es geht um einen einzelnen Kauf bei SAP. Für die vielen anderen Firmen darin ändert er nichts."
+    }
+   ],
    "fuer": {
     "a-sap": "Für SAP wäre es ein weiterer Schritt zu Programmen mit künstlicher Intelligenz. Ob sich der Kauf auszahlt, weiß man erst Jahre später.",
     "a-dax": "SAP ist eine der größten Firmen im DAX. Nachrichten von dort bewegen den Index oft ein Stück mit.",
@@ -398,6 +589,22 @@
    "kurz": "Google hat am 18. Dezember seine neue künstliche Intelligenz Gemini Helium vorgestellt.",
    "passiert": "Helium ist das neue KI-Modell von Google. In einem unabhängigen Test schnitt es ähnlich ab wie ein teureres Modell eines Konkurrenten. Die Aktie von Alphabet stieg vom 15. bis 21. Dezember um 10,5 Prozent.",
    "bedeutet": "Alphabet ist die Firma hinter Google. Sie steht bei künstlicher Intelligenz im Wettbewerb mit vielen anderen.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-alphabet"
+     ],
+     "satz": "Das neue Modell schnitt in einem Test ähnlich gut ab wie ein teureres der Konkurrenz. Der Wettbewerb bleibt aber hart."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-nasdaq"
+     ],
+     "satz": "Alphabet ist hier eine der größten Firmen, aber nur eine von 100. Ein neues KI-Modell allein ändert für die anderen wenig."
+    }
+   ],
    "fuer": {
     "a-alphabet": "Trotz des Anstiegs lag die Aktie am 21. Dezember noch rund 28 Prozent unter ihrem höchsten Stand vom Mai.",
     "a-nasdaq": "Alphabet gehört zu den größten Firmen im Nasdaq-100. Starke Tage dort sind auch im Index zu spüren."
@@ -424,6 +631,15 @@
    "kurz": "Am 13. Dezember fiel ein Teil der Microsoft-Cloud weltweit rund elf Stunden aus.",
    "passiert": "In der Cloud speichern Firmen ihre Daten und lassen Programme laufen. Am 13. Dezember kamen viele nicht mehr daran. Eine Fluglinie in Indien strich mehr als 260 Flüge. Am 14. Dezember gab es eine zweite Störung, vor allem in Europa.",
    "bedeutet": "Die Cloud ist für Microsoft ein sehr wichtiges Geschäft. Kunden erwarten, dass sie immer läuft.",
+   "wirkung": [
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-microsoft"
+     ],
+     "satz": "Kunden erwarten, dass die Cloud immer läuft. Fällt sie aus, kann das Vertrauen kosten. Der Kurs hat sich seitdem aber wieder erholt."
+    }
+   ],
    "fuer": {
     "a-microsoft": "Seitdem hat sich der Kurs wieder erholt. Am 24. Dezember stieg er um 1,4 Prozent."
    },
@@ -453,6 +669,15 @@
    "kurz": "Amazon hat sich am 21. Dezember Strom aus einem Atomkraftwerk in den USA gesichert.",
    "passiert": "Der Vertrag mit dem Stromkonzern Vistra läuft über 20 Jahre. Das Kraftwerk Beaver Valley steht im Bundesstaat Pennsylvania. Am selben Tag gab Amazon bekannt, dass der KI-Helfer Instinct künftig Produkte von Amazon vorschlagen darf.",
    "bedeutet": "Rechenzentren für künstliche Intelligenz brauchen sehr viel Strom. Große Technikfirmen sichern ihn sich deshalb oft für viele Jahre.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-amazon"
+     ],
+     "satz": "Rechenzentren brauchen sehr viel Strom, und ein Teil davon ist nun gesichert. Dafür bindet sich Amazon für 20 Jahre."
+    }
+   ],
    "fuer": {
     "a-amazon": "Amazon gibt gerade sehr viel Geld für Rechenzentren aus. Der Strom dafür ist nun ein Stück weiter gesichert."
    },
@@ -482,6 +707,15 @@
    "kurz": "Apple hat am 21. Dezember ein wichtiges Update für iPhone und iPad veröffentlicht.",
    "passiert": "Das Update heißt iOS 27.3.1. Es schließt eine Lücke bei der Datensicherung. Apple sagt, sie könnte bei sehr gezielten Angriffen auf einzelne Personen ausgenutzt worden sein.",
    "bedeutet": "Solche Updates gehören bei Apple dazu. Für das Geschäft der Firma ist eine einzelne Lücke meist nicht entscheidend.",
+   "wirkung": [
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-apple"
+     ],
+     "satz": "Solche Updates gehören bei Apple dazu. Auch der Kurs reagierte kaum."
+    }
+   ],
    "fuer": {
     "a-apple": "Der Kurs reagierte kaum. Für das Geschäft schauen viele gerade eher auf die Preise für Speicherchips, weil sie iPhones in der Herstellung teurer machen."
    },
@@ -504,6 +738,15 @@
    "kurz": "Seit dem 21. Dezember hat der Nasdaq-100 fünf neue Mitglieder.",
    "passiert": "Neu dabei sind Anthropic, General Motors, Hilton, Kimberly-Clark und Medline. Dafür gehen Alnylam, CoreWeave, DexCom, Microchip und Old Dominion.",
    "bedeutet": "Einmal im Jahr wird die Liste nach festen Regeln neu sortiert. ETFs auf den Index passen sich von selbst an.",
+   "wirkung": [
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-nasdaq"
+     ],
+     "satz": "Nur fünf von 100 Firmen wechseln. Die größten sind dieselben geblieben."
+    }
+   ],
    "fuer": {
     "a-nasdaq": "Fünf von 100 Firmen sind neu. Die größten Firmen im Index sind dieselben geblieben."
    },
@@ -526,6 +769,22 @@
    "kurz": "Gold kostete an Heiligabend rund 16 Prozent weniger als zu Jahresbeginn.",
    "passiert": "Eine Feinunze, das sind rund 31 Gramm, kostete am 24. Dezember etwa 3.645 Dollar. Ende Januar lag der Preis noch bei über 5.500 Dollar. So hoch war er nie zuvor.",
    "bedeutet": "Gold bringt keine Zinsen. Steigen die Zinsen, wirken andere Anlagen im Vergleich attraktiver. Das drückt oft auf den Goldpreis.",
+   "wirkung": [
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-gold"
+     ],
+     "satz": "Gold kostet in Dollar weniger als zu Jahresbeginn. Steigende Zinsen drücken oft zusätzlich, weil Gold selbst keine bringt."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-goldminen"
+     ],
+     "satz": "Goldminen verkaufen ihr Gold zum aktuellen Preis. Fällt er, bleibt ihnen oft weniger Gewinn."
+    }
+   ],
    "fuer": {
     "a-gold": "In Euro kann die Entwicklung anders aussehen als in Dollar, weil sich auch der Wechselkurs bewegt.",
     "a-goldminen": "Goldminen verkaufen ihr Gold zum aktuellen Preis. Ein niedrigerer Goldpreis drückt deshalb oft auf ihren Gewinn."
@@ -553,6 +812,25 @@
    "kurz": "Erst ging es in Taiwan um 3,6 Prozent abwärts, am Tag darauf um 2,1 Prozent aufwärts.",
    "passiert": "Am 23. Dezember fielen Chipfirmen in Taiwan deutlich, auch der große Hersteller TSMC. Grund war das neue Chip-Gesetz der USA. Am 24. Dezember erholten sich die Kurse zu einem guten Teil.",
    "bedeutet": "Taiwan lebt stark von Computerchips. Nachrichten dazu bewegen die Börse dort besonders.",
+   "wirkung": [
+    {
+     "lage": "gemischt",
+     "fuer": [
+      "a-em",
+      "a-tsmc"
+     ],
+     "satz": "Das Chip-Gesetz der USA drückte am 23. Dezember auf die Kurse in Taiwan. Am Tag darauf holten sie einen guten Teil wieder auf."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-allworld",
+      "a-acwi",
+      "schwellenlaender"
+     ],
+     "satz": "Taiwan ist hier nur ein kleinerer Teil. Ein guter Teil des Rückgangs war nach einem Tag wieder aufgeholt."
+    }
+   ],
    "fuer": {
     "a-em": "Taiwan ist das Land mit dem größten Gewicht in diesem ETF. Deshalb spürt man solche Tage hier deutlich.",
     "a-allworld": "Taiwan gehört auch zum FTSE All-World, hat dort aber viel weniger Gewicht als in einem reinen Schwellenländer-ETF.",
@@ -581,6 +859,69 @@
    "kurz": "Seit dem 23. Dezember gilt im Euroraum ein höherer Leitzins von 2,75 Prozent.",
    "passiert": "Die Europäische Zentralbank, kurz EZB, hat am 17. Dezember ihren Einlagenzins von 2,5 auf 2,75 Prozent erhöht. Das gilt seit dem 23. Dezember.",
    "bedeutet": "Höhere Zinsen sollen den Anstieg der Preise bremsen. Kredite werden teurer, Sparen bringt mehr.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-overnight",
+      "geldmarkt"
+     ],
+     "satz": "Der laufende Ertrag folgt dem Zins über Nacht. Steigt der Zins, steigt er mit."
+    },
+    {
+     "lage": "gut",
+     "fuer": [
+      "banken"
+     ],
+     "satz": "Banken können an höheren Zinsen oft mehr verdienen. Dafür können sich manche Kunden Kredite schlechter leisten."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-vonovia"
+     ],
+     "satz": "Die Firma arbeitet mit viel geliehenem Geld. Neue Kredite können jetzt teurer werden."
+    },
+    {
+     "lage": "gemischt",
+     "fuer": [
+      "a-dax",
+      "a-europa",
+      "a-eurostoxx"
+     ],
+     "satz": "Für viele Firmen werden Kredite teurer. Banken können an höheren Zinsen dagegen oft mehr verdienen."
+    },
+    {
+     "lage": "gemischt",
+     "fuer": [
+      "a-allianz",
+      "versicherung"
+     ],
+     "satz": "Neue Anleihen bringen Versicherern jetzt mehr Zinsen. Anleihen, die sie schon haben, verlieren dafür an Kurswert."
+    },
+    {
+     "lage": "gemischt",
+     "fuer": [
+      "anleihen"
+     ],
+     "satz": "Steigen die Zinsen, fallen meist die Kurse von Anleihen, die es schon gibt. Neue bringen dafür mehr Zinsen."
+    },
+    {
+     "lage": "gemischt",
+     "fuer": [
+      "a-multi",
+      "a-lifestrategy"
+     ],
+     "satz": "Das betrifft den Teil mit Anleihen. Ältere verlieren bei höheren Zinsen meist an Kurs, neue bringen dafür mehr Zinsen."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-dividende"
+     ],
+     "satz": "Banken und Versicherungen haben hier viel Gewicht, und ihr Geschäft hängt an den Zinsen. Der Zins im Euroraum ist aber nur einer von mehreren, die zählen."
+    }
+   ],
    "fuer": {
     "a-overnight": "Dieser ETF folgt dem Zins über Nacht. Steigt der Zins, steigt auch sein laufender Ertrag. Fällt der Zins, sinkt er wieder.",
     "a-multi": "Ein Teil dieser Mischung sind Anleihen. Steigen die Zinsen, fallen meist die Kurse von Anleihen, die es schon gibt.",
@@ -620,6 +961,58 @@
    "kurz": "Die Preise in den USA steigen schneller, als die Notenbank will.",
    "passiert": "Im November waren die Preise in den USA 3,7 Prozent höher als ein Jahr davor. Ein zweites Maß, auf das die Notenbank besonders schaut, lag bei 3,8 Prozent. Es kam am 23. Dezember heraus.",
    "bedeutet": "Das Ziel der Notenbank sind 2 Prozent. Steigen die Preise schneller, erhöht sie oft die Zinsen. Das bremst manchmal auch die Börse.",
+   "wirkung": [
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-sp500",
+      "a-russell"
+     ],
+     "satz": "Steigen die Preise so schnell, könnte die Notenbank die Zinsen erhöhen. Das macht Kredite für US-Firmen teurer."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-nasdaq",
+      "a-tech"
+     ],
+     "satz": "Steigen die Preise so schnell, könnte die Notenbank die Zinsen erhöhen. Aktien von Technikfirmen reagieren darauf oft besonders stark."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-world",
+      "a-allworld",
+      "a-acwi",
+      "a-allcap",
+      "a-acwiimi"
+     ],
+     "satz": "US-Firmen haben hier das meiste Gewicht. Erhöht die Notenbank wegen der Preise die Zinsen, werden Kredite für sie teurer."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-em"
+     ],
+     "satz": "Hohe Zinsen in den USA ziehen oft Geld aus Schwellenländern ab. Das kann dort auf die Kurse drücken."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-multi",
+      "anleihen-usa"
+     ],
+     "satz": "Erhöht die Notenbank wegen der Preise die Zinsen, fallen meist die Kurse von US-Anleihen, die es schon gibt."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-gold",
+      "silber"
+     ],
+     "satz": "Gold und Silber bringen keine Zinsen. Hohe Zinsen in den USA drücken deshalb oft auf den Preis."
+    }
+   ],
    "fuer": {
     "a-sp500": "Höhere Zinsen machen Kredite für US-Firmen teurer. Im S&P 500 stecken nur solche Firmen.",
     "a-nasdaq": "Aktien von Technikfirmen reagieren oft besonders stark auf Zinsen, weil bei ihnen viel Hoffnung auf spätere Gewinne im Kurs steckt.",
@@ -661,6 +1054,21 @@
    "kurz": "Am kurzen Handelstag vor Weihnachten legten die US-Börsen etwas zu.",
    "passiert": "Der S&P 500 stieg am 24. Dezember um 0,7 Prozent, der Nasdaq-100 um 0,5 Prozent. Zugelegt haben vor allem große Technikfirmen.",
    "bedeutet": "Rund um die Feiertage wird weniger gehandelt. Einzelne Tage sagen dann noch weniger aus als sonst.",
+   "wirkung": [
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-sp500",
+      "a-nasdaq",
+      "a-world",
+      "a-allworld",
+      "a-acwi",
+      "a-russell",
+      "a-tech"
+     ],
+     "satz": "Es ging nur um weniger als ein Prozent nach oben, und rund um die Feiertage wird wenig gehandelt. Das sagt kaum etwas aus."
+    }
+   ],
    "fuer": {
     "a-sp500": "Der S&P 500 legte damit den zweiten Tag in Folge zu.",
     "a-nasdaq": "Der Nasdaq-100 stieg etwas weniger als der breite US-Markt.",
@@ -689,6 +1097,17 @@
    "kurz": "Am letzten vollen Handelstag vor Weihnachten stiegen die Kurse in Europa.",
    "passiert": "Der DAX stieg am 23. Dezember um 1,4 Prozent. Es war sein fünfter Gewinntag in Folge. Auch in anderen Ländern Europas ging es an diesem Tag aufwärts.",
    "bedeutet": "Öl wurde billiger. Das hilft vielen Firmen, weil Energie für sie weniger kostet. Firmen, die Öl verkaufen, hatten es schwerer.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-dax",
+      "a-europa",
+      "a-eurostoxx"
+     ],
+     "satz": "Billigeres Öl senkt für viele Firmen die Kosten. Wer Öl verkauft, hat es dafür schwerer. Ein einzelner Tag sagt aber wenig aus."
+    }
+   ],
    "fuer": {
     "a-dax": "Der DAX war an diesem Tag stärker als viele andere Börsen in Europa.",
     "a-europa": "Der STOXX Europe 600 umfasst viele Länder. Gute Tage in einem Land gleichen dort schlechte in einem anderen aus. Diesmal ging es fast überall aufwärts.",
@@ -716,6 +1135,15 @@
    "kurz": "Die USA haben ein neues Mittel zum Abnehmen von Novo Nordisk zugelassen.",
    "passiert": "Am 17. Dezember ließ die US-Behörde für Medikamente Glemway zu. Das ist eine Spritze gegen starkes Übergewicht, die man einmal in der Woche nimmt. Verkauft werden soll sie in den USA ab Anfang Januar 2027.",
    "bedeutet": "Novo Nordisk bekommt ein weiteres Mittel in einem Markt mit starker Konkurrenz. Wie viele Menschen es nutzen, zeigt sich erst später.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-novo"
+     ],
+     "satz": "Novo Nordisk kann in den USA ein weiteres Mittel verkaufen. Die Konkurrenz ist aber stark, und wie viele es nehmen, zeigt sich später."
+    }
+   ],
    "fuer": {
     "a-novo": "Mittel zum Abnehmen sind für Novo Nordisk sehr wichtig. Deshalb zählen Zulassungen und Studien hier besonders viel."
    },
@@ -737,6 +1165,22 @@
    "kurz": "Nike hat im Herbst 11 Prozent weniger umgesetzt als ein Jahr davor.",
    "passiert": "Nike zeigte am 17. Dezember seine Zahlen für September bis November. Der Umsatz sank um 11 Prozent. In China und den Nachbarmärkten waren es 29 Prozent weniger.",
    "bedeutet": "Umsatz ist das Geld, das eine Firma mit ihren Verkäufen einnimmt. Nike baut gerade den Verkauf im Internet um, vor allem in China.",
+   "wirkung": [
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-nike"
+     ],
+     "satz": "Nike nimmt weniger ein als ein Jahr davor. Besonders groß ist der Rückgang in China und den Nachbarmärkten."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-adidas"
+     ],
+     "satz": "Beide Firmen verkaufen ähnliche Waren. Ob adidas dasselbe spürt, zeigen erst die eigenen Zahlen."
+    }
+   ],
    "fuer": {
     "a-nike": "Das ist die wichtigste Nachricht zu Nike in diesem Monat. Die nächsten Zahlen kommen im Frühjahr.",
     "a-adidas": "adidas verkauft ähnliche Waren, ist aber eine eigene Firma. Die Zahlen von Nike sagen nichts Sicheres über adidas."
@@ -759,6 +1203,29 @@
    "kurz": "Die Bundeswehr bestellt Munition für mehr als eine Milliarde Euro.",
    "passiert": "Am 17. Dezember rief die Bundeswehr Munition bei Rheinmetall ab. Der Auftrag ist über eine Milliarde Euro wert. Geliefert wird bis 2029.",
    "bedeutet": "Rüstungsfirmen leben vor allem von Aufträgen der Staaten. Ein Auftrag bringt nicht sofort Geld, sondern über mehrere Jahre.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-rheinmetall"
+     ],
+     "satz": "Der Auftrag bringt Arbeit bis 2029. Das Geld kommt aber nicht sofort, sondern über mehrere Jahre."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-hensoldt"
+     ],
+     "satz": "Der Auftrag geht an Rheinmetall. Hensoldt ist nicht direkt betroffen."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-ruestung"
+     ],
+     "satz": "Rheinmetall steckt nur in manchen Rüstungs-ETFs. Ob deiner dabei ist, steht in seinem Datenblatt."
+    }
+   ],
    "fuer": {
     "a-rheinmetall": "Die Bundeswehr ist ein wichtiger Kunde von Rheinmetall. Der Auftrag verteilt sich auf mehrere Jahre.",
     "a-hensoldt": "Hensoldt verkauft auch an Armeen, bekommt diesen Auftrag aber nicht. Direkt betroffen ist die Firma nicht.",
@@ -782,6 +1249,15 @@
    "kurz": "Volkswagen zieht Sparziele aus späteren Jahren auf 2027 vor.",
    "passiert": "Der Vorstand schrieb den Beschäftigten einen Brief. Darin kündigt er für 2027 ein Sprintprogramm an. Es soll Kosten senken, zum Beispiel bei Material, Entwicklung, Vertrieb und Personal.",
    "bedeutet": "Sparen kostet am Anfang oft selbst Geld. Volkswagen rechnet dafür noch 2026 mit rund 3,5 Milliarden Euro.",
+   "wirkung": [
+    {
+     "lage": "gemischt",
+     "fuer": [
+      "a-vw"
+     ],
+     "satz": "Sparen kann später helfen, kostet aber zuerst selbst Geld. Ob das Programm wirkt, zeigen erst die nächsten Jahre."
+    }
+   ],
    "fuer": {
     "a-vw": "Das Programm betrifft die ganze Firma. Ob es wirkt, zeigen erst die Zahlen der nächsten Jahre."
    },
@@ -800,6 +1276,29 @@
    "kurz": "Der Preis für Öl der Sorte Brent fiel am 23. Dezember um rund 3,5 Prozent.",
    "passiert": "Am 23. Dezember fiel der Ölpreis deutlich. Kurz davor wurde bekannt, dass die USA keine neuen Angriffe auf den Iran planen. Damit sank die Sorge, dass Öl knapp wird.",
    "bedeutet": "Öl steckt in Benzin, Heizöl und Kerosin. Fällt der Preis, sinken für viele Firmen die Kosten. Ölfirmen verdienen dann oft weniger.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-lufthansa"
+     ],
+     "satz": "Kerosin gehört zu den großen Kosten einer Fluglinie. Bleibt Öl länger billiger, spart die Firma Geld."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-rohstoffe"
+     ],
+     "satz": "Energie ist ein Teil dieses Korbs. Fällt der Ölpreis, drückt das auf seinen Wert."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "oel"
+     ],
+     "satz": "Der Ölpreis wirkt hier direkt. Fällt er, drückt das meist mit. Ein einzelner Tag sagt aber wenig darüber, wie es weitergeht."
+    }
+   ],
    "fuer": {
     "a-rohstoffe": "Energie ist ein Teil dieses Korbs. Andere Rohstoffe können sich zur selben Zeit ganz anders bewegen.",
     "a-lufthansa": "Kerosin gehört für Fluglinien zu den großen Kosten. Fällt der Ölpreis länger, wird Fliegen für die Firma billiger."
@@ -822,6 +1321,16 @@
    "kurz": "Beide Kryptowährungen legten rund um Heiligabend deutlich zu.",
    "passiert": "Bitcoin stand am 24. Dezember rund 6 Prozent höher als eine Woche davor. Ether stieg binnen 24 Stunden um rund 6 Prozent. Ende November war Bitcoin aber noch deutlich teurer.",
    "bedeutet": "Kryptowährungen werden auch an Feiertagen gehandelt. Sprünge von mehreren Prozent an einem Tag sind hier normal, nach oben und nach unten.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-bitcoin",
+      "a-ethereum"
+     ],
+     "satz": "Der Preis ist rund um Heiligabend gestiegen. Sprünge von mehreren Prozent sind hier aber normal, nach oben und nach unten."
+    }
+   ],
    "fuer": {
     "a-bitcoin": "Bitcoin lag am 24. Dezember rund 6 Prozent höher als eine Woche davor.",
     "a-ethereum": "Ether stieg am 24. Dezember binnen 24 Stunden um rund 6 Prozent."
@@ -3100,6 +3609,10 @@
     {
      "titel": "Kann etwas falsch sein?",
      "text": "Ja. Eine KI kann sich irren, und nicht jeder Text wird vorher von einem Menschen gelesen. Schau bei wichtigen Dingen in die Quelle."
+    },
+    {
+     "titel": "Was heißt „Eher gut“ oder „Eher schlecht“?",
+     "text": "Bei jeder Nachricht steht, ob sie für deine Anlagen eher gut oder eher schlecht ist, und warum. Das ist eine Einschätzung der KI und keine Vorhersage. Der Kurs kann sich trotzdem anders bewegen. Ist die Wirkung offen oder sehr klein, steht das auch da."
     },
     {
      "titel": "Was die App nicht macht",

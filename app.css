@@ -394,6 +394,16 @@ html:not(.breit) #detail>.zurueck{top:12px}
 #news{margin-top:30px}#news>p{margin-top:4px;color:var(--grau)}#news .liste{margin-top:14px}
 .news small{display:block;margin-bottom:4px;font-size:.875rem;color:var(--grau)}
 .trifft{display:block;margin-top:12px;font-size:.9375rem;font-weight:600;line-height:1.35;color:var(--petrol)}
+/* ---------- Eher gut oder schlecht ---------- */
+.wirkung{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:1rem;font-weight:600;line-height:1.3;color:var(--ton)}
+.w-gut{--ton:#1d6b4f}.w-schlecht{--ton:#9a4326}.w-gemischt,.w-unklar,.w-klein{--ton:#4d5a62}
+.wirkung i{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--ton);color:#fff}
+.wirkung svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.dunkel .wirkung{color:#fff}.dunkel .wirkung i{background:#fff;color:var(--ton)}.dunkel .wirkung+.mehrlesen{margin-top:16px}
+.deutung .wirkung{margin:0}.deutung .wirkung i{width:30px;height:30px}.deutung .wirkung svg{width:17px;height:17px}.deutung .wirkung h2{margin:0;color:var(--ton)}
+.deutung section+section{margin-top:20px;padding-top:20px;border-top:1px solid var(--linie)}
+.weshalb{margin-top:10px}.weshalb+.weshalb{margin-top:16px}.box .namen{font-weight:700;color:var(--ink)}.box .namen li{display:inline;margin:0;padding:0;border:0}
+.deutung>.klein{margin-top:18px;font-size:.9375rem;color:var(--grau)}
 /* ---------- Nachricht und Anlage ---------- */
 .einsatz p{font-size:1.25rem;line-height:1.42;letter-spacing:-.01em;font-weight:500}
 .meins{background:#e9f0f3!important}.meins h2{margin-bottom:0!important}
