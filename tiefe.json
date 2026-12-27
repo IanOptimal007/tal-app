@@ -747,6 +747,673 @@
      "url": "https://www.munichre.com/de/unternehmen/media-relations/medieninformationen-und-unternehmensnachrichten/medieninformationen/2026/quartalsmitteilung-3-2026.html"
     }
    ]
+  },
+  "palantir": {
+   "von": [
+    "a-palantir"
+   ],
+   "namen": [
+    "Palantir",
+    "S&P 500"
+   ],
+   "intro": "Palantir wächst schneller als fast jede andere große Firma. Trotzdem schwankt die Aktie stark, weil im Kurs schon viele gute Jahre stecken. Zwei Tage zeigen das.",
+   "ereignisse": [
+    {
+     "datum": "2026-11-03",
+     "titel": "Rekordzahlen, und der Kurs fällt",
+     "werte": [
+      -1.7,
+      0.4
+     ],
+     "satz": "Umsatz, Gewinn und Prognose lagen über den Erwartungen. Morgens stand die Aktie trotzdem bis zu 7,3 Prozent im Minus. Vielen fiel auf, dass der Wert der neuen Verträge kaum noch wuchs."
+    },
+    {
+     "datum": "2026-11-23",
+     "titel": "Ein Sprung ohne neue Meldung",
+     "werte": [
+      11.1,
+      4.7
+     ],
+     "satz": "Von Palantir selbst gab es nichts Neues. Der ganze Markt erholte sich, und Palantir stieg mehr als doppelt so stark. Drei Tage davor war die Aktie noch um 6,6 Prozent gefallen."
+    }
+   ],
+   "merke": "Bei sehr teuren Aktien reicht „gut“ oft nicht. Frag bei neuen Zahlen auch: Kommen genug neue Verträge nach? Sie zeigen, was in den nächsten Jahren Umsatz werden kann.",
+   "kette": [
+    {
+     "titel": "Aus Verträgen wird erst später Umsatz",
+     "text": "Der Umsatz stieg zuletzt um 96 Prozent. Der Wert der neuen Verträge wuchs viel langsamer. Hält das länger an, kann auch der Umsatz später langsamer wachsen.",
+     "ids": [
+      "a-palantir"
+     ]
+    },
+    {
+     "titel": "Der Staat ist ein großer Kunde",
+     "text": "Fast die Hälfte des Umsatzes kommt von US-Behörden wie dem Militär. Streitet die Politik über Ausgaben, kann das Aufträge bremsen.",
+     "ids": [
+      "a-palantir"
+     ]
+    },
+    {
+     "titel": "Software-Aktien bewegen sich oft zusammen",
+     "text": "Am 23. November stiegen 61 von 62 größeren Software-Aktien. An solchen Tagen sagt der Kurs wenig über die einzelne Firma.",
+     "ids": [
+      "a-sap",
+      "a-microsoft"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "investingLive zu Palantir (Englisch)",
+     "url": "https://investinglive.com/stocks/palantir-beats-q3-estimates-lifts-2026-revenue-outlook-to-around-8-5-billion/"
+    },
+    {
+     "name": "Mitrade, Kurs von Palantir am 3. November (Englisch)",
+     "url": "https://www.mitrade.com/insights/news/live-news/article-8-2226988-20261104"
+    },
+    {
+     "name": "Trefis, Kurs von Palantir am 23. November (Englisch)",
+     "url": "https://www.trefis.com/stock/pltr/articles/628622/what-is-driving-palantir-stock-2/2026-11-24"
+    },
+    {
+     "name": "24/7 Wall St. zu Palantir, 21. Dezember (Englisch)",
+     "url": "https://247wallst.com/investing/2026/12/21/palantir-stock-is-about-3-a-share-from-500-billion-time-to-take-profits/"
+    }
+   ]
+  },
+  "streaming": {
+   "von": [
+    "a-netflix",
+    "a-disney"
+   ],
+   "namen": [
+    "Netflix",
+    "Disney"
+   ],
+   "intro": "Netflix und Disney kämpfen um dieselben Abende vor dem Fernseher. Trotzdem fällt die eine Aktie oft, ohne dass sich die andere bewegt. Disney hat nämlich auch Freizeitparks, Kreuzfahrten und Kinofilme.",
+   "ereignisse": [
+    {
+     "datum": "2026-10-21",
+     "titel": "Netflix enttäuscht, Disney bleibt stehen",
+     "werte": [
+      -7,
+      -0.2
+     ],
+     "satz": "Netflix rechnete für das Jahresende mit etwas weniger Umsatz als der Markt und mit weniger Geld aus Werbung. Das sind die Werte vom Vormittag, am Ende verlor Netflix 5,3 Prozent. Es ging also um Netflix selbst und nicht um alle Streamingdienste."
+    },
+    {
+     "datum": "2026-11-17",
+     "titel": "Disney überrascht mit Streaming und Parks",
+     "werte": [
+      4.9
+     ],
+     "satz": "Umsatz und Gewinn lagen über den Erwartungen. Dazu kündigte Disney an, 3 Milliarden Dollar an Kosten zu sparen. Der Wert zeigt den Stand während des Handelstags.",
+     "namen": [
+      "Disney"
+     ]
+    }
+   ],
+   "merke": "Schau bei Streaming nicht nur auf neue Kunden. Wichtiger ist geworden, was jeder Kunde einbringt, durch höhere Preise und durch Werbung.",
+   "kette": [
+    {
+     "titel": "Zeit ist begrenzt",
+     "text": "Wer mehr spielt oder kurze Videos schaut, schaut weniger Serien. Bei Netflix wuchs die geschaute Zeit im ersten Halbjahr nur um 2 Prozent.",
+     "ids": [
+      "a-netflix"
+     ]
+    },
+    {
+     "titel": "Disney holt beim Gewinn auf",
+     "text": "Der Gewinn aus Streaming hat sich bei Disney in einem Jahr verdoppelt. Das nimmt Netflix nicht direkt etwas weg, macht Disney aber stärker bei neuen Serien und Sport.",
+     "ids": [
+      "a-disney",
+      "a-netflix"
+     ]
+    },
+    {
+     "titel": "Spart jemand, spüren es die Filmemacher",
+     "text": "Netflix hat rund 6 Prozent der Stellen gestrichen, auch Disney spart. Weniger Ausgaben helfen dem Gewinn, können später aber weniger Hits bedeuten.",
+     "ids": [
+      "a-netflix",
+      "a-disney"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "24/7 Wall St. zu Netflix und Disney am 21. Oktober (Englisch)",
+     "url": "https://247wallst.com/investing/2026/10/21/netflix-sinks-7-as-soft-q4-outlook-sparks-wave-of-price-target-cuts-spotify-slips-disney-holds-steady/"
+    },
+    {
+     "name": "Gotrade, Kurs von Netflix am 21. Oktober (Englisch)",
+     "url": "https://www.heygotrade.com/en/news/netflix-nflx-stock-news-october-22-2026/"
+    },
+    {
+     "name": "Money365, Kurs von Disney nach den Zahlen (Englisch)",
+     "url": "https://www.money365.market/news/latest/disney-stock-rises-4-94-after-earnings-beat-and-3-8a2dfc4c"
+    },
+    {
+     "name": "Advanced Television zu Disney (Englisch)",
+     "url": "https://www.advanced-television.com/2026/11/17/disney-beats-q4-estimates-with-strong-streaming-growth/"
+    },
+    {
+     "name": "TIKR, Vergleich von Netflix und Disney (Englisch)",
+     "url": "https://www.tikr.com/blog/netflix-vs-disney-market-cap-gap-valuation"
+    },
+    {
+     "name": "Señal News zu Netflix (Englisch)",
+     "url": "https://senalnews.com/en/data/netflix-shares-drop-6-as-growth-slows-and-content-shake-up-deepens"
+    }
+   ]
+  },
+  "cola": {
+   "von": [
+    "a-cocacola",
+    "a-pepsi"
+   ],
+   "namen": [
+    "Pepsi",
+    "Coca-Cola"
+   ],
+   "intro": "Coca-Cola und Pepsi gelten als ewige Gegner. Dabei sind sie recht verschieden: Pepsi verkauft auch Chips und Haferflocken, Coca-Cola nur Getränke. 2026 liefen die Aktien weit auseinander.",
+   "ereignisse": [
+    {
+     "datum": "2026-10-08",
+     "titel": "Pepsi steigt trotz gesenktem Ziel",
+     "werte": [
+      3.7
+     ],
+     "satz": "Umsatz und Gewinn lagen über den Erwartungen, und die verkaufte Menge wuchs wieder. Zugleich senkte Pepsi das Gewinnziel für 2026. Der Kurs stieg trotzdem. Vermutlich hatten viele Schlimmeres befürchtet.",
+     "namen": [
+      "Pepsi"
+     ]
+    }
+   ],
+   "merke": "Frag bei Getränken und Snacks immer: Wächst die Menge oder nur der Preis? Höhere Preise helfen eine Weile, dann greifen manche zu billigeren Marken.",
+   "kette": [
+    {
+     "titel": "Gleiches Geschäft, anderes Jahr",
+     "text": "Anfang Dezember lag Coca-Cola seit Jahresbeginn rund 35 Prozent im Plus und Pepsi rund 1,5 Prozent im Minus. Coca-Cola hatte sein Ziel erhöht, Pepsi hatte es gesenkt.",
+     "ids": [
+      "a-cocacola",
+      "a-pepsi"
+     ]
+    },
+    {
+     "titel": "Teurere Zutaten treffen Pepsi stärker",
+     "text": "Bei Snacks stecken Kartoffeln, Öl und Verpackung im Preis. Coca-Cola verkauft oft nur das Konzentrat, und andere Firmen füllen ab.",
+     "ids": [
+      "a-pepsi",
+      "a-cocacola"
+     ]
+    },
+    {
+     "titel": "Beide hängen am Supermarkt und am Restaurant",
+     "text": "Verkaufen Walmart oder McDonald’s weniger, landet auch weniger Cola im Wagen oder im Becher.",
+     "ids": [
+      "a-walmart",
+      "a-mcdonalds"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Zacks, Kurs von Pepsi nach den Zahlen (Englisch)",
+     "url": "https://ru.tradingview.com/news/zacks%3A22bc0a64c094b%3A0-pepsico-jumps-3-7-after-q3-earnings-rally-justified-or-overdone"
+    },
+    {
+     "name": "Pulse 2.0 zu Pepsi (Englisch)",
+     "url": "https://pulse2.com/pepsico-q3-revenue-rises-5-6-to-25-3-billion-as-company-updates-2026-outlook/"
+    },
+    {
+     "name": "Finviz, Pepsi gegen Coca-Cola (Englisch)",
+     "url": "https://finviz.com/news/400723/pepsico-vs-coca-cola-can-pep-stock-catch-up-to-ko-after-its-q3-earnings-beat"
+    },
+    {
+     "name": "Webull, Coca-Cola und Pepsi im Vergleich, Anfang Dezember (Englisch)",
+     "url": "https://www.webull.com/news/16038099746841600"
+    }
+   ]
+  },
+  "alltag": {
+   "von": [
+    "a-walmart",
+    "a-mcdonalds",
+    "a-nike"
+   ],
+   "namen": [
+    "Nike",
+    "S&P 500"
+   ],
+   "intro": "Walmart, McDonald’s und Nike leben vom Einkauf ganz normaler Leute. Wird das Geld knapp, merken sie es früh, aber nicht alle auf dieselbe Weise.",
+   "ereignisse": [
+    {
+     "datum": "2026-12-18",
+     "titel": "Nike fällt, der Markt steigt",
+     "werte": [
+      -4.8,
+      1
+     ],
+     "satz": "Nike verkaufte 11 Prozent weniger als ein Jahr davor, in China sogar 29 Prozent weniger. Das sind Werte vom Nachmittag. adidas stieg am selben Tag zeitweise um 1,8 Prozent, denn schwache Verkäufe von Nike können der Konkurrenz helfen."
+    },
+    {
+     "datum": "2026-11-19",
+     "titel": "Walmart hebt das Ziel an und gibt trotzdem nach",
+     "werte": [
+      -2
+     ],
+     "satz": "Umsatz und Gewinn lagen leicht über den Erwartungen. Das neue Ziel war aber nur so hoch wie das, was der Markt ohnehin erwartet hatte. Der Wert ist vom Vormittag.",
+     "namen": [
+      "Walmart"
+     ]
+    }
+   ],
+   "merke": "Frag bei einer Handelsfirma: Kommen mehr Kunden, oder zahlen dieselben Kunden nur mehr? Und liegt es an der Firma oder am Geldbeutel aller?",
+   "kette": [
+    {
+     "titel": "Wer sparen muss, geht eher zu Walmart",
+     "text": "Walmart ist billig und gewinnt oft Kunden, wenn das Geld knapp ist. McDonald’s und Nike spüren dann eher, dass weniger Leute kommen.",
+     "ids": [
+      "a-walmart",
+      "a-mcdonalds",
+      "a-nike"
+     ]
+    },
+    {
+     "titel": "Was Nike verliert, gewinnen oft andere",
+     "text": "In China kaufen viele inzwischen Marken aus dem eigenen Land wie Anta. In Europa hofft auch adidas auf mehr Platz in den Läden.",
+     "ids": [
+      "a-nike"
+     ]
+    },
+    {
+     "titel": "Zölle treffen Waren, kaum Burger",
+     "text": "Schuhe und Kleidung kommen meist aus Asien. Zölle machen sie in den USA teurer. McDonald’s kauft das meiste in dem Land, in dem es verkauft.",
+     "ids": [
+      "a-nike",
+      "a-walmart"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "The Motley Fool zu Nike, 18. Dezember (Englisch)",
+     "url": "https://www.fool.com/investing/2026/12/18/why-nike-stock-is-sinking-today/"
+    },
+    {
+     "name": "Goldesel, adidas und Puma am 18. Dezember",
+     "url": "https://goldesel.de/aktien/news/adidas-aktie-nike-schwache-eroffnet-chance-auf-mehr-regalflache"
+    },
+    {
+     "name": "TIKR zu Walmart (Englisch)",
+     "url": "https://www.tikr.com/blog/walmart-raised-its-outlook-again-at-46x-earnings-the-stock-fell-anyway"
+    },
+    {
+     "name": "The Nation, Nike in China (Englisch)",
+     "url": "https://www.nationthailand.com/news/world/40074797"
+    }
+   ]
+  },
+  "bezahlen": {
+   "von": [
+    "a-visa",
+    "a-paypal",
+    "a-jpmorgan"
+   ],
+   "namen": [
+    "JPMorgan",
+    "Visa"
+   ],
+   "intro": "Bei fast jeder Zahlung verdienen mehrere mit: die Bank, das Kartennetz und oft noch ein Dienst wie PayPal. Neue Regeln treffen deshalb schnell alle, aber jeden anders stark.",
+   "ereignisse": [
+    {
+     "datum": "2026-01-12",
+     "titel": "Eine Idee aus der Politik trifft die ganze Branche",
+     "werte": [
+      -2.5,
+      -1.8
+     ],
+     "satz": "US-Präsident Trump hatte gefordert, die Zinsen auf Kreditkarten für ein Jahr bei 10 Prozent zu deckeln. Banken, die davon leben, verloren am meisten, Firmen wie Synchrony 8 bis 11 Prozent. Visa verleiht selbst kein Geld und fiel weniger. Das sind Werte vom frühen Handel."
+    },
+    {
+     "datum": "2026-10-13",
+     "titel": "JPMorgan verdient mehr und startet im Minus",
+     "werte": [
+      -1.3
+     ],
+     "satz": "Der Gewinn stieg, lag aber unter der Erwartung. In Euro gerechnet stand die Aktie am Nachmittag 1,3 Prozent im Minus. Zugleich hob die Bank ihren Ausblick bei den Zinsen an.",
+     "namen": [
+      "JPMorgan"
+     ]
+    }
+   ],
+   "merke": "Frag bei einer Nachricht zu Karten und Zahlungen: Wer verdient hier an Zinsen und wer an Gebühren? Davon hängt ab, wen eine neue Regel wirklich trifft.",
+   "kette": [
+    {
+     "titel": "Visa verdient an der Menge",
+     "text": "Visa bekommt bei jeder Zahlung einen kleinen Teil. Geben die Leute mehr aus oder reisen sie mehr, steigt der Umsatz fast von selbst.",
+     "ids": [
+      "a-visa"
+     ]
+    },
+    {
+     "titel": "Die Bank trägt das Risiko",
+     "text": "Zahlt jemand seine Kreditkarte nicht zurück, verliert die Bank Geld, zum Beispiel JPMorgan. Visa ist davon kaum betroffen.",
+     "ids": [
+      "a-jpmorgan",
+      "a-visa"
+     ]
+    },
+    {
+     "titel": "PayPal sitzt dazwischen",
+     "text": "PayPal nutzt selbst oft die Kartennetze und zahlt dafür. Gleichzeitig nehmen Apple Pay und andere Kunden weg.",
+     "ids": [
+      "a-paypal",
+      "a-apple"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Reuters bei Kitco, Finanzaktien am 12. Januar (Englisch)",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-01-12/financial-stocks-fall-trumps-credit-card-rate-cap-plan-rattles"
+    },
+    {
+     "name": "Goldesel zu JPMorgan",
+     "url": "https://goldesel.de/aktien/news/jpmorgan-chase-aktie-q3-gewinn-verfehlt-erwartungen-zinsausblick-steigt"
+    },
+    {
+     "name": "Der Aktionär zu JPMorgan",
+     "url": "https://www.deraktionaer.de/artikel/aktien/jpmorgan-gewinn-steigt-aktie-faellt-20415684.html"
+    },
+    {
+     "name": "FXC Intelligence zu PayPal (Englisch)",
+     "url": "https://www.fxcintel.com/research/analysis/ct-paypal-q3-2026-earnings"
+    }
+   ]
+  },
+  "berkshire": {
+   "von": [
+    "a-berkshire"
+   ],
+   "namen": [
+    "Berkshire",
+    "S&P 500"
+   ],
+   "intro": "Berkshire Hathaway ist fast ein eigener kleiner Fonds: Versicherungen, eine Eisenbahn, viele Firmen und ein großer Berg Aktien. Bis Ende 2025 hat Warren Buffett ihn geführt, seit Januar 2026 leitet Greg Abel die Firma.",
+   "ereignisse": [
+    {
+     "datum": "2026-12-02",
+     "titel": "Der erste Tag nach dem Tod von Warren Buffett",
+     "werte": [
+      0.4
+     ],
+     "satz": "Buffett starb am 1. Dezember mit 96 Jahren. Am nächsten Morgen lag die Aktie kurz mehr als 1 Prozent im Minus, am Abend stand ein kleines Plus. Der Wechsel an der Spitze war lange vorbereitet.",
+     "namen": [
+      "Berkshire"
+     ]
+    }
+   ],
+   "merke": "Bei Berkshire sagt der Gewinn eines einzelnen Quartals wenig. Er enthält, wie sich die Kurse der eigenen Aktien verändert haben. Schau auf das laufende Geschäft.",
+   "kette": [
+    {
+     "titel": "Fällt der Markt, wird die Kasse wichtig",
+     "text": "Berkshire hat mehr als 350 Milliarden Dollar in Bargeld und kurzen Staatsanleihen. Fallen die Kurse stark, kann die Firma billiger einkaufen. Steigen sie immer weiter, liegt das Geld nur herum.",
+     "ids": [
+      "a-berkshire"
+     ]
+    },
+    {
+     "titel": "Apple und andere Beteiligungen zählen mit",
+     "text": "Ein großer Teil des Vermögens steckt in Aktien wie Apple und Coca-Cola. Schwanken sie, schwankt auch der gemeldete Gewinn.",
+     "ids": [
+      "a-apple",
+      "a-cocacola"
+     ]
+    },
+    {
+     "titel": "Mehr Unfälle, weniger Gewinn",
+     "text": "Die Autoversicherung Geico zahlte zuletzt mehr für Schäden. Bei Versicherern wie der Allianz gilt das Gleiche: Viele Schäden drücken den Gewinn.",
+     "ids": [
+      "a-allianz"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Webull zu Berkshire nach dem Tod von Warren Buffett (Englisch)",
+     "url": "https://www.webull.com/news/16029606339306496"
+    },
+    {
+     "name": "StockAnalysis zu Berkshire (Englisch)",
+     "url": "https://stockanalysis.com/news/berkshire-q3-operating-earnings-fall-buybacks/"
+    },
+    {
+     "name": "Mitrade zu Berkshire, 10. Dezember (Englisch)",
+     "url": "https://www.mitrade.com/insights/news/live-news/article-8-2306701-20261210"
+    }
+   ]
+  },
+  "raumfahrt": {
+   "von": [
+    "a-spacex",
+    "a-tesla"
+   ],
+   "namen": [
+    "SpaceX",
+    "Tesla"
+   ],
+   "intro": "SpaceX ist erst seit Juni 2026 an der Börse. Hinter der Firma steht Elon Musk, der auch Tesla führt. Deshalb schauen viele bei der einen Aktie immer auch auf die andere.",
+   "ereignisse": [
+    {
+     "datum": "2026-10-21",
+     "titel": "Der erste Gewinn an der Börse",
+     "werte": [
+      7,
+      3.5
+     ],
+     "satz": "SpaceX meldete viel mehr Umsatz als erwartet. Dazu sagte Musk, ein Zusammenschluss mit Tesla wäre eine gute Idee, und beide Aktien stiegen. Das sind Werte aus dem laufenden Handel."
+    },
+    {
+     "datum": "2026-08-05",
+     "titel": "Starke Zahlen und trotzdem ein Absturz",
+     "werte": [
+      -13.6
+     ],
+     "satz": "Der Umsatz wuchs um 92 Prozent. Es ging aber sehr viel Geld in Rechenzentren für KI. Außerdem durften am Tag danach viele Mitarbeiter und frühe Geldgeber zum ersten Mal verkaufen.",
+     "namen": [
+      "SpaceX"
+     ]
+    }
+   ],
+   "merke": "Bei Firmen, die neu an der Börse sind, lohnt ein Blick in den Kalender: Ab wann dürfen frühe Besitzer verkaufen? Dann kommen auf einmal viele Aktien auf den Markt.",
+   "kette": [
+    {
+     "titel": "Starlink bezahlt den Rest",
+     "text": "Das Internet aus dem All brachte zuletzt den größten Teil des Gewinns. Gewinnt Starlink weniger neue Kunden, fehlt Geld für Raketen und KI.",
+     "ids": [
+      "a-spacex"
+     ]
+    },
+    {
+     "titel": "KI ist jetzt der größte Bereich",
+     "text": "Mit Rechenleistung und KI machte SpaceX zuletzt 7,6 Milliarden Dollar Umsatz, mehr als mit Starlink. Damit hängt auch diese Aktie an der Stimmung rund um KI und an Chips von Nvidia.",
+     "ids": [
+      "a-nvidia",
+      "a-spacex"
+     ]
+    },
+    {
+     "titel": "Im Dezember war der Zusammenschluss vom Tisch",
+     "text": "SpaceX und Tesla beendeten ihre Gespräche. Tesla verlor an diesem Tag mehr als 10 Prozent.",
+     "ids": [
+      "a-tesla"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Reuters bei Virginia Business, US-Börse am 21. Oktober (Englisch)",
+     "url": "https://virginiabusiness.com/nasdaq-rises-spacex-super-micro-ai-stocks/"
+    },
+    {
+     "name": "IBTimes, SpaceX nach den ersten Zahlen (Englisch)",
+     "url": "https://www.ibtimes.com.au/spacex-shares-plunge-ai-investment-insider-share-release-1873645"
+    },
+    {
+     "name": "Stocktwits zu SpaceX (Englisch)",
+     "url": "https://stocktwits.com/news-articles/markets/equity/spcx-rises-after-hours-on-ai-driven-revenue-surge-and-first-profit-since-ipo/cZxAIl0RBH9"
+    },
+    {
+     "name": "TIKR, Bewertung von SpaceX (Englisch)",
+     "url": "https://www.tikr.com/blog/starlink-should-be-valued-like-any-other-telecom-company-says-nilay-patel-spacexs-multiple-says-otherwise"
+    }
+   ]
+  },
+  "chipmaschinen": {
+   "von": [
+    "a-asml"
+   ],
+   "namen": [
+    "ASML"
+   ],
+   "intro": "ASML baut die Maschinen, mit denen die modernsten Chips der Welt entstehen. Für die feinste Technik gibt es keinen zweiten Anbieter. Der Kurs hängt daran, wie viele Fabriken gebaut werden, und an der Politik.",
+   "ereignisse": [
+    {
+     "datum": "2026-07-27",
+     "titel": "China baut eigene Maschinen",
+     "werte": [
+      -8.5
+     ],
+     "satz": "Es gab einen Bericht, dass China ältere Maschinen bald selbst in großer Zahl bauen will. Sie sind laut Bericht noch langsamer und weniger zuverlässig. Trotzdem fiel ASML auf den tiefsten Stand seit Anfang Juni."
+    },
+    {
+     "datum": "2026-10-21",
+     "titel": "Gute Nachrichten von einem Kunden der Kunden",
+     "werte": [
+      2.7
+     ],
+     "satz": "Die Firma Super Micro, die Computer für KI baut, rechnete mit mehr Umsatz. ASML selbst hatte nichts gemeldet. Mehr KI heißt mehr Chips, und dafür braucht es irgendwann mehr Maschinen."
+    }
+   ],
+   "merke": "ASML steht ganz am Anfang der Kette. Bestellungen von heute werden erst in Jahren zu Chips. Darum zählt, was die Kunden für die nächsten Jahre planen.",
+   "kette": [
+    {
+     "titel": "TSMC, Intel und Micron sind die Kunden",
+     "text": "Bauen sie neue Fabriken, bestellen sie bei ASML. Verschieben sie Pläne, spürt ASML das als eine der ersten Firmen.",
+     "ids": [
+      "a-tsmc",
+      "a-intel",
+      "a-micron",
+      "a-asml"
+     ]
+    },
+    {
+     "titel": "Ein US-Gesetz bedroht das Geschäft mit China",
+     "text": "Der Kongress hat strengere Regeln beschlossen. Damit könnte ASML dort auch ältere Maschinen kaum noch verkaufen und warten. China steht für rund 20 Prozent des Umsatzes.",
+     "ids": [
+      "a-asml"
+     ]
+    },
+    {
+     "titel": "Ohne ASML keine neuen KI-Chips",
+     "text": "Nvidia, AMD und Apple entwerfen Chips, TSMC baut sie, und zwar auf Maschinen von ASML. Liefert ASML langsamer, bremst das alle.",
+     "ids": [
+      "a-nvidia",
+      "a-amd",
+      "a-apple"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "NL Times, ASML am 27. Juli (Englisch)",
+     "url": "https://nltimes.nl/2026/07/28/asml-stocks-fall-reports-china-producing-advanced-chip-machines"
+    },
+    {
+     "name": "Börse Express, ASML am 21. Oktober",
+     "url": "https://www.boerse-express.com/news/articles/asml-holding-aktie-super-micro-schub-955215"
+    },
+    {
+     "name": "TIKR zu ASML und dem neuen US-Gesetz (Englisch)",
+     "url": "https://www.tikr.com/blog/asml-falls-3-2-as-the-match-act-clears-congress-take-profits-or-buy-more"
+    },
+    {
+     "name": "The Motley Fool zu ASML (Englisch)",
+     "url": "https://fool.com/investing/2026/11/08/why-asml-holdings-fell-in-october"
+    }
+   ]
+  },
+  "abnehmen": {
+   "von": [
+    "a-novo"
+   ],
+   "namen": [
+    "Novo Nordisk",
+    "Eli Lilly"
+   ],
+   "intro": "Novo Nordisk hat mit Wegovy und Ozempic den großen Boom der Abnehmspritzen begonnen. Der US-Konkurrent Eli Lilly hat inzwischen überholt. Selten hängen zwei Firmen so direkt zusammen.",
+   "ereignisse": [
+    {
+     "datum": "2026-02-04",
+     "titel": "Ein Markt, zwei völlig verschiedene Aussichten",
+     "werte": [
+      -5,
+      10
+     ],
+     "satz": "Novo hatte am Tag davor vor sinkenden Verkäufen gewarnt, weil die Preise in den USA fallen. Lilly rechnete für 2026 mit viel mehr Umsatz. Das sind Werte aus dem laufenden Handel."
+    },
+    {
+     "datum": "2026-11-04",
+     "titel": "Die Pille bringt Novo zurück",
+     "werte": [
+      6.3
+     ],
+     "satz": "Novo hob den Ausblick an. Von den neuen Patienten in den USA, die eine solche Pille nehmen, wählten zuletzt rund 80 Prozent die von Novo. Der Wert ist vom Vormittag in New York.",
+     "namen": [
+      "Novo Nordisk"
+     ]
+    }
+   ],
+   "merke": "Bei Medikamenten zählen Menge und Preis. Es kann sein, dass viel mehr Menschen ein Mittel nehmen und der Umsatz trotzdem kaum steigt.",
+   "kette": [
+    {
+     "titel": "Sinkende Preise treffen beide",
+     "text": "Novo senkt ab Januar die Listenpreise in den USA, bei Wegovy um rund die Hälfte und bei Ozempic um 35 Prozent. Das setzt auch die Konkurrenz unter Druck.",
+     "ids": [
+      "a-novo"
+     ]
+    },
+    {
+     "titel": "Pille gegen Spritze",
+     "text": "Die Pille Wegovy brachte im dritten Quartal 5,4 Milliarden Kronen. Eli Lilly verkaufte von der eigenen Pille Foundayo bisher viel weniger. Bei Spritzen ist Lilly dagegen sehr stark.",
+     "ids": [
+      "a-novo"
+     ]
+    },
+    {
+     "titel": "Weniger Hunger, weniger Snacks?",
+     "text": "Manche fragen sich, ob Firmen wie Pepsi oder McDonald’s das spüren, wenn viele weniger essen. Wie groß die Wirkung ist, ist offen.",
+     "ids": [
+      "a-pepsi",
+      "a-mcdonalds"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Irish Times, Novo Nordisk und Eli Lilly am 4. Februar (Englisch)",
+     "url": "https://www.irishtimes.com/business/2026/02/04/novo-nordisk-shares-tumble-on-forecast-for-steep-drop-in-sales-this-year/"
+    },
+    {
+     "name": "24/7 Wall St. zu Novo Nordisk, 4. November (Englisch)",
+     "url": "https://247wallst.com/investing/2026/11/04/novo-nordisk-stock-jumps-6-as-wegovy-hits-a-stunning-80-milestone/"
+    },
+    {
+     "name": "StockAnalysis zu Novo Nordisk (Englisch)",
+     "url": "https://stockanalysis.com/news/novo-nordisk-q3-2026-profit-beats-raises-outlook/"
+    }
+   ]
   }
  },
  "vergleiche": {
@@ -1249,6 +1916,222 @@
     {
      "name": "AktienCheck, KGV-Vergleich vom 25. Dezember",
      "url": "https://aktiencheck.de/artikel/us-tech-vs-dax-aktien-kgv-vergleich-2027"
+    }
+   ]
+  },
+  "streaming": {
+   "stand": "Quartal bis Ende September 2026, bei Disney bis 3. Oktober. KGV mit dem erwarteten Gewinn, Stand 10. Dezember 2026.",
+   "zeilen": [
+    {
+     "id": "a-disney",
+     "name": "Disney",
+     "umsatz": 25.9,
+     "plus": 16,
+     "bleibt": 19,
+     "kgv": 18
+    },
+    {
+     "id": "a-netflix",
+     "name": "Netflix",
+     "umsatz": 12.9,
+     "plus": 12,
+     "bleibt": 35,
+     "kgv": 17
+    }
+   ],
+   "lesen": [
+    [
+     "Bleibt übrig",
+     "So viel bleibt von 100 Dollar Umsatz nach den laufenden Kosten. Bei Netflix ist es fast doppelt so viel wie bei Disney. Parks und Schiffe kosten viel Geld, eine Serie kann dagegen Millionen Menschen zugleich erreichen."
+    ],
+    [
+     "Plus im Jahr",
+     "Bei Disney half ein Kalendereffekt: Das Quartal hatte eine Woche mehr. Sie brachte rund 1,6 Milliarden Dollar."
+    ],
+    [
+     "KGV",
+     "Der Kurs geteilt durch den erwarteten Gewinn. Mitte 2025 lag Netflix noch bei 50, jetzt bei 17. Der Markt zahlt also viel weniger für dasselbe Wachstum."
+    ]
+   ],
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1744489&type=10-Q"
+    },
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1065280&type=10-Q"
+    },
+    {
+     "name": "TIKR, Vergleich von Netflix und Disney (Englisch)",
+     "url": "https://www.tikr.com/blog/netflix-vs-disney-market-cap-gap-valuation"
+    },
+    {
+     "name": "TIKR zu Disney (Englisch)",
+     "url": "https://www.tikr.com/blog/disney-is-up-16-in-2026-while-netflix-fell-35-6-now-only-18-billion-separates-them"
+    }
+   ]
+  },
+  "cola": {
+   "stand": "Quartal bis Anfang September (Pepsi) und Anfang Oktober 2026 (Coca-Cola). KGV mit dem für 2026 erwarteten Gewinn, Stand Anfang Dezember 2026.",
+   "zeilen": [
+    {
+     "id": "a-pepsi",
+     "name": "Pepsi",
+     "umsatz": 25.3,
+     "plus": 6,
+     "bleibt": 17,
+     "kgv": 17
+    },
+    {
+     "id": "a-cocacola",
+     "name": "Coca-Cola",
+     "umsatz": 13.4,
+     "plus": 7,
+     "bleibt": 33,
+     "kgv": 28
+    }
+   ],
+   "lesen": [
+    [
+     "Bleibt übrig",
+     "So viel bleibt von 100 Dollar Umsatz nach den laufenden Kosten. Coca-Cola behält etwa doppelt so viel, weil das Abfüllen oft andere übernehmen. Pepsi macht dafür mehr Umsatz."
+    ],
+    [
+     "KGV",
+     "Der Kurs geteilt durch den erwarteten Gewinn. Coca-Cola ist deutlich teurer. Der Markt traut Coca-Cola gerade mehr zu, bei Pepsi sind die Hoffnungen kleiner."
+    ]
+   ],
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=21344&type=10-Q"
+    },
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=77476&type=10-Q"
+    },
+    {
+     "name": "Webull, Coca-Cola und Pepsi im Vergleich, Anfang Dezember (Englisch)",
+     "url": "https://www.webull.com/news/16038099746841600"
+    }
+   ]
+  },
+  "alltag": {
+   "stand": "Quartal bis Ende September 2026 (McDonald’s), Ende Oktober (Walmart) und Ende November (Nike).",
+   "zeilen": [
+    {
+     "id": "a-walmart",
+     "name": "Walmart",
+     "umsatz": 188.8,
+     "plus": 5,
+     "bleibt": 4,
+     "kgv": null
+    },
+    {
+     "id": "a-nike",
+     "name": "Nike",
+     "umsatz": 11.0,
+     "plus": -11,
+     "bleibt": 5,
+     "kgv": null
+    },
+    {
+     "id": "a-mcdonalds",
+     "name": "McDonald’s",
+     "umsatz": 7.2,
+     "plus": 1,
+     "bleibt": 50,
+     "kgv": null
+    }
+   ],
+   "lesen": [
+    [
+     "Bleibt übrig",
+     "So viel bleibt von 100 Dollar Umsatz. Walmart verdient an jedem Teil nur wenig und lebt von der Menge. McDonald’s bekommt vor allem Miete und Gebühren von den Betreibern der Restaurants, deshalb bleibt so viel hängen. Bei Nike sind Steuern und Zinsen schon abgezogen."
+    ],
+    [
+     "Plus im Jahr",
+     "Umsatz im Vergleich zum selben Quartal ein Jahr davor. Nike ist hier die einzige Firma, die schrumpft."
+    ]
+   ],
+   "quellen": [
+    {
+     "name": "StockAnalysis, Quartalszahlen von Walmart (Englisch)",
+     "url": "https://stockanalysis.com/stocks/wmt/financials/?p=quarterly"
+    },
+    {
+     "name": "The Motley Fool zu Nike, 18. Dezember (Englisch)",
+     "url": "https://www.fool.com/investing/2026/12/18/why-nike-stock-is-sinking-today/"
+    },
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=63908&type=10-Q"
+    }
+   ]
+  },
+  "bezahlen": {
+   "stand": "Quartal bis Ende September 2026.",
+   "zeilen": [
+    {
+     "id": "a-jpmorgan",
+     "name": "JPMorgan",
+     "umsatz": 50.2,
+     "plus": 8,
+     "bleibt": 31,
+     "kgv": null
+    },
+    {
+     "id": "a-visa",
+     "name": "Visa",
+     "umsatz": 12.1,
+     "plus": 13,
+     "bleibt": 60,
+     "kgv": null
+    },
+    {
+     "id": "a-mastercard",
+     "name": "Mastercard",
+     "umsatz": 9.8,
+     "plus": 14,
+     "bleibt": 60,
+     "kgv": null
+    },
+    {
+     "id": "a-paypal",
+     "name": "PayPal",
+     "umsatz": 8.6,
+     "plus": 2,
+     "bleibt": 16,
+     "kgv": null
+    }
+   ],
+   "lesen": [
+    [
+     "Bleibt übrig",
+     "So viel bleibt von 100 Dollar Umsatz. Visa und Mastercard betreiben vor allem ein Netz, das kaum mehr kostet, wenn mehr bezahlt wird. PayPal muss von seinen Einnahmen viel weitergeben. Bei JPMorgan sind Steuern schon abgezogen."
+    ],
+    [
+     "Plus im Jahr",
+     "Visa und Mastercard wachsen fast gleich schnell. PayPal wächst kaum noch, obwohl die Leute darüber mehr bezahlen."
+    ]
+   ],
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1403161&type=10-Q"
+    },
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1141391&type=10-Q"
+    },
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1633917&type=10-Q"
+    },
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=19617&type=10-Q"
     }
    ]
   }
@@ -5472,6 +6355,3020 @@
     {
      "name": "AktienCheck, KGV-Vergleich vom 25. Dezember",
      "url": "https://aktiencheck.de/artikel/us-tech-vs-dax-aktien-kgv-vergleich-2027"
+    }
+   ]
+  },
+  "a-palantir": {
+   "paar": "palantir",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        1.18
+       ],
+       [
+        "Dez 25",
+        1.41
+       ],
+       [
+        "Mär 26",
+        1.63
+       ],
+       [
+        "Jun 26",
+        1.94
+       ],
+       [
+        "Sep 26",
+        2.31
+       ],
+       [
+        "Dez 26",
+        2.65,
+        "firma"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt waren es 96 Prozent mehr als ein Jahr davor. Firmen in den USA zahlten 984 Millionen Dollar und damit zum ersten Mal mehr als die US-Behörden mit 953 Millionen."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        0.48
+       ],
+       [
+        "Dez 25",
+        0.61
+       ],
+       [
+        "Mär 26",
+        0.87
+       ],
+       [
+        "Jun 26",
+        1.06
+       ],
+       [
+        "Sep 26",
+        1.13
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Der Gewinn hat sich in einem Jahr mehr als verdoppelt. Neue Kunden kosten Palantir nur wenig extra, deshalb bleibt viel hängen."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (operative Marge)",
+      "werte": [
+       [
+        "Sep 25",
+        33
+       ],
+       [
+        "Dez 25",
+        41
+       ],
+       [
+        "Mär 26",
+        46
+       ],
+       [
+        "Jun 26",
+        47
+       ],
+       [
+        "Sep 26",
+        47
+       ]
+      ],
+      "satz": "So viel bleibt vom Umsatz nach den laufenden Kosten. Ein Jahr davor waren es 33 Prozent. Bei vielen anderen Softwarefirmen ist es deutlich weniger."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2024",
+        2.9
+       ],
+       [
+        "2025",
+        4.5
+       ],
+       [
+        "2026",
+        8.5,
+        "firma"
+       ],
+       [
+        "2027",
+        12.4,
+        "markt"
+       ]
+      ],
+      "satz": "Der Umsatz für 2026 ist das Ziel der Firma. Es wurde im November von rund 8,15 auf 8,53 Milliarden erhöht. Das Jahr 2027 ist eine Schätzung des Marktes von Ende Oktober, also noch von davor."
+     }
+    ]
+   },
+   "ausblick": {
+    "zuletzt": {
+     "erwartet": 2.17,
+     "gemeldet": 2.31
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "rund 2,65",
+     "firmaHinweis": "mehr, als der Markt vorher erwartet hatte",
+     "markt": "2,46",
+     "marktHinweis": "Stand Ende Oktober, vor der neuen Prognose"
+    },
+    "satz": "Palantir hat mehr angekündigt, als der Markt vorher erwartet hatte. Damit liegt die Latte jetzt höher. Schon kleine Zweifel können bei diesem Kurs viel ausmachen.",
+    "fragen": [
+     [
+      "Wächst das Geschäft mit US-Firmen weiter so schnell?",
+      "Zuletzt waren es 148 Prozent mehr als ein Jahr davor."
+     ],
+     [
+      "Kommen genug neue Verträge?",
+      "Im dritten Quartal waren es 2,9 Milliarden Dollar. Im Quartal davor waren es 3,4."
+     ],
+     [
+      "Was sagt die Firma zu 2027?",
+      "Der Markt rechnet mit rund 56 Prozent mehr Umsatz."
+     ]
+    ],
+    "andere": "Zahlt sich KI bei den Kunden von Palantir aus, macht das auch anderen Softwarefirmen Hoffnung. Es kann für sie aber auch heißen, dass ein starker Konkurrent wächst."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Wachstum und Gewinn zugleich",
+      "Der Umsatz verdoppelt sich fast in einem Jahr, und von 100 Dollar bleiben 47 übrig. Das schaffen nur sehr wenige Firmen."
+     ],
+     [
+      "Viel Geld, kaum Schulden",
+      "Palantir hat 10,6 Milliarden Dollar in der Kasse und nur sehr kleine Schulden."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Sehr viel ist schon eingerechnet",
+      "Der Kurs lag Mitte Dezember beim 73-Fachen des Gewinns, den der Markt für 2027 erwartet. Dafür muss das Wachstum lange anhalten."
+     ],
+     [
+      "Neue Verträge wachsen langsamer",
+      "Im dritten Quartal lag ihr Wert nur etwas höher als ein Jahr davor. Manche sehen darin ein frühes Warnzeichen."
+     ]
+    ],
+    "privat": "Palantir ist bei privaten Anlegern sehr beliebt. Die Aktie stieg allein in der Woche bis zum 18. Dezember um 13,6 Prozent. Für das ganze Jahr waren es bis dahin 14,9 Prozent, mit großen Schwankungen dazwischen.",
+    "privatHinweis": "Kurse sagen nur, was war, nicht was kommt."
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1321655&type=10-Q"
+    },
+    {
+     "name": "investingLive zu Palantir (Englisch)",
+     "url": "https://investinglive.com/stocks/palantir-beats-q3-estimates-lifts-2026-revenue-outlook-to-around-8-5-billion/"
+    },
+    {
+     "name": "The Motley Fool zu Palantir, 3. November (Englisch)",
+     "url": "https://www.fool.com/investing/2026/11/03/why-palantir-technologies-stock-crashed-today/"
+    },
+    {
+     "name": "24/7 Wall St. zu Palantir, 21. Dezember (Englisch)",
+     "url": "https://247wallst.com/investing/2026/12/21/palantir-stock-is-about-3-a-share-from-500-billion-time-to-take-profits/"
+    },
+    {
+     "name": "Trefis, Bewertung von Palantir (Englisch)",
+     "url": "https://www.trefis.com/articles/637161/is-palantir-stock-overvalued/2026-12-21"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/PLTR/analysis"
+    }
+   ]
+  },
+  "a-netflix": {
+   "paar": "streaming",
+   "vergleich": "streaming",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        11.5
+       ],
+       [
+        "Dez 25",
+        12.1
+       ],
+       [
+        "Mär 26",
+        12.2
+       ],
+       [
+        "Jun 26",
+        12.6
+       ],
+       [
+        "Sep 26",
+        12.9
+       ],
+       [
+        "Dez 26",
+        13.4,
+        "firma"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was über Abos und Werbung hereinkam. Zuletzt waren es 12 Prozent mehr als ein Jahr davor. Das Wachstum wurde 2026 in jedem Quartal etwas langsamer."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        2.5
+       ],
+       [
+        "Dez 25",
+        2.4
+       ],
+       [
+        "Mär 26",
+        5.3
+       ],
+       [
+        "Jun 26",
+        3.4
+       ],
+       [
+        "Sep 26",
+        3.7
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt waren es 44 Prozent mehr als ein Jahr davor. Der Wert vom März 2026 war ungewöhnlich hoch und passt nicht zum normalen Verlauf."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (operative Marge)",
+      "werte": [
+       [
+        "Sep 25",
+        28
+       ],
+       [
+        "Dez 25",
+        25
+       ],
+       [
+        "Mär 26",
+        32
+       ],
+       [
+        "Jun 26",
+        33
+       ],
+       [
+        "Sep 26",
+        35
+       ]
+      ],
+      "satz": "So viel bleibt vom Umsatz nach den laufenden Kosten. Zuletzt waren es 35 Prozent, ein Jahr davor 28. Ein Teil davon liegt daran, dass manche Kosten erst später kommen."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2024",
+        39.0
+       ],
+       [
+        "2025",
+        45.2
+       ],
+       [
+        "2026",
+        51.1,
+        "firma"
+       ],
+       [
+        "2027",
+        56.6,
+        "markt"
+       ]
+      ],
+      "satz": "Das Jahr 2026 ist das Ziel der Firma. Es entspricht 13 Prozent Wachstum. Das Jahr 2027 ist eine Schätzung des Marktes von Anfang November."
+     }
+    ]
+   },
+   "ausblick": {
+    "zuletzt": {
+     "erwartet": 12.9,
+     "gemeldet": 12.9
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "13,4",
+     "firmaHinweis": "eigene Prognose vom Oktober",
+     "markt": "13,4",
+     "marktHinweis": "Stand 9. November"
+    },
+    "satz": "Netflix hat selbst eine etwas niedrigere Zahl genannt, als der Markt gehofft hatte. Im Januar gibt es die Zahlen und den ersten Ausblick auf 2027. Auf ihn warten viele besonders.",
+    "fragen": [
+     [
+      "Wie viel bringt die Werbung?",
+      "Netflix erwartet 2026 rund 2,7 Milliarden Dollar. Vorher waren es rund 3 Milliarden."
+     ],
+     [
+      "Wird das Wachstum wieder schneller?",
+      "Es sank 2026 von Quartal zu Quartal bis auf 12 Prozent."
+     ],
+     [
+      "Was ändert der neue Programmchef?",
+      "Peter Rice kommt von außen und soll wieder mehr Hits in den USA bringen."
+     ]
+    ],
+    "andere": "Schwache Zahlen von Netflix ziehen Disney nicht immer mit. Erhöht Netflix die Preise, haben es andere Dienste aber leichter, das auch zu tun."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Es bleibt viel übrig",
+      "Von 100 Dollar Umsatz blieben zuletzt 35 übrig. Bei Disney waren es 19."
+     ],
+     [
+      "Die Erwartungen sind niedriger",
+      "Mitte 2025 kostete die Aktie noch das 50-Fache des erwarteten Gewinns, zuletzt das 17-Fache. Wer zuversichtlich ist, sieht darin Raum für gute Überraschungen."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Das Wachstum lässt nach",
+      "Umsatz und geschaute Zeit wachsen langsamer. Manche fragen sich, ob der Markt langsam satt ist."
+     ],
+     [
+      "Unruhe im Haus",
+      "Rund 1.000 Stellen fielen weg, und die Leitung des Programms wurde ausgetauscht. Wie gut das klappt, sieht man erst später."
+     ]
+    ],
+    "privat": "Der Kurs ist 2026 bis Mitte Dezember um rund 36 Prozent gefallen. Am Tag nach den Zahlen wurden fast dreimal so viele Aktien gehandelt wie sonst. Viele haben also schnell verkauft, und andere haben genau dann gekauft.",
+    "privatHinweis": "Wer gekauft und wer verkauft hat, verrät der Handel nicht."
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1065280&type=10-Q"
+    },
+    {
+     "name": "Señal News zu Netflix (Englisch)",
+     "url": "https://senalnews.com/en/data/netflix-shares-drop-6-as-growth-slows-and-content-shake-up-deepens"
+    },
+    {
+     "name": "Gotrade, Kurs von Netflix am 21. Oktober (Englisch)",
+     "url": "https://www.heygotrade.com/en/news/netflix-nflx-stock-news-october-22-2026/"
+    },
+    {
+     "name": "TIKR, Vergleich von Netflix und Disney (Englisch)",
+     "url": "https://www.tikr.com/blog/netflix-vs-disney-market-cap-gap-valuation"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/NFLX/analysis"
+    }
+   ]
+  },
+  "a-disney": {
+   "paar": "streaming",
+   "vergleich": "streaming",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        22.5
+       ],
+       [
+        "Dez 25",
+        26.0
+       ],
+       [
+        "Mär 26",
+        25.2
+       ],
+       [
+        "Jun 26",
+        25.2
+       ],
+       [
+        "Sep 26",
+        25.9
+       ],
+       [
+        "Dez 26",
+        27.6,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt waren es 16 Prozent mehr als ein Jahr davor. Das Quartal hatte aber eine Woche mehr. Streaming brachte 6,1 Milliarden, die Parks und Schiffe 10,1."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        1.3
+       ],
+       [
+        "Dez 25",
+        2.4
+       ],
+       [
+        "Mär 26",
+        2.2
+       ],
+       [
+        "Jun 26",
+        2.6
+       ],
+       [
+        "Sep 26",
+        2.6
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt war es fast doppelt so viel wie ein Jahr davor. Damals war der Gewinn ungewöhnlich niedrig."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (operative Marge)",
+      "werte": [
+       [
+        "Sep 25",
+        15
+       ],
+       [
+        "Dez 25",
+        18
+       ],
+       [
+        "Mär 26",
+        18
+       ],
+       [
+        "Jun 26",
+        22
+       ],
+       [
+        "Sep 26",
+        19
+       ]
+      ],
+      "satz": "So viel bleibt vom Umsatz, wenn man die Ergebnisse der drei Bereiche zusammenzählt. Zuletzt waren es 19 Prozent, ein Jahr davor 15."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2025",
+        94.4
+       ],
+       [
+        "2026",
+        102.3
+       ],
+       [
+        "2027",
+        106.1,
+        "markt"
+       ]
+      ],
+      "satz": "Das Geschäftsjahr von Disney endet Anfang Oktober. 2026 brachte zum ersten Mal mehr als 100 Milliarden Dollar. Das Jahr 2027 ist eine Schätzung des Marktes von Mitte Oktober."
+     }
+    ]
+   },
+   "ausblick": {
+    "zuletzt": {
+     "erwartet": 25.2,
+     "gemeldet": 25.9
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "markt": "27,6",
+     "marktHinweis": "Stand Mitte Oktober"
+    },
+    "satz": "Der Markt rechnet mit rund 6 Prozent mehr Umsatz. Die Zahlen kommen Anfang Februar. Dann zeigt sich, ob das Wachstum auch ohne die zusätzliche Woche hält.",
+    "fragen": [
+     [
+      "Wie gut läuft „Avengers: Doomsday“?",
+      "Der Film kam im Dezember ins Kino. Ein Hit hilft Disney auch bei Streaming, Spielzeug und Parks."
+     ],
+     [
+      "Wächst der Gewinn aus Streaming weiter?",
+      "Zuletzt waren es 824 Millionen Dollar in einem Quartal, doppelt so viel wie ein Jahr davor."
+     ],
+     [
+      "Kommen weiter viele Gäste?",
+      "Zuletzt waren es weltweit 11 Prozent mehr. Ein Teil davon kam durch die zusätzliche Woche."
+     ]
+    ],
+    "andere": "Starke Zahlen bei Disney zeigen, dass die Leute Geld für Freizeit ausgeben. Verdient Disney mehr mit Streaming, wird es für Netflix ein stärkerer Gegner."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Mehrere Standbeine",
+      "Läuft ein Film schlecht, helfen die Parks. Diese Mischung hat Netflix nicht."
+     ],
+     [
+      "Sparen geplant",
+      "Disney will 3 Milliarden Dollar an Kosten sparen und rechnet für 2027 mit deutlich mehr Gewinn je Aktie."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Die Aktie ist schon gestiegen",
+      "2026 waren es bis Mitte Dezember rund 16 Prozent. Der größte Teil kam nach den letzten Zahlen."
+     ],
+     [
+      "Freizeit hängt an der Wirtschaft",
+      "Geht es vielen Familien schlechter, fallen teure Ausflüge oft zuerst weg."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1744489&type=10-Q"
+    },
+    {
+     "name": "Advanced Television zu Disney (Englisch)",
+     "url": "https://www.advanced-television.com/2026/11/17/disney-beats-q4-estimates-with-strong-streaming-growth/"
+    },
+    {
+     "name": "TIKR zu Disney (Englisch)",
+     "url": "https://www.tikr.com/blog/disney-is-up-16-in-2026-while-netflix-fell-35-6-now-only-18-billion-separates-them"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/DIS/analysis"
+    }
+   ]
+  },
+  "a-cocacola": {
+   "paar": "cola",
+   "vergleich": "cola",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        12.5
+       ],
+       [
+        "Dez 25",
+        11.8
+       ],
+       [
+        "Mär 26",
+        12.5
+       ],
+       [
+        "Jun 26",
+        13.4
+       ],
+       [
+        "Sep 26",
+        13.4
+       ],
+       [
+        "Dez 26",
+        11.1,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt waren es 7 Prozent mehr als ein Jahr davor. Auch die Menge wuchs um 5 Prozent, vor allem in Indien, China, Mexiko und Brasilien. In Nordamerika blieb sie gleich."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        3.7
+       ],
+       [
+        "Dez 25",
+        2.3
+       ],
+       [
+        "Mär 26",
+        3.9
+       ],
+       [
+        "Jun 26",
+        4.4
+       ],
+       [
+        "Sep 26",
+        4.0
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt waren es rund 8 Prozent mehr als ein Jahr davor. Im letzten Quartal des Jahres ist der Gewinn meist am kleinsten."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (operative Marge)",
+      "werte": [
+       [
+        "Sep 25",
+        32
+       ],
+       [
+        "Dez 25",
+        16
+       ],
+       [
+        "Mär 26",
+        35
+       ],
+       [
+        "Jun 26",
+        35
+       ],
+       [
+        "Sep 26",
+        33
+       ]
+      ],
+      "satz": "So viel bleibt vom Umsatz nach den laufenden Kosten. Der niedrige Wert Ende 2025 fällt aus der Reihe. Sonst ist es meist rund ein Drittel, und das ist für ein Getränk sehr viel."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2024",
+        47.1
+       ],
+       [
+        "2025",
+        47.9
+       ],
+       [
+        "2026",
+        49.8,
+        "markt"
+       ],
+       [
+        "2027",
+        49.8,
+        "markt"
+       ]
+      ],
+      "satz": "Coca-Cola wächst langsam, aber recht gleichmäßig. Die gestreiften Jahre sind Schätzungen des Marktes von Ende Oktober."
+     }
+    ]
+   },
+   "ausblick": {
+    "zuletzt": {
+     "erwartet": 12.9,
+     "gemeldet": 13.4
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "markt": "11,1",
+     "marktHinweis": "Stand Ende Oktober"
+    },
+    "satz": "Der Markt rechnet mit etwas weniger Umsatz als vor einem Jahr. Das klingt schlechter, als es ist: Umsatz fällt auch weg, wenn Coca-Cola eigene Abfüller verkauft. Wichtiger ist, ob die Menge weiter wächst.",
+    "fragen": [
+     [
+      "Wächst die verkaufte Menge weiter?",
+      "Zuletzt waren es 5 Prozent mehr, das ist für Coca-Cola viel."
+     ],
+     [
+      "Kommt Nordamerika zurück?",
+      "Dort wurde mehr Cola, aber weniger Wasser, Sportgetränke und Kaffee verkauft."
+     ],
+     [
+      "Was sagt die Firma zu 2027?",
+      "Für 2026 erwartet Coca-Cola mindestens 11 Prozent mehr Gewinn je Aktie."
+     ]
+    ],
+    "andere": "Starke Zahlen von Coca-Cola heißen nicht, dass es Pepsi auch gut geht. 2026 lief es oft umgekehrt. Beide zeigen aber, ob die Leute noch Markenware kaufen."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Die Leute kaufen mehr und nicht nur teurer",
+      "Cola ohne Zucker wuchs zuletzt um 16 Prozent."
+     ],
+     [
+      "Ziel erhöht",
+      "Im Oktober hat die Firma ihr Gewinnziel für 2026 angehoben."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Schon viel eingerechnet",
+      "Der Kurs lag Anfang Dezember beim 28-Fachen des erwarteten Gewinns. Für eine Firma mit langsamem Wachstum ist das viel."
+     ],
+     [
+      "Der starke Lauf hilft nicht ewig",
+      "Ein Teil des Wachstums kam 2026 durch Wechselkurse. Das kann sich drehen."
+     ]
+    ],
+    "privat": "Coca-Cola gilt bei vielen privaten Anlegern als ruhige Aktie mit Dividende. 2026 war sie alles andere als langweilig: Bis Anfang Dezember stieg der Kurs um rund 35 Prozent. Pepsi verlor in der gleichen Zeit leicht.",
+    "privatHinweis": "Ein starkes Jahr sagt nichts über das nächste."
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=21344&type=10-Q"
+    },
+    {
+     "name": "Stocktwits zu Coca-Cola und Pepsi (Englisch)",
+     "url": "https://stocktwits.com/news-articles/markets/equity/coca-cola-vs-pepsi-co-which-beverage-giant-offers-stronger-upside-after-q3-earnings/cZU9BCdRB6o"
+    },
+    {
+     "name": "Webull, Coca-Cola und Pepsi im Vergleich, Anfang Dezember (Englisch)",
+     "url": "https://www.webull.com/news/16038099746841600"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/KO/analysis"
+    }
+   ]
+  },
+  "a-pepsi": {
+   "paar": "cola",
+   "vergleich": "cola",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Jun 25",
+        22.7
+       ],
+       [
+        "Sep 25",
+        23.9
+       ],
+       [
+        "Mär 26",
+        19.4
+       ],
+       [
+        "Jun 26",
+        24.2
+       ],
+       [
+        "Sep 26",
+        25.3
+       ],
+       [
+        "Dez 26",
+        30.4,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt waren es 6 Prozent mehr als ein Jahr davor. Die Quartale sind bei Pepsi verschieden lang, deshalb schwanken die Balken. Das Quartal bis Dezember 2025 fehlt hier."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Jun 25",
+        1.3
+       ],
+       [
+        "Sep 25",
+        2.6
+       ],
+       [
+        "Mär 26",
+        2.3
+       ],
+       [
+        "Jun 26",
+        3.0
+       ],
+       [
+        "Sep 26",
+        3.0
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt waren es 17 Prozent mehr. Ein Teil davon waren einmalige Effekte. Ohne sie waren es je Aktie nur 2 Prozent mehr."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (operative Marge)",
+      "werte": [
+       [
+        "Jun 25",
+        8
+       ],
+       [
+        "Sep 25",
+        15
+       ],
+       [
+        "Mär 26",
+        17
+       ],
+       [
+        "Jun 26",
+        17
+       ],
+       [
+        "Sep 26",
+        17
+       ]
+      ],
+      "satz": "So viel bleibt vom Umsatz nach den laufenden Kosten. Pepsi will in Nordamerika weiter sparen und zugleich mehr für neue Produkte ausgeben."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2024",
+        91.9
+       ],
+       [
+        "2025",
+        93.9
+       ],
+       [
+        "2026",
+        99.3,
+        "markt"
+       ],
+       [
+        "2027",
+        101.8,
+        "markt"
+       ]
+      ],
+      "satz": "Die gestreiften Jahre sind Schätzungen des Marktes von Ende Oktober. Pepsi wächst langsam, denn Snacks und Getränke verkaufen sich fast immer, aber selten viel mehr."
+     }
+    ]
+   },
+   "ausblick": {
+    "zuletzt": {
+     "erwartet": 24.9,
+     "gemeldet": 25.3
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "+2,5 bis +3,5 %",
+     "firmaHinweis": "Gewinn je Aktie für 2026, vorher 5 bis 7 Prozent",
+     "markt": "30,4",
+     "marktHinweis": "Stand Ende Oktober"
+    },
+    "satz": "Das letzte Quartal ist bei Pepsi das längste und bringt am meisten Umsatz. Der Markt schaut vor allem darauf, ob der Gewinn das gesenkte Ziel erreicht.",
+    "fragen": [
+     [
+      "Läuft es in Nordamerika besser?",
+      "Dort drücken teurere Zutaten und sparsame Kunden auf den Gewinn."
+     ],
+     [
+      "Wächst die Menge weiter?",
+      "Zuletzt waren es 3 Prozent mehr Getränke und 1 Prozent mehr Snacks."
+     ],
+     [
+      "Wie viel wird gespart?",
+      "Pepsi hat weitere Einsparungen angekündigt. Mit dem Geld sollen neue Produkte bezahlt werden."
+     ]
+    ],
+    "andere": "Verkauft Pepsi weniger Snacks, liegt das oft an sparsamen Kunden. Das können auch Coca-Cola, Walmart und McDonald’s spüren."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Die Menge wächst wieder",
+      "Lange stieg der Umsatz nur durch höhere Preise. Zuletzt kauften die Leute auch wieder mehr."
+     ],
+     [
+      "Die Hoffnungen sind klein",
+      "Der Kurs lag Anfang Dezember beim 17-Fachen des erwarteten Gewinns, bei Coca-Cola beim 28-Fachen."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Das Gewinnziel wurde gesenkt",
+      "Je Aktie erwartet Pepsi 2026 nur noch 2,5 bis 3,5 Prozent mehr. Vorher waren es 5 bis 7 Prozent."
+     ],
+     [
+      "Nordamerika bleibt schwierig",
+      "Dort macht Pepsi das meiste Geschäft, und genau dort hakt es."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=77476&type=10-Q"
+    },
+    {
+     "name": "Pulse 2.0 zu Pepsi (Englisch)",
+     "url": "https://pulse2.com/pepsico-q3-revenue-rises-5-6-to-25-3-billion-as-company-updates-2026-outlook/"
+    },
+    {
+     "name": "Finviz, Pepsi gegen Coca-Cola (Englisch)",
+     "url": "https://finviz.com/news/400723/pepsico-vs-coca-cola-can-pep-stock-catch-up-to-ko-after-its-q3-earnings-beat"
+    },
+    {
+     "name": "Webull, Coca-Cola und Pepsi im Vergleich, Anfang Dezember (Englisch)",
+     "url": "https://www.webull.com/news/16038099746841600"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/PEP/analysis"
+    }
+   ]
+  },
+  "a-walmart": {
+   "paar": "alltag",
+   "vergleich": "alltag",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Okt 25",
+        179.5
+       ],
+       [
+        "Jan 26",
+        190.7
+       ],
+       [
+        "Apr 26",
+        177.8
+       ],
+       [
+        "Jul 26",
+        187.9
+       ],
+       [
+        "Okt 26",
+        188.8
+       ],
+       [
+        "Jan 27",
+        200.3,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt waren es 5 Prozent mehr als ein Jahr davor. Der Online-Handel in den USA wuchs um 23 Prozent, die Werbung weltweit um 25."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Okt 25",
+        6.1
+       ],
+       [
+        "Jan 26",
+        4.2
+       ],
+       [
+        "Apr 26",
+        5.3
+       ],
+       [
+        "Jul 26",
+        6.4
+       ],
+       [
+        "Okt 26",
+        4.9
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Walmart hält Anteile an anderen Firmen. Deren Kurse schwanken und verändern den Gewinn. Mit den Läden hat das nichts zu tun."
+     },
+     {
+      "name": "Laufendes Geschäft",
+      "einheit": "Milliarden Dollar je Quartal, vor Zinsen und Steuern",
+      "werte": [
+       [
+        "Okt 25",
+        6.7
+       ],
+       [
+        "Jan 26",
+        8.7
+       ],
+       [
+        "Apr 26",
+        7.5
+       ],
+       [
+        "Jul 26",
+        6.5
+       ],
+       [
+        "Okt 26",
+        7.7
+       ]
+      ],
+      "satz": "Diese Zahl zeigt besser, wie die Läden laufen. Zuletzt waren es rund 15 Prozent mehr als ein Jahr davor. Damals hatten Sonderkosten gedrückt."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2026",
+        713.2
+       ],
+       [
+        "2027",
+        752.9,
+        "markt"
+       ],
+       [
+        "2028",
+        785.6,
+        "markt"
+       ]
+      ],
+      "satz": "Das Geschäftsjahr von Walmart endet im Januar. Das Jahr 2027 läuft also gerade. Die gestreiften Jahre sind Schätzungen des Marktes von Ende Oktober."
+     }
+    ]
+   },
+   "ausblick": {
+    "zuletzt": {
+     "erwartet": 187.3,
+     "gemeldet": 188.8
+    },
+    "naechstes": {
+     "quartal": "bis Januar 2027",
+     "markt": "200,3",
+     "marktHinweis": "Stand Ende Oktober"
+    },
+    "satz": "In diesem Quartal liegt Weihnachten. Der Markt rechnet mit rund 5 Prozent mehr Umsatz. Im Februar sagt Walmart auch, was es für das nächste Jahr erwartet.",
+    "fragen": [
+     [
+      "Wächst der Umsatz in den alten Läden?",
+      "Zuletzt waren es in den USA 2,9 Prozent mehr. Billigere Medikamente haben das etwas gedrückt."
+     ],
+     [
+      "Wie schnell wächst die Werbung?",
+      "Marken zahlen dafür, bei Walmart weiter oben zu stehen. Davon bleibt viel mehr übrig als an der Kasse."
+     ],
+     [
+      "Wie hoch ist das Ziel für das nächste Jahr?",
+      "Der Markt rechnet mit rund 12 Prozent mehr Gewinn je Aktie."
+     ]
+    ],
+    "andere": "Walmart zeigt früh, wie es den Haushalten in den USA geht. Läuft es dort gut, weil alle sparen, ist das für McDonald’s oder Nike nicht unbedingt ein gutes Zeichen."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Neue Einnahmen neben der Kasse",
+      "Werbung und Mitgliedschaften wachsen schnell. Dort bleibt mehr übrig als beim Verkauf von Lebensmitteln."
+     ],
+     [
+      "Kunden kommen auch in schlechten Zeiten",
+      "Wer sparen muss, kauft öfter bei Walmart."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Der Kurs ist hoch",
+      "Er lag im November beim 43-Fachen des erwarteten Gewinns. Beim Konkurrenten Target war es das 17-Fache."
+     ],
+     [
+      "Gute Zahlen reichen kaum noch",
+      "Walmart hob das Ziel an, und die Aktie fiel trotzdem. Der Markt hatte das schon erwartet."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "StockAnalysis, Quartalszahlen von Walmart (Englisch)",
+     "url": "https://stockanalysis.com/stocks/wmt/financials/?p=quarterly"
+    },
+    {
+     "name": "Supermarket News zu Walmart (Englisch)",
+     "url": "https://www.supermarketnews.com/finance/walmart-raises-full-year-outlook-after-strong-third-quarter-sales-ecommerce-growth"
+    },
+    {
+     "name": "TIKR zu Walmart (Englisch)",
+     "url": "https://www.tikr.com/blog/walmart-raised-its-outlook-again-at-46x-earnings-the-stock-fell-anyway"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/WMT/analysis"
+    }
+   ]
+  },
+  "a-mcdonalds": {
+   "paar": "alltag",
+   "vergleich": "alltag",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        7.1
+       ],
+       [
+        "Dez 25",
+        7.0
+       ],
+       [
+        "Mär 26",
+        6.5
+       ],
+       [
+        "Jun 26",
+        7.1
+       ],
+       [
+        "Sep 26",
+        7.2
+       ],
+       [
+        "Dez 26",
+        7.3,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz ist hier vor allem das, was die Betreiber der Restaurants an Miete und Gebühren zahlen. Zuletzt war es nur 1 Prozent mehr als ein Jahr davor. Der Markt hatte etwas mehr erwartet."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        2.3
+       ],
+       [
+        "Dez 25",
+        2.2
+       ],
+       [
+        "Mär 26",
+        2.0
+       ],
+       [
+        "Jun 26",
+        2.4
+       ],
+       [
+        "Sep 26",
+        2.5
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Der Gewinn wuchs zuletzt um 9 Prozent und damit viel schneller als der Umsatz."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (operative Marge)",
+      "werte": [
+       [
+        "Sep 25",
+        47
+       ],
+       [
+        "Dez 25",
+        45
+       ],
+       [
+        "Mär 26",
+        45
+       ],
+       [
+        "Jun 26",
+        47
+       ],
+       [
+        "Sep 26",
+        50
+       ]
+      ],
+      "satz": "So viel bleibt vom Umsatz nach den laufenden Kosten, rund die Hälfte. Das geht, weil die meisten Restaurants anderen gehören. Sie zahlen Personal und Zutaten selbst."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2024",
+        25.9
+       ],
+       [
+        "2025",
+        26.9
+       ],
+       [
+        "2026",
+        28.2,
+        "markt"
+       ],
+       [
+        "2027",
+        29.0,
+        "markt"
+       ]
+      ],
+      "satz": "Die gestreiften Jahre sind Schätzungen des Marktes von Mitte Oktober, also noch vor den letzten Zahlen."
+     }
+    ]
+   },
+   "ausblick": {
+    "stellen": 2,
+    "zuletzt": {
+     "erwartet": 7.28,
+     "gemeldet": 7.16
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "markt": "7,25",
+     "marktHinweis": "Stand Mitte Oktober"
+    },
+    "satz": "Der Markt rechnet mit rund 3 Prozent mehr Umsatz. Noch genauer schauen viele auf die USA: Dort waren die Verkäufe je Restaurant zuletzt leicht gefallen.",
+    "fragen": [
+     [
+      "Kommen in den USA wieder mehr Gäste?",
+      "Die Verkäufe je Restaurant sanken dort zuletzt um 0,2 Prozent. Es war das erste Minus seit Anfang 2025."
+     ],
+     [
+      "Wirken die günstigen Menüs?",
+      "McDonald’s sagt selbst, dass die letzten Angebote nicht gut ankamen."
+     ],
+     [
+      "Was ändert die neue Chefin in den USA?",
+      "Skye Anderson wurde im August ernannt."
+     ]
+    ],
+    "andere": "Bleiben Gäste mit wenig Geld bei McDonald’s weg, ist das ein Zeichen für den ganzen Konsum. Walmart kann davon sogar etwas haben, weil mehr zu Hause gekocht wird."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Außerhalb der USA läuft es",
+      "Weltweit stiegen die Verkäufe je Restaurant um 1,5 Prozent, gut lief es in Deutschland, Australien und Japan."
+     ],
+     [
+      "Ein bequemes Modell",
+      "Miete und Gebühren kommen auch dann herein, wenn Fleisch teurer wird."
+     ]
+    ],
+    "dagegen": [
+     [
+      "In den USA fehlen Gäste",
+      "Die Firma nennt zu viele Aktionen auf einmal und schwächere Angebote als Gründe."
+     ],
+     [
+      "Die Betreiber spüren den Druck",
+      "Billige Menüs locken Gäste an, aber den Betreibern bleibt dann weniger. Lange geht das nicht ohne Streit."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=63908&type=10-Q"
+    },
+    {
+     "name": "NRN zu McDonald’s (Englisch)",
+     "url": "https://www.nrn.com/quick-service/mcdonald-s-u-s-same-store-sales-decline-on-weak-traffic"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/MCD/analysis"
+    }
+   ]
+  },
+  "a-nike": {
+   "paar": "alltag",
+   "vergleich": "alltag",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Nov 25",
+        12.4
+       ],
+       [
+        "Feb 26",
+        11.3
+       ],
+       [
+        "Mai 26",
+        11.0
+       ],
+       [
+        "Aug 26",
+        11.2
+       ],
+       [
+        "Nov 26",
+        11.0
+       ],
+       [
+        "Feb 27",
+        10.3,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt waren es 11 Prozent weniger als ein Jahr davor. In China sank er um 29 Prozent, in Nordamerika um 8."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Nov 25",
+        0.8
+       ],
+       [
+        "Feb 26",
+        0.5
+       ],
+       [
+        "Mai 26",
+        1.1
+       ],
+       [
+        "Aug 26",
+        0.7
+       ],
+       [
+        "Nov 26",
+        0.5
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt waren es 31 Prozent weniger als ein Jahr davor. Gründe sind weniger Verkäufe, Zölle und Verspätungen bei Lieferungen."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (Bruttomarge)",
+      "werte": [
+       [
+        "Nov 25",
+        41
+       ],
+       [
+        "Feb 26",
+        40
+       ],
+       [
+        "Mai 26",
+        49
+       ],
+       [
+        "Aug 26",
+        43
+       ],
+       [
+        "Nov 26",
+        41
+       ]
+      ],
+      "satz": "Die Bruttomarge zeigt, was nach den Kosten der Herstellung übrig bleibt. Muss Nike viel mit Rabatt verkaufen, sinkt sie. Der Wert vom Mai fällt aus der Reihe."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2025",
+        46.3
+       ],
+       [
+        "2026",
+        46.4
+       ],
+       [
+        "2027",
+        42.8,
+        "markt"
+       ],
+       [
+        "2028",
+        43.4,
+        "markt"
+       ]
+      ],
+      "satz": "Das Geschäftsjahr von Nike endet im Mai. Die gestreiften Jahre sind Schätzungen des Marktes vom Oktober. 2024 waren es noch 51,4 Milliarden."
+     }
+    ]
+   },
+   "ausblick": {
+    "zuletzt": {
+     "erwartet": 11.1,
+     "gemeldet": 11.0
+    },
+    "naechstes": {
+     "quartal": "bis Februar 2027",
+     "firma": "hohes einstelliges Minus",
+     "firmaHinweis": "Umsatz im ganzen Geschäftsjahr bis Mai 2027",
+     "markt": "10,3",
+     "marktHinweis": "Stand Oktober"
+    },
+    "satz": "Der Markt rechnet weiter mit einem Minus. Nike selbst erwartet für das ganze Geschäftsjahr einen Rückgang im hohen einstelligen Bereich. Erst im Geschäftsjahr 2029 will die Firma wieder wachsen.",
+    "fragen": [
+     [
+      "Wird es in China noch schlechter?",
+      "Der Umsatz sank dort zum zehnten Mal in Folge, so stark wie noch nie."
+     ],
+     [
+      "Was passiert in Nordamerika?",
+      "Es ist der größte Markt. Dort verkaufte Nike zuletzt 8 Prozent weniger."
+     ],
+     [
+      "Bleibt der Gewinn im Plan?",
+      "Nike rechnet mit 1,15 bis 1,35 Dollar je Aktie für das Geschäftsjahr."
+     ]
+    ],
+    "andere": "Ein schwaches Nike kann adidas und Puma helfen, weil in den Läden Platz frei wird. Es kann aber auch zeigen, dass die Leute insgesamt weniger für Sportmode ausgeben."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Es gibt einen Plan",
+      "Nike will bis zum Geschäftsjahr 2031 rund 5 Milliarden Dollar mehr verkaufen, vor allem mit Sachen für echten Sport."
+     ],
+     [
+      "Eine sehr bekannte Marke",
+      "Wer zuversichtlich ist, sagt: Solche Marken erholen sich oft, es dauert nur lange."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Der Umbau zieht sich hin",
+      "Das Ziel, wieder zu wachsen, liegt noch Jahre entfernt."
+     ],
+     [
+      "Konkurrenz holt auf",
+      "adidas wuchs in neun Monaten 2026 um 11 Prozent. In China gewinnen Marken wie Anta."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=320187&type=10-Q"
+    },
+    {
+     "name": "The Motley Fool zu Nike, 18. Dezember (Englisch)",
+     "url": "https://www.fool.com/investing/2026/12/18/why-nike-stock-is-sinking-today/"
+    },
+    {
+     "name": "The Nation, Nike in China (Englisch)",
+     "url": "https://www.nationthailand.com/news/world/40074797"
+    },
+    {
+     "name": "AktienCheck, Nike und adidas im Vergleich",
+     "url": "https://aktiencheck.de/artikel/nike-oder-adidas-aktie-vergleich"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/NKE/analysis"
+    }
+   ]
+  },
+  "a-visa": {
+   "paar": "bezahlen",
+   "vergleich": "bezahlen",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        10.7
+       ],
+       [
+        "Dez 25",
+        10.9
+       ],
+       [
+        "Mär 26",
+        11.2
+       ],
+       [
+        "Jun 26",
+        11.6
+       ],
+       [
+        "Sep 26",
+        12.1
+       ],
+       [
+        "Dez 26",
+        12.2,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz sind vor allem Gebühren aus Zahlungen. Zuletzt waren es 13 Prozent mehr als ein Jahr davor. Besonders stark wuchsen Zahlungen über Grenzen hinweg, zum Beispiel auf Reisen."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        5.1
+       ],
+       [
+        "Dez 25",
+        5.9
+       ],
+       [
+        "Mär 26",
+        6.0
+       ],
+       [
+        "Jun 26",
+        5.6
+       ],
+       [
+        "Sep 26",
+        6.0
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt waren es 18 Prozent mehr als ein Jahr davor. In manchen Quartalen drücken hohe Kosten für Gerichtsstreite."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (operative Marge)",
+      "werte": [
+       [
+        "Sep 25",
+        57
+       ],
+       [
+        "Dez 25",
+        62
+       ],
+       [
+        "Mär 26",
+        64
+       ],
+       [
+        "Jun 26",
+        59
+       ],
+       [
+        "Sep 26",
+        60
+       ]
+      ],
+      "satz": "So viel bleibt vom Umsatz nach den laufenden Kosten, rund 60 Prozent. Das Netz steht schon, deshalb kostet eine weitere Zahlung fast nichts."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2025",
+        40.0
+       ],
+       [
+        "2026",
+        45.9
+       ],
+       [
+        "2027",
+        51.0,
+        "markt"
+       ],
+       [
+        "2028",
+        56.5,
+        "markt"
+       ]
+      ],
+      "satz": "Das Geschäftsjahr von Visa endet im September. 2026 brachte 15 Prozent mehr Umsatz. Die gestreiften Jahre sind Schätzungen des Marktes von Anfang November."
+     }
+    ]
+   },
+   "ausblick": {
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "niedrig zweistelliges Plus",
+     "firmaHinweis": "Umsatz im Geschäftsjahr bis September 2027",
+     "markt": "12,2",
+     "marktHinweis": "Stand Anfang November"
+    },
+    "satz": "Der Markt rechnet mit rund 12 Prozent mehr Umsatz. Für das ganze Geschäftsjahr erwartet Visa ein Plus im niedrigen zweistelligen Bereich. Manche hatten auf mehr gehofft.",
+    "fragen": [
+     [
+      "Geben die Leute weiter viel aus?",
+      "Bis Ende November wuchsen die Zahlungen in den USA laut Visa um rund 10 Prozent."
+     ],
+     [
+      "Wie teuer werden die Verträge mit Banken?",
+      "Rund ein Viertel der Zahlungen läuft über Verträge, die 2027 neu verhandelt werden. Visa zahlt den Banken dafür Geld, zuletzt 21 Prozent mehr."
+     ],
+     [
+      "Kommen neue Regeln für Gebühren?",
+      "Vor Gericht und in der Politik wird darüber seit Jahren gestritten."
+     ]
+    ],
+    "andere": "Gute Zahlen von Visa zeigen, dass die Leute Geld ausgeben. Das ist oft auch ein gutes Zeichen für Mastercard, Reisefirmen und Läden."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Wächst mit jeder Zahlung",
+      "Steigen die Preise oder wird mehr mit Karte bezahlt, verdient Visa automatisch mit."
+     ],
+     [
+      "Kein eigenes Risiko bei Krediten",
+      "Zahlt jemand nicht zurück, trägt das die Bank und nicht Visa."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Banken wollen mehr Geld sehen",
+      "Große Kunden verhandeln hart. Das kann einen Teil des Wachstums auffressen."
+     ],
+     [
+      "Neue Wege zu bezahlen",
+      "Digitale Dollar und direkte Zahlungen von Konto zu Konto könnten Karten umgehen. Visa baut deshalb eigene Angebote dafür."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1403161&type=10-Q"
+    },
+    {
+     "name": "TIKR zu den Zahlen von Visa (Englisch)",
+     "url": "https://www.tikr.com/blog/visa-stock-slips-q4-2026-earnings-incentives-outlook"
+    },
+    {
+     "name": "TIKR zu Visa, Dezember (Englisch)",
+     "url": "https://www.tikr.com/blog/visa-cfo-trust-is-the-unlock-for-agentic-commerce-the-stock-is-already-up-23-this-year"
+    },
+    {
+     "name": "The Next Web zu digitalen Dollar bei Visa (Englisch)",
+     "url": "https://thenextweb.com/news/visa-stablecoin-platform-open-usd"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/V/analysis"
+    }
+   ]
+  },
+  "a-paypal": {
+   "paar": "bezahlen",
+   "vergleich": "bezahlen",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        8.4
+       ],
+       [
+        "Dez 25",
+        8.7
+       ],
+       [
+        "Mär 26",
+        8.4
+       ],
+       [
+        "Jun 26",
+        8.7
+       ],
+       [
+        "Sep 26",
+        8.6
+       ]
+      ],
+      "satz": "Umsatz sind vor allem Gebühren aus Zahlungen. Zuletzt waren es nur 2 Prozent mehr als ein Jahr davor. Dabei bezahlten die Kunden 6 Prozent mehr. PayPal verdient also weniger an jeder Zahlung."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        1.2
+       ],
+       [
+        "Dez 25",
+        1.4
+       ],
+       [
+        "Mär 26",
+        1.1
+       ],
+       [
+        "Jun 26",
+        1.1
+       ],
+       [
+        "Sep 26",
+        1.1
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt waren es 14 Prozent weniger als ein Jahr davor. Darin stecken 255 Millionen Dollar Kosten für den Umbau."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (operative Marge)",
+      "werte": [
+       [
+        "Sep 25",
+        18
+       ],
+       [
+        "Dez 25",
+        17
+       ],
+       [
+        "Mär 26",
+        18
+       ],
+       [
+        "Jun 26",
+        16
+       ],
+       [
+        "Sep 26",
+        16
+       ]
+      ],
+      "satz": "So viel bleibt vom Umsatz nach den laufenden Kosten. Der Wert sinkt langsam. Der neue Chef Enrique Lores soll das drehen."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2024",
+        31.8
+       ],
+       [
+        "2025",
+        33.2
+       ]
+      ],
+      "satz": "Hier stehen nur fertige Jahre. Eine frische Schätzung des Marktes haben wir nicht gefunden, deshalb bleibt sie weg."
+     }
+    ]
+   },
+   "ausblick": {
+    "stellen": 2,
+    "zuletzt": {
+     "erwartet": 8.71,
+     "gemeldet": 8.58
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "5,60 Dollar",
+     "firmaHinweis": "bereinigter Gewinn je Aktie für 2026"
+    },
+    "satz": "Weihnachten ist für PayPal wichtig, weil viel online gekauft wird. Beim letzten Mal lag der Umsatz unter der Erwartung und der Gewinn je Aktie darüber.",
+    "fragen": [
+     [
+      "Nutzen die Leute den PayPal-Knopf noch?",
+      "Beim Bezahlen im Netz gibt es immer mehr Auswahl, zum Beispiel Apple Pay."
+     ],
+     [
+      "Was bringt der Umbau?",
+      "Er kostet zuerst Geld. Ob er wirkt, zeigt sich am Umsatz erst später."
+     ],
+     [
+      "Wie viele eigene Aktien kauft PayPal?",
+      "Zuletzt waren es 1,5 Milliarden Dollar in einem Quartal. Dadurch verteilt sich der Gewinn auf weniger Aktien."
+     ]
+    ],
+    "andere": "Schwache Zahlen von PayPal heißen nicht, dass weniger bezahlt wird. Oft wechseln Kunden nur den Weg. Davon können Apple oder Kartennetze wie Visa etwas haben."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Die Firma verdient weiter gut",
+      "440 Millionen Konten sind aktiv, und PayPal hat sein Gewinnziel je Aktie auf 5,60 Dollar erhöht."
+     ],
+     [
+      "Ein neuer Chef räumt auf",
+      "Enrique Lores kam Anfang 2026. Wer zuversichtlich ist, setzt auf einen Neustart."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Kaum noch Wachstum",
+      "Der Umsatz stieg so langsam wie in keinem anderen Quartal des Jahres."
+     ],
+     [
+      "Mehr Gewinn je Aktie täuscht etwas",
+      "Er steigt auch, weil es weniger Aktien gibt. Der Gewinn der ganzen Firma ist gesunken."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1633917&type=10-Q"
+    },
+    {
+     "name": "Blockonomi zu PayPal (Englisch)",
+     "url": "https://blockonomi.com/pypl-stock-falls-paypal-q3-earnings-2026/"
+    },
+    {
+     "name": "FXC Intelligence zu PayPal (Englisch)",
+     "url": "https://www.fxcintel.com/research/analysis/ct-paypal-q3-2026-earnings"
+    }
+   ]
+  },
+  "a-jpmorgan": {
+   "paar": "bezahlen",
+   "vergleich": "bezahlen",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        46.4
+       ],
+       [
+        "Dez 25",
+        45.8
+       ],
+       [
+        "Mär 26",
+        49.8
+       ],
+       [
+        "Jun 26",
+        57.3
+       ],
+       [
+        "Sep 26",
+        50.2
+       ],
+       [
+        "Dez 26",
+        51.1,
+        "markt"
+       ]
+      ],
+      "satz": "Bei einer Bank sind das Zinsen und Gebühren zusammen. Zuletzt waren es 8 Prozent mehr als ein Jahr davor. Das Quartal bis Juni 2026 war außergewöhnlich stark, deshalb sieht das letzte schwächer aus."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        14.4
+       ],
+       [
+        "Dez 25",
+        13.0
+       ],
+       [
+        "Mär 26",
+        16.5
+       ],
+       [
+        "Jun 26",
+        21.2
+       ],
+       [
+        "Sep 26",
+        15.3
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. 15,3 Milliarden Dollar in drei Monaten sind mehr als ein Jahr davor. Der Markt hatte aber noch mehr erwartet."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2024",
+        177.6
+       ],
+       [
+        "2025",
+        182.4
+       ],
+       [
+        "2026",
+        208.2,
+        "markt"
+       ],
+       [
+        "2027",
+        216.8,
+        "markt"
+       ]
+      ],
+      "satz": "Die gestreiften Jahre sind Schätzungen des Marktes. Banken zählen ihre Einnahmen auf zwei Arten, deshalb unterscheiden sich die Zahlen in Berichten manchmal leicht."
+     }
+    ]
+   },
+   "ausblick": {
+    "zuletzt": {
+     "erwartet": 51.2,
+     "gemeldet": 50.2
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "markt": "51,1",
+     "marktHinweis": "Schätzung vom Herbst"
+    },
+    "satz": "JPMorgan legt Mitte Januar als eine der ersten großen Firmen Zahlen vor. Viele lesen daraus ab, wie es der ganzen Wirtschaft geht.",
+    "fragen": [
+     [
+      "Zahlen die Kunden ihre Kredite zurück?",
+      "Zuletzt legte die Bank 2,7 Milliarden Dollar für Ausfälle zurück. Das war weniger als erwartet."
+     ],
+     [
+      "Wie läuft der Handel an der Börse?",
+      "Mit Aktien verdiente JPMorgan so viel wie nie, mit Anleihen etwas weniger als ein Jahr davor."
+     ],
+     [
+      "Wie viel bringen die Zinsen?",
+      "Die Bank rechnet für 2026 ohne den Handel mit rund 97,2 Milliarden Dollar."
+     ]
+    ],
+    "andere": "JPMorgan gibt oft den Ton für alle Banken an. Steigen die Ausfälle bei Krediten, ist das auch eine Warnung für Läden und Reisefirmen."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Breit aufgestellt",
+      "Konten, Karten, Handel und Vermögen: Läuft ein Bereich schlechter, helfen oft die anderen. Im dritten Quartal nahmen alle Bereiche mehr ein als ein Jahr davor."
+     ],
+     [
+      "Mehr Zinsen als gedacht",
+      "Der Ausblick dafür wurde im Oktober angehoben."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Hängt an der Wirtschaft",
+      "In einer Krise fallen mehr Kredite aus, und Firmen warten mit großen Geschäften."
+     ],
+     [
+      "Politik kann schnell stören",
+      "Im Januar reichte schon die Idee eines Deckels für Zinsen, und Bankaktien fielen."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=19617&type=10-Q"
+    },
+    {
+     "name": "Der Aktionär zu JPMorgan",
+     "url": "https://www.deraktionaer.de/artikel/aktien/jpmorgan-gewinn-steigt-aktie-faellt-20415684.html"
+    },
+    {
+     "name": "Goldesel zu JPMorgan",
+     "url": "https://goldesel.de/aktien/news/jpmorgan-chase-aktie-q3-gewinn-verfehlt-erwartungen-zinsausblick-steigt"
+    },
+    {
+     "name": "Reuters bei Kitco, Finanzaktien am 12. Januar (Englisch)",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-01-12/financial-stocks-fall-trumps-credit-card-rate-cap-plan-rattles"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/JPM/analysis"
+    }
+   ]
+  },
+  "a-berkshire": {
+   "paar": "berkshire",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        95.0
+       ],
+       [
+        "Dez 25",
+        94.2
+       ],
+       [
+        "Mär 26",
+        93.7
+       ],
+       [
+        "Jun 26",
+        101.8
+       ],
+       [
+        "Sep 26",
+        105.6
+       ]
+      ],
+      "satz": "Umsatz sind Beiträge für Versicherungen und die Verkäufe aller Firmen von Berkshire. Zuletzt waren es 11 Prozent mehr als ein Jahr davor."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        30.8
+       ],
+       [
+        "Dez 25",
+        19.2
+       ],
+       [
+        "Mär 26",
+        10.1
+       ],
+       [
+        "Jun 26",
+        25.7
+       ],
+       [
+        "Sep 26",
+        22.1
+       ]
+      ],
+      "satz": "Dieser Gewinn schwankt stark, weil er Kursänderungen der eigenen Aktien enthält. Berkshire selbst nennt diese Zahl für ein einzelnes Quartal meist bedeutungslos."
+     },
+     {
+      "name": "Laufendes Geschäft",
+      "einheit": "Milliarden Dollar je Quartal, ohne Kursänderungen",
+      "werte": [
+       [
+        "Sep 25",
+        13.5
+       ],
+       [
+        "Sep 26",
+        12.7
+       ]
+      ],
+      "satz": "So viel verdienten Versicherungen, Eisenbahn und Firmen zusammen. Zuletzt waren es 5,8 Prozent weniger, weil die Versicherungen mehr Schäden bezahlten. Der ältere Wert ist aus dieser Angabe errechnet."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2023",
+        364.5
+       ],
+       [
+        "2024",
+        371.4
+       ],
+       [
+        "2025",
+        371.4
+       ]
+      ],
+      "satz": "Berkshire selbst gibt keine Prognosen ab. Eine verlässliche Schätzung des Marktes für den Umsatz haben wir nicht gefunden."
+     }
+    ]
+   },
+   "ausblick": {
+    "naechstes": {
+     "quartal": "bis Dezember 2026"
+    },
+    "satz": "Die Jahreszahlen kommen Ende Februar. Dazu gibt es einen Brief an die Aktionäre, den ersten seit dem Tod von Warren Buffett. Viele warten vor allem auf ihn.",
+    "fragen": [
+     [
+      "Was macht Greg Abel mit dem vielen Geld?",
+      "Im Juli kaufte Berkshire die Baufirma Taylor Morrison für 6,8 Milliarden Dollar. Für Berkshire ist das ein eher kleiner Kauf."
+     ],
+     [
+      "Erholt sich Geico?",
+      "Von 100 Dollar Beiträgen gingen zuletzt fast 77 für Schäden weg. Ein Jahr davor waren es rund 72."
+     ],
+     [
+      "Kauft Berkshire weiter eigene Aktien?",
+      "Im dritten Quartal waren es 9,6 Milliarden Dollar."
+     ]
+    ],
+    "andere": "Kauft oder verkauft Berkshire eine große Beteiligung, bewegt das oft deren Kurs. Viele Anleger schauen sich ab, was die Firma tut."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Stark, wenn andere schwach sind",
+      "Im November hatte der US-Markt seinen schwächsten November seit 2008. Berkshire erreichte in diesem Monat einen Höchststand."
+     ],
+     [
+      "Viele Standbeine",
+      "Die Eisenbahn verdiente zuletzt 19 Prozent mehr, die Industrie- und Handelsfirmen 12 Prozent."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Ohne Buffett fehlt ein großer Name",
+      "Ob Greg Abel ähnlich gute Käufe gelingen, weiß noch niemand."
+     ],
+     [
+      "Viel Geld liegt herum",
+      "Je größer Berkshire wird, desto schwerer findet sich etwas, das groß genug ist."
+     ]
+    ],
+    "privat": "Viele private Anleger sehen Berkshire als ruhigen Anker, weil so viele Firmen darin stecken. Nach dem Tod von Warren Buffett blieb der große Verkauf aus: Es wurden an dem Tag weniger Aktien gehandelt als zwei Tage davor.",
+    "privatHinweis": "Ein einzelner Tag zeigt nur die erste Reaktion."
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1067983&type=10-Q"
+    },
+    {
+     "name": "StockAnalysis zu Berkshire (Englisch)",
+     "url": "https://stockanalysis.com/news/berkshire-q3-operating-earnings-fall-buybacks/"
+    },
+    {
+     "name": "Webull zu Berkshire nach dem Tod von Warren Buffett (Englisch)",
+     "url": "https://www.webull.com/news/16029606339306496"
+    },
+    {
+     "name": "Mitrade zu Berkshire, 10. Dezember (Englisch)",
+     "url": "https://www.mitrade.com/insights/news/live-news/article-8-2306701-20261210"
+    }
+   ]
+  },
+  "a-spacex": {
+   "paar": "raumfahrt",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Jun 25",
+        4.1
+       ],
+       [
+        "Sep 25",
+        5.6
+       ],
+       [
+        "Jun 26",
+        7.8
+       ],
+       [
+        "Sep 26",
+        14.6
+       ],
+       [
+        "Dez 26",
+        22.7,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt waren es 161 Prozent mehr als ein Jahr davor. Ein Teil kam durch den Kauf der KI-Firma Cursor im August. Für zwei Quartale dazwischen fehlt uns ein geprüfter Wert."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Jun 25",
+        -1.0
+       ],
+       [
+        "Sep 25",
+        -1.1
+       ],
+       [
+        "Jun 26",
+        -0.5
+       ],
+       [
+        "Sep 26",
+        4.4
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Das letzte Quartal war das erste mit Gewinn seit dem Börsengang. Davor stand immer ein Minus."
+     },
+     {
+      "name": "Bereiche",
+      "einheit": "Milliarden Dollar Umsatz, Juli bis September 2026",
+      "werte": [
+       [
+        "KI",
+        7.6
+       ],
+       [
+        "Starlink",
+        5.3
+       ],
+       [
+        "Raketen",
+        1.8
+       ]
+      ],
+      "satz": "KI ist jetzt der größte Bereich. Am meisten Gewinn aus dem laufenden Geschäft kommt aber von Starlink. Raketen bringen den kleinsten Umsatz, ohne sie gäbe es aber kein Starlink."
+     }
+    ]
+   },
+   "ausblick": {
+    "zuletzt": {
+     "erwartet": 13.0,
+     "gemeldet": 14.6
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "markt": "22,7",
+     "marktHinweis": "Stand Ende Oktober"
+    },
+    "satz": "Der Markt rechnet mit einem riesigen Sprung. So hohe Erwartungen kann man leicht verfehlen. Die Schätzungen gehen bei so einer neuen Aktie auch weit auseinander.",
+    "fragen": [
+     [
+      "Gewinnt Starlink weiter neue Kunden?",
+      "Im November kamen laut einer Schätzung der Bank of America rund 280.000 dazu. Im Oktober waren es noch mehr als 420.000."
+     ],
+     [
+      "Wie viel Geld fließt ab?",
+      "Zuletzt steckte SpaceX 19,6 Milliarden Dollar in nur drei Monaten in Bauten und Technik, vor allem für KI. Das ist mehr als der ganze Umsatz."
+     ],
+     [
+      "Wie geht es mit Starship voran?",
+      "Die neue Rakete soll Starts viel billiger machen. Rückschläge gehören bei Tests dazu."
+     ]
+    ],
+    "andere": "Baut SpaceX mehr Rechenzentren, verdienen Nvidia und andere Chipfirmen mit. Für Mobilfunker wie die Telekom kann Starlink Konkurrenz und Partner zugleich sein."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Wächst enorm schnell",
+      "Der Umsatz hat sich in einem Jahr mehr als verdoppelt, und zum ersten Mal blieb ein Gewinn übrig."
+     ],
+     [
+      "Kaum jemand kann das Gleiche",
+      "Bei Raketenstarts und Internet aus dem All ist SpaceX weit vorn."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Sehr viel ist schon eingerechnet",
+      "Der Kurs lag im Dezember beim 47-Fachen des erwarteten Gewinns. Bei Mobilfunkern sind es 9 bis 12."
+     ],
+     [
+      "KI verschlingt viel Geld",
+      "Es wird mehr ausgegeben, als hereinkommt. Das geht nur, solange die Kasse voll ist."
+     ]
+    ],
+    "privat": "SpaceX gehört beim britischen Anbieter Freetrade seit dem Börsengang jeden Monat zu den meistgekauften Aktien. Auch bei AJ Bell zählt sie zu den beliebtesten US-Aktien. Von ihrem Hoch im Juni war sie im August um rund die Hälfte gefallen.",
+    "privatHinweis": "Das zeigt nur die Kunden dieser Anbieter und nur einen Monat. Wie es weitergeht, zeigt es nicht."
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1181412&type=10-Q"
+    },
+    {
+     "name": "Stocktwits zu SpaceX (Englisch)",
+     "url": "https://stocktwits.com/news-articles/markets/equity/spcx-rises-after-hours-on-ai-driven-revenue-surge-and-first-profit-since-ipo/cZxAIl0RBH9"
+    },
+    {
+     "name": "IBTimes, SpaceX nach den ersten Zahlen (Englisch)",
+     "url": "https://www.ibtimes.com.au/spacex-shares-plunge-ai-investment-insider-share-release-1873645"
+    },
+    {
+     "name": "TIKR, neue Kunden bei Starlink (Englisch)",
+     "url": "https://www.tikr.com/blog/starlinks-net-adds-slowed-to-about-280000-in-november-from-over-420000-thats-a-problem-for-spacex"
+    },
+    {
+     "name": "TIKR, Bewertung von SpaceX (Englisch)",
+     "url": "https://www.tikr.com/blog/starlink-should-be-valued-like-any-other-telecom-company-says-nilay-patel-spacexs-multiple-says-otherwise"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/SPCX/analysis"
+    },
+    {
+     "name": "Freetrade, meistgekaufte Aktien im November (Englisch)",
+     "url": "https://freetrade.io/news/top-stocks-december"
+    }
+   ]
+  },
+  "a-asml": {
+   "paar": "chipmaschinen",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        7.5
+       ],
+       [
+        "Dez 25",
+        9.7
+       ],
+       [
+        "Mär 26",
+        8.8
+       ],
+       [
+        "Jun 26",
+        9.3
+       ],
+       [
+        "Sep 26",
+        11.7
+       ],
+       [
+        "Dez 26",
+        14.7,
+        "firma",
+        0.5
+       ]
+      ],
+      "satz": "Umsatz ist alles, was geliefert wurde. Zuletzt waren es 55 Prozent mehr als ein Jahr davor. Für das nächste Quartal hat ASML 14,2 bis 15,2 Milliarden angekündigt. Eine einzige Maschine kann Hunderte Millionen kosten, deshalb schwanken die Quartale."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        2.1
+       ],
+       [
+        "Dez 25",
+        2.8
+       ],
+       [
+        "Mär 26",
+        2.8
+       ],
+       [
+        "Jun 26",
+        2.9
+       ],
+       [
+        "Sep 26",
+        5.0
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt war es mehr als doppelt so viel wie ein Jahr davor."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (operative Marge)",
+      "werte": [
+       [
+        "Sep 25",
+        33
+       ],
+       [
+        "Dez 25",
+        35
+       ],
+       [
+        "Mär 26",
+        36
+       ],
+       [
+        "Jun 26",
+        37
+       ],
+       [
+        "Sep 26",
+        44
+       ]
+      ],
+      "satz": "So viel bleibt vom Umsatz nach den laufenden Kosten. Der Wert steigt seit einem Jahr in jedem Quartal."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Euro Umsatz je Jahr",
+      "werte": [
+       [
+        "2025",
+        32.7
+       ],
+       [
+        "2026",
+        44.4,
+        "markt"
+       ],
+       [
+        "2027",
+        57.7,
+        "markt"
+       ]
+      ],
+      "satz": "Die gestreiften Jahre sind Schätzungen des Marktes von Mitte Dezember. ASML selbst sagt, dass die Kunden 2027 und 2028 mehr bestellen wollen, als geliefert werden kann."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Umsatz in Milliarden Euro",
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "14,2 bis 15,2",
+     "firmaHinweis": "Prognose vom Oktober",
+     "markt": "14,8",
+     "marktHinweis": "Stand 13. Dezember"
+    },
+    "satz": "Es wäre mit Abstand das stärkste Quartal der Firma. Die Zahlen kommen Ende Januar. Weil das schon bekannt ist, zählt vor allem, was ASML zu 2027 sagt.",
+    "fragen": [
+     [
+      "Wie schnell kann ASML liefern?",
+      "Die Nachfrage ist größer als das, was die Firma bauen kann."
+     ],
+     [
+      "Was passiert mit China?",
+      "Der US-Kongress hat strengere Regeln beschlossen. Was sie genau kosten, ist noch offen."
+     ],
+     [
+      "Bestellen die Chipfirmen weiter so viel?",
+      "Das hängt davon ab, ob die Ausgaben für KI hoch bleiben."
+     ]
+    ],
+    "andere": "Hebt ASML den Ausblick an, heißt das: TSMC, Micron und andere planen neue Fabriken. Es ist oft ein frühes Zeichen für die ganze Chipbranche."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Niemand sonst kann das",
+      "Die Maschinen für die modernsten Chips baut nur ASML. Kunden können kaum wechseln."
+     ],
+     [
+      "Prognose dreimal erhöht",
+      "2026 hat ASML das Ziel für den Umsatz schon dreimal angehoben."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Auch gute Zahlen schützen nicht",
+      "Im Oktober fiel die Aktie um 11,5 Prozent, obwohl das Quartal stark war. Viele hatten Angst, dass der Bau von KI-Rechenzentren nachlässt."
+     ],
+     [
+      "Politik und China",
+      "Neue Verbote kosten Umsatz. Sie treiben China außerdem an, eigene Maschinen zu bauen."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "StockAnalysis, Quartalszahlen von ASML (Englisch)",
+     "url": "https://stockanalysis.com/quote/ams/ASML/financials/?p=quarterly"
+    },
+    {
+     "name": "ASML, Mitteilung zum 3. Quartal (Englisch)",
+     "url": "https://finviz.com/news/402169/asml-reports-117-billion-total-net-sales-and-50-billion-net-income-in-q3-2026"
+    },
+    {
+     "name": "The Motley Fool zu ASML (Englisch)",
+     "url": "https://fool.com/investing/2026/11/08/why-asml-holdings-fell-in-october"
+    },
+    {
+     "name": "TIKR zu ASML und dem neuen US-Gesetz (Englisch)",
+     "url": "https://www.tikr.com/blog/asml-falls-3-2-as-the-match-act-clears-congress-take-profits-or-buy-more"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/ASML.AS/analysis"
+    }
+   ]
+  },
+  "a-novo": {
+   "paar": "abnehmen",
+   "vergleich": null,
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden dänische Kronen je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        75.0
+       ],
+       [
+        "Dez 25",
+        79.1
+       ],
+       [
+        "Mär 26",
+        96.8
+       ],
+       [
+        "Jun 26",
+        78.5
+       ],
+       [
+        "Sep 26",
+        79.2
+       ],
+       [
+        "Dez 26",
+        76.2,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. 1 Euro sind rund 7,5 Kronen. Zuletzt waren es rund 6 Prozent mehr als ein Jahr davor. Der hohe Wert vom März 2026 war eine Ausnahme und passt nicht zum normalen Verlauf."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden dänische Kronen je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        20.0
+       ],
+       [
+        "Dez 25",
+        26.9
+       ],
+       [
+        "Mär 26",
+        48.6
+       ],
+       [
+        "Jun 26",
+        21.0
+       ],
+       [
+        "Sep 26",
+        16.7
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt drückten 8,7 Milliarden Kronen an Abschreibungen, vor allem weil ein Herzmittel in Studien enttäuschte. Dieses Geld ist nicht jetzt abgeflossen."
+     },
+     {
+      "name": "Laufendes Geschäft",
+      "einheit": "Milliarden dänische Kronen, vor Zinsen und Steuern",
+      "werte": [
+       [
+        "Sep 25",
+        23.7
+       ],
+       [
+        "Dez 25",
+        35.2
+       ],
+       [
+        "Mär 26",
+        59.6
+       ],
+       [
+        "Jun 26",
+        33.4
+       ],
+       [
+        "Sep 26",
+        31.7
+       ]
+      ],
+      "satz": "Diese Zahl lässt für das letzte Quartal die Abschreibungen weg. Hier sieht man: Das Geschäft selbst lief besser als ein Jahr davor. Damals kostete ein Umbau viel Geld."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden dänische Kronen Umsatz je Jahr",
+      "werte": [
+       [
+        "2025",
+        309.1
+       ],
+       [
+        "2026",
+        303.5,
+        "markt"
+       ],
+       [
+        "2027",
+        307.7,
+        "markt"
+       ]
+      ],
+      "satz": "Die gestreiften Jahre sind Schätzungen des Marktes von Ende Oktober, also noch vor dem besseren Ausblick. Nach vielen Jahren mit starkem Wachstum steht Novo damit erst einmal still."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Umsatz in Milliarden dänischen Kronen",
+    "zuletzt": {
+     "erwartet": 73.2,
+     "gemeldet": 79.2
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "−2 bis +2 %",
+     "firmaHinweis": "Umsatz 2026 ohne Wechselkurse, vorher 0 bis −6 Prozent",
+     "markt": "76,2",
+     "marktHinweis": "Stand Ende Oktober"
+    },
+    "satz": "Für 2026 rechnet Novo jetzt mit ungefähr gleich viel Umsatz wie im Jahr davor, wenn man Wechselkurse herausrechnet. Wichtiger wird der Ausblick auf 2027, denn ab Januar gelten in den USA die niedrigeren Preise.",
+    "fragen": [
+     [
+      "Steigt die Menge schneller, als der Preis fällt?",
+      "Die Listenpreise in den USA sinken ab Januar deutlich."
+     ],
+     [
+      "Bleibt die Pille vorn?",
+      "Seit dem Start im Januar 2026 gab es mehr als 8 Millionen Rezepte in den USA."
+     ],
+     [
+      "Was kommt nach Wegovy?",
+      "Neue Wirkstoffe müssen sich erst in Studien beweisen. Zuletzt gab es auch Rückschläge."
+     ]
+    ],
+    "andere": "Gute Nachrichten von Novo sind für Eli Lilly nicht immer schlecht. Wächst der ganze Markt, haben beide etwas davon. Geht es um Marktanteile, verliert der eine, was der andere gewinnt."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Die Pille ist ein Erfolg",
+      "Verkäufe rund ums Abnehmen wuchsen zuletzt um 22 Prozent auf 26,1 Milliarden Kronen."
+     ],
+     [
+      "Der Ausblick wird besser",
+      "Novo hat die Prognose für 2026 im November erneut angehoben."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Die Preise fallen stark",
+      "Bei Wegovy bekam Novo zuletzt rund 30 Prozent weniger je Packung als ein Jahr davor."
+     ],
+     [
+      "Eli Lilly ist ein harter Gegner",
+      "Lilly verkauft inzwischen mehr und wuchs 2026 deutlich schneller."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "StockAnalysis, Quartalszahlen von Novo Nordisk (Englisch)",
+     "url": "https://stockanalysis.com/stocks/nvo/financials/?p=quarterly"
+    },
+    {
+     "name": "StockAnalysis zu Novo Nordisk (Englisch)",
+     "url": "https://stockanalysis.com/news/novo-nordisk-q3-2026-profit-beats-raises-outlook/"
+    },
+    {
+     "name": "24/7 Wall St. zu Novo Nordisk, 4. November (Englisch)",
+     "url": "https://247wallst.com/investing/2026/11/04/novo-nordisk-stock-jumps-6-as-wegovy-hits-a-stunning-80-milestone/"
+    },
+    {
+     "name": "Irish Times, Novo Nordisk und Eli Lilly am 4. Februar (Englisch)",
+     "url": "https://www.irishtimes.com/business/2026/02/04/novo-nordisk-shares-tumble-on-forecast-for-steep-drop-in-sales-this-year/"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/NVO/analysis"
+    }
+   ]
+  },
+  "a-hensoldt": {
+   "paar": "ruestung",
+   "vergleich": "ruestung",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Millionen Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        592
+       ],
+       [
+        "Dez 25",
+        919
+       ],
+       [
+        "Mär 26",
+        496
+       ],
+       [
+        "Jun 26",
+        671
+       ],
+       [
+        "Sep 26",
+        696
+       ]
+      ],
+      "satz": "Umsatz ist alles, was geliefert wurde. Zuletzt waren es rund 18 Prozent mehr als ein Jahr davor. Das letzte Quartal im Jahr ist immer das stärkste, weil viele Lieferungen dann fertig werden. Der Wert für September 2026 ist aus den neun Monaten errechnet."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Millionen Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        12
+       ],
+       [
+        "Dez 25",
+        119
+       ],
+       [
+        "Mär 26",
+        -19
+       ],
+       [
+        "Jun 26",
+        8
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Am Jahresanfang steht oft ein kleines Minus, fast der ganze Gewinn kommt am Jahresende. Für das letzte Quartal haben wir noch keinen geprüften Wert."
+     },
+     {
+      "name": "Aufträge",
+      "einheit": "Milliarden Euro, bestellt und noch nicht geliefert",
+      "werte": [
+       [
+        "Sep 25",
+        7.1
+       ],
+       [
+        "Sep 26",
+        10.4
+       ]
+      ],
+      "satz": "So viel liegt in den Auftragsbüchern. Wichtige Teile sind Radare für den Eurofighter und Technik für die Panzer Puma und Schakal."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Euro Umsatz je Jahr",
+      "werte": [
+       [
+        "2025",
+        2.5
+       ],
+       [
+        "2026",
+        2.8,
+        "firma"
+       ]
+      ],
+      "satz": "Hensoldt hat sein Ziel für 2026 im November angehoben und rechnet jetzt mit rund 2,8 Milliarden Euro."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Umsatz in Milliarden Euro, ganzes Jahr 2026",
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "rund 2,8",
+     "firmaHinweis": "im November angehoben, 2025 waren es 2,5"
+    },
+    "satz": "Für das Ziel braucht Hensoldt im letzten Quartal rund 0,9 Milliarden Euro Umsatz. Das ist etwa so viel wie ein Jahr davor. Das Ergebnis kommt mit den Jahreszahlen Anfang 2027.",
+    "fragen": [
+     [
+      "Wird pünktlich geliefert?",
+      "Aus vollen Auftragsbüchern muss erst Umsatz werden. Bei Rheinmetall hat genau das gehakt."
+     ],
+     [
+      "Wie schnell bestellt der Bund?",
+      "Der Bundestag hat der Bundeswehr für 2027 so viel Geld bewilligt wie nie."
+     ],
+     [
+      "Bleibt mehr übrig?",
+      "Vor Zinsen, Steuern und Abschreibungen will Hensoldt rund 19 Prozent vom Umsatz behalten."
+     ]
+    ],
+    "andere": "Hensoldt baut Radare und Sensoren, Rheinmetall Panzer und Munition. Eine Warnung von Rheinmetall trifft Hensoldt deshalb nicht immer. Mehr Geld vom Staat hilft allen."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Bestellungen steigen stark",
+      "In neun Monaten kamen 3,6 Milliarden Euro an neuen Aufträgen, 77 Prozent mehr als ein Jahr davor."
+     ],
+     [
+      "Radar ist gefragt",
+      "Der Schutz vor Drohnen und Raketen steht in vielen Ländern weit oben auf der Liste."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Der Kurs ist weit gelaufen",
+      "Die Aktie lag Mitte Dezember rund 25 Prozent über dem Jahresanfang und war beim KGV mehr als doppelt so teuer wie Rheinmetall."
+     ],
+     [
+      "Schon gute Zahlen können enttäuschen",
+      "Nach den Zahlen im November fiel die Aktie an einem Tag um 6,2 Prozent, obwohl das Ziel stieg."
+     ]
+    ],
+    "privat": "Rüstungsaktien sind bei vielen beliebt, aber sie liefen 2026 weit auseinander. Hensoldt stieg bis Mitte Dezember um rund 25 Prozent, Rheinmetall verlor etwa die Hälfte. Wer nur eine der Aktien hatte, erlebte also ein ganz anderes Jahr.",
+    "privatHinweis": "Das sind Kurse und keine Umfrage unter Anlegern."
+   },
+   "quellen": [
+    {
+     "name": "ms-aktuell zu Hensoldt, 9. November",
+     "url": "https://ms-aktuell.de/welt/hensoldt-aktie-auftragsbestand-09-11-2026/"
+    },
+    {
+     "name": "StockAnalysis, Quartalszahlen von Hensoldt (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/HAG/financials/?p=quarterly"
+    },
+    {
+     "name": "AktienCheck, Rüstungsaktien 2026",
+     "url": "https://aktiencheck.de/artikel/ruestungsaktien-2026-rheinmetall-halbiert-branche-steigt-rangliste"
+    },
+    {
+     "name": "AktienCheck, Rüstungsaktien im Dezember",
+     "url": "https://aktiencheck.de/artikel/ruestungsaktien-rheinmetall-hensoldt-renk-tkms-ukraine-golf-wehretat-szenarien"
+    }
+   ]
+  },
+  "a-renk": {
+   "paar": "ruestung",
+   "vergleich": "ruestung",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Millionen Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        308
+       ],
+       [
+        "Dez 25",
+        438
+       ],
+       [
+        "Mär 26",
+        284
+       ],
+       [
+        "Jun 26",
+        354
+       ],
+       [
+        "Sep 26",
+        345
+       ]
+      ],
+      "satz": "Umsatz ist alles, was geliefert wurde. Zuletzt waren es rund 12 Prozent mehr als ein Jahr davor. Das letzte Quartal im Jahr ist meist das stärkste. Der Wert für September 2026 ist aus den neun Monaten errechnet."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Millionen Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        24
+       ],
+       [
+        "Dez 25",
+        45
+       ],
+       [
+        "Mär 26",
+        15
+       ],
+       [
+        "Jun 26",
+        14
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Für das letzte Quartal haben wir noch keinen geprüften Wert. In neun Monaten blieben vor Zinsen und Steuern 159 Millionen, das sind 13 Prozent mehr."
+     },
+     {
+      "name": "Neue Aufträge",
+      "einheit": "Milliarden Euro, Januar bis September",
+      "werte": [
+       [
+        "2025",
+        1.2
+       ],
+       [
+        "2026",
+        1.7
+       ]
+      ],
+      "satz": "So viel haben Kunden in neun Monaten neu bestellt. Insgesamt liegen 7,6 Milliarden Euro in den Büchern. Das ist mehr als das Fünffache des Umsatzes von 2025."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Umsatz in Milliarden Euro",
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "2,8 bis 3,2",
+     "firmaHinweis": "Ziel für das Jahr 2030, 2025 waren es rund 1,4"
+    },
+    "satz": "Renk verkauft das Geschäft mit Gleitlagern und will sich ganz auf Rüstung konzentrieren. Dadurch sinkt der Umsatz auf dem Papier. Achte bei den nächsten Zahlen darauf, ob der verkaufte Teil noch mitgezählt wird.",
+    "fragen": [
+     [
+      "Kommen die Genehmigungen rechtzeitig?",
+      "Getriebe für Panzer dürfen nur mit Erlaubnis in andere Länder gehen."
+     ],
+     [
+      "Wie schnell wird mehr gebaut?",
+      "Aufträge gibt es genug. Es kommt darauf an, wie viele Getriebe im Jahr fertig werden."
+     ],
+     [
+      "Was bringt der Umbau?",
+      "Beim Geschäft mit Rüstung bleibt mehr übrig als bei den Lagern für die Industrie."
+     ]
+    ],
+    "andere": "Renk liefert Getriebe für viele Panzer. Verschiebt Rheinmetall ein Projekt, können auch Teile von Renk später gebraucht werden. Deshalb fallen beide Aktien oft zusammen."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Viele neue Aufträge",
+      "In neun Monaten waren es 1,66 Milliarden Euro, 34 Prozent mehr als ein Jahr davor."
+     ],
+     [
+      "Große Ziele",
+      "Bis 2030 will Renk den Umsatz auf 2,8 bis 3,2 Milliarden Euro etwa verdoppeln."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Der Kurs ist 2026 stark gefallen",
+      "Bis Mitte Dezember waren es rund 30 Prozent, obwohl die Firma wuchs. Vorher war schon viel Hoffnung eingerechnet."
+     ],
+     [
+      "Der Umsatz wächst langsamer als die Aufträge",
+      "6 Prozent mehr in neun Monaten sind für eine so gefragte Firma wenig."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Börse Express zu Renk, 10. November",
+     "url": "https://www.boerse-express.com/news/articles/renk-aktie-doch-besser-als-rheinmetall-961093"
+    },
+    {
+     "name": "StockAnalysis, Quartalszahlen von Renk (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/R3NK/financials/?p=quarterly"
+    },
+    {
+     "name": "AktienCheck, Rüstungsaktien im Dezember",
+     "url": "https://aktiencheck.de/artikel/ruestungsaktien-rheinmetall-hensoldt-renk-tkms-ukraine-golf-wehretat-szenarien"
+    },
+    {
+     "name": "Goldesel zu Renk und den Waffenruhen",
+     "url": "https://goldesel.de/aktien/news/renk-grounpv-aktie-trump-meldet-zwei-ukraine-waffenruhen"
     }
    ]
   }

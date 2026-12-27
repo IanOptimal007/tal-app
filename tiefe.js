@@ -31,7 +31,7 @@ const Tiefe = (() => {
   /* Was nicht sicher belegt ist, fehlt in den Daten und dann auch hier */
   function ausblickTeil(a) {
     const z = a.zuletzt, n = a.naechstes, zeile = (t, w, klein, neu) => w ? `<div class="${neu ? 'neu' : ''}"><dt>${t}${klein ? `<small>${esc(klein)}</small>` : ''}</dt><dd>${esc(w)}</dd></div>` : '';
-    return `<dl class="schau">${z ? zeile('Letztes Mal erwartet', zahl(z.erwartet, a.stellen)) + zeile('Gemeldet', zahl(z.gemeldet, a.stellen)) : ''}${zeile('Die Firma sagt jetzt', n.firma, n.firmaHinweis, true)}${zeile('Der Markt erwartet', n.markt, n.marktHinweis)}</dl><p class="einheit schau">${esc(a.einheit || 'Umsatz in Milliarden Dollar')}. ${n.quartal ? `Das neue Quartal geht ${esc(n.quartal)}.` : ''}</p>`;
+    return `<dl class="schau">${z ? zeile('Letztes Mal erwartet', zahl(z.erwartet, a.stellen)) + zeile('Gemeldet', zahl(z.gemeldet, a.stellen)) : ''}${zeile('Die Firma sagt jetzt', n.firma, n.firmaHinweis, true)}${zeile('Der Markt erwartet', n.markt, n.marktHinweis)}</dl>${a.einheit || n.quartal ? `<p class="einheit schau">${esc(a.einheit || 'Umsatz in Milliarden Dollar')}. ${n.quartal ? `Das neue Quartal geht ${esc(n.quartal)}.` : ''}</p>` : ''}`;
   }
   const ausblick = a => box('ausblick', 'Was wird erwartet?', ausblickTeil(a) + p(a.satz) + '<h3>Darauf schauen viele</h3>' + punkte(a.fragen) + '<h3>Was heißt das für andere?</h3>' + p(a.andere));
 

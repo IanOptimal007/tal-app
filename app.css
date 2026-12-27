@@ -473,8 +473,8 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
 .tief .legende{display:flex;align-items:center;gap:8px;margin-bottom:12px;font-size:.9375rem;color:var(--grau)}
 .legende i{flex:none;width:18px;height:12px;border-radius:3px}
 .reihe>p:last-child{color:var(--grau)}
-.tief dl{gap:0;margin:8px 0 0}.tief dl div{grid-template-columns:1fr auto;align-items:baseline;gap:14px;padding:10px 0;border-bottom:1px solid var(--linie)}
-.tief dd{font-size:1.125rem;font-variant-numeric:tabular-nums}.tief dt small{display:block;font-size:.875rem;line-height:1.35}
+.tief dl{gap:0;margin:8px 0 0}.tief dl div{grid-template-columns:1fr fit-content(50%);align-items:baseline;gap:14px;padding:10px 0;border-bottom:1px solid var(--linie)}
+.tief dd{text-align:right;font-size:1.125rem;font-variant-numeric:tabular-nums}.tief dt small{display:block;font-size:.875rem;line-height:1.35}
 .tief dl+.einheit{margin:10px 0 14px}
 .tief ul+h3,.tief p+h3,.wege+h3{margin-top:24px}
 .tief h3+ul{margin-top:8px}
