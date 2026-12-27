@@ -294,6 +294,459 @@
      "url": "https://www.constellationr.com/insights/news/apple-q4-better-expected-all-eyes-iphone-duo-rollout"
     }
    ]
+  },
+  "autos": {
+   "von": [
+    "a-vw",
+    "a-bmw",
+    "a-mercedes",
+    "a-byd",
+    "a-tesla"
+   ],
+   "namen": [
+    "Mercedes",
+    "BMW"
+   ],
+   "intro": "Bei Autofirmen kommt vieles gemeinsam: China, neue Elektroautos und die Lage der Wirtschaft. Meldet eine Firma schlechte Zahlen, fragt die Börse sofort, ob es den anderen genauso geht. Das stimmt oft, aber nicht immer.",
+   "ereignisse": [
+    {
+     "datum": "2026-06-18",
+     "titel": "BMW warnt, und Mercedes fällt noch stärker",
+     "werte": [
+      -4.4,
+      -3.4
+     ],
+     "satz": "BMW hatte gemeldet, dass 2026 weniger übrig bleibt als geplant. Am Mittag stand Mercedes mehr im Minus als BMW selbst, auch VW verlor 2,3 Prozent. Der Grund für die Warnung war vor allem China, und dort haben alle drei das gleiche Problem."
+    },
+    {
+     "datum": "2026-12-07",
+     "titel": "Bei Tesla ging es um etwas ganz anderes",
+     "werte": [
+      -10.4,
+      -1.2
+     ],
+     "satz": "An diesem Tag wurde bekannt, dass Tesla und SpaceX nicht mehr über einen Zusammenschluss reden. Mit dem Verkauf von Autos hatte das nichts zu tun. Tesla bewegt sich oft aus anderen Gründen als VW oder BMW.",
+     "namen": [
+      "Tesla",
+      "S&P 500"
+     ]
+    }
+   ],
+   "merke": "Frag bei einer schlechten Nachricht: Liegt es an dieser einen Firma oder am Markt, in dem alle verkaufen? Beim zweiten trifft es oft auch die anderen. Eine feste Regel ist das nicht.",
+   "kette": [
+    {
+     "titel": "China trifft alle drei deutschen Firmen",
+     "text": "Im dritten Quartal verkaufte VW dort 39 Prozent weniger Autos, Mercedes 33 und BMW 25 Prozent weniger. Der ganze Markt in China schrumpft, und viele kaufen lieber Marken aus dem eigenen Land.",
+     "ids": [
+      "a-vw",
+      "a-mercedes",
+      "a-bmw"
+     ]
+    },
+    {
+     "titel": "BYD weicht nach Europa aus",
+     "text": "Weil es zu Hause schwerer wird, verkauft BYD mehr im Ausland. Im dritten Quartal gingen 42 Prozent der Autos in andere Länder. Das ist gut für BYD und mehr Konkurrenz für die Firmen in Europa.",
+     "ids": [
+      "a-byd",
+      "a-vw"
+     ]
+    },
+    {
+     "titel": "Weniger Autos, weniger Chips",
+     "text": "In jedem Auto stecken viele Chips, oft von Infineon. Bauen die Autofirmen weniger, spürt das auch ein Zulieferer. Elektroautos brauchen allerdings mehr davon als Benziner.",
+     "ids": [
+      "a-infineon"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Börse Online, Autoaktien am 18. Juni",
+     "url": "https://www.boerse-online.de/nachrichten/aktien/mercedes-aktie-auf-6-jahres-tief-bmw-prognose-erschuettert-autoaktien-20403119.html"
+    },
+    {
+     "name": "EY-Vergleich der Autofirmen im 3. Quartal",
+     "url": "https://www.nacionale.com/de/articles/warum-fallen-deutsche-autobauer-zurueck-ey-analyse-q3-2026-vw-verlust-china"
+    },
+    {
+     "name": "Electrek zu BYD (Englisch)",
+     "url": "https://electrek.co/2026/10/29/byd-q3-2026-earnings-profit-exports-inventory/"
+    },
+    {
+     "name": "Anadolu, US-Börse am 7. Dezember (Englisch)",
+     "url": "https://aa.com.tr/en/economy/us-stocks-close-lower-on-tesla-spacex-fallout-nvidia-delay/4151203"
+    },
+    {
+     "name": "Unusual Whales, US-Börse am 7. Dezember (Englisch)",
+     "url": "https://unusualwhales.com/news/stock-market-close-tesla-spacex-talks-end-nvidia-2026-12-07"
+    }
+   ]
+  },
+  "ruestung": {
+   "von": [
+    "a-rheinmetall",
+    "a-hensoldt",
+    "a-renk"
+   ],
+   "namen": [
+    "Rheinmetall",
+    "Hensoldt"
+   ],
+   "intro": "Mehr Geld für Verteidigung hilft allen Rüstungsfirmen. Trotzdem liefen ihre Aktien 2026 weit auseinander. Zwei Tage zeigen, warum volle Auftragsbücher allein nicht reichen.",
+   "ereignisse": [
+    {
+     "datum": "2026-11-05",
+     "titel": "Rheinmetall senkt sein Ziel",
+     "werte": [
+      -15,
+      1.4
+     ],
+     "satz": "Rheinmetall rechnet für 2026 mit weniger Umsatz, weil sich große Aufträge verschieben. Am Nachmittag lag die Aktie mehr als 15 Prozent im Minus. Renk verlor mit, obwohl die eigenen Zahlen gut waren. Hensoldt schloss sogar im Plus."
+    },
+    {
+     "datum": "2026-08-06",
+     "titel": "Ein gestopptes Schiff trifft nur einen",
+     "werte": [
+      -3.5,
+      5.8
+     ],
+     "satz": "Deutschland hatte den Bau der Fregatte F126 gestoppt. Rheinmetall musste deshalb sein Ziel senken. Renk und Hensoldt stiegen am selben Tag um bis zu 5,8 Prozent, bei Renk halfen hohe Aufträge.",
+     "namen": [
+      "Rheinmetall",
+      "Renk, Hensoldt"
+     ]
+    }
+   ],
+   "merke": "Ein Auftrag ist noch kein Umsatz. Schau darauf, wie schnell aus Bestellungen fertige und bezahlte Lieferungen werden. Das kann von Firma zu Firma sehr verschieden sein.",
+   "kette": [
+    {
+     "titel": "Der Kunde ist fast immer ein Staat",
+     "text": "Staaten bestellen in großen Stücken und oft später als geplant. Rutscht ein Auftrag ins nächste Jahr, fehlt er in diesem. Bei Rheinmetall war das 2026 gleich zweimal so.",
+     "ids": [
+      "a-rheinmetall"
+     ]
+    },
+    {
+     "titel": "Jeder baut etwas anderes",
+     "text": "Rheinmetall macht Panzer und Munition, Hensoldt Radar und Sensoren, Renk Getriebe. Ein Stopp bei Schiffen trifft deshalb nicht alle gleich.",
+     "ids": [
+      "a-hensoldt",
+      "a-renk"
+     ]
+    },
+    {
+     "titel": "Gespräche über Frieden bewegen den Kurs",
+     "text": "Hoffnung auf Frieden in der Ukraine drückte die Aktien oft an einem Tag. Die Aufträge aus Europa laufen aber über viele Jahre weiter.",
+     "ids": [
+      "a-rheinmetall",
+      "a-hensoldt"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "dpa-AFX, Börse am 5. November",
+     "url": "https://live.deutsche-boerse.com/nachrichten/Aktien-Frankfurt-Dax-mit-Rekordhoch---Schwarzer-Tag-fuer-Rheinmetall-Anleger-445fc8f6-c762-4e53-b015-30582bac257e"
+    },
+    {
+     "name": "dpa-AFX, Börse am 6. August",
+     "url": "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-Aktien-Frankfurt-Schluss-Dax-an-Berichtssaison-Hoehepunkt-kaum-veraendert-89a0883e-4c4e-47d6-9769-564bb20d8d28"
+    },
+    {
+     "name": "ms-aktuell zu Hensoldt, 9. November",
+     "url": "https://ms-aktuell.de/welt/hensoldt-aktie-auftragsbestand-09-11-2026/"
+    },
+    {
+     "name": "Rheinmetall, Mitteilung vom 5. November",
+     "url": "https://www.rheinmetall.com/de/media/news-watch/news/2026/11/2026-11-05-rheinmetall-pressemitteilung-quartalsmitteilung-q3"
+    },
+    {
+     "name": "Rheinmetall, Mitteilung vom 6. August",
+     "url": "https://www.rheinmetall.com/de/media/news-watch/news/2026/08/2026-08-06-rheinmetall-pressemitteilung-halbjahresfinanzbericht-h1"
+    }
+   ]
+  },
+  "strom-ki": {
+   "von": [
+    "a-siemensenergy",
+    "a-infineon",
+    "a-siemens"
+   ],
+   "namen": [
+    "Siemens Energy",
+    "Infineon"
+   ],
+   "intro": "Siemens Energy und Infineon bauen keine KI. Trotzdem hängen ihre Kurse oft daran. Rechenzentren brauchen viel Strom, Siemens Energy liefert Turbinen und Netze, Infineon die Chips für die Stromversorgung.",
+   "ereignisse": [
+    {
+     "datum": "2026-11-20",
+     "titel": "Zweifel an KI treffen beide",
+     "werte": [
+      -6.6,
+      -6
+     ],
+     "satz": "Weder Siemens Energy noch Infineon hatten an diesem Tag etwas Neues gemeldet. Es gab Zweifel, ob in den USA wirklich so viele Rechenzentren gebaut werden. Das reichte für ein großes Minus bei beiden."
+    },
+    {
+     "datum": "2026-11-11",
+     "titel": "Hier zählten die eigenen Zahlen",
+     "werte": [
+      10.8,
+      1.1
+     ],
+     "satz": "Siemens Energy meldete ein Rekordjahr und mehr Dividende. Die Aktie stieg viel stärker als der DAX. Neun Tage später war alles davon wieder weg.",
+     "namen": [
+      "Siemens Energy",
+      "DAX"
+     ]
+    }
+   ],
+   "merke": "Eine Aktie kann fallen, ohne dass bei der Firma etwas passiert ist. Dann hilft die Frage: Gibt es eine neue Meldung der Firma, oder bewegt sich gerade das ganze Thema?",
+   "kette": [
+    {
+     "titel": "Ausgaben der Technikriesen sind der Taktgeber",
+     "text": "Bauen Microsoft, Amazon oder Alphabet mehr Rechenzentren, steigt der Bedarf an Strom und Netzen. Sparen sie, kann es umgekehrt laufen. Ihre Quartalszahlen sind deshalb auch hier wichtig.",
+     "ids": [
+      "a-microsoft",
+      "a-amazon",
+      "a-alphabet"
+     ]
+    },
+    {
+     "titel": "Der größte Teil hat nichts mit KI zu tun",
+     "text": "Netze müssen auch für Heizungen, Autos und Fabriken ausgebaut werden. Bei Siemens Energy hängen nur rund 15 von 164 Milliarden Euro an Aufträgen mit Rechenzentren zusammen.",
+     "ids": [
+      "a-siemensenergy"
+     ]
+    },
+    {
+     "titel": "Siemens spürt es schwächer",
+     "text": "Siemens rüstet Rechenzentren mit Technik für Strom und Kühlung aus. Daneben verkauft es Software, Züge und Technik für Fabriken. Das verteilt sich breiter.",
+     "ids": [
+      "a-siemens"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "AktienCheck zu Siemens Energy, 20. November",
+     "url": "https://aktiencheck.de/artikel/siemens-energy-aktie-164-milliarden-euro-auftraege-und-trotzdem-fast-10-prozent"
+    },
+    {
+     "name": "AktienCheck zu Infineon, 20. November",
+     "url": "https://aktiencheck.de/artikel/infineon-aktie-rekordquartal-und-20-mrd-ausblick-doch-minus-6-warum-straft-der"
+    },
+    {
+     "name": "ms-aktuell, Börse am 11. November",
+     "url": "https://ms-aktuell.de/welt/dax-unter-rekordhoch-11-11-2026/"
+    },
+    {
+     "name": "Siemens Energy, Jahreszahlen (Englisch)",
+     "url": "https://siemens-energy.com/global/en/home/press-releases/earnings-release-q4-fy-2026--siemens-energy-reports-a-record-yea.html"
+    }
+   ]
+  },
+  "software-ki": {
+   "von": [
+    "a-sap"
+   ],
+   "namen": [
+    "SAP",
+    "S&P 500"
+   ],
+   "intro": "Viele fragen sich, ob KI bald die Programme ersetzt, mit denen Firmen heute arbeiten. Diese Sorge hat die Aktie von SAP bis zum Sommer stark gedrückt. Danach zeigte sich, dass die Kunden weiter kaufen.",
+   "ereignisse": [
+    {
+     "datum": "2026-10-21",
+     "titel": "SAP meldet gute Zahlen",
+     "werte": [
+      1.9
+     ],
+     "satz": "Nach den Zahlen stieg das Papier in New York zuerst um mehr als 4 Prozent, am Ende blieben rund 2. Der Finanzchef hatte gebremst: Rund die Hälfte der neuen Verträge kommt erst im letzten Quartal, und das ist unsicher.",
+     "namen": [
+      "SAP"
+     ]
+    },
+    {
+     "datum": "2026-11-03",
+     "titel": "Eine andere Firma warnt",
+     "werte": [
+      -1.3
+     ],
+     "satz": "Die Softwarefirma Teamviewer senkte ihr Ziel, weil große Kunden zögern. SAP gab leicht nach, obwohl es dort nichts Neues gab.",
+     "namen": [
+      "SAP"
+     ]
+    }
+   ],
+   "merke": "Bei Software zählt, was Kunden für die nächsten zwölf Monate schon fest bestellt haben. Diese Zahl zeigt oft früher als der Umsatz, wohin es geht.",
+   "kette": [
+    {
+     "titel": "KI ist Gefahr und Chance zugleich",
+     "text": "Kann KI vieles selbst erledigen, brauchen Firmen vielleicht weniger teure Programme. SAP baut KI deshalb in die eigene Software ein und verkauft sie mit.",
+     "ids": [
+      "a-sap",
+      "a-microsoft"
+     ]
+    },
+    {
+     "titel": "Die Konkurrenz sitzt in den USA",
+     "text": "Microsoft verkauft ebenfalls Programme für Firmen. Laufen dort die Geschäfte gut, ist das oft auch ein Zeichen für SAP.",
+     "ids": [
+      "a-microsoft"
+     ]
+    },
+    {
+     "titel": "SAP bewegt den ganzen DAX",
+     "text": "SAP gehört zu den größten Firmen im DAX. Wer einen ETF auf den DAX hat, hat auch viel SAP.",
+     "ids": [
+      "a-dax"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "dpa-AFX zu SAP, 22. Oktober",
+     "url": "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-2-SAP-erwartet-mit-starkem-Cloudbestand-etwas-mehr---Aktie-steigt-76954457-e802-495d-a48c-e9d8069d04d2"
+    },
+    {
+     "name": "Börse Express zu SAP, 3. November",
+     "url": "https://www.boerse-express.com/news/articles/sap-aktie-cloud-geschaeft-legt-26-drauf-958886"
+    },
+    {
+     "name": "SAP, Mitteilung zum 3. Quartal (Englisch)",
+     "url": "https://news.sap.com/2026/10/sap-announces-q3-2026-results/"
+    }
+   ]
+  },
+  "telekom": {
+   "von": [
+    "a-telekom"
+   ],
+   "namen": [
+    "Telekom",
+    "Siemens"
+   ],
+   "intro": "Der größte Teil des Geschäfts der Deutschen Telekom liegt in den USA. Dort gehört ihr mehr als die Hälfte des Mobilfunkers T-Mobile US. Was in Amerika passiert, bewegt den Kurs deshalb oft stärker als alles in Deutschland.",
+   "ereignisse": [
+    {
+     "datum": "2026-08-06",
+     "titel": "Die Telekom steigt an die Spitze",
+     "werte": [
+      6.3,
+      -4.5
+     ],
+     "satz": "Die Telekom meldete gute Zahlen aus den USA und will mehr eigene Aktien zurückkaufen. Siemens meldete am selben Tag auch starke Zahlen und fiel trotzdem. Dort war der Kurs vorher schon sehr hoch."
+    },
+    {
+     "datum": "2026-11-05",
+     "titel": "Mehr Dividende, und der Kurs fällt",
+     "werte": [
+      -2,
+      0.7
+     ],
+     "satz": "Die Telekom erhöht die Dividende um 10 Prozent. Am Markt hatte man auf noch mehr gehofft. Dazu kam die Sorge, dass sie T-Mobile US ganz übernehmen könnte. Stand am Nachmittag.",
+     "namen": [
+      "Telekom",
+      "DAX"
+     ]
+    }
+   ],
+   "merke": "Gute Nachrichten helfen nur, wenn sie besser sind als erwartet. Frag dich bei einem Minus nach guten Zahlen: Was hatten die Leute vorher gehofft?",
+   "kette": [
+    {
+     "titel": "Der Dollar rechnet mit",
+     "text": "T-Mobile US verdient in Dollar. Wird der Dollar schwächer, ist das Geld in Euro weniger wert. Das drückt die Zahlen, auch wenn in den USA alles gut läuft.",
+     "ids": []
+    },
+    {
+     "titel": "Der Staat ist mit dabei",
+     "text": "Ein Teil der Telekom gehört dem deutschen Staat. Er hat ein Interesse an einer sicheren Dividende. Verkauft er Aktien, kann das den Kurs drücken.",
+     "ids": []
+    },
+    {
+     "titel": "Telefone braucht man immer",
+     "text": "Handyverträge kündigen wenige, auch wenn die Wirtschaft schwach ist. Deshalb schwankt die Aktie oft weniger als die von Chipfirmen.",
+     "ids": [
+      "a-infineon"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "dpa-AFX, Börse am 6. August",
+     "url": "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-Aktien-Frankfurt-Schluss-Dax-an-Berichtssaison-Hoehepunkt-kaum-veraendert-89a0883e-4c4e-47d6-9769-564bb20d8d28"
+    },
+    {
+     "name": "dpa-AFX, Börse am 5. November",
+     "url": "https://live.deutsche-boerse.com/nachrichten/Aktien-Frankfurt-Dax-mit-Rekordhoch---Schwarzer-Tag-fuer-Rheinmetall-Anleger-445fc8f6-c762-4e53-b015-30582bac257e"
+    },
+    {
+     "name": "Deutsche Telekom, Mitteilung vom 5. November",
+     "url": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/11/mehr-wachstum-erhoehte-prognose-rekorddividende"
+    }
+   ]
+  },
+  "versicherer": {
+   "von": [
+    "a-allianz",
+    "a-munichre"
+   ],
+   "namen": [
+    "Münchener Rück",
+    "Allianz"
+   ],
+   "intro": "Versicherer leben davon, dass sie mehr Beiträge einnehmen, als sie für Schäden zahlen. Dazu legen sie das Geld an, bis es gebraucht wird. Zwei Dinge bewegen deshalb beide: große Unwetter und die Zinsen.",
+   "ereignisse": [
+    {
+     "datum": "2026-11-12",
+     "titel": "Beide melden am selben Tag gute Zahlen",
+     "werte": [
+      2.9,
+      1.9
+     ],
+     "satz": "Es gab mehr Schäden durch Naturkatastrophen. Bei der Münchener Rück blieben die großen Schäden trotzdem unter dem, was sie eingeplant hatte. Die Allianz erhöhte ihr Ziel, und ihre Aktie erreichte ein Rekordhoch."
+    }
+   ],
+   "merke": "Bei Versicherern sind Schäden normal und eingeplant. Wichtig ist, ob es mehr oder weniger waren als geplant.",
+   "kette": [
+    {
+     "titel": "Ein Versicherer für Versicherer",
+     "text": "Die Münchener Rück versichert andere Versicherer. Bei einem sehr großen Sturm trägt sie einen Teil der Kosten. Ein ruhiges Jahr hilft ihr besonders.",
+     "ids": [
+      "a-munichre"
+     ]
+    },
+    {
+     "titel": "Höhere Zinsen helfen eher",
+     "text": "Versicherer legen viel Geld in Anleihen an. Gibt es dort mehr Zinsen, verdienen sie mit der Zeit mehr. Sinken die Zinsen, wird es schwerer.",
+     "ids": [
+      "a-allianz",
+      "a-munichre"
+     ]
+    },
+    {
+     "titel": "Nach großen Schäden steigen die Preise",
+     "text": "Nach einem teuren Jahr verlangen Versicherer meist höhere Beiträge. Nach ruhigen Jahren sinken sie oft wieder, weil die Konkurrenz größer wird.",
+     "ids": [
+      "a-munichre"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "dpa-AFX, Börse am 12. November",
+     "url": "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-Aktien-Frankfurt-Schluss-Dax-voruebergehend-erstmals-ueber-27000-Punkten-802b361d-eaf1-46ba-98c0-25526a0aff41"
+    },
+    {
+     "name": "Allianz, Quartalsmitteilung",
+     "url": "https://www.allianz.com/de/mediencenter/news/medienmitteilungen/finanzen/261112-3q-2026-quartalsmitteilung.html"
+    },
+    {
+     "name": "Münchener Rück, Quartalsmitteilung",
+     "url": "https://www.munichre.com/de/unternehmen/media-relations/medieninformationen-und-unternehmensnachrichten/medieninformationen/2026/quartalsmitteilung-3-2026.html"
+    }
+   ]
   }
  },
  "vergleiche": {
@@ -520,6 +973,282 @@
     {
      "name": "Shattered, Marktanteile nach Synergy (Englisch)",
      "url": "https://shattered.io/aws-falls-28-percent-google-cloud-record-15-2026/"
+    }
+   ]
+  },
+  "autos": {
+   "stand": "Quartal bis Ende September 2026. KGV mit dem erwarteten Gewinn für 2027, Stand 21. bis 25. Dezember 2026.",
+   "einheit": "Umsatz in Milliarden Euro, bei BYD in Yuan und bei Tesla in Dollar",
+   "zeilen": [
+    {
+     "id": "a-byd",
+     "name": "BYD (Yuan)",
+     "umsatz": 221.5,
+     "plus": 14,
+     "bleibt": 7,
+     "kgv": null
+    },
+    {
+     "id": "a-vw",
+     "name": "Volkswagen",
+     "umsatz": 75.3,
+     "plus": -6,
+     "bleibt": -8,
+     "kgv": 4
+    },
+    {
+     "id": "a-mercedes",
+     "name": "Mercedes",
+     "umsatz": 30.7,
+     "plus": -5,
+     "bleibt": 6,
+     "kgv": 7
+    },
+    {
+     "id": "a-bmw",
+     "name": "BMW",
+     "umsatz": 30.5,
+     "plus": -6,
+     "bleibt": 5,
+     "kgv": 8
+    },
+    {
+     "id": "a-tesla",
+     "name": "Tesla (Dollar)",
+     "umsatz": 28.0,
+     "plus": 0,
+     "bleibt": 3,
+     "kgv": 182
+    }
+   ],
+   "lesen": [
+    [
+     "Bleibt übrig",
+     "So viel bleibt von 100 Euro Umsatz nach den laufenden Kosten. Bei Volkswagen steht hier ein Minus, weil die Tochter Porsche auf dem Papier 6,4 Milliarden Euro an Wert verlor. Dieses Geld ist nicht abgeflossen."
+    ],
+    [
+     "KGV",
+     "Der Kurs geteilt durch den Gewinn, den der Markt für 2027 erwartet. Bei den deutschen Firmen ist er sehr niedrig. Viele trauen dem erwarteten Gewinn also nicht ganz. Bei Tesla ist er sehr hoch, weil viele auf Roboter und selbstfahrende Autos setzen."
+    ]
+   ],
+   "quellen": [
+    {
+     "name": "Volkswagen, Finanzkennzahlen",
+     "url": "https://www.volkswagen-group.com/de/finanzkennzahlen-18842"
+    },
+    {
+     "name": "Mercedes-Benz, Zwischenbericht (PDF)",
+     "url": "https://group.mercedes-benz.com/dokumente/investoren/berichte/zwischenberichte/q3/mercedes-benz-zwischenbericht-q3-2026.pdf"
+    },
+    {
+     "name": "BimmerToday zum Quartalsbericht von BMW",
+     "url": "https://www.bimmertoday.de/2026/11/04/bmw-quartalsbericht-q3-2026-dunkle-wolken-aber-neue-klasse-in-sicht/"
+    },
+    {
+     "name": "StockAnalysis, Quartalszahlen von BYD (Englisch)",
+     "url": "https://stockanalysis.com/quote/hkg/1211/financials/?p=quarterly"
+    },
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1318605&type=10-Q"
+    },
+    {
+     "name": "AktienCheck, KGV-Vergleich vom 25. Dezember",
+     "url": "https://aktiencheck.de/artikel/us-tech-vs-dax-aktien-kgv-vergleich-2027"
+    },
+    {
+     "name": "AktienCheck, KGV der Autofirmen vom 21. Dezember",
+     "url": "https://aktiencheck.de/artikel/deutsche-auto-aktien-jetzt-einsteigen-die-grosse-analyse-21-12-2026"
+    }
+   ]
+  },
+  "ruestung": {
+   "stand": "Januar bis September 2026. KGV vom 11. Dezember 2026, für Renk nennt dieselbe Quelle keins.",
+   "einheit": "Umsatz in Milliarden Euro, neun Monate",
+   "zeilen": [
+    {
+     "id": "a-rheinmetall",
+     "name": "Rheinmetall",
+     "umsatz": 8.4,
+     "plus": 38,
+     "bleibt": 16,
+     "kgv": 18
+    },
+    {
+     "id": "a-hensoldt",
+     "name": "Hensoldt",
+     "umsatz": 1.9,
+     "plus": 21,
+     "bleibt": 15,
+     "kgv": 37
+    },
+    {
+     "id": "a-renk",
+     "name": "Renk",
+     "umsatz": 1.0,
+     "plus": 6,
+     "bleibt": 16,
+     "kgv": null
+    }
+   ],
+   "lesen": [
+    [
+     "Bleibt übrig",
+     "So viel bleibt von 100 Euro Umsatz nach den laufenden Kosten. Hensoldt rechnet dabei die Abnutzung von Maschinen nicht mit ein und sieht deshalb etwas besser aus. Ganz genau vergleichen kann man die Werte also nicht."
+    ],
+    [
+     "KGV",
+     "Der Kurs geteilt durch den erwarteten Gewinn. Hensoldt ist hier mehr als doppelt so hoch wie Rheinmetall. Die Börse traut Hensoldt gerade mehr zu, obwohl Rheinmetall schneller wächst."
+    ]
+   ],
+   "quellen": [
+    {
+     "name": "Rheinmetall, Mitteilung vom 5. November",
+     "url": "https://www.rheinmetall.com/de/media/news-watch/news/2026/11/2026-11-05-rheinmetall-pressemitteilung-quartalsmitteilung-q3"
+    },
+    {
+     "name": "ms-aktuell zu Hensoldt, 9. November",
+     "url": "https://ms-aktuell.de/welt/hensoldt-aktie-auftragsbestand-09-11-2026/"
+    },
+    {
+     "name": "Börse Express zu Renk, 10. November",
+     "url": "https://www.boerse-express.com/news/articles/renk-aktie-doch-besser-als-rheinmetall-961093"
+    },
+    {
+     "name": "AktienCheck, Rüstungsaktien 2026",
+     "url": "https://aktiencheck.de/artikel/ruestungsaktien-2026-rheinmetall-halbiert-branche-steigt-rangliste"
+    }
+   ]
+  },
+  "dax-technik": {
+   "stand": "Quartal bis Ende September 2026. KGV mit dem erwarteten Gewinn für 2027, Stand 25. Dezember 2026.",
+   "einheit": "Umsatz in Milliarden Euro",
+   "zeilen": [
+    {
+     "id": "a-telekom",
+     "name": "Telekom",
+     "umsatz": 31.1,
+     "plus": 7,
+     "bleibt": 24,
+     "kgv": 11
+    },
+    {
+     "id": "a-siemens",
+     "name": "Siemens",
+     "umsatz": 23.7,
+     "plus": 11,
+     "bleibt": null,
+     "kgv": 25
+    },
+    {
+     "id": "a-siemensenergy",
+     "name": "Siemens Energy",
+     "umsatz": 12.8,
+     "plus": 23,
+     "bleibt": 13,
+     "kgv": null
+    },
+    {
+     "id": "a-sap",
+     "name": "SAP",
+     "umsatz": 10.3,
+     "plus": 13,
+     "bleibt": 30,
+     "kgv": 23
+    },
+    {
+     "id": "a-infineon",
+     "name": "Infineon",
+     "umsatz": 4.7,
+     "plus": 19,
+     "bleibt": 16,
+     "kgv": null
+    }
+   ],
+   "lesen": [
+    [
+     "Bleibt übrig",
+     "So viel bleibt von 100 Euro Umsatz nach den laufenden Kosten. Bei SAP ist es viel, weil Software nur einmal geschrieben und dann oft verkauft wird. Turbinen muss man jedes Mal neu bauen."
+    ],
+    [
+     "KGV",
+     "Der Kurs geteilt durch den Gewinn, den der Markt für 2027 erwartet. Die Telekom wächst langsamer und hat hier den niedrigsten Wert. Wo ein Strich steht, fehlt eine Zahl aus derselben Quelle."
+    ]
+   ],
+   "quellen": [
+    {
+     "name": "StockAnalysis, Quartalszahlen von Telekom (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/DTE/financials/?p=quarterly"
+    },
+    {
+     "name": "StockAnalysis, Quartalszahlen von Siemens (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/SIE/financials/?p=quarterly"
+    },
+    {
+     "name": "Siemens, Jahreszahlen (Englisch)",
+     "url": "https://press.siemens.com/global/en/node/7496"
+    },
+    {
+     "name": "Siemens Energy, Jahreszahlen (Englisch)",
+     "url": "https://siemens-energy.com/global/en/home/press-releases/earnings-release-q4-fy-2026--siemens-energy-reports-a-record-yea.html"
+    },
+    {
+     "name": "StockAnalysis, Quartalszahlen von SAP (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/SAP/financials/?p=quarterly"
+    },
+    {
+     "name": "Infineon, Jahreszahlen (PDF, Englisch)",
+     "url": "https://www.infineon.com/assets/row/public/documents/corporate/press/2026/infpr202611-025e.pdf"
+    },
+    {
+     "name": "AktienCheck, KGV-Vergleich vom 25. Dezember",
+     "url": "https://aktiencheck.de/artikel/us-tech-vs-dax-aktien-kgv-vergleich-2027"
+    }
+   ]
+  },
+  "versicherer": {
+   "stand": "Quartal bis Ende September 2026. KGV mit dem erwarteten Gewinn für 2027, Stand 25. Dezember 2026.",
+   "einheit": "Umsatz in Milliarden Euro",
+   "zeilen": [
+    {
+     "id": "a-allianz",
+     "name": "Allianz",
+     "umsatz": 44.4,
+     "plus": 4,
+     "bleibt": 11,
+     "kgv": 14
+    },
+    {
+     "id": "a-munichre",
+     "name": "Münchener Rück",
+     "umsatz": 16.6,
+     "plus": 14,
+     "bleibt": 15,
+     "kgv": 12
+    }
+   ],
+   "lesen": [
+    [
+     "Umsatz",
+     "Beide zählen ihn etwas anders. Bei der Allianz ist auch das Geschäft mit Geldanlagen und Lebensversicherungen voll dabei. Vergleiche hier lieber die Richtung als die Höhe."
+    ],
+    [
+     "KGV",
+     "Der Kurs geteilt durch den Gewinn, den der Markt für 2027 erwartet. Versicherer liegen hier meist niedriger als Technikfirmen, weil sie langsamer wachsen."
+    ]
+   ],
+   "quellen": [
+    {
+     "name": "Allianz, Quartalsmitteilung",
+     "url": "https://www.allianz.com/de/mediencenter/news/medienmitteilungen/finanzen/261112-3q-2026-quartalsmitteilung.html"
+    },
+    {
+     "name": "Münchener Rück, Quartalsmitteilung",
+     "url": "https://www.munichre.com/de/unternehmen/media-relations/medieninformationen-und-unternehmensnachrichten/medieninformationen/2026/quartalsmitteilung-3-2026.html"
+    },
+    {
+     "name": "AktienCheck, KGV-Vergleich vom 25. Dezember",
+     "url": "https://aktiencheck.de/artikel/us-tech-vs-dax-aktien-kgv-vergleich-2027"
     }
    ]
   }
@@ -2738,6 +3467,2011 @@
     {
      "name": "Ajay Kumar zum 3. Quartal (Englisch)",
      "url": "https://www.ajayk.sh/blog/tsmc-q3-2026-earnings-ai-hpc-revenue/"
+    }
+   ]
+  },
+  "a-vw": {
+   "paar": "autos",
+   "vergleich": "autos",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        80.3
+       ],
+       [
+        "Dez 25",
+        83.2
+       ],
+       [
+        "Mär 26",
+        75.7
+       ],
+       [
+        "Jun 26",
+        82.4
+       ],
+       [
+        "Sep 26",
+        75.3
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt waren es 6 Prozent weniger als ein Jahr davor. In China ging der Verkauf stark zurück, in Europa kamen mehr Bestellungen für Elektroautos."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        -0.5
+       ],
+       [
+        "Dez 25",
+        3.2
+       ],
+       [
+        "Mär 26",
+        1.3
+       ],
+       [
+        "Jun 26",
+        1.3
+       ],
+       [
+        "Sep 26",
+        -4.6
+       ]
+      ],
+      "satz": "Das blieb für die Besitzer der Aktien. Der große Verlust kommt vor allem von der Sportwagenfirma Porsche: Sie ist weniger wert als gedacht, und VW musste das in die Bücher schreiben."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Euro Umsatz je Jahr",
+      "werte": [
+       [
+        "2025",
+        321.9
+       ],
+       [
+        "2026",
+        310,
+        "firma"
+       ]
+      ],
+      "satz": "VW hat das Ziel für 2026 mehrmals gesenkt, zuletzt am 8. Dezember von 315 auf rund 310 Milliarden. Ein Grund ist der Verkauf der Motorenfirma Everllence."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Umsatz in Milliarden Euro, ganzes Jahr 2026",
+    "naechstes": {
+     "firma": "rund 310",
+     "firmaHinweis": "gesenkt am 8. Dezember, 2025 waren es 321,9"
+    },
+    "satz": "Neue Zahlen gibt es mit dem Jahresbericht Anfang 2027. Für 2026 rechnet VW nur mit einer kleinen Rendite von höchstens 1 Prozent. Rechnet man die Sonderkosten heraus, wären es rund 3,5 Prozent. Für 2027 erwartet der Markt wieder einen klaren Gewinn.",
+    "fragen": [
+     [
+      "Wie viel spart der Umbau?",
+      "VW baut viele Stellen ab. Das kostet erst rund 3,5 Milliarden Euro und soll später Geld sparen."
+     ],
+     [
+      "Kommt es zu Streiks?",
+      "Ab Januar sind Warnstreiks möglich. Die Gewerkschaft fordert 5 Prozent mehr Lohn, VW denkt über Jahre ohne Erhöhung nach."
+     ],
+     [
+      "Wie laufen die neuen Elektroautos?",
+      "Für die kleineren Modelle rund um den ID. Polo gab es schon im Sommer mehr als 70.000 Bestellungen."
+     ]
+    ],
+    "andere": "VW kauft bei sehr vielen Zulieferern ein. Läuft es dort schlecht, spüren das Firmen wie Infineon. Für BYD ist eine schwache Marke VW in China eine Chance."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Der Verlust ist zum großen Teil einmalig",
+      "Ohne die Sonderkosten hätte VW in neun Monaten 8,8 Milliarden Euro verdient, bevor Zinsen und Steuern abgehen."
+     ],
+     [
+      "Viel Raum zum Sparen",
+      "Mehrere Banken sehen bei VW die größten Möglichkeiten, Kosten zu senken."
+     ]
+    ],
+    "dagegen": [
+     [
+      "China fehlt",
+      "Im dritten Quartal verkaufte VW dort 39 Prozent weniger Autos. Früher kam von dort viel Gewinn."
+     ],
+     [
+      "Der Umbau ist schwer",
+      "Sparen heißt hier Streit über Löhne und Werke. Wie schnell VW vorankommt, ist offen."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Volkswagen, Finanzkennzahlen",
+     "url": "https://www.volkswagen-group.com/de/finanzkennzahlen-18842"
+    },
+    {
+     "name": "Volkswagen, neue Prognose vom 8. Dezember",
+     "url": "https://www.volkswagen-group.com/de/ad-hoc/volkswagen-ag-aktualisiert-die-prognose-fuer-das-geschaeftsjahr-2026-20701"
+    },
+    {
+     "name": "StockAnalysis, Quartalszahlen von VW (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/VOW3/financials/?p=quarterly"
+    },
+    {
+     "name": "AktienCheck zu VW, BMW und Mercedes, 25. Dezember",
+     "url": "https://aktiencheck.de/artikel/autoaktien-2027-banken-setzen-auf-volkswagen"
+    },
+    {
+     "name": "EY-Vergleich der Autofirmen im 3. Quartal",
+     "url": "https://www.nacionale.com/de/articles/warum-fallen-deutsche-autobauer-zurueck-ey-analyse-q3-2026-vw-verlust-china"
+    }
+   ]
+  },
+  "a-bmw": {
+   "paar": "autos",
+   "vergleich": "autos",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        32.3
+       ],
+       [
+        "Dez 25",
+        33.5
+       ],
+       [
+        "Mär 26",
+        31.0
+       ],
+       [
+        "Jun 26",
+        31.3
+       ],
+       [
+        "Sep 26",
+        30.5
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt waren es 6 Prozent weniger als ein Jahr davor. In China lief es schlecht, in Europa und den USA verkaufte BMW etwas mehr."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        1.7
+       ],
+       [
+        "Dez 25",
+        1.8
+       ],
+       [
+        "Mär 26",
+        1.6
+       ],
+       [
+        "Jun 26",
+        1.2
+       ],
+       [
+        "Sep 26",
+        1.5
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Der Gewinn geht zurück, BMW macht aber in jedem Quartal noch Gewinn. Das liegt auch an den Krediten und dem Leasing für Autos."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz, nur Autos",
+      "werte": [
+       [
+        "Sep 25",
+        5.2
+       ],
+       [
+        "Sep 26",
+        3.4
+       ]
+      ],
+      "satz": "So viel blieb beim Bau und Verkauf der Autos übrig. Für das ganze Jahr 2026 rechnet BMW hier nur mit ungefähr null, weil der Umbau rund 2,5 Punkte kostet."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Was vom Umsatz mit Autos übrig bleibt, ganzes Jahr 2026",
+    "naechstes": {
+     "firma": "−0,5 bis +0,5 %",
+     "firmaHinweis": "Marge beim Autobau, vorher 1 bis 3 Prozent"
+    },
+    "satz": "Neue Zahlen gibt es mit dem Jahresbericht Anfang 2027. BMW hat sein Ziel 2026 zweimal gesenkt. Ohne die Kosten für den Umbau wären es laut BMW mehr als 2 Prozent. Für 2027 erwartet der Markt rund die Hälfte mehr Gewinn je Aktie.",
+    "fragen": [
+     [
+      "Wie kommt die Neue Klasse an?",
+      "So heißen die neuen Elektroautos wie der iX3. In Europa verkaufte BMW zuletzt 37 Prozent mehr reine Elektroautos."
+     ],
+     [
+      "Wird es in China besser?",
+      "Dort waren es zuletzt 25 Prozent weniger Autos. Seit November baut BMW den iX3 auch in einer Fassung für China."
+     ],
+     [
+      "Was kostet der Umbau noch?",
+      "Für 2026 ist er eingerechnet. 2027 soll es ohne diese Kosten besser aussehen."
+     ]
+    ],
+    "andere": "Eine Warnung von BMW zog im Juni auch Mercedes und VW nach unten. Verkauft BMW viele Elektroautos in Europa, ist das für VW und BYD mehr Konkurrenz."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Europa und USA wachsen",
+      "In neun Monaten verkaufte BMW in Europa 4,5 Prozent mehr und in den USA 3,4 Prozent mehr Autos."
+     ],
+     [
+      "Es fließt weiter Geld",
+      "Trotz der Warnungen soll das Autogeschäft 2026 mehr als 2,5 Milliarden Euro übrig haben."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Zwei Warnungen in einem Jahr",
+      "Im Juni und im November musste BMW das Ziel senken. Das kostet Vertrauen."
+     ],
+     [
+      "China bleibt schwierig",
+      "Der Markt schrumpft, und Marken aus China werden stärker."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "BimmerToday zum Quartalsbericht von BMW",
+     "url": "https://www.bimmertoday.de/2026/11/04/bmw-quartalsbericht-q3-2026-dunkle-wolken-aber-neue-klasse-in-sicht/"
+    },
+    {
+     "name": "BMW, Verkaufszahlen im 3. Quartal (Englisch)",
+     "url": "https://www.press.bmwgroup.com/global/article/detail/T0461724EN/"
+    },
+    {
+     "name": "StockAnalysis, Quartalszahlen von BMW (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/BMW/financials/?p=quarterly"
+    },
+    {
+     "name": "AktienCheck zu VW, BMW und Mercedes, 25. Dezember",
+     "url": "https://aktiencheck.de/artikel/autoaktien-2027-banken-setzen-auf-volkswagen"
+    },
+    {
+     "name": "Börse Online, Autoaktien am 18. Juni",
+     "url": "https://www.boerse-online.de/nachrichten/aktien/mercedes-aktie-auf-6-jahres-tief-bmw-prognose-erschuettert-autoaktien-20403119.html"
+    }
+   ]
+  },
+  "a-mercedes": {
+   "paar": "autos",
+   "vergleich": "autos",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        32.1
+       ],
+       [
+        "Dez 25",
+        33.7
+       ],
+       [
+        "Mär 26",
+        31.6
+       ],
+       [
+        "Jun 26",
+        32.1
+       ],
+       [
+        "Sep 26",
+        30.7
+       ],
+       [
+        "Dez 26",
+        33.8,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt waren es rund 5 Prozent weniger als ein Jahr davor. In China verkaufte Mercedes ein Drittel weniger Autos."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        1.2
+       ],
+       [
+        "Dez 25",
+        1.4
+       ],
+       [
+        "Mär 26",
+        1.4
+       ],
+       [
+        "Jun 26",
+        1.1
+       ],
+       [
+        "Sep 26",
+        1.5
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt stieg der Gewinn um 28 Prozent. Das sieht besser aus, als es ist: Ein Jahr davor hatten hohe Sonderkosten gedrückt."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz, nur Pkw, ohne Sonderkosten",
+      "werte": [
+       [
+        "Sep 25",
+        4.8
+       ],
+       [
+        "Sep 26",
+        2.5
+       ]
+      ],
+      "satz": "So viel blieb beim Geschäft mit Pkw übrig. Der Wert hat sich fast halbiert. Für das ganze Jahr rechnet Mercedes mit 2 bis 3 Prozent, vorher waren es 3 bis 5."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Euro Umsatz je Jahr",
+      "werte": [
+       [
+        "2025",
+        132.2
+       ],
+       [
+        "2026",
+        127.8,
+        "markt"
+       ],
+       [
+        "2027",
+        131.1,
+        "markt"
+       ]
+      ],
+      "satz": "Die gestreiften Jahre sind Schätzungen des Marktes von Ende November. Er rechnet für 2027 wieder mit etwas mehr Umsatz."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Umsatz in Milliarden Euro",
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "markt": "33,8",
+     "marktHinweis": "Stand Ende November"
+    },
+    "satz": "Die Jahreszahlen kommen im Februar. Der Markt rechnet mit etwa so viel Umsatz wie vor einem Jahr. Wichtiger ist, was davon übrig bleibt und was Mercedes für 2027 ankündigt.",
+    "fragen": [
+     [
+      "Bleibt die Marge über 2 Prozent?",
+      "Mercedes hat dieses Ziel erst im Herbst gesenkt."
+     ],
+     [
+      "Wie hoch wird die Dividende?",
+      "Zuletzt gab es 3,50 Euro je Aktie. Der Markt rechnet bei den Autofirmen mit weniger."
+     ],
+     [
+      "Wie laufen die neuen Elektroautos?",
+      "Der Verkauf reiner Elektroautos stieg zuletzt um 61 Prozent, von einem niedrigen Stand aus."
+     ]
+    ],
+    "andere": "Mercedes und BMW bauen ähnliche Autos für ähnliche Kunden. Fällt einer, fragt die Börse beim anderen nach. An Daimler Truck hält Mercedes noch einen Anteil, dort lief es zuletzt besser."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Viel Geld auf der Seite",
+      "Im Autogeschäft liegen rund 31 Milliarden Euro mehr, als Mercedes Schulden hat."
+     ],
+     [
+      "Mehr Elektroautos",
+      "Bei reinen Elektroautos ging es zuletzt deutlich nach oben."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Stark von China abhängig",
+      "Dort verkaufte Mercedes im dritten Quartal ein Drittel weniger."
+     ],
+     [
+      "2027 noch keine Wende erwartet",
+      "Der Markt rechnet für 2027 mit ungefähr dem gleichen Gewinn wie 2026."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Mercedes-Benz, Zwischenbericht (PDF)",
+     "url": "https://group.mercedes-benz.com/dokumente/investoren/berichte/zwischenberichte/q3/mercedes-benz-zwischenbericht-q3-2026.pdf"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/MBG.DE/analysis"
+    },
+    {
+     "name": "StockAnalysis, Quartalszahlen von Mercedes (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/MBG/financials/?p=quarterly"
+    },
+    {
+     "name": "AktienCheck zu VW, BMW und Mercedes, 25. Dezember",
+     "url": "https://aktiencheck.de/artikel/autoaktien-2027-banken-setzen-auf-volkswagen"
+    },
+    {
+     "name": "EY-Vergleich der Autofirmen im 3. Quartal",
+     "url": "https://www.nacionale.com/de/articles/warum-fallen-deutsche-autobauer-zurueck-ey-analyse-q3-2026-vw-verlust-china"
+    }
+   ]
+  },
+  "a-byd": {
+   "paar": "autos",
+   "vergleich": "autos",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Yuan je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        195.0
+       ],
+       [
+        "Dez 25",
+        237.7
+       ],
+       [
+        "Mär 26",
+        150.2
+       ],
+       [
+        "Jun 26",
+        194.6
+       ],
+       [
+        "Sep 26",
+        221.5
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde, hier in der chinesischen Währung Yuan. Zuletzt waren es 14 Prozent mehr als ein Jahr davor. Der Jahresanfang ist in China immer schwach."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Yuan je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        7.8
+       ],
+       [
+        "Dez 25",
+        9.0
+       ],
+       [
+        "Mär 26",
+        4.1
+       ],
+       [
+        "Jun 26",
+        8.2
+       ],
+       [
+        "Sep 26",
+        10.0
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt waren es 28 Prozent mehr. Befragte Fachleute hatten allerdings mit 11,4 bis 13 Milliarden gerechnet."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (Bruttomarge)",
+      "werte": [
+       [
+        "Sep 25",
+        17.6
+       ],
+       [
+        "Jun 26",
+        18.9
+       ],
+       [
+        "Sep 26",
+        18.0
+       ]
+      ],
+      "satz": "Die Bruttomarge zeigt, was nach den Kosten der Herstellung übrig bleibt. In China senken viele Firmen die Preise. Das drückt diesen Wert."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Gewinn in Milliarden Yuan, erwartet war mindestens dieser Wert",
+    "zuletzt": {
+     "erwartet": 11.4,
+     "gemeldet": 10.0
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026"
+    },
+    "satz": "Eine Prognose in Zahlen gibt es hier nicht, deshalb steht oben keine. Jeden Monat meldet BYD, wie viele Autos verkauft wurden. Darauf reagiert der Kurs oft schneller als auf den Quartalsbericht.",
+    "fragen": [
+     [
+      "Wie viele Autos gehen ins Ausland?",
+      "Zuletzt waren es 550.704 in einem Quartal, mehr als doppelt so viele wie ein Jahr davor."
+     ],
+     [
+      "Werden die vollen Lager leerer?",
+      "Die Vorräte sind seit Jahresbeginn um 60 Prozent gewachsen. Müssen sie billig raus, bleibt weniger übrig."
+     ],
+     [
+      "Wie hart ist der Preiskampf in China?",
+      "Viele Marken kämpfen dort mit niedrigen Preisen um Kunden."
+     ]
+    ],
+    "andere": "Wächst BYD in Europa, bekommen VW und andere mehr Konkurrenz. Bei reinen Elektroautos lag BYD im dritten Quartal weltweit mit 17 Prozent vor Tesla mit 11."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Das Ausland wächst schnell",
+      "42 Prozent der Autos gehen inzwischen in andere Länder. Dort bleibt oft mehr übrig als in China."
+     ],
+     [
+      "Viel aus eigener Hand",
+      "BYD baut auch die Batterien selbst. Das kann die Kosten niedrig halten."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Volle Lager",
+      "Autos im Wert von vielen Milliarden Yuan stehen bereit. Das bindet Geld."
+     ],
+     [
+      "Weniger als erhofft",
+      "Der Gewinn wuchs zwar kräftig, lag aber unter dem, was der Markt erwartet hatte."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Electrek zu BYD (Englisch)",
+     "url": "https://electrek.co/2026/10/29/byd-q3-2026-earnings-profit-exports-inventory/"
+    },
+    {
+     "name": "StockAnalysis, Quartalszahlen von BYD (Englisch)",
+     "url": "https://stockanalysis.com/quote/hkg/1211/financials/?p=quarterly"
+    },
+    {
+     "name": "EY-Vergleich der Autofirmen im 3. Quartal",
+     "url": "https://www.nacionale.com/de/articles/warum-fallen-deutsche-autobauer-zurueck-ey-analyse-q3-2026-vw-verlust-china"
+    },
+    {
+     "name": "Tesla North, Marktanteile nach Counterpoint (Englisch)",
+     "url": "https://teslanorth.com/2026/11/30/tesla-byd-global-ev-market-share-q3-2026/"
+    }
+   ]
+  },
+  "a-tesla": {
+   "paar": "autos",
+   "vergleich": "autos",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        28.1
+       ],
+       [
+        "Dez 25",
+        24.9
+       ],
+       [
+        "Mär 26",
+        22.4
+       ],
+       [
+        "Jun 26",
+        28.2
+       ],
+       [
+        "Sep 26",
+        28.0
+       ],
+       [
+        "Dez 26",
+        29.3,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Tesla lieferte zuletzt 486.532 Autos aus, mehr als erwartet. Das Geschäft mit Stromspeichern ging um 16 Prozent zurück."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Dollar je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        1.4
+       ],
+       [
+        "Dez 25",
+        0.9
+       ],
+       [
+        "Mär 26",
+        0.5
+       ],
+       [
+        "Jun 26",
+        1.1
+       ],
+       [
+        "Sep 26",
+        0.8
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. Früher verdiente Tesla viel damit, dass andere Autofirmen Abgasrechte kauften. Zuletzt waren das nur noch 113 Millionen Dollar."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz (operative Marge)",
+      "werte": [
+       [
+        "Sep 25",
+        6
+       ],
+       [
+        "Dez 25",
+        6
+       ],
+       [
+        "Mär 26",
+        4
+       ],
+       [
+        "Jun 26",
+        1
+       ],
+       [
+        "Sep 26",
+        3
+       ]
+      ],
+      "satz": "So viel blieb vom Umsatz nach den laufenden Kosten. Tesla gibt viel Geld für Roboter und selbstfahrende Autos aus. Beides bringt bisher wenig ein."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Dollar Umsatz je Jahr",
+      "werte": [
+       [
+        "2024",
+        97.7
+       ],
+       [
+        "2025",
+        94.8
+       ],
+       [
+        "2026",
+        107.8,
+        "markt"
+       ],
+       [
+        "2027",
+        122.3,
+        "markt"
+       ]
+      ],
+      "satz": "Die gestreiften Jahre sind Schätzungen des Marktes von Ende Oktober. Er rechnet wieder mit Wachstum von rund 14 Prozent im Jahr."
+     }
+    ]
+   },
+   "ausblick": {
+    "zuletzt": {
+     "erwartet": 28.1,
+     "gemeldet": 28.1
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "markt": "29,3",
+     "marktHinweis": "Stand Ende Oktober"
+    },
+    "satz": "Anfang Januar meldet Tesla zuerst, wie viele Autos ausgeliefert wurden. Ende Januar folgen die Zahlen. Beim letzten Mal war der Umsatz fast genau so hoch wie erwartet.",
+    "fragen": [
+     [
+      "Wie viele Autos wurden verkauft?",
+      "Diese Zahl kommt zuerst und bewegt den Kurs oft stark."
+     ],
+     [
+      "Was passiert mit den Taxis ohne Fahrer?",
+      "Ein großer Teil des Börsenwerts hängt an dieser Hoffnung und weniger am Verkauf von Autos."
+     ],
+     [
+      "Wie geht es mit SpaceX weiter?",
+      "Gespräche über einen Zusammenschluss sind im Dezember geplatzt. Der Kurs fiel an dem Tag um mehr als 10 Prozent."
+     ]
+    ],
+    "andere": "Verkauft Tesla in Europa mehr, spüren das VW und BMW. Für selbstfahrende Autos kauft Tesla viele Chips, davon hat zum Beispiel Nvidia etwas."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Mehr als eine Autofirma",
+      "Wer zuversichtlich ist, sieht Tesla als Firma für Roboter und künstliche Intelligenz."
+     ],
+     [
+      "Wieder mehr Auslieferungen",
+      "Zuletzt waren es rund 25.000 Autos mehr als erwartet."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Sehr viel Hoffnung im Kurs",
+      "Der Kurs liegt beim 182-Fachen des Gewinns, den der Markt für 2027 erwartet. Bei VW und BMW ist es weniger als das 10-Fache."
+     ],
+     [
+      "BYD ist vorbeigezogen",
+      "Bei reinen Elektroautos lag BYD im dritten Quartal mit 17 Prozent vor Tesla mit 11."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Zahlen bei der US-Börsenaufsicht SEC (Englisch)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1318605&type=10-Q"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/TSLA/analysis"
+    },
+    {
+     "name": "Electrek zu Tesla (Englisch)",
+     "url": "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/"
+    },
+    {
+     "name": "AktienCheck, KGV-Vergleich vom 25. Dezember",
+     "url": "https://aktiencheck.de/artikel/us-tech-vs-dax-aktien-kgv-vergleich-2027"
+    },
+    {
+     "name": "Tesla North, Marktanteile nach Counterpoint (Englisch)",
+     "url": "https://teslanorth.com/2026/11/30/tesla-byd-global-ev-market-share-q3-2026/"
+    }
+   ]
+  },
+  "a-rheinmetall": {
+   "paar": "ruestung",
+   "vergleich": "ruestung",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        2.3
+       ],
+       [
+        "Mär 26",
+        1.9
+       ],
+       [
+        "Jun 26",
+        3.3
+       ],
+       [
+        "Sep 26",
+        3.1
+       ],
+       [
+        "Dez 26",
+        4.8,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was geliefert und berechnet wurde. Zuletzt waren es 36 Prozent mehr als ein Jahr davor. Das letzte Quartal ist bei Rheinmetall immer das stärkste. Der Wert für Ende 2025 fehlt hier, weil Teile der Firma seitdem anders gezählt werden."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Millionen Euro je Quartal, vor Zinsen und Steuern",
+      "werte": [
+       [
+        "Sep 25",
+        342
+       ],
+       [
+        "Mär 26",
+        224
+       ],
+       [
+        "Jun 26",
+        562
+       ],
+       [
+        "Sep 26",
+        553
+       ]
+      ],
+      "satz": "Das blieb nach den laufenden Kosten. Der Gewinn wächst schneller als der Umsatz, weil die Fabriken besser ausgelastet sind. Der Wert für Ende 2025 fehlt auch hier."
+     },
+     {
+      "name": "Aufträge",
+      "einheit": "Milliarden Euro, bestellt und noch nicht geliefert",
+      "werte": [
+       [
+        "Sep 25",
+        56.7
+       ],
+       [
+        "Mär 26",
+        73.0
+       ],
+       [
+        "Sep 26",
+        78.0
+       ]
+      ],
+      "satz": "So viel liegt in den Auftragsbüchern, einschließlich erwarteter Abrufe. Das reicht rechnerisch für viele Jahre. Entscheidend ist, wie schnell daraus Umsatz wird."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Euro Umsatz je Jahr",
+      "werte": [
+       [
+        "2025",
+        9.9
+       ],
+       [
+        "2026",
+        13.2,
+        "markt"
+       ],
+       [
+        "2027",
+        17.1,
+        "markt"
+       ]
+      ],
+      "satz": "Die gestreiften Jahre sind Schätzungen des Marktes. Für 2026 rechnet Rheinmetall selbst mit rund 13,2 Milliarden. Zu Jahresbeginn waren es noch 14,0 bis 14,5."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Umsatz in Milliarden Euro",
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "rund 4,8",
+     "firmaHinweis": "errechnet aus dem Jahresziel von rund 13,2",
+     "markt": "4,8",
+     "marktHinweis": "Stand 21. Dezember"
+    },
+    "satz": "Um das Ziel zu schaffen, muss Rheinmetall im letzten Quartal so viel Umsatz machen wie nie zuvor. Weil das Ziel 2026 mehrmals gesenkt wurde, schauen viele jetzt besonders genau hin.",
+    "fragen": [
+     [
+      "Kommt der große Auftrag für Radpanzer?",
+      "Das Projekt Arminius der Bundeswehr wurde auf 2027 verschoben."
+     ],
+     [
+      "Fließt endlich Geld herein?",
+      "In neun Monaten flossen 1,7 Milliarden Euro mehr ab, als hereinkamen, weil Rheinmetall große Vorräte aufbaut."
+     ],
+     [
+      "Was sagt die Firma zu 2027?",
+      "Der Markt rechnet mit rund 30 Prozent mehr Umsatz."
+     ]
+    ],
+    "andere": "Eine Warnung von Rheinmetall zieht oft auch Renk mit, weil Renk Teile für Panzer liefert. Hensoldt hat sich zuletzt eher unabhängig bewegt."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Aufträge für viele Jahre",
+      "78 Milliarden Euro liegen in den Büchern. Viele Länder in Europa wollen mehr für Verteidigung ausgeben."
+     ],
+     [
+      "Es bleibt mehr übrig",
+      "Von 100 Euro Umsatz blieben in neun Monaten 16 Euro. Ein Jahr davor waren es 13."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Ziele wurden mehrmals gesenkt",
+      "Erst fiel ein Schiffsprojekt weg, dann verschoben sich Aufträge. Das kostet Vertrauen."
+     ],
+     [
+      "Die Hoffnung war sehr groß",
+      "Die Aktie hat sich 2026 bis Dezember ungefähr halbiert, obwohl die Firma stark wächst. Vorher war schon sehr viel eingerechnet."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Rheinmetall, Mitteilung vom 5. November",
+     "url": "https://www.rheinmetall.com/de/media/news-watch/news/2026/11/2026-11-05-rheinmetall-pressemitteilung-quartalsmitteilung-q3"
+    },
+    {
+     "name": "Rheinmetall, Mitteilung vom 6. August",
+     "url": "https://www.rheinmetall.com/de/media/news-watch/news/2026/08/2026-08-06-rheinmetall-pressemitteilung-halbjahresfinanzbericht-h1"
+    },
+    {
+     "name": "Rheinmetall, Mitteilung vom 7. Mai",
+     "url": "https://www.rheinmetall.com/de/media/news-watch/news/2026/05/2026-05-07-rheinmetall-pressemitteilung-quartalsmitteilung-q1"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/RHM.DE/analysis"
+    },
+    {
+     "name": "AktienCheck, Rüstungsaktien 2026",
+     "url": "https://aktiencheck.de/artikel/ruestungsaktien-2026-rheinmetall-halbiert-branche-steigt-rangliste"
+    }
+   ]
+  },
+  "a-siemensenergy": {
+   "paar": "strom-ki",
+   "vergleich": "dax-technik",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        10.4
+       ],
+       [
+        "Dez 25",
+        9.7
+       ],
+       [
+        "Mär 26",
+        10.3
+       ],
+       [
+        "Jun 26",
+        11.4
+       ],
+       [
+        "Sep 26",
+        12.8
+       ]
+      ],
+      "satz": "Umsatz ist alles, was geliefert wurde. Zuletzt war es ein Rekord. Stark liefen Gasturbinen und Stromnetze."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        0.2
+       ],
+       [
+        "Dez 25",
+        0.7
+       ],
+       [
+        "Mär 26",
+        0.8
+       ],
+       [
+        "Jun 26",
+        1.1
+       ],
+       [
+        "Sep 26",
+        1.3
+       ]
+      ],
+      "satz": "Das blieb für die Besitzer der Aktien. Vor wenigen Jahren machte die Firma noch hohe Verluste mit Windrädern. Diese Sparte hat 2026 zum ersten Mal wieder ungefähr null erreicht."
+     },
+     {
+      "name": "Aufträge",
+      "einheit": "Milliarden Euro neue Aufträge je Geschäftsjahr",
+      "werte": [
+       [
+        "2025",
+        58.9
+       ],
+       [
+        "2026",
+        68.1
+       ]
+      ],
+      "satz": "So viel wurde neu bestellt. Insgesamt liegen jetzt Aufträge für 164 Milliarden Euro in den Büchern. Das reicht rechnerisch für mehr als drei Jahre."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Euro Umsatz je Geschäftsjahr",
+      "werte": [
+       [
+        "2025",
+        39.1
+       ],
+       [
+        "2026",
+        44.2
+       ]
+      ],
+      "satz": "Das Geschäftsjahr endet im September. Für 2027 rechnet die Firma mit 14 bis 16 Prozent mehr Umsatz."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Gewinn in Milliarden Euro, Geschäftsjahr bis September 2027",
+    "naechstes": {
+     "firma": "rund 5",
+     "firmaHinweis": "letztes Geschäftsjahr: 4,1"
+    },
+    "satz": "Das neue Geschäftsjahr läuft bis September 2027. Die Firma rechnet mit rund 5 Milliarden Euro Gewinn, nach 4,1 im letzten Jahr. Der Markt hatte auf mehr gehofft. Die nächsten Quartalszahlen kommen im Februar.",
+    "fragen": [
+     [
+      "Wie viele neue Aufträge kommen?",
+      "Im letzten Quartal waren es 14,8 Milliarden Euro. Der Markt hatte mehr erwartet."
+     ],
+     [
+      "Halten die hohen Preise für Gasturbinen?",
+      "Sie sind gerade knapp. Bauen alle mehr davon, könnte sich das ändern."
+     ],
+     [
+      "Bleibt das Windgeschäft bei null oder darüber?",
+      "Es hat jahrelang viel Geld gekostet."
+     ]
+    ],
+    "andere": "Der wichtigste Konkurrent ist GE Vernova aus den USA. Meldet eine der beiden Firmen viele Aufträge, steigt oft auch die andere. Beide hängen am Ausbau der Stromnetze."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Volle Auftragsbücher",
+      "164 Milliarden Euro sind bestellt, so viel wie nie zuvor."
+     ],
+     [
+      "Strom wird überall gebraucht",
+      "Heizungen, Autos und Rechenzentren brauchen mehr Strom, dafür müssen Netze wachsen."
+     ]
+    ],
+    "dagegen": [
+     [
+      "KI-Zweifel drücken schnell",
+      "Im November verlor die Aktie an einem Tag 6,6 Prozent, ohne neue Meldung der Firma."
+     ],
+     [
+      "Die Bestellungen könnten den Höhepunkt erreicht haben",
+      "Zuletzt kamen weniger neue Aufträge als in den drei Quartalen davor. Die Firma nennt das normal."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Siemens Energy, Jahreszahlen (Englisch)",
+     "url": "https://siemens-energy.com/global/en/home/press-releases/earnings-release-q4-fy-2026--siemens-energy-reports-a-record-yea.html"
+    },
+    {
+     "name": "StockAnalysis, Quartalszahlen von Siemens Energy (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/ENR/financials/?p=quarterly"
+    },
+    {
+     "name": "AktienCheck zu Siemens Energy, 20. November",
+     "url": "https://aktiencheck.de/artikel/siemens-energy-aktie-164-milliarden-euro-auftraege-und-trotzdem-fast-10-prozent"
+    },
+    {
+     "name": "ms-aktuell, Börse am 11. November",
+     "url": "https://ms-aktuell.de/welt/dax-unter-rekordhoch-11-11-2026/"
+    }
+   ]
+  },
+  "a-infineon": {
+   "paar": "strom-ki",
+   "vergleich": "dax-technik",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        3.9
+       ],
+       [
+        "Dez 25",
+        3.7
+       ],
+       [
+        "Mär 26",
+        3.8
+       ],
+       [
+        "Jun 26",
+        4.2
+       ],
+       [
+        "Sep 26",
+        4.7
+       ],
+       [
+        "Dez 26",
+        4.6,
+        "firma"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt war es so viel wie nie zuvor und 19 Prozent mehr als ein Jahr davor. Chips für Autos sind der größte Teil."
+     },
+     {
+      "name": "Marge",
+      "einheit": "Prozent vom Umsatz, laufendes Geschäft der Sparten",
+      "werte": [
+       [
+        "Jun 26",
+        19
+       ],
+       [
+        "Sep 26",
+        24
+       ],
+       [
+        "Dez 26",
+        23,
+        "firma"
+       ]
+      ],
+      "satz": "So viel blieb in den einzelnen Sparten übrig. Der Sprung zeigt, dass die Fabriken besser ausgelastet sind."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Euro Umsatz je Geschäftsjahr",
+      "werte": [
+       [
+        "2025",
+        14.7
+       ],
+       [
+        "2026",
+        16.4
+       ],
+       [
+        "2027",
+        20.0,
+        "firma"
+       ]
+      ],
+      "satz": "Das Geschäftsjahr endet im September. Für 2027 rechnet Infineon mit mehr als 20 Prozent Wachstum. Fast 4 Milliarden sollen aus der Stromversorgung von Rechenzentren kommen."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Umsatz in Milliarden Euro",
+    "zuletzt": {
+     "erwartet": 4.7,
+     "gemeldet": 4.7
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "firma": "rund 4,6",
+     "firmaHinweis": "bei einem Eurokurs von 1,15 Dollar"
+    },
+    "satz": "Infineon rechnet für das Weihnachtsquartal mit etwas weniger als zuletzt. Das ist zu dieser Jahreszeit üblich. Wichtiger ist, ob das große Ziel für das ganze Jahr hält.",
+    "fragen": [
+     [
+      "Wächst das Geschäft mit Rechenzentren wie geplant?",
+      "Davon hängt ein großer Teil des Wachstums ab."
+     ],
+     [
+      "Erholt sich der Verkauf an Autofirmen?",
+      "Autos sind immer noch der größte Kunde. Die Autofirmen haben aber selbst Probleme."
+     ],
+     [
+      "Wie steht der Dollar?",
+      "Infineon verkauft viel in Dollar. Ein schwacher Dollar macht den Umsatz in Euro kleiner."
+     ]
+    ],
+    "andere": "Infineon merkt früh, ob Autofirmen und Rechenzentren mehr oder weniger bestellen. Das kann ein Hinweis auf BMW, VW und auch auf Nvidia sein."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Zwei Zugpferde",
+      "Chips für Rechenzentren wachsen schnell, und auch bei Autos geht es wieder nach oben."
+     ],
+     [
+      "Mehr bleibt übrig",
+      "In den Sparten blieben zuletzt 24 von 100 Euro Umsatz, ein Quartal davor waren es 19."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Der Kurs hängt an der Stimmung bei KI",
+      "Trotz Rekordzahlen verlor die Aktie am 20. November rund 6 Prozent."
+     ],
+     [
+      "Autos bleiben unsicher",
+      "VW, BMW und Mercedes verkaufen in China deutlich weniger."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Infineon, Jahreszahlen (PDF, Englisch)",
+     "url": "https://www.infineon.com/assets/row/public/documents/corporate/press/2026/infpr202611-025e.pdf"
+    },
+    {
+     "name": "StockAnalysis, Quartalszahlen von Infineon (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/IFX/financials/?p=quarterly"
+    },
+    {
+     "name": "AktienCheck zu Infineon, 20. November",
+     "url": "https://aktiencheck.de/artikel/infineon-aktie-rekordquartal-und-20-mrd-ausblick-doch-minus-6-warum-straft-der"
+    },
+    {
+     "name": "Newsquawk, Erwartungen zu Infineon (Englisch)",
+     "url": "https://www.newsquawk.com/headlines/infineon-ifx-gy-q4-2026-eur-revenue-471bln-exp-471bln-adj-eps-060-prev-034-yy"
+    }
+   ]
+  },
+  "a-siemens": {
+   "paar": "strom-ki",
+   "vergleich": "dax-technik",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        21.4
+       ],
+       [
+        "Dez 25",
+        19.1
+       ],
+       [
+        "Mär 26",
+        19.8
+       ],
+       [
+        "Jun 26",
+        20.8
+       ],
+       [
+        "Sep 26",
+        23.7
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Das Quartal bis September ist bei Siemens immer das stärkste. Zuletzt waren es rund 11 Prozent mehr als ein Jahr davor."
+     },
+     {
+      "name": "Aufträge",
+      "einheit": "Milliarden Euro neue Aufträge je Geschäftsjahr",
+      "werte": [
+       [
+        "2025",
+        88.4
+       ],
+       [
+        "2026",
+        108.2
+       ]
+      ],
+      "satz": "So viel wurde neu bestellt, so viel wie nie zuvor. Als Gründe nennt Siemens den Bedarf an Stromtechnik, Software und KI für Fabriken und Rechenzentren."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Euro je Geschäftsjahr",
+      "werte": [
+       [
+        "2025",
+        10.4
+       ],
+       [
+        "2026",
+        9.5
+       ]
+      ],
+      "satz": "Der Gewinn sieht kleiner aus. Im Jahr davor hatte Siemens aber eine Firma verkauft und damit einmalig 2,1 Milliarden verdient. Ohne das wäre er gestiegen."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Euro Umsatz je Geschäftsjahr",
+      "werte": [
+       [
+        "2025",
+        78.9
+       ],
+       [
+        "2026",
+        83.4
+       ]
+      ],
+      "satz": "Das Geschäftsjahr endet im September. Für 2027 rechnet Siemens mit 9 bis 11 Prozent mehr Umsatz, ohne die Medizintechnik."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Umsatz, Geschäftsjahr bis September 2027",
+    "naechstes": {
+     "firma": "+9 bis +11 %",
+     "firmaHinweis": "Wachstum ohne Medizintechnik und Wechselkurse"
+    },
+    "satz": "Das neue Geschäftsjahr läuft bis September 2027. Siemens hat die Ziele für die nächsten Jahre erhöht. Die nächsten Quartalszahlen kommen im Februar.",
+    "fragen": [
+     [
+      "Wie läuft die Abspaltung der Medizintechnik?",
+      "Siemens will einen Teil von Siemens Healthineers an die eigenen Aktionäre geben. Für zwei Siemens-Aktien soll es eine von Healthineers geben."
+     ],
+     [
+      "Wächst die Software weiter?",
+      "Mit Software für Fabriken machte Siemens zuletzt 13 Prozent mehr Umsatz."
+     ],
+     [
+      "Bestellen Fabriken wieder mehr?",
+      "Das zeigt früh, wie es der Wirtschaft geht, vor allem in Deutschland und China."
+     ]
+    ],
+    "andere": "Siemens liefert an sehr viele Branchen. Bestellen Fabriken weniger, spüren das auch andere Maschinenbauer. Mit Siemens Energy teilt es den Namen, die Firmen sind aber getrennt."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Viele Standbeine",
+      "Züge, Gebäude, Software und Stromtechnik laufen selten alle gleichzeitig schlecht."
+     ],
+     [
+      "Rekord bei Aufträgen",
+      "Für 143 Milliarden Euro ist bestellt und noch nicht geliefert."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Gute Zahlen reichen nicht immer",
+      "Im August fiel die Aktie nach starken Zahlen um 4,5 Prozent. Am Tag davor hatte sie ein Rekordhoch erreicht."
+     ],
+     [
+      "Abhängig von der Wirtschaft",
+      "Investieren Fabriken weniger, merkt Siemens das schnell."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Siemens, Jahreszahlen (Englisch)",
+     "url": "https://press.siemens.com/global/en/node/7496"
+    },
+    {
+     "name": "StockAnalysis, Quartalszahlen von Siemens (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/SIE/financials/?p=quarterly"
+    },
+    {
+     "name": "AktienCheck, KGV-Vergleich vom 25. Dezember",
+     "url": "https://aktiencheck.de/artikel/us-tech-vs-dax-aktien-kgv-vergleich-2027"
+    },
+    {
+     "name": "dpa-AFX, Börse am 6. August",
+     "url": "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-Aktien-Frankfurt-Schluss-Dax-an-Berichtssaison-Hoehepunkt-kaum-veraendert-89a0883e-4c4e-47d6-9769-564bb20d8d28"
+    }
+   ]
+  },
+  "a-sap": {
+   "paar": "software-ki",
+   "vergleich": "dax-technik",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        9.1
+       ],
+       [
+        "Dez 25",
+        9.7
+       ],
+       [
+        "Mär 26",
+        9.6
+       ],
+       [
+        "Jun 26",
+        9.9
+       ],
+       [
+        "Sep 26",
+        10.3
+       ],
+       [
+        "Dez 26",
+        10.8,
+        "markt"
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt waren es 13 Prozent mehr als ein Jahr davor und zum ersten Mal mehr als 10 Milliarden. Die Cloud wuchs um 26 Prozent. Das ist Software, die Firmen über das Internet mieten."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        2.0
+       ],
+       [
+        "Dez 25",
+        1.7
+       ],
+       [
+        "Mär 26",
+        1.9
+       ],
+       [
+        "Jun 26",
+        2.2
+       ],
+       [
+        "Sep 26",
+        2.2
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten und Steuern. SAP hat in den letzten Jahren Stellen abgebaut und umgebaut. Seitdem bleibt mehr übrig."
+     },
+     {
+      "name": "Bestellt",
+      "einheit": "Milliarden Euro Cloud-Umsatz, für die nächsten zwölf Monate fest zugesagt",
+      "werte": [
+       [
+        "Sep 25",
+        18.8
+       ],
+       [
+        "Sep 26",
+        24.1
+       ]
+      ],
+      "satz": "Auf diese Zahl schauen viele zuerst. Sie zeigt, wie viel Umsatz schon sicher ist. Zuletzt waren es 28 Prozent mehr als ein Jahr davor."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Euro Umsatz je Jahr",
+      "werte": [
+       [
+        "2025",
+        36.8
+       ],
+       [
+        "2026",
+        40.4,
+        "markt"
+       ],
+       [
+        "2027",
+        45.2,
+        "markt"
+       ]
+      ],
+      "satz": "Die gestreiften Jahre sind Schätzungen des Marktes von Ende Oktober. Er rechnet für 2027 mit rund 12 Prozent mehr."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Umsatz in Milliarden Euro",
+    "zuletzt": {
+     "erwartet": 10.1,
+     "gemeldet": 10.3
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "markt": "10,8",
+     "marktHinweis": "Stand Ende Oktober"
+    },
+    "satz": "Die Jahreszahlen kommen am 28. Januar. Das letzte Quartal ist das wichtigste, weil dann viele Firmen ihre Verträge abschließen. Der Finanzchef hat vor der schwachen Wirtschaft gewarnt.",
+    "fragen": [
+     [
+      "Wie viel Cloud ist fest bestellt?",
+      "Zuletzt wuchs dieser Wert um 26 Prozent, Wechselkurse herausgerechnet."
+     ],
+     [
+      "Zahlen Kunden für KI extra?",
+      "SAP bietet eigene KI-Helfer an. Noch ist offen, wie viel Geld das bringt."
+     ],
+     [
+      "Was plant SAP für 2027?",
+      "SAP rechnet bisher damit, dass der Umsatz dann schneller wächst als 2026."
+     ]
+    ],
+    "andere": "Läuft es bei SAP gut, ist das oft ein Zeichen, dass Firmen wieder mehr für Software ausgeben. Davon haben auch Microsoft und Amazon etwas, denn viele SAP-Programme laufen in deren Rechenzentren."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Kunden wechseln selten",
+      "In großen Firmen steckt SAP in fast allen Abläufen. Ein Wechsel dauert Jahre und ist teuer."
+     ],
+     [
+      "Die Cloud wächst weiter schnell",
+      "24,1 Milliarden Euro sind für die nächsten zwölf Monate schon bestellt."
+     ]
+    ],
+    "dagegen": [
+     [
+      "KI könnte Programme ersetzen",
+      "Diese Sorge drückte den Kurs im Sommer unter 130 Euro. Seitdem ist er wieder deutlich gestiegen."
+     ],
+     [
+      "Firmen zögern",
+      "In einer schwachen Wirtschaft verschieben Kunden große Verträge."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "SAP, Mitteilung zum 3. Quartal (Englisch)",
+     "url": "https://news.sap.com/2026/10/sap-announces-q3-2026-results/"
+    },
+    {
+     "name": "dpa-AFX zu SAP, 22. Oktober",
+     "url": "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-2-SAP-erwartet-mit-starkem-Cloudbestand-etwas-mehr---Aktie-steigt-76954457-e802-495d-a48c-e9d8069d04d2"
+    },
+    {
+     "name": "Börse Express zu SAP, 3. November",
+     "url": "https://www.boerse-express.com/news/articles/sap-aktie-cloud-geschaeft-legt-26-drauf-958886"
+    },
+    {
+     "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
+     "url": "https://finance.yahoo.com/quote/SAP.DE/analysis"
+    },
+    {
+     "name": "StockAnalysis, Quartalszahlen von SAP (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/SAP/financials/?p=quarterly"
+    },
+    {
+     "name": "AktienCheck, KGV-Vergleich vom 25. Dezember",
+     "url": "https://aktiencheck.de/artikel/us-tech-vs-dax-aktien-kgv-vergleich-2027"
+    }
+   ]
+  },
+  "a-telekom": {
+   "paar": "telekom",
+   "vergleich": "dax-technik",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        28.9
+       ],
+       [
+        "Dez 25",
+        31.7
+       ],
+       [
+        "Mär 26",
+        29.9
+       ],
+       [
+        "Jun 26",
+        29.9
+       ],
+       [
+        "Sep 26",
+        31.1
+       ]
+      ],
+      "satz": "Umsatz ist alles, was verkauft wurde. Zuletzt waren es 7,5 Prozent mehr als ein Jahr davor. In Deutschland waren es 3,9 Prozent mehr."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        2.4
+       ],
+       [
+        "Dez 25",
+        1.7
+       ],
+       [
+        "Mär 26",
+        2.0
+       ],
+       [
+        "Jun 26",
+        2.5
+       ],
+       [
+        "Sep 26",
+        2.8
+       ]
+      ],
+      "satz": "Das blieb für die Besitzer der Aktien. Rechnet man einmalige Dinge heraus, waren es zuletzt 3,0 Milliarden und damit 12,7 Prozent mehr als ein Jahr davor."
+     },
+     {
+      "name": "Dividende",
+      "einheit": "Euro je Aktie und Jahr",
+      "werte": [
+       [
+        "2025",
+        1.0
+       ],
+       [
+        "2026",
+        1.1,
+        "firma"
+       ]
+      ],
+      "satz": "So viel zahlt die Telekom ihren Aktionären. Für 2026 sind 1,10 Euro geplant. Darüber stimmt noch die Hauptversammlung ab."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Gewinn vor Zinsen, Steuern und Abnutzung in Milliarden Euro, ganzes Jahr 2026",
+    "naechstes": {
+     "firma": "rund 47,6",
+     "firmaHinweis": "vorher rund 47,5"
+    },
+    "satz": "Die Jahreszahlen kommen im Februar. Die Telekom hat ihr Ziel für 2026 zuletzt noch einmal leicht erhöht. Gemessen wird hier der Gewinn vor Zinsen, Steuern und Abnutzung der Netze.",
+    "fragen": [
+     [
+      "Wie viele neue Kunden gewinnt T-Mobile US?",
+      "Von dort kommt der größte Teil des Wachstums."
+     ],
+     [
+      "Was wird aus T-Mobile US?",
+      "Immer wieder wird über einen vollständigen Zusammenschluss gesprochen. Das macht manche Anleger nervös."
+     ],
+     [
+      "Wie läuft es in Deutschland?",
+      "Beim Internet zu Hause gibt es viel Konkurrenz durch günstigere Anbieter."
+     ]
+    ],
+    "andere": "Für andere Aktien im DAX heißt das wenig. Wächst T-Mobile US, verlieren aber meist die Konkurrenten Verizon und AT&T Kunden."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Wächst seit Jahren gleichmäßig",
+      "Das Ziel für 2026 wurde mehrmals angehoben."
+     ],
+     [
+      "Dividende steigt",
+      "1,10 Euro sind geplant, 10 Prozent mehr als für 2025. Dazu kauft die Firma eigene Aktien zurück."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Viel hängt an den USA",
+      "Läuft es bei T-Mobile US schlechter oder wird der Dollar schwach, spürt das die ganze Telekom."
+     ],
+     [
+      "Netze kosten viel",
+      "Glasfaser und Mobilfunk müssen ständig ausgebaut werden."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Deutsche Telekom, Mitteilung vom 5. November",
+     "url": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/11/mehr-wachstum-erhoehte-prognose-rekorddividende"
+    },
+    {
+     "name": "StockAnalysis, Quartalszahlen von Telekom (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/DTE/financials/?p=quarterly"
+    },
+    {
+     "name": "dpa-AFX, Börse am 6. August",
+     "url": "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-Aktien-Frankfurt-Schluss-Dax-an-Berichtssaison-Hoehepunkt-kaum-veraendert-89a0883e-4c4e-47d6-9769-564bb20d8d28"
+    },
+    {
+     "name": "dpa-AFX, Börse am 5. November",
+     "url": "https://live.deutsche-boerse.com/nachrichten/Aktien-Frankfurt-Dax-mit-Rekordhoch---Schwarzer-Tag-fuer-Rheinmetall-Anleger-445fc8f6-c762-4e53-b015-30582bac257e"
+    },
+    {
+     "name": "AktienCheck, KGV-Vergleich vom 25. Dezember",
+     "url": "https://aktiencheck.de/artikel/us-tech-vs-dax-aktien-kgv-vergleich-2027"
+    }
+   ]
+  },
+  "a-allianz": {
+   "paar": "versicherer",
+   "vergleich": "versicherer",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Euro je Quartal, für die Aktionäre",
+      "werte": [
+       [
+        "Sep 25",
+        2.8
+       ],
+       [
+        "Dez 25",
+        2.7
+       ],
+       [
+        "Mär 26",
+        3.7
+       ],
+       [
+        "Jun 26",
+        2.4
+       ],
+       [
+        "Sep 26",
+        2.8
+       ]
+      ],
+      "satz": "Das blieb für die Besitzer der Aktien. Der hohe Wert im März 2026 kommt auch vom Verkauf eines Anteils in Indien. Zuletzt war der Gewinn fast so hoch wie ein Jahr davor."
+     },
+     {
+      "name": "Laufend",
+      "einheit": "Milliarden Euro je Quartal, vor Zinsen und Steuern",
+      "werte": [
+       [
+        "Sep 25",
+        4.4
+       ],
+       [
+        "Jun 26",
+        4.9
+       ],
+       [
+        "Sep 26",
+        4.7
+       ]
+      ],
+      "satz": "Dieser Wert zeigt das laufende Geschäft ohne einmalige Dinge. Zuletzt waren es 6 Prozent mehr als ein Jahr davor. Stark lief die Verwaltung von Geldanlagen mit den Töchtern Pimco und Allianz Global Investors."
+     },
+     {
+      "name": "Schäden",
+      "einheit": "Euro Kosten je 100 Euro Beitrag, Sach und Unfall",
+      "werte": [
+       [
+        "Sep 25",
+        92
+       ],
+       [
+        "Sep 26",
+        94
+       ]
+      ],
+      "satz": "So viel gab die Allianz für Schäden und Verwaltung aus. Unter 100 bleibt etwas übrig. Im Sommer gab es mehr Unwetter, deshalb ist der Wert etwas schlechter."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Gewinn im laufenden Geschäft in Milliarden Euro, oben für ein Quartal",
+    "zuletzt": {
+     "erwartet": 4.3,
+     "gemeldet": 4.7
+    },
+    "naechstes": {
+     "firma": "rund 18,6",
+     "firmaHinweis": "im ganzen Jahr 2026"
+    },
+    "satz": "Die Jahreszahlen kommen Ende Februar. In neun Monaten hat die Allianz schon 14,1 Milliarden Euro verdient. Für das Jahresziel fehlen noch rund 4,5 Milliarden. Das liegt etwa auf Höhe der letzten Quartale.",
+    "fragen": [
+     [
+      "Wie hoch wird die Dividende?",
+      "Sie wird mit den Jahreszahlen bekannt. Die Allianz zahlt sie einmal im Jahr."
+     ],
+     [
+      "Kauft die Allianz weiter eigene Aktien?",
+      "2026 waren es bis zu 2,5 Milliarden Euro."
+     ],
+     [
+      "Wie teuer waren Stürme und Hochwasser?",
+      "Ein ruhiger Winter hilft, ein schweres Unwetter kann ein Quartal verderben."
+     ]
+    ],
+    "andere": "Meldet die Münchener Rück hohe Schäden, kann das auch die Allianz treffen und umgekehrt. Bei der Geldanlage hängen beide an Zinsen und Börse."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Mehrere Standbeine",
+      "Versicherung und Geldanlage gleichen sich oft aus. Im Sommer half die Geldanlage, als es mehr Unwetter gab."
+     ],
+     [
+      "Ziel erhöht",
+      "Für 2026 rechnet die Allianz jetzt mit ungefähr 18,6 Milliarden Euro im laufenden Geschäft."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Unwetter werden teurer",
+      "Naturkatastrophen kosten Versicherer immer mehr. Im Voraus planen lässt sich das nur grob."
+     ],
+     [
+      "Vieles ist schon eingerechnet",
+      "Die Aktie stand im November auf einem Rekordhoch."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Allianz, Quartalsmitteilung",
+     "url": "https://www.allianz.com/de/mediencenter/news/medienmitteilungen/finanzen/261112-3q-2026-quartalsmitteilung.html"
+    },
+    {
+     "name": "Allianz, Quartalsmitteilung vom August",
+     "url": "https://www.allianz.com/de/mediencenter/news/medienmitteilungen/finanzen/260807-2q-2026-quartalsmitteilung.html"
+    },
+    {
+     "name": "StockAnalysis, Quartalszahlen von der Allianz (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/ALV/financials/?p=quarterly"
+    },
+    {
+     "name": "dpa-AFX, Börse am 12. November",
+     "url": "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-Aktien-Frankfurt-Schluss-Dax-voruebergehend-erstmals-ueber-27000-Punkten-802b361d-eaf1-46ba-98c0-25526a0aff41"
+    },
+    {
+     "name": "AktienCheck, KGV-Vergleich vom 25. Dezember",
+     "url": "https://aktiencheck.de/artikel/us-tech-vs-dax-aktien-kgv-vergleich-2027"
+    }
+   ]
+  },
+  "a-munichre": {
+   "paar": "versicherer",
+   "vergleich": "versicherer",
+   "zahlen": {
+    "reihen": [
+     {
+      "name": "Umsatz",
+      "einheit": "Milliarden Euro Beiträge je Quartal, aus Versicherungen",
+      "werte": [
+       [
+        "Sep 25",
+        14.6
+       ],
+       [
+        "Sep 26",
+        16.6
+       ]
+      ],
+      "satz": "So viel nahm die Münchener Rück aus Verträgen ein. Zuletzt waren es 14 Prozent mehr als ein Jahr davor."
+     },
+     {
+      "name": "Gewinn",
+      "einheit": "Milliarden Euro je Quartal",
+      "werte": [
+       [
+        "Sep 25",
+        2.0
+       ],
+       [
+        "Dez 25",
+        0.9
+       ],
+       [
+        "Mär 26",
+        1.7
+       ],
+       [
+        "Jun 26",
+        2.2
+       ],
+       [
+        "Sep 26",
+        1.7
+       ]
+      ],
+      "satz": "Das blieb nach allen Kosten, Schäden und Steuern. Ein Jahr davor gab es ungewöhnlich wenige große Schäden. Deshalb sieht der letzte Wert schwächer aus, obwohl er gut war."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Milliarden Euro Gewinn je Jahr",
+      "werte": [
+       [
+        "2025",
+        6.1
+       ],
+       [
+        "2026",
+        6.6,
+        "firma"
+       ]
+      ],
+      "satz": "Die Münchener Rück hat ihr Ziel für 2026 im November von 6,3 auf 6,6 Milliarden erhöht. In neun Monaten waren schon 5,7 geschafft."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Gewinn in Milliarden Euro, ganzes Jahr 2026",
+    "naechstes": {
+     "firma": "6,6",
+     "firmaHinweis": "vorher 6,3"
+    },
+    "satz": "Die Jahreszahlen kommen Ende Februar. Für das Ziel fehlen nur noch rund 0,9 Milliarden Euro. Vor allem ein sehr großer Schaden im Dezember könnte es noch gefährden.",
+    "fragen": [
+     [
+      "Wie sind die neuen Preise zum 1. Januar?",
+      "Dann werden viele Verträge neu verhandelt. Sinken die Preise, bleibt später weniger übrig."
+     ],
+     [
+      "Gab es große Schäden?",
+      "Stürme, Erdbeben und Brände entscheiden, wie gut ein Quartal wird."
+     ],
+     [
+      "Wie hoch wird die Dividende?",
+      "Sie wird mit den Jahreszahlen bekannt."
+     ]
+    ],
+    "andere": "Die Hannover Rück und die Swiss Re haben das gleiche Geschäft. Nach einem großen Sturm bewegen sich ihre Kurse oft zusammen. Die Allianz trifft es meist schwächer."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Breiter aufgestellt",
+      "Mit Lebensversicherungen und der Tochter Ergo hängt nicht mehr alles an Stürmen."
+     ],
+     [
+      "Viel Geld als Schutz",
+      "Die Münchener Rück hat rund dreimal so viel Geld auf der Seite, wie die Regeln verlangen."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Die Preise könnten sinken",
+      "Nach ruhigen Jahren wird die Konkurrenz größer, und Beiträge fallen oft."
+     ],
+     [
+      "Ein Sturm kann viel ändern",
+      "Große Schäden kommen ohne Ankündigung."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Münchener Rück, Quartalsmitteilung",
+     "url": "https://www.munichre.com/de/unternehmen/media-relations/medieninformationen-und-unternehmensnachrichten/medieninformationen/2026/quartalsmitteilung-3-2026.html"
+    },
+    {
+     "name": "StockAnalysis, Quartalszahlen von der Münchener Rück (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/MUV2/financials/?p=quarterly"
+    },
+    {
+     "name": "dpa-AFX, Börse am 12. November",
+     "url": "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-Aktien-Frankfurt-Schluss-Dax-voruebergehend-erstmals-ueber-27000-Punkten-802b361d-eaf1-46ba-98c0-25526a0aff41"
+    },
+    {
+     "name": "AktienCheck, KGV-Vergleich vom 25. Dezember",
+     "url": "https://aktiencheck.de/artikel/us-tech-vs-dax-aktien-kgv-vergleich-2027"
     }
    ]
   }
