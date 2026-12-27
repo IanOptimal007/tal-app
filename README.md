@@ -124,7 +124,7 @@ Morgens um 8 Uhr, passend zu den eigenen Anlagen und nur, wenn für sie „Heute
 - Was nicht sicher belegt ist, bleibt weg. Fehlen dürfen: `ereignisse` (leere Liste), `anteil`, `zuletzt`, `naechstes.firma`, `naechstes.markt`, `privat` und in der Tabelle jede Zahl (`null` wird ein Strich).
 - `einheit` in `ausblick` und `vergleiche` ist „Umsatz in Milliarden Dollar“, wenn nichts anderes dasteht.
 - Ein Termin mit `firma` zeigt die Erwartungen auch auf seiner Seite.
-- ETFs, Rohstoffe und Krypto melden keine Quartalszahlen. Sie bekommen stattdessen, was dort genauso wichtig ist, unter eigenem Titel (`zahlen.titel`, bei ETFs die Gewinne der Firmen darin). Dazu kommen `firmen` (große Firmen darin), `halt` (wovon es abhängt) und `aehnlich` (Tabelle mit Verwandten statt `vergleich`).
+- ETFs, Rohstoffe und Krypto melden keine Quartalszahlen. Sie bekommen stattdessen, was dort genauso wichtig ist, unter eigenem Titel (`zahlen.titel`, bei ETFs die Gewinne der Firmen darin). Dazu kommen `firmen` (große Firmen darin), `halt` (wovon es abhängt) und `aehnlich` (Tabelle mit Verwandten statt `vergleich`). `naechstes.wer` und `wer` an einer Reihe sagen, von wem eine Schätzung stammt, wenn es nicht der Markt ist (z. B. „Der Verband WSTS erwartet“). `stellen` an einer Reihe legt die Nachkommastellen fest, etwa bei Zinsen.
 - Die Tabelle zu `firmen` füllt sich selbst: Umsatz und Plus im Jahr stammen aus der Tiefe der Firma, das Datum aus dem Termin mit `firma`. Dort muss nach neuen Quartalszahlen nichts geändert werden.
 - Bei Indizes keine genauen Anteile und keine Kurstabellen, nur Größenordnungen („fast drei Viertel“).
 - Nach neuen Quartalszahlen: siehe „Neue Quartalszahlen“ bei „Ausgabe am Abend“. Fehlt eine Firma, bleibt ihre Seite einfach kürzer.

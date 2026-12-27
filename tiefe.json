@@ -2991,6 +2991,786 @@
      "url": "https://www.goldmansachs.com/insights/articles/european-stocks-are-forecast-to-rise-in-2027-even-as-earnings-growth-slows"
     }
    ]
+  },
+  "dividende": {
+   "von": [
+    "a-dividende",
+    "a-highdiv",
+    "a-aristokraten",
+    "a-select100"
+   ],
+   "namen": [
+    "Dividenden",
+    "Alle Firmen"
+   ],
+   "intro": "Eine hohe Auszahlung klingt nach geschenktem Geld. Das ist sie nicht. Hier siehst du, wie Auszahlung, Kurs und Zinsen zusammenhängen.",
+   "ereignisse": [],
+   "merke": "Schau nie nur auf die Auszahlung. Erst Auszahlung und Kurs zusammen zeigen, was wirklich herausgekommen ist.",
+   "kette": [
+    {
+     "titel": "Die Auszahlung geht vom Kurs ab",
+     "text": "Zahlt eine Firma 2 Euro je Aktie aus, ist sie danach ungefähr 2 Euro weniger wert. Das Geld liegt dann bei dir statt in der Firma.",
+     "ids": []
+    },
+    {
+     "titel": "Hohe Rendite kann ein Warnzeichen sein",
+     "text": "Fällt der Kurs um die Hälfte, verdoppelt sich die Dividendenrendite auf dem Papier. Danach wird die Dividende oft gekürzt.",
+     "ids": []
+    },
+    {
+     "titel": "Zinsen sind die Konkurrenz",
+     "text": "Steigen die Zinsen für sichere Anleihen, müssen Dividenden mehr bieten. Banken und Versicherer verdienen dagegen oft besser.",
+     "ids": [
+      "a-allianz",
+      "a-jpmorgan"
+     ]
+    },
+    {
+     "titel": "Der Ölpreis zahlt mit",
+     "text": "Ölfirmen gehören zu den größten Zahlern. Wird Öl billiger, bleibt weniger zum Auszahlen übrig.",
+     "ids": [
+      "a-shell"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Janus Henderson, Dividenden weltweit im dritten Quartal (Englisch)",
+     "url": "https://www.janushenderson.com/corporate/press-releases/uk-dividends-surge-13-6-as-all-regions-record-gains/"
+    },
+    {
+     "name": "Fund Selector Asia zur Studie von Capital Group (Englisch)",
+     "url": "https://fundselectorasia.com/global-dividends-rise-7-5-to-strike-q3-record-capital-group-study/"
+    }
+   ]
+  },
+  "optionen": {
+   "von": [
+    "a-jgpi"
+   ],
+   "namen": [
+    "ETF",
+    "Markt"
+   ],
+   "intro": "Dieser ETF bekommt Geld aus zwei Quellen: Dividenden und Optionen. Die zweite ist schwerer zu verstehen und erklärt fast alles, was ihn besonders macht.",
+   "ereignisse": [],
+   "merke": "Mehr Auszahlung heißt nicht mehr Gewinn. Ein Teil davon ist der Preis dafür, dass man auf starke Anstiege verzichtet.",
+   "kette": [
+    {
+     "titel": "Was eine Option ist",
+     "text": "Der ETF verkauft jemandem das Recht, zu einem festen Preis zu kaufen. Dafür bekommt er sofort eine Gebühr.",
+     "ids": []
+    },
+    {
+     "titel": "Steigt der Markt stark",
+     "text": "Der Käufer nutzt sein Recht. Den Teil über dem festen Preis bekommt er, nicht der ETF.",
+     "ids": []
+    },
+    {
+     "titel": "Schwankt der Markt viel",
+     "text": "Unruhe macht Optionen teurer. Dann nimmt der ETF mehr Gebühren ein und kann mehr auszahlen.",
+     "ids": []
+    },
+    {
+     "titel": "Fällt der Markt",
+     "text": "Die Gebühren mildern das Minus ein wenig. Die Aktien im ETF fallen aber trotzdem mit.",
+     "ids": []
+    }
+   ],
+   "quellen": [
+    {
+     "name": "dividenden.com, JPMorgan Global Equity Premium Income",
+     "url": "https://www.dividenden.com/etf/jpmorgan-global-equity-premium-income/"
+    }
+   ]
+  },
+  "thema-chips": {
+   "von": [
+    "a-halbleiter",
+    "a-kietf",
+    "a-tech"
+   ],
+   "namen": [
+    "Nvidia",
+    "AMD"
+   ],
+   "intro": "Chips, KI und Technik klingen nach drei Themen. An der Börse bewegen sie sich oft wie eines, weil dieselben Firmen kaufen und verkaufen. Zwei Tage im November zeigen das.",
+   "ereignisse": [
+    {
+     "datum": "2026-11-20",
+     "titel": "Ein Bericht über Nvidia trifft alle",
+     "werte": [
+      -14.0,
+      -13.2
+     ],
+     "satz": "Es ging um eine Prüfung bei Nvidia. AMD war gar nicht gemeint und fiel fast genauso stark. Auch Broadcom verlor rund 12 Prozent.",
+     "namen": [
+      "Nvidia",
+      "AMD"
+     ]
+    },
+    {
+     "datum": "2026-11-23",
+     "titel": "Drei Tage später springt alles zurück",
+     "werte": [
+      13.6,
+      4.7
+     ],
+     "satz": "Nvidia holte seinen Chef zurück. Ein großer Chip-ETF aus den USA gewann an einem Tag fast 14 Prozent, der S&P 500 nur einen Teil davon.",
+     "namen": [
+      "Chip-ETF",
+      "S&P 500"
+     ]
+    }
+   ],
+   "merke": "Frag bei einer Nachricht: Betrifft sie den, der Rechenzentren baut, oder den, der dafür Chips liefert? Was der eine spart, fehlt dem anderen.",
+   "kette": [
+    {
+     "titel": "Wer zahlt",
+     "text": "Amazon, Alphabet, Microsoft und Meta bauen Rechenzentren. Kürzt eine von ihnen, fallen oft die Chipfirmen.",
+     "ids": [
+      "a-amazon",
+      "a-alphabet",
+      "a-microsoft",
+      "a-meta"
+     ]
+    },
+    {
+     "titel": "Wer Chips plant",
+     "text": "Nvidia, AMD und Broadcom entwerfen Chips, bauen sie aber nicht selbst.",
+     "ids": [
+      "a-nvidia",
+      "a-amd",
+      "a-broadcom"
+     ]
+    },
+    {
+     "titel": "Wer sie herstellt",
+     "text": "TSMC fertigt sie, mit Maschinen von ASML. Beide merken es erst später, wenn weniger bestellt wird.",
+     "ids": [
+      "a-tsmc",
+      "a-asml"
+     ]
+    },
+    {
+     "titel": "Wer den Speicher liefert",
+     "text": "Micron, Samsung und SK Hynix verdienen gut, solange Speicher knapp ist. Für Handy- und Computerhersteller wird es dadurch teurer.",
+     "ids": [
+      "a-micron",
+      "a-apple"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "The Company Chronicle, Börse am 20. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-3-7-percent-nasdaq-5-3-percent-nvidia-14-percent-vix-35-november-20-2026"
+    },
+    {
+     "name": "The Company Chronicle, Börse am 23. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-snaps-seven-day-slide-4-7-percent-nvidia-31-percent-november-23-2026"
+    },
+    {
+     "name": "Yield Theory, Ausgaben für Rechenzentren (Englisch)",
+     "url": "https://yieldtheory.app/research/hyperscaler-capex-2027-forecast"
+    }
+   ]
+  },
+  "thema-cyber": {
+   "von": [
+    "a-cyber"
+   ],
+   "namen": [
+    "Zscaler",
+    "CrowdStrike"
+   ],
+   "intro": "In einer kleinen Branche kennt jeder jeden. Kauft eine Firma eine andere, bewegt das beide, aber in verschiedene Richtungen. Ein Tag im November zeigt das.",
+   "ereignisse": [
+    {
+     "datum": "2026-11-23",
+     "titel": "Eine Firma kauft die andere",
+     "werte": [
+      17.7,
+      -8.9
+     ],
+     "satz": "CrowdStrike will Zscaler für rund 44 Milliarden Dollar übernehmen. Zscaler stieg in die Nähe des gebotenen Preises. CrowdStrike fiel, weil so ein Kauf teuer und schwierig ist."
+    }
+   ],
+   "merke": "Frag bei einer Nachricht: Trifft sie nur eine Firma, oder brauchen jetzt alle Kunden mehr Schutz?",
+   "kette": [
+    {
+     "titel": "Ein großer Angriff",
+     "text": "Danach geben Firmen oft mehr für Schutz aus. War die Schutzfirma selbst betroffen, verliert sie Vertrauen.",
+     "ids": []
+    },
+    {
+     "titel": "KI auf beiden Seiten",
+     "text": "Angreifer nutzen KI, die Abwehr auch. Neue KI-Werkzeuge können aber auch Produkte ersetzen. Im Februar fielen deshalb viele dieser Aktien.",
+     "ids": []
+    },
+    {
+     "titel": "Große gegen Kleine",
+     "text": "Microsoft verkauft Schutz gleich mit seinen Programmen. Das setzt kleinere Anbieter unter Druck.",
+     "ids": [
+      "a-microsoft"
+     ]
+    },
+    {
+     "titel": "Warnungen von Behörden",
+     "text": "Anfang Dezember rieten US-Behörden, Verschlüsselung schneller zu erneuern. Solche Umbauten kosten Geld und bringen der Branche Aufträge.",
+     "ids": []
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Paasa, Cybersicherheit im Jahr 2026 (Englisch)",
+     "url": "https://www.paasa.com/blog/cybersecurity-in-2026-consolidation-ai-agents-platform-war"
+    },
+    {
+     "name": "The Company Chronicle, Börse am 23. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-snaps-seven-day-slide-4-7-percent-nvidia-31-percent-november-23-2026"
+    },
+    {
+     "name": "Invezz zu den Warnungen im Dezember (Englisch)",
+     "url": "https://invezz.com/news/2026/12/03/crypto-market-crash-anthropic-research-quantum-fears-bitcoin-xrp-ethereum-solana/"
+    }
+   ]
+  },
+  "thema-robotik": {
+   "von": [
+    "a-robotik"
+   ],
+   "namen": [
+    "Roboter",
+    "Chips"
+   ],
+   "intro": "Ein Roboter kommt selten allein. Dahinter stehen Firmen für Chips, Kameras, Motoren und Software. Hier siehst du, wer an wem hängt.",
+   "ereignisse": [],
+   "merke": "Frag bei einer Nachricht: Bauen Fabriken gerade aus, oder sparen sie? Davon hängt fast jede Bestellung ab.",
+   "kette": [
+    {
+     "titel": "Fabriken bestellen",
+     "text": "Autofirmen und Hersteller von Elektronik kaufen die meisten Roboter. Geht es ihnen schlecht, warten sie mit neuen Maschinen.",
+     "ids": [
+      "a-vw",
+      "a-bmw",
+      "a-mercedes"
+     ]
+    },
+    {
+     "titel": "China bestimmt das Tempo",
+     "text": "Mehr als die Hälfte aller neuen Roboter steht dort. Schwächelt China, merkt es die ganze Branche.",
+     "ids": []
+    },
+    {
+     "titel": "Chips und Software gehören dazu",
+     "text": "Im ETF stecken auch Firmen wie AMD und SAP. Deshalb bewegt er sich an manchen Tagen wie ein Technik-ETF.",
+     "ids": [
+      "a-amd",
+      "a-sap"
+     ]
+    },
+    {
+     "titel": "Der Yen",
+     "text": "Viele Hersteller sitzen in Japan. Ein schwacher Yen macht ihre Geräte im Ausland billiger, drückt aber den Wert ihrer Aktien in Euro.",
+     "ids": []
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Verband IFR, Weltbericht Robotik 2026 (Englisch, PDF)",
+     "url": "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf"
+    },
+    {
+     "name": "Verband IFR, fünf Millionen Roboter in Fabriken (Englisch)",
+     "url": "https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally"
+    },
+    {
+     "name": "StockAnalysis, Firmen im Robotik-ETF von iShares (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/2B76/holdings/"
+    }
+   ]
+  },
+  "thema-energie": {
+   "von": [
+    "a-cleanenergy"
+   ],
+   "namen": [
+    "Wind",
+    "Solar"
+   ],
+   "intro": "Saubere Energie hängt an Zinsen, Politik und dem Hunger nach Strom. Dieselbe Nachricht kann einem Hersteller schaden und einem Stromversorger helfen.",
+   "ereignisse": [],
+   "merke": "Frag bei einer Nachricht: Geht es um den, der Anlagen baut, oder um den, der den Strom verkauft?",
+   "kette": [
+    {
+     "titel": "Zinsen",
+     "text": "Ein Windpark kostet am Anfang sehr viel und verdient dann über Jahrzehnte. Steigen die Zinsen, wird der Bau teurer.",
+     "ids": []
+    },
+    {
+     "titel": "Rechenzentren brauchen Strom",
+     "text": "KI treibt den Verbrauch hoch. Das hilft Firmen, die Strom liefern oder Anlagen bauen.",
+     "ids": [
+      "a-siemensenergy",
+      "a-microsoft"
+     ]
+    },
+    {
+     "titel": "Billige Solarmodule aus China",
+     "text": "Für Käufer sind sie gut. Hersteller in anderen Ländern verdienen dadurch weniger. Zölle können das ändern.",
+     "ids": []
+    },
+    {
+     "titel": "Teures Öl und Gas",
+     "text": "Dann wird Strom aus Wind und Sonne im Vergleich attraktiver.",
+     "ids": [
+      "a-rwe"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Industrial Info zum Bericht der Internationalen Energieagentur (Englisch)",
+     "url": "https://www.industrialinfo.com/news/article/global-renewable-electric-capacity-additions-dip-in-2026-expected-to-surge-over-2027-2031--364783"
+    }
+   ]
+  },
+  "zins-euro": {
+   "von": [
+    "a-geldmarkt",
+    "a-overnight"
+   ],
+   "namen": [
+    "Zins",
+    "Ertrag"
+   ],
+   "intro": "Dieser ETF folgt einem Zins und keinen Firmen. Deshalb gibt es hier keine Gewinner und Verlierer an der Börse, sondern eine kurze Kette. Sie beginnt bei der Notenbank.",
+   "ereignisse": [],
+   "merke": "Bei fast jeder Nachricht reicht eine Frage: Ändert die Europäische Zentralbank deshalb ihren Zins?",
+   "kette": [
+    {
+     "titel": "Die Preise steigen",
+     "text": "Wird alles teurer, erhöht die Notenbank oft den Zins. 2026 tat sie das dreimal, vor allem wegen teurer Energie.",
+     "ids": []
+    },
+    {
+     "titel": "Die Notenbank entscheidet",
+     "text": "Banken bekommen dann mehr für Geld, das sie dort parken. Der neue Zins gilt meist ein paar Tage nach der Entscheidung.",
+     "ids": []
+    },
+    {
+     "titel": "Der €STR zieht mit",
+     "text": "Am 22. Dezember lag er noch bei rund 2,45 Prozent. Am 23. galt der neue Zins der Notenbank, und er sprang auf rund 2,70 Prozent.",
+     "ids": []
+    },
+    {
+     "titel": "Der ETF gibt es weiter",
+     "text": "Er schreibt den Zins jeden Tag gut und zieht seine Kosten ab. Aktien können an so einem Tag fallen, weil Kredite teurer werden.",
+     "ids": [
+      "a-vonovia"
+     ]
+    },
+    {
+     "titel": "Banken verdienen mit",
+     "text": "Steigen die Zinsen, nehmen viele Banken mehr ein. Wer Schulden hat, zahlt mehr.",
+     "ids": []
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Aktiencheck, EZB-Entscheidung vom 17. Dezember",
+     "url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-dezember-2026-ergebnis"
+    },
+    {
+     "name": "Europäische Zentralbank, der Zins €STR (Englisch)",
+     "url": "https://data.ecb.europa.eu/data/datasets/EST/EST.B.EU000A2X2A25.WT"
+    },
+    {
+     "name": "Aktiencheck, Geldmarkt-ETF und Tagesgeld, Stand 21. Dezember",
+     "url": "https://aktiencheck.de/artikel/geldmarkt-etf-oder-tagesgeld"
+    }
+   ]
+  },
+  "edelmetalle": {
+   "von": [
+    "a-gold",
+    "a-silber"
+   ],
+   "namen": [
+    "Gold",
+    "Silber"
+   ],
+   "intro": "Gold und Silber gelten oft als sicher. 2026 hat gezeigt, dass beide stark fallen können. Meistens bewegen sie sich in dieselbe Richtung, Silber aber viel heftiger.",
+   "ereignisse": [
+    {
+     "datum": "2026-01-30",
+     "titel": "Ein Name reicht für den Absturz",
+     "werte": [
+      -10.8,
+      -31.4
+     ],
+     "satz": "Der US-Präsident nannte seinen Kandidaten für die Spitze der Notenbank. Viele rechneten mit weniger Zinssenkungen. Weil vorher sehr viele auf steigende Preise gesetzt hatten, wollten alle zugleich verkaufen."
+    }
+   ],
+   "merke": "Frag bei einer Nachricht zuerst: Was heißt das für die Zinsen in den USA und für den Dollar? Das bewegt beide Metalle oft mehr als eine Krise.",
+   "kette": [
+    {
+     "titel": "Zinsen",
+     "text": "Gold und Silber zahlen nichts. Gibt es für sicheres Geld 4 oder 5 Prozent, verzichtet man als Besitzer auf mehr. 2026 stiegen die Zinsen.",
+     "ids": [
+      "a-geldmarkt"
+     ]
+    },
+    {
+     "titel": "Der Dollar",
+     "text": "Beide werden in Dollar gehandelt. Wird er stärker, werden sie für alle anderen teurer, und die Nachfrage sinkt. Für dich in Euro gleicht das einen Teil vom Minus aus.",
+     "ids": []
+    },
+    {
+     "titel": "Krieg hilft nicht immer",
+     "text": "Der Krieg im Nahen Osten machte Öl teuer. Dadurch stiegen die Preise, und die Notenbanken erhöhten die Zinsen. Das schadete Gold am Ende.",
+     "ids": [
+      "a-shell"
+     ]
+    },
+    {
+     "titel": "Solar und Elektronik",
+     "text": "Silber steckt in Solarmodulen und Geräten. Bauen Hersteller weniger davon ein, fehlt Nachfrage. Bei Gold spielt die Industrie nur eine kleine Rolle.",
+     "ids": []
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Momentum, Gold und Silber am 30. Januar (Englisch)",
+     "url": "https://momentum.id/research/gold-flash-2026-01-31"
+    },
+    {
+     "name": "Clash Report, Gold im Jahr 2026 (Englisch)",
+     "url": "https://clashreport.com/focus/articles/gold-heads-for-its-worst-year-since-2013-as-rate-hikes-and-the-dollar-bite-2t576tdi3mr"
+    },
+    {
+     "name": "Discovery Alert, Silber und der Mangel (Englisch)",
+     "url": "https://discoveryalert.com/analysis/silver-price-outlook-2027-december-2026/"
+    },
+    {
+     "name": "World Gold Council, Ausblick auf 2027 (Englisch)",
+     "url": "https://www.gold.org/goldhub/research/gold-outlook-2027"
+    }
+   ]
+  },
+  "krypto-bitcoin": {
+   "von": [
+    "a-bitcoin"
+   ],
+   "namen": [
+    "Bitcoin",
+    "Ether"
+   ],
+   "intro": "Bitcoin bewegt sich selten ohne den Rest der Börse. Oft geht es um Zinsen, Angst oder Geld in Fonds und gar nicht um Bitcoin selbst. Zwei Tage im Dezember zeigen das.",
+   "ereignisse": [
+    {
+     "datum": "2026-12-05",
+     "titel": "Angst um die Verschlüsselung",
+     "werte": [
+      -19.8,
+      -18.1
+     ],
+     "satz": "US-Behörden hatten geraten, Verschlüsselung schneller zu erneuern. Niemand hat Bitcoin geknackt, aber viele bekamen Angst. Dann wurden Wetten mit geliehenem Geld zwangsweise verkauft. Die Werte gelten für 24 Stunden."
+    },
+    {
+     "datum": "2026-12-24",
+     "titel": "Erleichterung vor Weihnachten",
+     "werte": [
+      3.1,
+      1.4
+     ],
+     "satz": "Die USA und China verlängerten ihre Pause im Handelsstreit. Aktien stiegen und Krypto auch. Mit der Technik dahinter hatte das nichts zu tun."
+    }
+   ],
+   "merke": "Frag bei einer Nachricht: Geht es um diese eine Währung, um alle Kryptowährungen oder nur um die Stimmung an der Börse?",
+   "kette": [
+    {
+     "titel": "Zinsen",
+     "text": "Sind sie hoch, stecken viele ihr Geld lieber in Sicheres. 2026 erhöhte die US-Notenbank zweimal, und Krypto fiel.",
+     "ids": [
+      "a-geldmarkt"
+     ]
+    },
+    {
+     "titel": "Technikaktien",
+     "text": "Krypto und Technikaktien fallen oft an denselben Tagen. Viele Anleger halten beides und verkaufen beides, wenn sie Angst bekommen.",
+     "ids": [
+      "a-nasdaq"
+     ]
+    },
+    {
+     "titel": "Geliehenes Geld",
+     "text": "Viele handeln mit Schulden. Fällt der Preis, werden ihre Anlagen automatisch verkauft. Das macht Abstürze schneller und tiefer.",
+     "ids": []
+    },
+    {
+     "titel": "Andere Währungen folgen",
+     "text": "Bitcoin ist die größte. Fällt sie, fallen Ether, Solana und XRP fast immer mit, oft noch stärker.",
+     "ids": [
+      "a-ethereum",
+      "a-solana",
+      "a-xrp"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Boletim Bitcoin, der Absturz am 5. Dezember (Englisch)",
+     "url": "https://boletimbitcoin.com/en/ethereum-solana-xrp-plunge-december-2026/"
+    },
+    {
+     "name": "CryptoTimes, Gründe für den Absturz (Englisch)",
+     "url": "https://www.cryptotimes.io/insights/inside-december-crypto-turmoil-how-ai-and-quantum-fear-crashed-bitcoin/"
+    },
+    {
+     "name": "Yahoo Finance, Kryptomarkt am 24. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-24-224122172.html"
+    },
+    {
+     "name": "Decrypt, das Jahr von Bitcoin (Englisch)",
+     "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors"
+    }
+   ]
+  },
+  "krypto-ethereum": {
+   "von": [
+    "a-ethereum"
+   ],
+   "namen": [
+    "Ether",
+    "Bitcoin"
+   ],
+   "intro": "Ether folgt meistens Bitcoin. Eigene Gründe gibt es auch, etwa Umbauten am Netzwerk. An Tagen mit viel Angst gehen sie aber unter.",
+   "ereignisse": [
+    {
+     "datum": "2026-12-05",
+     "titel": "Angst um die Verschlüsselung",
+     "werte": [
+      -18.1,
+      -19.8
+     ],
+     "satz": "US-Behörden hatten geraten, Verschlüsselung schneller zu erneuern. Niemand hat Bitcoin geknackt, aber viele bekamen Angst. Dann wurden Wetten mit geliehenem Geld zwangsweise verkauft. Die Werte gelten für 24 Stunden."
+    },
+    {
+     "datum": "2026-12-24",
+     "titel": "Erleichterung vor Weihnachten",
+     "werte": [
+      1.4,
+      3.1
+     ],
+     "satz": "Die USA und China verlängerten ihre Pause im Handelsstreit. Aktien stiegen und Krypto auch. Mit der Technik dahinter hatte das nichts zu tun."
+    }
+   ],
+   "merke": "Frag bei einer Nachricht: Geht es um diese eine Währung, um alle Kryptowährungen oder nur um die Stimmung an der Börse?",
+   "kette": [
+    {
+     "titel": "Zinsen",
+     "text": "Sind sie hoch, stecken viele ihr Geld lieber in Sicheres. 2026 erhöhte die US-Notenbank zweimal, und Krypto fiel.",
+     "ids": [
+      "a-geldmarkt"
+     ]
+    },
+    {
+     "titel": "Technikaktien",
+     "text": "Krypto und Technikaktien fallen oft an denselben Tagen. Viele Anleger halten beides und verkaufen beides, wenn sie Angst bekommen.",
+     "ids": [
+      "a-nasdaq"
+     ]
+    },
+    {
+     "titel": "Geliehenes Geld",
+     "text": "Viele handeln mit Schulden. Fällt der Preis, werden ihre Anlagen automatisch verkauft. Das macht Abstürze schneller und tiefer.",
+     "ids": []
+    },
+    {
+     "titel": "Was auf Ethereum läuft",
+     "text": "Viele digitale Dollar und Finanzprogramme nutzen das Netzwerk. Für jede Nutzung fällt eine Gebühr in Ether an.",
+     "ids": [
+      "a-bitcoin",
+      "a-solana"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Boletim Bitcoin, der Absturz am 5. Dezember (Englisch)",
+     "url": "https://boletimbitcoin.com/en/ethereum-solana-xrp-plunge-december-2026/"
+    },
+    {
+     "name": "CryptoTimes, Gründe für den Absturz (Englisch)",
+     "url": "https://www.cryptotimes.io/insights/inside-december-crypto-turmoil-how-ai-and-quantum-fear-crashed-bitcoin/"
+    },
+    {
+     "name": "Yahoo Finance, Kryptomarkt am 24. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-24-224122172.html"
+    },
+    {
+     "name": "Decrypt, das Jahr von Bitcoin (Englisch)",
+     "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors"
+    }
+   ]
+  },
+  "krypto-solana": {
+   "von": [
+    "a-solana"
+   ],
+   "namen": [
+    "Solana",
+    "Bitcoin"
+   ],
+   "intro": "Solana wurde 2026 viel schneller, und der Preis fiel trotzdem stark. Das zeigt gut, dass gute Technik und ein steigender Preis zwei verschiedene Dinge sind.",
+   "ereignisse": [
+    {
+     "datum": "2026-12-05",
+     "titel": "Angst um die Verschlüsselung",
+     "werte": [
+      -17.6,
+      -19.8
+     ],
+     "satz": "US-Behörden hatten geraten, Verschlüsselung schneller zu erneuern. Niemand hat Bitcoin geknackt, aber viele bekamen Angst. Dann wurden Wetten mit geliehenem Geld zwangsweise verkauft. Die Werte gelten für 24 Stunden."
+    },
+    {
+     "datum": "2026-12-24",
+     "titel": "Erleichterung vor Weihnachten",
+     "werte": [
+      1.7,
+      3.1
+     ],
+     "satz": "Die USA und China verlängerten ihre Pause im Handelsstreit. Aktien stiegen und Krypto auch. Mit der Technik dahinter hatte das nichts zu tun."
+    }
+   ],
+   "merke": "Frag bei einer Nachricht: Geht es um diese eine Währung, um alle Kryptowährungen oder nur um die Stimmung an der Börse?",
+   "kette": [
+    {
+     "titel": "Zinsen",
+     "text": "Sind sie hoch, stecken viele ihr Geld lieber in Sicheres. 2026 erhöhte die US-Notenbank zweimal, und Krypto fiel.",
+     "ids": [
+      "a-geldmarkt"
+     ]
+    },
+    {
+     "titel": "Technikaktien",
+     "text": "Krypto und Technikaktien fallen oft an denselben Tagen. Viele Anleger halten beides und verkaufen beides, wenn sie Angst bekommen.",
+     "ids": [
+      "a-nasdaq"
+     ]
+    },
+    {
+     "titel": "Geliehenes Geld",
+     "text": "Viele handeln mit Schulden. Fällt der Preis, werden ihre Anlagen automatisch verkauft. Das macht Abstürze schneller und tiefer.",
+     "ids": []
+    },
+    {
+     "titel": "Zahlungen mit digitalen Dollar",
+     "text": "Western Union hat 2026 einen digitalen Dollar auf Solana gestartet. Das zeigt, dass Firmen das Netzwerk nutzen. Den Preis von SOL hob es bisher nicht.",
+     "ids": [
+      "a-paypal",
+      "a-visa"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Boletim Bitcoin, der Absturz am 5. Dezember (Englisch)",
+     "url": "https://boletimbitcoin.com/en/ethereum-solana-xrp-plunge-december-2026/"
+    },
+    {
+     "name": "CryptoTimes, Gründe für den Absturz (Englisch)",
+     "url": "https://www.cryptotimes.io/insights/inside-december-crypto-turmoil-how-ai-and-quantum-fear-crashed-bitcoin/"
+    },
+    {
+     "name": "Yahoo Finance, Kryptomarkt am 24. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-24-224122172.html"
+    },
+    {
+     "name": "Decrypt, das Jahr von Bitcoin (Englisch)",
+     "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors"
+    }
+   ]
+  },
+  "krypto-xrp": {
+   "von": [
+    "a-xrp"
+   ],
+   "namen": [
+    "XRP",
+    "Bitcoin"
+   ],
+   "intro": "Bei XRP muss man zwei Dinge trennen: die Firma Ripple und die Währung XRP. 2026 lief es für die Firma gut und für die Währung schlecht.",
+   "ereignisse": [
+    {
+     "datum": "2026-12-05",
+     "titel": "Angst um die Verschlüsselung",
+     "werte": [
+      -13.8,
+      -19.8
+     ],
+     "satz": "US-Behörden hatten geraten, Verschlüsselung schneller zu erneuern. Niemand hat Bitcoin geknackt, aber viele bekamen Angst. Dann wurden Wetten mit geliehenem Geld zwangsweise verkauft. Die Werte gelten für 24 Stunden."
+    },
+    {
+     "datum": "2026-12-25",
+     "titel": "Ein Sprung ohne klaren Grund",
+     "werte": [
+      5.3,
+      4.2
+     ],
+     "satz": "An den Feiertagen handeln wenige. Dann reichen ein paar große Käufe für einen Sprung. Einen Auslöser konnte niemand nennen."
+    }
+   ],
+   "merke": "Frag bei einer Nachricht: Geht es um diese eine Währung, um alle Kryptowährungen oder nur um die Stimmung an der Börse?",
+   "kette": [
+    {
+     "titel": "Zinsen",
+     "text": "Sind sie hoch, stecken viele ihr Geld lieber in Sicheres. 2026 erhöhte die US-Notenbank zweimal, und Krypto fiel.",
+     "ids": [
+      "a-geldmarkt"
+     ]
+    },
+    {
+     "titel": "Technikaktien",
+     "text": "Krypto und Technikaktien fallen oft an denselben Tagen. Viele Anleger halten beides und verkaufen beides, wenn sie Angst bekommen.",
+     "ids": [
+      "a-nasdaq"
+     ]
+    },
+    {
+     "titel": "Geliehenes Geld",
+     "text": "Viele handeln mit Schulden. Fällt der Preis, werden ihre Anlagen automatisch verkauft. Das macht Abstürze schneller und tiefer.",
+     "ids": []
+    },
+    {
+     "titel": "Die Firma Ripple",
+     "text": "Sie nutzt XRP und hält sehr viele davon. Sie hat aber auch einen eigenen digitalen Dollar, der für dieselben Zahlungen taugt.",
+     "ids": [
+      "a-visa",
+      "a-paypal"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Boletim Bitcoin, der Absturz am 5. Dezember (Englisch)",
+     "url": "https://boletimbitcoin.com/en/ethereum-solana-xrp-plunge-december-2026/"
+    },
+    {
+     "name": "CryptoTimes, Gründe für den Absturz (Englisch)",
+     "url": "https://www.cryptotimes.io/insights/inside-december-crypto-turmoil-how-ai-and-quantum-fear-crashed-bitcoin/"
+    },
+    {
+     "name": "The Crypto Basic, XRP am 25. Dezember (Englisch)",
+     "url": "https://thecryptobasic.com/2026/12/25/xrp-climbs-5-to-0-83-on-christmas-day-beating-bitcoin-ethereum-and-solana/"
+    },
+    {
+     "name": "Decrypt, das Jahr von Bitcoin (Englisch)",
+     "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors"
+    }
+   ]
   }
  },
  "vergleiche": {
@@ -17485,6 +18265,3715 @@
      ]
     ]
    }
+  },
+  "a-aristokraten": {
+   "paar": "dividende",
+   "zahlen": {
+    "titel": "Wie viel zahlen sie aus?",
+    "reihen": [
+     {
+      "name": "Zahlt",
+      "einheit": "Prozent vom Kurs, in den letzten zwölf Monaten",
+      "werte": [
+       [
+        "Alle Welt",
+        1.4
+       ],
+       [
+        "Aristokraten",
+        2.0
+       ]
+      ],
+      "satz": "Dieser ETF zahlt etwas mehr aus als ein ETF auf die ganze Welt. Seine Regel ist nicht die höchste Auszahlung, sondern die längste Reihe von Erhöhungen."
+     },
+     {
+      "name": "Weltweit",
+      "einheit": "Prozent mehr Dividende im dritten Quartal 2026, Vergleich mit 2025",
+      "werte": [
+       [
+        "Alle",
+        7.1
+       ],
+       [
+        "Finanzen",
+        11.7
+       ],
+       [
+        "Rohstoffe",
+        26.0
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Hier zählt, ob die Firmen weltweit mehr auszahlen. Das taten sie: Es war ein Rekord für diese Jahreszeit. Banken und Rohstofffirmen legten am meisten zu."
+     },
+     {
+      "name": "2022",
+      "einheit": "Prozent, Wertänderung im Jahr 2022 in Euro",
+      "werte": [
+       [
+        "Aristokraten",
+        5
+       ],
+       [
+        "Welt",
+        -13
+       ]
+      ],
+      "satz": "2022 fielen vor allem große Technikfirmen. Davon hat dieser ETF kaum welche. In Jahren, in denen Technik stark steigt, ist es umgekehrt. Dann bleibt er zurück."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Dividenden großer Firmen weltweit, Vergleich mit 2025",
+    "naechstes": {
+     "markt": "+9,1 %",
+     "marktHinweis": "für 2026, Stand November",
+     "wer": "Janus Henderson erwartet"
+    },
+    "satz": "Große Firmen sollen 2026 weltweit rund 9 Prozent mehr auszahlen als 2025. Wer in den USA jedes Jahr erhöhen will, gibt das meistens bei den Quartalszahlen bekannt.",
+    "fragen": [
+     [
+      "Hält die Reihe?",
+      "Wer einmal nicht erhöht, fliegt aus dem Index. Dann muss der ETF verkaufen."
+     ],
+     [
+      "Was machen die Zinsen?",
+      "Bringt sicheres Geld mehr Zinsen, wirken Dividenden weniger attraktiv. Dann fallen solche Aktien oft."
+     ],
+     [
+      "Wie steht der Dollar?",
+      "Fast alle Firmen sitzen in den USA. Ein schwächerer Dollar drückt den Wert in Euro."
+     ]
+    ],
+    "andere": "Der ETF hat kaum Technik. An Tagen, an denen Nvidia und Microsoft fallen, hält er sich oft besser als der S&P 500. Steigen sie, bleibt er zurück."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Lange geprüft",
+      "20 Jahre mit steigender Dividende schafft nur eine Firma, die auch schwere Zeiten übersteht."
+     ],
+     [
+      "Ein Gegengewicht zu Technik",
+      "Finanzen, Industrie, Versorger und Konsum haben hier mehr Gewicht."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Vergangenheit ist keine Zusage",
+      "Auch nach 20 guten Jahren kann eine Firma die Dividende kürzen."
+     ],
+     [
+      "Die Riesen fehlen",
+      "Apple, Microsoft und Nvidia sind nicht dabei. Wachsen sie weiter schnell, hat der ETF nichts davon."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "dividenden.com, Auszahlung",
+     "url": "https://www.dividenden.com/etf/spdr-sp-us-dividend-aristocrats/"
+    },
+    {
+     "name": "finanzen.net, die Aristokraten im Überblick",
+     "url": "https://www.finanzen.net/nachricht/etf/us-dividenden-etf-spdr-us-dividend-aristocrats-etf-wie-der-geballte-us-dividenden-adel-anleger-vor-dem-weltmarkt-absturz-bewahrte-00-15810733"
+    },
+    {
+     "name": "Janus Henderson, Dividenden weltweit im dritten Quartal (Englisch)",
+     "url": "https://www.janushenderson.com/corporate/press-releases/uk-dividends-surge-13-6-as-all-regions-record-gains/"
+    }
+   ],
+   "firmen": {
+    "ids": [
+     "a-realty",
+     "a-pepsi",
+     "a-cocacola",
+     "a-pg",
+     "a-jnj"
+    ],
+    "satz": "Das sind Beispiele für Firmen, die seit Jahrzehnten jedes Jahr mehr auszahlen. Welche davon gerade wie viel zählen, wird regelmäßig neu geprüft."
+   },
+   "halt": {
+    "satz": "Nicht die Größe entscheidet, sondern die Auszahlung.",
+    "punkte": [
+     [
+      "Wer mehr zahlt, zählt mehr",
+      "Das Gewicht richtet sich nach der Dividendenrendite. Keine Firma darf über 4 Prozent kommen."
+     ],
+     [
+      "Rund 150 Firmen",
+      "Die zehn größten machen zusammen weniger als ein Fünftel aus. Eine einzelne Firma bewegt hier wenig."
+     ],
+     [
+      "Fast nur USA",
+      "Was die US-Wirtschaft trifft, trifft fast den ganzen ETF."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "ETF",
+     "Auswahl",
+     "Zahlt, rund"
+    ],
+    "zeilen": [
+     [
+      "a-aristokraten",
+      "Aristokraten",
+      "20 Jahre Plus",
+      "2,0 %"
+     ],
+     [
+      "a-highdiv",
+      "High Dividend",
+      "breit",
+      "2,6 %"
+     ],
+     [
+      "a-dividende",
+      "Dividend Leaders",
+      "100 Firmen",
+      "3,2 %"
+     ],
+     [
+      "a-select100",
+      "Select 100",
+      "100 Firmen",
+      "3,8 %"
+     ],
+     [
+      "a-jgpi",
+      "JPM Premium",
+      "mit Optionen",
+      "7,3 %"
+     ]
+    ],
+    "lesen": [
+     [
+      "Aristokraten und die anderen",
+      "Hier zählt, wie lange die Dividende schon steigt. Bei den anderen zählt eher, wie hoch sie gerade ist."
+     ],
+     [
+      "Nur USA",
+      "Die anderen ETFs in der Tabelle verteilen sich auf viele Länder."
+     ]
+    ]
+   }
+  },
+  "a-highdiv": {
+   "paar": "dividende",
+   "zahlen": {
+    "titel": "Wie viel zahlen sie aus?",
+    "reihen": [
+     {
+      "name": "Zahlt",
+      "einheit": "Prozent vom Kurs, in den letzten zwölf Monaten",
+      "werte": [
+       [
+        "Alle Welt",
+        1.4
+       ],
+       [
+        "High Dividend",
+        2.6
+       ]
+      ],
+      "satz": "Der ETF zahlt fast doppelt so viel aus wie der FTSE All-World, aus dem seine Firmen kommen. Dafür fehlen Firmen, die ihr Geld lieber behalten."
+     },
+     {
+      "name": "Weltweit",
+      "einheit": "Prozent mehr Dividende im dritten Quartal 2026, Vergleich mit 2025",
+      "werte": [
+       [
+        "Alle",
+        7.1
+       ],
+       [
+        "Finanzen",
+        11.7
+       ],
+       [
+        "Rohstoffe",
+        26.0
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Hier zählt, ob die Firmen weltweit mehr auszahlen. Das taten sie: Es war ein Rekord für diese Jahreszeit. Banken und Rohstofffirmen legten am meisten zu."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Dividenden großer Firmen weltweit, Vergleich mit 2025",
+    "naechstes": {
+     "markt": "+9,1 %",
+     "marktHinweis": "für 2026, Stand November",
+     "wer": "Janus Henderson erwartet"
+    },
+    "satz": "Große Firmen sollen 2026 weltweit rund 9 Prozent mehr auszahlen als 2025. Im dritten Quartal haben 88 Prozent der Firmen ihre Dividende erhöht oder gehalten.",
+    "fragen": [
+     [
+      "Kürzt eine große Firma?",
+      "Eine Dividende ist kein Zins. Läuft es schlecht, darf eine Firma weniger zahlen oder gar nichts."
+     ],
+     [
+      "Was machen die Zinsen?",
+      "Bringt sicheres Geld mehr Zinsen, wirken Dividenden weniger attraktiv. Dann fallen solche Aktien oft."
+     ],
+     [
+      "Was passiert bei Öl und Banken?",
+      "Beide zahlen viel aus und haben hier mehr Gewicht als in einem normalen Welt-ETF."
+     ]
+    ],
+    "andere": "Alle Firmen von hier stecken auch im FTSE All-World. Wer beide hat, besitzt sie doppelt und gibt Dividendenfirmen mehr Gewicht."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Sehr breit verteilt",
+      "Über 2.000 Firmen. Die zehn größten machen zusammen nur rund ein Zehntel aus."
+     ],
+     [
+      "Weniger USA",
+      "Gut ein Drittel vom Gewicht. In einem normalen Welt-ETF sind es rund drei Fünftel."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Technik fehlt fast ganz",
+      "Apple, Nvidia und Amazon zahlen wenig oder nichts. In den letzten Jahren kam aber viel Wachstum von ihnen."
+     ],
+     [
+      "Die Erwartung zählt",
+      "Ausgewählt wird nach der erwarteten Dividende. Sie kann am Ende niedriger sein."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "dividenden.com, Auszahlung",
+     "url": "https://www.dividenden.com/etf/vanguard-ftse-all-world-high-dividend-yield/"
+    },
+    {
+     "name": "Sparkojote, Dividenden-ETFs",
+     "url": "https://sparkojote.ch/dividenden-etfs/"
+    },
+    {
+     "name": "Fonds für alle, High Dividend Yield",
+     "url": "https://www.fondsfueralle.de/etf/vanguard-ftse-all-world-high-dividend-yield-ucits-etf-usd-di/ie00b8gkdb10/"
+    },
+    {
+     "name": "Janus Henderson, Dividenden weltweit im dritten Quartal (Englisch)",
+     "url": "https://www.janushenderson.com/corporate/press-releases/uk-dividends-surge-13-6-as-all-regions-record-gains/"
+    },
+    {
+     "name": "Fund Selector Asia zur Studie von Capital Group (Englisch)",
+     "url": "https://fundselectorasia.com/global-dividends-rise-7-5-to-strike-q3-record-capital-group-study/"
+    }
+   ],
+   "firmen": {
+    "ids": [
+     "a-jpmorgan",
+     "a-jnj",
+     "a-cocacola",
+     "a-pg",
+     "a-shell",
+     "a-allianz"
+    ],
+    "satz": "JPMorgan, Johnson & Johnson und Coca-Cola gehören zu den größten im ETF. Die anderen drei sind bekannte Zahler aus demselben Bereich."
+   },
+   "halt": {
+    "satz": "Je mehr eine Firma an der Börse wert ist, desto mehr zählt sie.",
+    "punkte": [
+     [
+      "Banken, Pharma, Energie",
+      "Diese Branchen zahlen viel und haben deshalb viel Gewicht."
+     ],
+     [
+      "Viele Länder",
+      "Nach den USA folgen Japan, Großbritannien und die Schweiz."
+     ],
+     [
+      "Keine Firma ragt heraus",
+      "Fällt eine aus, merkst du es kaum."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "ETF",
+     "Auswahl",
+     "Zahlt, rund"
+    ],
+    "zeilen": [
+     [
+      "a-aristokraten",
+      "Aristokraten",
+      "20 Jahre Plus",
+      "2,0 %"
+     ],
+     [
+      "a-highdiv",
+      "High Dividend",
+      "breit",
+      "2,6 %"
+     ],
+     [
+      "a-dividende",
+      "Dividend Leaders",
+      "100 Firmen",
+      "3,2 %"
+     ],
+     [
+      "a-select100",
+      "Select 100",
+      "100 Firmen",
+      "3,8 %"
+     ],
+     [
+      "a-jgpi",
+      "JPM Premium",
+      "mit Optionen",
+      "7,3 %"
+     ]
+    ],
+    "lesen": [
+     [
+      "High Dividend und die 100er",
+      "Dividend Leaders und Select 100 halten nur 100 Firmen und zahlen mehr aus. Dafür hängt mehr an jeder einzelnen."
+     ],
+     [
+      "High Dividend und FTSE All-World",
+      "Beide kommen vom selben Anbieter. High Dividend nimmt daraus nur Firmen mit höherer Auszahlung."
+     ]
+    ]
+   }
+  },
+  "a-dividende": {
+   "paar": "dividende",
+   "zahlen": {
+    "titel": "Wie viel zahlen sie aus?",
+    "reihen": [
+     {
+      "name": "Zahlt",
+      "einheit": "Prozent vom Kurs, in den letzten zwölf Monaten",
+      "werte": [
+       [
+        "Alle Welt",
+        1.4
+       ],
+       [
+        "Dividend Leaders",
+        3.2
+       ]
+      ],
+      "satz": "Der ETF zahlt mehr als doppelt so viel aus wie ein ETF auf die ganze Welt. Aufgenommen wird aber nur, wer höchstens drei Viertel vom Gewinn ausschüttet."
+     },
+     {
+      "name": "Weltweit",
+      "einheit": "Prozent mehr Dividende im dritten Quartal 2026, Vergleich mit 2025",
+      "werte": [
+       [
+        "Alle",
+        7.1
+       ],
+       [
+        "Finanzen",
+        11.7
+       ],
+       [
+        "Rohstoffe",
+        26.0
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Hier zählt, ob die Firmen weltweit mehr auszahlen. Das taten sie: Es war ein Rekord für diese Jahreszeit. Banken und Rohstofffirmen legten am meisten zu."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Dividenden großer Firmen weltweit, Vergleich mit 2025",
+    "naechstes": {
+     "markt": "+9,1 %",
+     "marktHinweis": "für 2026, Stand November",
+     "wer": "Janus Henderson erwartet"
+    },
+    "satz": "Große Firmen sollen 2026 weltweit rund 9 Prozent mehr auszahlen als 2025. Zweimal im Jahr, im Juni und im Dezember, werden die 100 Firmen neu ausgewählt.",
+    "fragen": [
+     [
+      "Kürzt eine große Firma?",
+      "Eine Dividende ist kein Zins. Läuft es schlecht, darf eine Firma weniger zahlen oder gar nichts."
+     ],
+     [
+      "Was macht der Ölpreis?",
+      "Energiefirmen machen rund ein Fünftel aus. Das ist viel mehr als in einem Welt-ETF."
+     ],
+     [
+      "Wie geht es den Banken?",
+      "Finanzfirmen haben mit rund drei Zehnteln das meiste Gewicht."
+     ]
+    ],
+    "andere": "Wer Aktien von Ölfirmen, Banken oder Pharmafirmen hat, besitzt viele davon hier noch einmal."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Regeln gegen falsche Riesen",
+      "Wer zu viel vom Gewinn auszahlt oder zuletzt gekürzt hat, kommt nicht hinein."
+     ],
+     [
+      "Anders als ein Welt-ETF",
+      "Die USA machen nur rund ein Viertel aus, Technik fast nichts."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Zwei Branchen entscheiden viel",
+      "Fällt Öl oder kommen Banken in Not, spürt es der ganze ETF."
+     ],
+     [
+      "Nur 100 Firmen",
+      "Eine einzelne kann bis zu 5 Prozent ausmachen."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "dividenden.com, Auszahlung",
+     "url": "https://www.dividenden.com/etf/vaneck-morningstar-developed-markets-dividend-leaders/"
+    },
+    {
+     "name": "Liebe Finanzen, Dividend Leaders",
+     "url": "https://liebefinanzen.ch/vaneck-dividend-leaders-etf/"
+    },
+    {
+     "name": "Janus Henderson, Dividenden weltweit im dritten Quartal (Englisch)",
+     "url": "https://www.janushenderson.com/corporate/press-releases/uk-dividends-surge-13-6-as-all-regions-record-gains/"
+    }
+   ],
+   "firmen": {
+    "ids": [
+     "a-shell",
+     "a-pfizer",
+     "a-allianz"
+    ],
+    "satz": "Shell und Pfizer zählen zu den bekannten Namen im ETF. Die Allianz steht als Beispiel für die Finanzfirmen, die hier viel Gewicht haben."
+   },
+   "halt": {
+    "satz": "Wer in Summe am meisten Dividende zahlt, zählt am meisten.",
+    "punkte": [
+     [
+      "Finanzen",
+      "Rund drei Zehntel vom Gewicht. Mehr als zwei Fünftel darf keine Branche haben."
+     ],
+     [
+      "Energie",
+      "Rund ein Fünftel. Exxon Mobil und TotalEnergies stehen weit vorn."
+     ],
+     [
+      "Feste Obergrenze",
+      "Keine Firma darf bei der Auswahl mehr als 5 Prozent ausmachen."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "ETF",
+     "Auswahl",
+     "Zahlt, rund"
+    ],
+    "zeilen": [
+     [
+      "a-aristokraten",
+      "Aristokraten",
+      "20 Jahre Plus",
+      "2,0 %"
+     ],
+     [
+      "a-highdiv",
+      "High Dividend",
+      "breit",
+      "2,6 %"
+     ],
+     [
+      "a-dividende",
+      "Dividend Leaders",
+      "100 Firmen",
+      "3,2 %"
+     ],
+     [
+      "a-select100",
+      "Select 100",
+      "100 Firmen",
+      "3,8 %"
+     ],
+     [
+      "a-jgpi",
+      "JPM Premium",
+      "mit Optionen",
+      "7,3 %"
+     ]
+    ],
+    "lesen": [
+     [
+      "Leaders und Select 100",
+      "Beide halten 100 Firmen. Leaders gewichtet nach der gezahlten Summe, also stehen Riesen vorn. Bei Select 100 zählt die Rendite, also stehen oft mittelgroße Firmen vorn."
+     ],
+     [
+      "Leaders und High Dividend",
+      "High Dividend hat über 20-mal so viele Firmen und zahlt etwas weniger aus."
+     ]
+    ]
+   }
+  },
+  "a-select100": {
+   "paar": "dividende",
+   "zahlen": {
+    "titel": "Wie viel zahlen sie aus?",
+    "reihen": [
+     {
+      "name": "Zahlt",
+      "einheit": "Prozent vom Kurs, in den letzten zwölf Monaten",
+      "werte": [
+       [
+        "Alle Welt",
+        1.4
+       ],
+       [
+        "Select 100",
+        3.8
+       ]
+      ],
+      "satz": "Der ETF gehört zu denen, die viel auszahlen. Weil hier die höchste Rendite zählt, sind auch Firmen dabei, deren Kurs stark gefallen ist."
+     },
+     {
+      "name": "Je Anteil",
+      "einheit": "Euro Auszahlung je Anteil und Jahr",
+      "werte": [
+       [
+        "2023",
+        1.64
+       ],
+       [
+        "2024",
+        1.46
+       ],
+       [
+        "2025",
+        1.54
+       ],
+       [
+        "2026",
+        1.53
+       ]
+      ],
+      "satz": "Die Auszahlung steigt nicht von allein. 2024 war sie niedriger als 2023, und 2026 ungefähr so hoch wie 2025."
+     },
+     {
+      "name": "Weltweit",
+      "einheit": "Prozent mehr Dividende im dritten Quartal 2026, Vergleich mit 2025",
+      "werte": [
+       [
+        "Alle",
+        7.1
+       ],
+       [
+        "Finanzen",
+        11.7
+       ],
+       [
+        "Rohstoffe",
+        26.0
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Hier zählt, ob die Firmen weltweit mehr auszahlen. Das taten sie: Es war ein Rekord für diese Jahreszeit. Banken und Rohstofffirmen legten am meisten zu."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Dividenden großer Firmen weltweit, Vergleich mit 2025",
+    "naechstes": {
+     "markt": "+9,1 %",
+     "marktHinweis": "für 2026, Stand November",
+     "wer": "Janus Henderson erwartet"
+    },
+    "satz": "Große Firmen sollen 2026 weltweit rund 9 Prozent mehr auszahlen als 2025. Bei diesem ETF ging es zuletzt aber kaum nach oben.",
+    "fragen": [
+     [
+      "Kürzt eine große Firma?",
+      "Eine Dividende ist kein Zins. Läuft es schlecht, darf eine Firma weniger zahlen oder gar nichts."
+     ],
+     [
+      "Kommt das Geld oder fällt der Kurs?",
+      "Eine hohe Rendite entsteht auch, wenn der Kurs sinkt. Beides sieht in der Zahl gleich aus."
+     ],
+     [
+      "Was machen die Zinsen?",
+      "Bringt sicheres Geld mehr Zinsen, wirken Dividenden weniger attraktiv. Dann fallen solche Aktien oft."
+     ]
+    ],
+    "andere": "Hier stecken viele mittelgroße Firmen, die in großen Welt-ETFs kaum zählen. Er bewegt sich deshalb oft anders als der MSCI World."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Hohe Auszahlung",
+      "Er zahlt mehr als doppelt so viel aus wie ein Welt-ETF."
+     ],
+     [
+      "Gut verteilt auf Kontinente",
+      "40 Firmen aus Nordamerika, 30 aus Europa und 30 aus Asien und dem Pazifik."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Hohe Rendite, manchmal aus Not",
+      "Einige Firmen stehen nur deshalb oben, weil ihr Kurs gefallen ist."
+     ],
+     [
+      "Die Auszahlung schwankt",
+      "In manchen Jahren gab es weniger als im Jahr davor."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "dividenden.com, Auszahlung",
+     "url": "https://www.dividenden.com/etf/ishares-stoxx-global-select-dividend-100/"
+    },
+    {
+     "name": "Liebe Finanzen, Select Dividend 100",
+     "url": "https://liebefinanzen.ch/ishares-stoxx-global-select-dividend-100-etf/"
+    },
+    {
+     "name": "Janus Henderson, Dividenden weltweit im dritten Quartal (Englisch)",
+     "url": "https://www.janushenderson.com/corporate/press-releases/uk-dividends-surge-13-6-as-all-regions-record-gains/"
+    }
+   ],
+   "halt": {
+    "satz": "Wer im Verhältnis zum Kurs mehr zahlt, zählt mehr.",
+    "punkte": [
+     [
+      "Viele kleinere Namen",
+      "Zum Beispiel Legal & General, ABN AMRO, HP und Taylor Wimpey. Die zehn größten machen rund ein Fünftel aus."
+     ],
+     [
+      "Finanzfirmen",
+      "Banken und Versicherer zusammen stellen rund ein Drittel."
+     ],
+     [
+      "USA nur ein Fünftel",
+      "Großbritannien kommt auf rund ein Achtel. So viel hat es in kaum einem Welt-ETF."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "ETF",
+     "Auswahl",
+     "Zahlt, rund"
+    ],
+    "zeilen": [
+     [
+      "a-aristokraten",
+      "Aristokraten",
+      "20 Jahre Plus",
+      "2,0 %"
+     ],
+     [
+      "a-highdiv",
+      "High Dividend",
+      "breit",
+      "2,6 %"
+     ],
+     [
+      "a-dividende",
+      "Dividend Leaders",
+      "100 Firmen",
+      "3,2 %"
+     ],
+     [
+      "a-select100",
+      "Select 100",
+      "100 Firmen",
+      "3,8 %"
+     ],
+     [
+      "a-jgpi",
+      "JPM Premium",
+      "mit Optionen",
+      "7,3 %"
+     ]
+    ],
+    "lesen": [
+     [
+      "Select 100 und Leaders",
+      "Beide halten 100 Firmen. Hier zählt die Rendite, dort die gezahlte Summe. Deshalb stehen hier andere Namen vorn."
+     ],
+     [
+      "Select 100 und Aristokraten",
+      "Die Aristokraten zahlen weniger, erhöhen dafür seit mindestens 20 Jahren jedes Jahr."
+     ]
+    ]
+   }
+  },
+  "a-jgpi": {
+   "paar": "optionen",
+   "zahlen": {
+    "titel": "Wie viel zahlt er aus?",
+    "reihen": [
+     {
+      "name": "Zahlt",
+      "einheit": "Prozent vom Kurs, in den letzten zwölf Monaten",
+      "werte": [
+       [
+        "Alle Welt",
+        1.4
+       ],
+       [
+        "JPM Premium",
+        7.3
+       ]
+      ],
+      "satz": "Das ist rund fünfmal so viel wie bei einem ETF auf die ganze Welt. Der größte Teil kommt nicht aus Dividenden, sondern aus den Gebühren für Optionen."
+     },
+     {
+      "name": "Weltweit",
+      "einheit": "Prozent mehr Dividende im dritten Quartal 2026, Vergleich mit 2025",
+      "werte": [
+       [
+        "Alle",
+        7.1
+       ],
+       [
+        "Finanzen",
+        11.7
+       ],
+       [
+        "Rohstoffe",
+        26.0
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Hier zählt, ob die Firmen weltweit mehr auszahlen. Das taten sie: Es war ein Rekord für diese Jahreszeit. Banken und Rohstofffirmen legten am meisten zu."
+     }
+    ]
+   },
+   "ausblick": {
+    "naechstes": {},
+    "satz": "Für die nächste Auszahlung gibt es keine feste Zusage. Sie kommt jeden Monat und fällt jedes Mal anders aus.",
+    "fragen": [
+     [
+      "Wie unruhig ist die Börse?",
+      "In unruhigen Zeiten bringen Optionen mehr Geld ein, in ruhigen weniger."
+     ],
+     [
+      "Wie stark steigt der Markt?",
+      "Bei großen Sprüngen nach oben macht der ETF nur begrenzt mit."
+     ],
+     [
+      "Kommt am Ende mehr heraus?",
+      "Dafür muss man Auszahlung und Kurs zusammenzählen und mit einem normalen Welt-ETF vergleichen."
+     ]
+    ],
+    "andere": "Die Aktien darin sind große Firmen aus Industrieländern. Fällt der MSCI World, fällt auch dieser ETF."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Regelmäßiges Geld",
+      "Die Auszahlung kommt jeden Monat und ist viel höher als bei normalen ETFs."
+     ],
+     [
+      "Etwas ruhiger",
+      "Die Gebühren federn kleine Rückgänge zum Teil ab."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Der Preis ist der Verzicht",
+      "In starken Jahren bleibt er hinter dem Markt zurück. Das lässt sich später nicht aufholen."
+     ],
+     [
+      "Die Auszahlung ist kein Zins",
+      "Sie kann sinken, und das Geld in den Aktien kann an Wert verlieren."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "dividenden.com, Auszahlung",
+     "url": "https://www.dividenden.com/etf/jpmorgan-global-equity-premium-income/"
+    },
+    {
+     "name": "dividenden.com, Vergleich mit dem FTSE All-World",
+     "url": "https://www.dividenden.com/etf/vanguard-ftse-all-world/"
+    },
+    {
+     "name": "Janus Henderson, Dividenden weltweit im dritten Quartal (Englisch)",
+     "url": "https://www.janushenderson.com/corporate/press-releases/uk-dividends-surge-13-6-as-all-regions-record-gains/"
+    }
+   ],
+   "halt": {
+    "satz": "Hier entscheidet nicht nur, welche Aktien darin sind.",
+    "punkte": [
+     [
+      "Die Optionen",
+      "Sie bringen Geld, begrenzen aber den Gewinn nach oben."
+     ],
+     [
+      "Die Auswahl",
+      "Fachleute wählen rund 240 Positionen aus. Sie können richtig oder falsch liegen."
+     ],
+     [
+      "USA",
+      "Die meisten Firmen kommen von dort, dann folgt Japan."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "ETF",
+     "Auswahl",
+     "Zahlt, rund"
+    ],
+    "zeilen": [
+     [
+      "a-aristokraten",
+      "Aristokraten",
+      "20 Jahre Plus",
+      "2,0 %"
+     ],
+     [
+      "a-highdiv",
+      "High Dividend",
+      "breit",
+      "2,6 %"
+     ],
+     [
+      "a-dividende",
+      "Dividend Leaders",
+      "100 Firmen",
+      "3,2 %"
+     ],
+     [
+      "a-select100",
+      "Select 100",
+      "100 Firmen",
+      "3,8 %"
+     ],
+     [
+      "a-jgpi",
+      "JPM Premium",
+      "mit Optionen",
+      "7,3 %"
+     ]
+    ],
+    "lesen": [
+     [
+      "JPM Premium und Dividenden-ETFs",
+      "Dividenden-ETFs geben weiter, was Firmen zahlen. Hier kommt das meiste aus Optionen."
+     ],
+     [
+      "Aktiv statt Index",
+      "Fachleute suchen die Aktien aus. Bei den anderen in der Tabelle entscheiden feste Regeln."
+     ]
+    ]
+   }
+  },
+  "a-halbleiter": {
+   "paar": "thema-chips",
+   "zahlen": {
+    "titel": "Wie läuft das Geschäft mit Chips?",
+    "reihen": [
+     {
+      "name": "Chipmarkt",
+      "einheit": "Billionen Dollar Umsatz mit Chips weltweit",
+      "werte": [
+       [
+        "2025",
+        0.8
+       ],
+       [
+        "2026",
+        1.8,
+        "markt"
+       ],
+       [
+        "2027",
+        2.6,
+        "markt"
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Der Umsatz der ganzen Branche zeigt aber, wie es läuft. 2026 hat er sich mehr als verdoppelt. 2027 soll es weiter bergauf gehen, aber langsamer.",
+      "wer": "Schätzung des Verbands WSTS"
+     },
+     {
+      "name": "Speicher",
+      "einheit": "Prozent mehr Umsatz mit Speicherchips als im Jahr davor",
+      "werte": [
+       [
+        "2026",
+        345,
+        "markt"
+       ],
+       [
+        "2027",
+        50,
+        "markt"
+       ]
+      ],
+      "satz": "Speicherchips waren 2026 knapp und wurden sehr teuer. Das hebt den Umsatz riesig an. Fallen die Preise wieder, geht es genauso schnell zurück.",
+      "wer": "Schätzung des Verbands WSTS"
+     },
+     {
+      "name": "Ausgaben",
+      "einheit": "Milliarden Dollar Ausgaben von Amazon, Alphabet, Microsoft und Meta",
+      "werte": [
+       [
+        "2026",
+        730,
+        "firma"
+       ],
+       [
+        "2027",
+        935,
+        "markt"
+       ]
+      ],
+      "satz": "So viel geben vier Firmen für Rechenzentren und Technik aus. Bei 2026 zählen ihre eigenen Pläne, bei 2027 eine Schätzung vom August. Ein großer Teil davon landet bei Chipfirmen.",
+      "wer": "Pläne der Firmen und Schätzung"
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Umsatz mit Chips weltweit im Jahr 2027, Vergleich mit 2026",
+    "naechstes": {
+     "markt": "+44 %",
+     "marktHinweis": "Stand Dezember",
+     "wer": "Der Verband WSTS erwartet"
+    },
+    "satz": "Der Branchenverband rechnet 2027 mit rund 44 Prozent mehr Umsatz. Im Oktober wurden weltweit Chips für rund 183 Milliarden Dollar verkauft, zweieinhalbmal so viel wie ein Jahr davor.",
+    "fragen": [
+     [
+      "Bauen die Großen weiter?",
+      "Die Ausgaben von vier Firmen tragen einen großen Teil der Branche."
+     ],
+     [
+      "Bleibt Speicher knapp?",
+      "Neue Fabriken kommen erst nach und nach dazu. Dann sinken meist die Preise."
+     ],
+     [
+      "Was erlaubt die Politik?",
+      "Die USA begrenzen, welche Chips nach China dürfen. Neue Regeln bewegen die Kurse sofort."
+     ]
+    ],
+    "andere": "Dieselben Firmen stehen auch im Nasdaq-100, im S&P 500 und in KI-ETFs ganz vorn. Fallen Chips, spürst du es dort ebenfalls."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Fast alles braucht Chips",
+      "Rechenzentren, Autos, Handys und Maschinen. Der Bedarf wächst seit Jahrzehnten."
+     ],
+     [
+      "Umsatz und Aufträge sind da",
+      "Das Wachstum kommt von echten Verkäufen und nicht nur von Hoffnungen."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Die Branche läuft in Wellen",
+      "Nach Jahren mit Mangel kamen bisher oft Jahre mit zu vielen Chips. Dann fallen Preise und Gewinne."
+     ],
+     [
+      "Wenige Kunden",
+      "Sehr viel hängt daran, dass eine Handvoll Firmen weiter Rechenzentren baut."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Branchenverbände WSTS und ESIA, Chipmarkt bis 2027 (Englisch, PDF)",
+     "url": "https://www.eusemiconductors.eu/sites/default/files/ESIA_WSTS_PR_AuFc2026.pdf"
+    },
+    {
+     "name": "Verband SIA, Chipverkäufe im Oktober (Englisch)",
+     "url": "https://www.semiconductors.org/global-semiconductor-sales-increase-5-9-month-to-month-in-october/"
+    },
+    {
+     "name": "Yield Theory, Ausgaben für Rechenzentren (Englisch)",
+     "url": "https://yieldtheory.app/research/hyperscaler-capex-2027-forecast"
+    },
+    {
+     "name": "StockAnalysis, Firmen im Chip-ETF von VanEck (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/VVSM/holdings/"
+    },
+    {
+     "name": "The Company Chronicle, Börse am 20. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-3-7-percent-nasdaq-5-3-percent-nvidia-14-percent-vix-35-november-20-2026"
+    },
+    {
+     "name": "The Company Chronicle, Börse am 23. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-snaps-seven-day-slide-4-7-percent-nvidia-31-percent-november-23-2026"
+    }
+   ],
+   "firmen": {
+    "ids": [
+     "a-nvidia",
+     "a-tsmc",
+     "a-broadcom",
+     "a-asml",
+     "a-amd",
+     "a-micron",
+     "a-intel"
+    ],
+    "satz": "Diese sieben gehören zu den größten im Chip-ETF von VanEck. Schau besonders auf TSMC: Die Firma fertigt für viele andere und meldet früh."
+   },
+   "halt": {
+    "satz": "Eine Branche, aber sehr verschiedene Rollen.",
+    "punkte": [
+     [
+      "Planen",
+      "Nvidia, AMD und Broadcom denken sich die Chips aus."
+     ],
+     [
+      "Herstellen",
+      "TSMC, Intel und Samsung betreiben die Fabriken."
+     ],
+     [
+      "Ausrüsten",
+      "ASML und andere bauen die Maschinen. Ihre Aufträge zeigen, was die Branche in ein paar Jahren erwartet."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "ETF",
+     "Was drin ist",
+     "Chips"
+    ],
+    "zeilen": [
+     [
+      "a-halbleiter",
+      "Halbleiter",
+      "nur Chipfirmen",
+      "alles"
+     ],
+     [
+      "a-kietf",
+      "KI",
+      "bauen und nutzen KI",
+      "viel"
+     ],
+     [
+      "a-tech",
+      "Technologie",
+      "Chips, Software, Geräte",
+      "viel"
+     ],
+     [
+      "a-nasdaq",
+      "Nasdaq-100",
+      "auch Handel",
+      "viel"
+     ]
+    ],
+    "lesen": [
+     [
+      "Halbleiter und KI",
+      "Ein KI-ETF hat auch Firmen, die KI nur benutzen, zum Beispiel Banken oder Händler. Er hängt nicht allein an Chips."
+     ],
+     [
+      "Halbleiter und Technologie",
+      "Im Technologie-ETF gleichen Software und Geräte manches aus. Hier gibt es diesen Ausgleich nicht."
+     ]
+    ]
+   }
+  },
+  "a-kietf": {
+   "paar": "thema-chips",
+   "zahlen": {
+    "titel": "Wie viel Geld fließt in KI?",
+    "reihen": [
+     {
+      "name": "Ausgaben",
+      "einheit": "Milliarden Dollar Ausgaben von Amazon, Alphabet, Microsoft und Meta",
+      "werte": [
+       [
+        "2026",
+        730,
+        "firma"
+       ],
+       [
+        "2027",
+        935,
+        "markt"
+       ]
+      ],
+      "satz": "So viel geben vier Firmen für Rechenzentren und Technik aus. Bei 2026 zählen ihre eigenen Pläne, bei 2027 eine Schätzung vom August. Ein großer Teil davon landet bei Chipfirmen.",
+      "wer": "Pläne der Firmen und Schätzung"
+     },
+     {
+      "name": "Chipmarkt",
+      "einheit": "Billionen Dollar Umsatz mit Chips weltweit",
+      "werte": [
+       [
+        "2025",
+        0.8
+       ],
+       [
+        "2026",
+        1.8,
+        "markt"
+       ],
+       [
+        "2027",
+        2.6,
+        "markt"
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Der Umsatz der ganzen Branche zeigt aber, wie es läuft. 2026 hat er sich mehr als verdoppelt. 2027 soll es weiter bergauf gehen, aber langsamer.",
+      "wer": "Schätzung des Verbands WSTS"
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Ausgaben von Amazon, Alphabet, Microsoft und Meta für Rechenzentren und Technik",
+    "naechstes": {
+     "markt": "935 Mrd. $",
+     "marktHinweis": "für 2027, Schätzung vom August"
+    },
+    "satz": "Vier große US-Firmen wollen 2026 zusammen rund 730 Milliarden Dollar ausgeben. Für 2027 lag eine Schätzung im August bei rund 935 Milliarden.",
+    "fragen": [
+     [
+      "Verdienen die Käufer damit Geld?",
+      "Bisher verdienen vor allem die, die Chips verkaufen. Die große Frage ist, ob auch die Käufer genug einnehmen."
+     ],
+     [
+      "Bauen die Großen weiter?",
+      "Die Ausgaben von vier Firmen tragen einen großen Teil der Branche."
+     ],
+     [
+      "Kommt die Technik weiter voran?",
+      "Neue Modelle können Hoffnungen wecken oder andere Firmen überflüssig machen."
+     ]
+    ],
+    "andere": "Viele große Firmen von hier stecken auch im Nasdaq-100, im S&P 500 und in Halbleiter-ETFs."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "KI wird überall eingesetzt",
+      "Der ETF hält Firmen, die KI bauen, und auch solche, die damit arbeiten."
+     ],
+     [
+      "Das Geld ist schon verplant",
+      "Viele Rechenzentren sind bestellt und werden über Jahre gebaut."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Hohe Ausgaben, offene Einnahmen",
+      "Bringt KI den Käufern zu wenig ein, werden Bestellungen gekürzt."
+     ],
+     [
+      "Weniger breit, als es aussieht",
+      "Die zehn größten machen zusammen rund die Hälfte aus."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Yield Theory, Ausgaben für Rechenzentren (Englisch)",
+     "url": "https://yieldtheory.app/research/hyperscaler-capex-2027-forecast"
+    },
+    {
+     "name": "finanzen.net, der KI-ETF von Xtrackers",
+     "url": "https://www.finanzen.net/nachricht/etf/ki-etf-xtrackers-ai-big-data-etf-der-groesste-ki-etf-europas-und-warum-seine-zusammensetzung-ueberrascht-00-15762229"
+    },
+    {
+     "name": "Branchenverbände WSTS und ESIA, Chipmarkt bis 2027 (Englisch, PDF)",
+     "url": "https://www.eusemiconductors.eu/sites/default/files/ESIA_WSTS_PR_AuFc2026.pdf"
+    },
+    {
+     "name": "The Company Chronicle, Börse am 20. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-3-7-percent-nasdaq-5-3-percent-nvidia-14-percent-vix-35-november-20-2026"
+    },
+    {
+     "name": "The Company Chronicle, Börse am 23. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-snaps-seven-day-slide-4-7-percent-nvidia-31-percent-november-23-2026"
+    }
+   ],
+   "firmen": {
+    "ids": [
+     "a-nvidia",
+     "a-microsoft",
+     "a-alphabet",
+     "a-amazon",
+     "a-meta",
+     "a-micron",
+     "a-apple"
+    ],
+    "satz": "Bekannte Firmen aus dem Bereich. Je nach ETF zählen sie unterschiedlich viel. Ende Januar melden viele davon kurz hintereinander."
+   },
+   "halt": {
+    "satz": "Drei Gruppen hängen aneinander.",
+    "punkte": [
+     [
+      "Lieferanten",
+      "Chips und Speicher. Sie verdienen zuerst, wenn gebaut wird."
+     ],
+     [
+      "Betreiber",
+      "Microsoft, Amazon und Alphabet vermieten Rechenleistung. Sie müssen die Ausgaben erst wieder verdienen."
+     ],
+     [
+      "Nutzer",
+      "Zum Beispiel Banken. Bei ihnen soll KI Arbeit sparen. Das zeigt sich langsam."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "ETF",
+     "Was drin ist",
+     "Chips"
+    ],
+    "zeilen": [
+     [
+      "a-halbleiter",
+      "Halbleiter",
+      "nur Chipfirmen",
+      "alles"
+     ],
+     [
+      "a-kietf",
+      "KI",
+      "bauen und nutzen KI",
+      "viel"
+     ],
+     [
+      "a-tech",
+      "Technologie",
+      "Chips, Software, Geräte",
+      "viel"
+     ],
+     [
+      "a-nasdaq",
+      "Nasdaq-100",
+      "auch Handel",
+      "viel"
+     ]
+    ],
+    "lesen": [
+     [
+      "KI-ETF ist nicht gleich KI-ETF",
+      "Jeder Anbieter wählt anders aus. Im größten standen im Juni Samsung, Micron, SK Hynix und Nvidia weit vorn."
+     ],
+     [
+      "KI und Halbleiter",
+      "Fallen Chips, fällt meist auch der KI-ETF. Durch andere Firmen darin oft weniger stark."
+     ]
+    ]
+   }
+  },
+  "a-tech": {
+   "paar": "thema-chips",
+   "zahlen": {
+    "titel": "Was verdienen Technikfirmen?",
+    "reihen": [
+     {
+      "name": "Gewinne",
+      "einheit": "Prozent mehr Gewinn im vierten Quartal 2026, große US-Technikfirmen",
+      "werte": [
+       [
+        "Alle",
+        62,
+        "markt"
+       ],
+       [
+        "Ohne Chips",
+        20,
+        "markt"
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Hier siehst du, was der Markt für alle Technikfirmen im S&P 500 zusammen erwartet. Ohne die Chipfirmen bleibt nur ein Drittel vom Plus übrig."
+     },
+     {
+      "name": "Ausgaben",
+      "einheit": "Milliarden Dollar Ausgaben von Amazon, Alphabet, Microsoft und Meta",
+      "werte": [
+       [
+        "2026",
+        730,
+        "firma"
+       ],
+       [
+        "2027",
+        935,
+        "markt"
+       ]
+      ],
+      "satz": "So viel geben vier Firmen für Rechenzentren und Technik aus. Bei 2026 zählen ihre eigenen Pläne, bei 2027 eine Schätzung vom August. Ein großer Teil davon landet bei Chipfirmen.",
+      "wer": "Pläne der Firmen und Schätzung"
+     },
+     {
+      "name": "Chipmarkt",
+      "einheit": "Billionen Dollar Umsatz mit Chips weltweit",
+      "werte": [
+       [
+        "2025",
+        0.8
+       ],
+       [
+        "2026",
+        1.8,
+        "markt"
+       ],
+       [
+        "2027",
+        2.6,
+        "markt"
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Der Umsatz der ganzen Branche zeigt aber, wie es läuft. 2026 hat er sich mehr als verdoppelt. 2027 soll es weiter bergauf gehen, aber langsamer.",
+      "wer": "Schätzung des Verbands WSTS"
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Gewinn im vierten Quartal 2026, Vergleich mit dem Vorjahr",
+    "naechstes": {
+     "markt": "+62 %",
+     "marktHinweis": "Technik im S&P 500, Stand 18. Dezember"
+    },
+    "satz": "Für das vierte Quartal erwartet der Markt rund 62 Prozent mehr Gewinn und 41 Prozent mehr Umsatz. Gemeldet wird vor allem Ende Januar und im Februar.",
+    "fragen": [
+     [
+      "Bauen die Großen weiter?",
+      "Die Ausgaben von vier Firmen tragen einen großen Teil der Branche."
+     ],
+     [
+      "Ersetzt KI manche Programme?",
+      "Firmen, die Software verkaufen, müssen zeigen, dass Kunden weiter zahlen."
+     ],
+     [
+      "Wie weit steigen die Zinsen?",
+      "Viel Gewinn wird erst in Jahren erwartet. Höhere Zinsen drücken deshalb oft auf die Kurse."
+     ]
+    ],
+    "andere": "Technik hat im S&P 500, im Nasdaq-100 und im MSCI World das meiste Gewicht. Wer einen davon hat, besitzt diese Firmen schon."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Die Gewinne wachsen am schnellsten",
+      "Keine große Branche in den USA legt gerade so stark zu."
+     ],
+     [
+      "Drei Standbeine",
+      "Chips, Software und Geräte laufen nicht immer gleich."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Drei Firmen wiegen sehr viel",
+      "Nvidia, Apple und Microsoft bestimmen den Kurs. Der Rest ändert wenig."
+     ],
+     [
+      "Das Wachstum hängt an Chips",
+      "Ohne sie sieht es deutlich normaler aus."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "FactSet, Gewinne im S&P 500, 18. Dezember (Englisch, PDF)",
+     "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826A.pdf"
+    },
+    {
+     "name": "Yield Theory, Ausgaben für Rechenzentren (Englisch)",
+     "url": "https://yieldtheory.app/research/hyperscaler-capex-2027-forecast"
+    },
+    {
+     "name": "Branchenverbände WSTS und ESIA, Chipmarkt bis 2027 (Englisch, PDF)",
+     "url": "https://www.eusemiconductors.eu/sites/default/files/ESIA_WSTS_PR_AuFc2026.pdf"
+    },
+    {
+     "name": "The Company Chronicle, Börse am 20. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-3-7-percent-nasdaq-5-3-percent-nvidia-14-percent-vix-35-november-20-2026"
+    },
+    {
+     "name": "The Company Chronicle, Börse am 23. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-snaps-seven-day-slide-4-7-percent-nvidia-31-percent-november-23-2026"
+    }
+   ],
+   "firmen": {
+    "ids": [
+     "a-nvidia",
+     "a-apple",
+     "a-microsoft",
+     "a-broadcom",
+     "a-micron",
+     "a-amd",
+     "a-sap",
+     "a-asml"
+    ],
+    "satz": "Die ersten drei bestimmen den Kurs. SAP und ASML stecken nur in ETFs, die auch Firmen außerhalb der USA kaufen."
+   },
+   "halt": {
+    "satz": "Wenige Riesen und drei Bereiche.",
+    "punkte": [
+     [
+      "Chips",
+      "Sie wuchsen zuletzt am stärksten und schwanken am meisten."
+     ],
+     [
+      "Software",
+      "Kunden zahlen oft monatlich. Das macht Einnahmen besser planbar."
+     ],
+     [
+      "Geräte",
+      "Vor allem Apple. Teurer Speicher macht die Herstellung gerade teurer."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "ETF",
+     "Was drin ist",
+     "Chips"
+    ],
+    "zeilen": [
+     [
+      "a-halbleiter",
+      "Halbleiter",
+      "nur Chipfirmen",
+      "alles"
+     ],
+     [
+      "a-kietf",
+      "KI",
+      "bauen und nutzen KI",
+      "viel"
+     ],
+     [
+      "a-tech",
+      "Technologie",
+      "Chips, Software, Geräte",
+      "viel"
+     ],
+     [
+      "a-nasdaq",
+      "Nasdaq-100",
+      "auch Handel",
+      "viel"
+     ]
+    ],
+    "lesen": [
+     [
+      "Technologie und Nasdaq-100",
+      "Amazon, Alphabet und Meta gehören offiziell zu anderen Branchen. Im Nasdaq-100 sind sie dabei, hier meist nicht."
+     ],
+     [
+      "Nur USA oder ganze Welt",
+      "Manche dieser ETFs halten nur US-Firmen. Andere haben auch ASML oder SAP. Vorn stehen aber dieselben."
+     ]
+    ]
+   }
+  },
+  "a-cyber": {
+   "paar": "thema-cyber",
+   "zahlen": {
+    "titel": "Wie viel wird für Schutz ausgegeben?",
+    "reihen": [
+     {
+      "name": "Ausgaben",
+      "einheit": "Milliarden Dollar für Cybersicherheit weltweit",
+      "werte": [
+       [
+        "2026",
+        247.5,
+        "markt"
+       ],
+       [
+        "2027",
+        276.1,
+        "markt"
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Hier siehst du, wie viel Firmen und Staaten für Schutz ausgeben. Die Zahlen schätzt das Marktforschungshaus Gartner. 2027 wären es rund 12 Prozent mehr.",
+      "wer": "Schätzung von Gartner"
+     },
+     {
+      "name": "Übernahme",
+      "einheit": "Milliarden Dollar, geplanter Kaufpreis",
+      "werte": [
+       [
+        "Zscaler",
+        44
+       ]
+      ],
+      "satz": "So viel will CrowdStrike für Zscaler zahlen. Fertig sein soll der Kauf frühestens im August 2027. Behörden müssen erst zustimmen."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Ausgaben für Cybersicherheit weltweit",
+    "naechstes": {
+     "markt": "276 Mrd. $",
+     "marktHinweis": "für 2027, 2026 waren es rund 248",
+     "wer": "Gartner erwartet"
+    },
+    "satz": "Die Ausgaben sollen 2027 auf rund 276 Milliarden Dollar steigen. Gespart wird bei Schutz meist zuletzt.",
+    "fragen": [
+     [
+      "Wer kauft wen?",
+      "Kunden wollen lieber einen Anbieter statt zehn. Deshalb schließen sich viele Firmen zusammen."
+     ],
+     [
+      "Hilft KI oder schadet sie?",
+      "Sie macht Angriffe leichter, aber auch manche Schutzprogramme austauschbar."
+     ],
+     [
+      "Klappt die große Übernahme?",
+      "Behörden prüfen sie bis ins Jahr 2027."
+     ]
+    ],
+    "andere": "Es sind vor allem Softwarefirmen. Fällt Software an der Börse, fallen sie oft mit, auch ohne eigene Nachricht."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Schutz braucht jeder",
+      "Banken, Kliniken und Behörden können nicht einfach darauf verzichten."
+     ],
+     [
+      "Zusammenschlüsse",
+      "Wird eine Firma im ETF gekauft, steigt ihr Kurs oft auf einen Schlag."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Viel Konkurrenz",
+      "Große Anbieter wie Microsoft verkaufen Schutz im Paket mit."
+     ],
+     [
+      "Kleine Branche",
+      "Nur wenige Dutzend Firmen. Sie bewegen sich oft gemeinsam."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Paasa, Cybersicherheit im Jahr 2026 (Englisch)",
+     "url": "https://www.paasa.com/blog/cybersecurity-in-2026-consolidation-ai-agents-platform-war"
+    },
+    {
+     "name": "The Company Chronicle, Börse am 23. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-snaps-seven-day-slide-4-7-percent-nvidia-31-percent-november-23-2026"
+    }
+   ],
+   "halt": {
+    "satz": "Mehrere mittelgroße Firmen, kein einzelner Riese.",
+    "punkte": [
+     [
+      "Abos",
+      "Kunden zahlen meist jedes Jahr. Deshalb schauen viele darauf, wie viele Verträge verlängert werden."
+     ],
+     [
+      "USA und Israel",
+      "Viele der wichtigsten Firmen kommen von dort."
+     ],
+     [
+      "Beispiele",
+      "Palo Alto, Check Point, Cloudflare, SentinelOne und Trend Micro."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "ETF",
+     "Firmen",
+     "Was zählt"
+    ],
+    "zeilen": [
+     [
+      "a-cyber",
+      "Cyber",
+      "wenige Dutzend",
+      "Angriffe, Übernahmen"
+     ],
+     [
+      "a-tech",
+      "Technologie",
+      "je nach ETF",
+      "Chips und KI"
+     ],
+     [
+      "a-robotik",
+      "Robotik",
+      "über 200",
+      "Aufträge der Industrie"
+     ]
+    ],
+    "lesen": [
+     [
+      "Cybersicherheit und Technologie",
+      "Im Technologie-ETF stecken einige dieser Firmen auch, sie zählen dort aber kaum."
+     ],
+     [
+      "Die Auswahl ist verschieden",
+      "Der größte ETF von L&G hält viele mittelgroße Firmen fast gleich stark. Andere setzen mehr auf die Riesen."
+     ]
+    ]
+   }
+  },
+  "a-robotik": {
+   "paar": "thema-robotik",
+   "zahlen": {
+    "titel": "Wie viele Roboter werden gebaut?",
+    "reihen": [
+     {
+      "name": "Neue Roboter",
+      "einheit": "Tausend neue Industrieroboter weltweit im Jahr",
+      "werte": [
+       [
+        "2025",
+        603
+       ],
+       [
+        "2026",
+        655,
+        "markt"
+       ],
+       [
+        "2029",
+        806,
+        "markt"
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Der Verband der Branche zählt aber jedes Jahr, wie viele Roboter in Fabriken dazukommen. Bis 2029 soll es jedes Jahr mehr werden.",
+      "wer": "Schätzung des Verbands IFR"
+     },
+     {
+      "name": "China",
+      "einheit": "Prozent aller neuen Roboter im Jahr 2025",
+      "werte": [
+       [
+        "China",
+        59
+       ],
+       [
+        "Übrige Welt",
+        41
+       ]
+      ],
+      "satz": "Von zehn neuen Robotern stehen sechs in China. Insgesamt arbeiten weltweit rund fünf Millionen in Fabriken."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Neue Industrieroboter weltweit, Vergleich mit 2025",
+    "naechstes": {
+     "markt": "+9 %",
+     "marktHinweis": "für 2026",
+     "wer": "Der Verband IFR erwartet"
+    },
+    "satz": "Der Verband rechnet für 2026 mit rund 9 Prozent mehr neuen Robotern, nach 11 Prozent im Jahr 2025.",
+    "fragen": [
+     [
+      "Bauen Fabriken weiter aus?",
+      "Zölle und hohe Zinsen lassen manche Firmen warten."
+     ],
+     [
+      "Kommen Roboter mit KI?",
+      "Viele hoffen auf Maschinen, die Neues selbst lernen. Verkauft werden davon bisher nur wenige."
+     ],
+     [
+      "Wie stark ist China selbst?",
+      "Chinesische Hersteller bauen immer mehr eigene Roboter und nehmen anderen Kunden weg."
+     ]
+    ],
+    "andere": "Siemens, SAP und AMD stecken auch hier. Was sie bewegt, bewegt den ETF ein wenig mit."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Arbeitskräfte fehlen",
+      "In vielen Ländern gehen mehr Menschen in Rente, als nachkommen. Maschinen können einen Teil davon auffangen."
+     ],
+     [
+      "Viele verschiedene Firmen",
+      "Über 200, keine davon wiegt sehr viel."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Nicht alles ist Robotik",
+      "Einige große Firmen im ETF verdienen ihr Geld vor allem mit Software oder Chips."
+     ],
+     [
+      "Hängt an der Wirtschaft",
+      "In schwachen Jahren kaufen Fabriken keine neuen Maschinen."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Verband IFR, Weltbericht Robotik 2026 (Englisch, PDF)",
+     "url": "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf"
+    },
+    {
+     "name": "Verband IFR, fünf Millionen Roboter in Fabriken (Englisch)",
+     "url": "https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally"
+    },
+    {
+     "name": "StockAnalysis, Firmen im Robotik-ETF von iShares (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/2B76/holdings/"
+    }
+   ],
+   "firmen": {
+    "ids": [
+     "a-siemens",
+     "a-sap",
+     "a-amd"
+    ],
+    "satz": "Diese drei stecken im größten Robotik-ETF. Nur Siemens verdient dabei direkt an Fabriken. Weitere große Namen sind Emerson, Keyence und ABB."
+   },
+   "halt": {
+    "satz": "Viele Firmen aus zwei Welten.",
+    "punkte": [
+     [
+      "Industrie",
+      "Hersteller von Robotern, Motoren und Messgeräten."
+     ],
+     [
+      "Technik",
+      "Software und Chips. Sie machen den ETF unruhiger."
+     ],
+     [
+      "Länder",
+      "Die meisten Firmen kommen aus den USA, dann folgen Japan und Deutschland."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "ETF",
+     "Firmen",
+     "Hängt an"
+    ],
+    "zeilen": [
+     [
+      "a-robotik",
+      "Robotik",
+      "über 200",
+      "Industrie"
+     ],
+     [
+      "a-kietf",
+      "KI",
+      "rund 100",
+      "Rechenzentren"
+     ],
+     [
+      "a-halbleiter",
+      "Halbleiter",
+      "25 bis 200",
+      "Chips"
+     ]
+    ],
+    "lesen": [
+     [
+      "Robotik und KI",
+      "KI-ETFs setzen auf Rechenzentren. Hier geht es mehr um Maschinen, Messgeräte und Programme für Fabriken."
+     ],
+     [
+      "Jeder ETF wählt anders aus",
+      "Beim Anbieter L&G sind mehr kleine Spezialfirmen dabei als bei iShares."
+     ]
+    ]
+   }
+  },
+  "a-ruestung": {
+   "paar": "ruestung",
+   "zahlen": {
+    "titel": "Wie viel geben Staaten aus?",
+    "reihen": [
+     {
+      "name": "NATO",
+      "einheit": "Milliarden Dollar Ausgaben von Europa und Kanada",
+      "werte": [
+       [
+        "2025",
+        571
+       ],
+       [
+        "2026",
+        634,
+        "markt"
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Hier zählen die Haushalte der Staaten, denn sie sind die Kunden. 2026 sind es rund 11 Prozent mehr, im Jahr davor waren es 19 Prozent.",
+      "wer": "Schätzung der NATO"
+     },
+     {
+      "name": "Bund",
+      "einheit": "Prozent mehr Geld für Verteidigung als im Jahr davor, geplant",
+      "werte": [
+       [
+        "2027",
+        29,
+        "markt"
+       ],
+       [
+        "2028",
+        10,
+        "markt"
+       ],
+       [
+        "2029",
+        6,
+        "markt"
+       ]
+      ],
+      "satz": "2027 soll es noch einmal einen großen Sprung geben. Danach wächst der Haushalt langsamer.",
+      "wer": "Plan der Bundesregierung"
+     },
+     {
+      "name": "Aufträge",
+      "einheit": "Milliarden Euro an Bestellungen, die noch nicht geliefert sind",
+      "werte": [
+       [
+        "Rheinmetall",
+        78
+       ],
+       [
+        "Hensoldt",
+        10.4
+       ],
+       [
+        "Renk",
+        7.6
+       ]
+      ],
+      "satz": "Drei deutsche Firmen haben Arbeit für Jahre. Ein Auftrag wird aber erst zu Umsatz, wenn geliefert ist."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Geld für Verteidigung in Deutschland, Vergleich mit 2026",
+    "naechstes": {
+     "markt": "+29 %",
+     "marktHinweis": "Haushaltsplan für 2027",
+     "wer": "Deutschland plant"
+    },
+    "satz": "Deutschland plant für 2027 rund 29 Prozent mehr. Danach soll es langsamer steigen. An der Börse zählt oft, ob das Tempo zunimmt oder nachlässt.",
+    "fragen": [
+     [
+      "Gibt es Fortschritte beim Frieden?",
+      "Solche Nachrichten ließen die Kurse 2026 elfmal deutlich fallen. Zehnmal holten sie das später wieder auf."
+     ],
+     [
+      "Werden Aufträge pünktlich geliefert?",
+      "Volle Auftragsbücher helfen nur, wenn Fabriken nachkommen."
+     ],
+     [
+      "Wohin geht das Geld?",
+      "Drohnen, Software und Luftabwehr bekommen mehr, andere Bereiche weniger."
+     ]
+    ],
+    "andere": "Ein weltweiter Rüstungs-ETF und einer nur für Europa sind verschieden. Im weltweiten zählen US-Firmen viel, Rheinmetall steht dort nicht vorn."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Die Kunden sind Staaten",
+      "Sie planen über viele Jahre und zahlen zuverlässig."
+     ],
+     [
+      "Hohe Ziele",
+      "Die NATO-Länder haben sich auf mehr Ausgaben festgelegt."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Viel ist schon eingerechnet",
+      "Die Kurse stiegen lange, bevor das Geld ankam. Dann reicht ein kleiner Rückschlag für ein großes Minus."
+     ],
+     [
+      "Politik kann sich drehen",
+      "Nach Wahlen oder bei leeren Kassen werden Pläne geändert."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Yahoo News, Ausgaben der NATO-Länder (Englisch)",
+     "url": "https://www.yahoo.com/news/politics/articles/nato-reports-major-spending-rise-193336163.html"
+    },
+    {
+     "name": "Aktiencheck, Rüstungsaktien und 2027",
+     "url": "https://aktiencheck.de/artikel/ruestungsaktien-2027-rally-vorbei-zweite-welle"
+    },
+    {
+     "name": "StockAnalysis, Firmen im Rüstungs-ETF von VanEck (Englisch)",
+     "url": "https://stockanalysis.com/quote/etr/DFNS/holdings/"
+    }
+   ],
+   "firmen": {
+    "ids": [
+     "a-palantir",
+     "a-rheinmetall",
+     "a-hensoldt",
+     "a-renk",
+     "a-airbus"
+    ],
+    "satz": "Palantir steht im größten weltweiten ETF weit vorn. Die anderen vier findest du eher in ETFs für Europa."
+   },
+   "halt": {
+    "satz": "Fast alles Geld kommt am Ende aus Steuern.",
+    "punkte": [
+     [
+      "Haushalte",
+      "Beschließt ein großes Land mehr oder weniger, bewegt das die ganze Branche."
+     ],
+     [
+      "Fabriken",
+      "Munition und Technik lassen sich nicht über Nacht verdoppeln."
+     ],
+     [
+      "Exportregeln",
+      "Staaten entscheiden, an wen verkauft werden darf."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "ETF",
+     "Region",
+     "Beispiele"
+    ],
+    "zeilen": [
+     [
+      "a-ruestung",
+      "Rüstung weltweit",
+      "viel USA",
+      "Palantir, RTX"
+     ],
+     [
+      null,
+      "Rüstung Europa",
+      "nur Europa",
+      "Rheinmetall, BAE"
+     ]
+    ],
+    "lesen": [
+     [
+      "Weltweit oder Europa",
+      "In Europa steigen die Ausgaben gerade schneller. Dort hängt aber mehr an wenigen Firmen."
+     ],
+     [
+      "Einzelne Aktien",
+      "Rheinmetall, Hensoldt und Renk stehen auch einzeln in dieser App."
+     ]
+    ]
+   }
+  },
+  "a-cleanenergy": {
+   "paar": "thema-energie",
+   "zahlen": {
+    "titel": "Wie viel wird gebaut?",
+    "reihen": [
+     {
+      "name": "Anteil am Strom",
+      "einheit": "Prozent vom Strom weltweit aus erneuerbaren Quellen",
+      "werte": [
+       [
+        "2025",
+        33
+       ],
+       [
+        "2031",
+        43,
+        "markt"
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Hier siehst du, wie sich der Strom auf der Welt verändert. Die Internationale Energieagentur erwartet, dass der Anteil weiter wächst.",
+      "wer": "Schätzung der Energieagentur"
+     },
+     {
+      "name": "Neubau",
+      "einheit": "Prozent, neue Anlagen im Vergleich zum Jahr davor",
+      "werte": [
+       [
+        "2026",
+        -11,
+        "markt"
+       ]
+      ],
+      "satz": "2026 werden weltweit weniger neue Anlagen gebaut als 2025. Das liegt vor allem an China, wo sich die Förderung geändert hat. In den Jahren danach sollen im Schnitt rund 800 Gigawatt im Jahr dazukommen.",
+      "wer": "Schätzung der Energieagentur"
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Anteil erneuerbarer Quellen am Strom weltweit",
+    "naechstes": {
+     "markt": "43 %",
+     "marktHinweis": "im Jahr 2031, 2025 waren es rund 33",
+     "wer": "Die Energieagentur erwartet"
+    },
+    "satz": "Der Anteil am Strom soll bis 2031 auf rund 43 Prozent steigen. Mehr Anlagen heißt aber nicht automatisch mehr Gewinn für die Hersteller.",
+    "fragen": [
+     [
+      "Wie weit steigen die Zinsen?",
+      "Sie treffen diese Branche stärker als viele andere."
+     ],
+     [
+      "Was macht die Politik?",
+      "Steuervorteile in den USA und Regeln in Europa entscheiden, welche Projekte sich rechnen."
+     ],
+     [
+      "Zieht China wieder an?",
+      "Dort entsteht mehr als irgendwo sonst."
+     ]
+    ],
+    "andere": "RWE und Siemens Energy sind einzelne Aktien aus derselben Welt. Hohe Zinsen und Strompreise spüren sie ebenfalls."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Der Strombedarf steigt",
+      "Rechenzentren, Autos und Heizungen brauchen immer mehr."
+     ],
+     [
+      "Wind und Sonne sind oft am billigsten",
+      "In vielen Ländern kostet neuer Strom daraus weniger als aus Kohle oder Gas."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Wachstum ohne Gewinn",
+      "Gibt es zu viele Module oder Anlagen, sinken die Preise und die Gewinne."
+     ],
+     [
+      "Abhängig vom Staat",
+      "Eine neue Regierung kann Förderung schnell streichen."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Industrial Info zum Bericht der Internationalen Energieagentur (Englisch)",
+     "url": "https://www.industrialinfo.com/news/article/global-renewable-electric-capacity-additions-dip-in-2026-expected-to-surge-over-2027-2031--364783"
+    },
+    {
+     "name": "StockAnalysis, der ETF von iShares (Englisch)",
+     "url": "https://stockanalysis.com/etf/icln/"
+    }
+   ],
+   "halt": {
+    "satz": "Hersteller und Stromversorger verdienen verschieden.",
+    "punkte": [
+     [
+      "Hersteller",
+      "Zum Beispiel First Solar, Vestas und Nextpower. Sie leben von neuen Bestellungen."
+     ],
+     [
+      "Versorger",
+      "Zum Beispiel Iberdrola und China Yangtze Power. Sie verkaufen jeden Tag Strom."
+     ],
+     [
+      "Speicher und Brennstoffzellen",
+      "Zum Beispiel Bloom Energy. Solche Aktien schwanken besonders stark."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "Anlage",
+     "Was drin ist",
+     "Hängt an"
+    ],
+    "zeilen": [
+     [
+      "a-cleanenergy",
+      "Saubere Energie",
+      "rund 100 Firmen",
+      "Zinsen, Politik"
+     ],
+     [
+      "a-rwe",
+      "RWE",
+      "eine Firma",
+      "Strompreis, Wetter"
+     ],
+     [
+      "a-siemensenergy",
+      "Siemens Energy",
+      "eine Firma",
+      "Netze, Turbinen"
+     ]
+    ],
+    "lesen": [
+     [
+      "ETF oder einzelne Firma",
+      "Im ETF gleichen sich Hersteller und Versorger zum Teil aus. Bei einer Aktie zählt nur diese eine."
+     ],
+     [
+      "Nicht jeder ETF ist gleich",
+      "Manche nehmen nur Hersteller, andere auch große Stromversorger wie Iberdrola. Die sind meist ruhiger."
+     ]
+    ]
+   }
+  },
+  "a-geldmarkt": {
+   "paar": "zins-euro",
+   "zahlen": {
+    "titel": "Wie viel Zinsen gibt es?",
+    "reihen": [
+     {
+      "name": "ETF",
+      "einheit": "Prozent im Jahr, der Tageszins €STR im Schnitt",
+      "werte": [
+       [
+        "Q4 25",
+        1.93
+       ],
+       [
+        "Q1 26",
+        1.93
+       ],
+       [
+        "Q2 26",
+        1.97
+       ],
+       [
+        "Q3 26",
+        2.23
+       ],
+       [
+        "Q4 26",
+        2.45
+       ]
+      ],
+      "satz": "Hier gibt es keine Quartalszahlen. Wichtig ist, wie viel Zins jeden Tag dazukommt. Im Laufe von 2026 wurde es mehr. Seit dem 23. Dezember sind es rund 2,70 Prozent.",
+      "stellen": 2
+     },
+     {
+      "name": "EZB",
+      "einheit": "Prozent im Jahr, Einlagenzins der Europäischen Zentralbank",
+      "werte": [
+       [
+        "Jun 25",
+        2.0
+       ],
+       [
+        "Jun 26",
+        2.25
+       ],
+       [
+        "Sep 26",
+        2.5
+       ],
+       [
+        "Dez 26",
+        2.75
+       ]
+      ],
+      "satz": "Diesen Zins bekommen Banken für Geld bei der Notenbank. Der €STR liegt immer ein kleines Stück darunter. 2026 wurde er dreimal erhöht.",
+      "stellen": 2
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Prozent im Jahr, der Tageszins €STR im Schnitt",
+      "werte": [
+       [
+        "2022",
+        0
+       ],
+       [
+        "2023",
+        3.2
+       ],
+       [
+        "2024",
+        3.6
+       ],
+       [
+        "2025",
+        2.2
+       ],
+       [
+        "2026",
+        2.1
+       ]
+      ],
+      "satz": "Die Zinsen ändern sich über die Jahre stark. Bis Mitte 2022 lagen sie sogar unter null. Da verlor so ein ETF jeden Tag ein bisschen."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Einlagenzins der Europäischen Zentralbank, jetzt 2,75 Prozent",
+    "naechstes": {
+     "markt": "rund 3 %",
+     "marktHinweis": "bis Juni 2027, Stand 17. Dezember",
+     "wer": "Die Börse rechnet mit"
+    },
+    "satz": "An der Börse wurde nach der Entscheidung im Dezember mit ungefähr einer weiteren Erhöhung bis Juni gerechnet. Dann läge der Einlagenzins bei rund 3 Prozent. Die Notenbank selbst verspricht nichts.",
+    "fragen": [
+     [
+      "4. Februar: die nächste Entscheidung",
+      "Dann sagt die Europäische Zentralbank, ob der Zins bleibt. Viele achten noch mehr auf die Sitzung im März, weil es dann neue Prognosen gibt."
+     ],
+     [
+      "Wie schnell steigen die Preise?",
+      "Im November waren es im Euroraum 3,7 Prozent. Das Ziel der Notenbank sind 2 Prozent."
+     ],
+     [
+      "Bleibt nach der Inflation etwas übrig?",
+      "Bei rund 2,7 Prozent Zins und 3,7 Prozent Inflation kann man sich nach einem Jahr trotzdem etwas weniger kaufen."
+     ]
+    ],
+    "andere": "Steigende Zinsen helfen diesem ETF. Aktien, Gold und Immobilienfirmen haben es dann oft schwerer, weil sicheres Geld mehr bringt."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Kaum Schwankung",
+      "Der Wert steigt bei Zinsen über null fast jeden Tag ein kleines Stück."
+     ],
+     [
+      "Der Zins kommt schnell an",
+      "Erhöht die Notenbank, bekommt der ETF das nach wenigen Tagen. Beim Tagesgeld entscheidet die Bank selbst."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Es geht auch wieder runter",
+      "Senkt die Notenbank, sinkt der Ertrag genauso schnell. Niemand kann sich den Zins von heute sichern."
+     ],
+     [
+      "Keine Einlagensicherung",
+      "Das Geld liegt getrennt vom Vermögen des Anbieters. Ein Schutz wie beim Sparkonto ist das aber nicht."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Aktiencheck, EZB-Entscheidung vom 17. Dezember",
+     "url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-dezember-2026-ergebnis"
+    },
+    {
+     "name": "Aktiencheck, Geldmarkt-ETF und Tagesgeld, Stand 21. Dezember",
+     "url": "https://aktiencheck.de/artikel/geldmarkt-etf-oder-tagesgeld"
+    },
+    {
+     "name": "Europäische Zentralbank, der Zins €STR (Englisch)",
+     "url": "https://data.ecb.europa.eu/data/datasets/EST/EST.B.EU000A2X2A25.WT"
+    },
+    {
+     "name": "Europäische Zentralbank, Leitzinsen seit 1999 (Englisch)",
+     "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    }
+   ],
+   "halt": {
+    "satz": "Es kommt fast nur auf eine einzige Zahl an.",
+    "punkte": [
+     [
+      "Der Zins der Notenbank",
+      "Alles andere ist hier Nebensache. Firmen, Kurse und Gewinne spielen keine Rolle."
+     ],
+     [
+      "Die Kosten",
+      "Bei bekannten ETFs sind es rund 0,1 Prozent im Jahr. Das geht vom Zins ab."
+     ],
+     [
+      "Der Tauschpartner",
+      "Hinter dem Swap steht eine Bank. Fällt sie aus, darf der Schaden nach EU-Regeln nur einen kleinen Teil betreffen."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "Anlage",
+     "Zins",
+     "Schutz"
+    ],
+    "zeilen": [
+     [
+      "a-geldmarkt",
+      "Geldmarkt",
+      "täglich neu",
+      "Geld liegt getrennt"
+     ],
+     [
+      "a-overnight",
+      "Overnight",
+      "täglich neu",
+      "Geld liegt getrennt"
+     ],
+     [
+      null,
+      "Tagesgeld",
+      "von der Bank",
+      "bis 100.000 Euro"
+     ],
+     [
+      null,
+      "Festgeld",
+      "steht fest",
+      "bis 100.000 Euro"
+     ]
+    ],
+    "lesen": [
+     [
+      "ETF und Tagesgeld",
+      "Beim ETF bestimmt der Markt den Zins, beim Tagesgeld die Bank. Neue Kunden bekommen dort oft eine Zeit lang mehr, danach meist weniger."
+     ],
+     [
+      "Geldmarkt und Overnight",
+      "Beide folgen demselben Zins. Unterschiede gibt es fast nur bei Anbieter und Kosten."
+     ]
+    ]
+   }
+  },
+  "a-overnight": {
+   "paar": "zins-euro",
+   "zahlen": {
+    "titel": "Wie viel Zinsen gibt es?",
+    "reihen": [
+     {
+      "name": "ETF",
+      "einheit": "Prozent im Jahr, der Tageszins €STR im Schnitt",
+      "werte": [
+       [
+        "Q4 25",
+        1.93
+       ],
+       [
+        "Q1 26",
+        1.93
+       ],
+       [
+        "Q2 26",
+        1.97
+       ],
+       [
+        "Q3 26",
+        2.23
+       ],
+       [
+        "Q4 26",
+        2.45
+       ]
+      ],
+      "satz": "Hier gibt es keine Quartalszahlen. Wichtig ist, wie viel Zins jeden Tag dazukommt. Im Laufe von 2026 wurde es mehr. Seit dem 23. Dezember sind es rund 2,70 Prozent.",
+      "stellen": 2
+     },
+     {
+      "name": "EZB",
+      "einheit": "Prozent im Jahr, Einlagenzins der Europäischen Zentralbank",
+      "werte": [
+       [
+        "Jun 25",
+        2.0
+       ],
+       [
+        "Jun 26",
+        2.25
+       ],
+       [
+        "Sep 26",
+        2.5
+       ],
+       [
+        "Dez 26",
+        2.75
+       ]
+      ],
+      "satz": "Diesen Zins bekommen Banken für Geld bei der Notenbank. Der €STR liegt immer ein kleines Stück darunter. 2026 wurde er dreimal erhöht.",
+      "stellen": 2
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Prozent im Jahr, der Tageszins €STR im Schnitt",
+      "werte": [
+       [
+        "2022",
+        0
+       ],
+       [
+        "2023",
+        3.2
+       ],
+       [
+        "2024",
+        3.6
+       ],
+       [
+        "2025",
+        2.2
+       ],
+       [
+        "2026",
+        2.1
+       ]
+      ],
+      "satz": "Die Zinsen ändern sich über die Jahre stark. Bis Mitte 2022 lagen sie sogar unter null. Da verlor so ein ETF jeden Tag ein bisschen."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Einlagenzins der Europäischen Zentralbank, jetzt 2,75 Prozent",
+    "naechstes": {
+     "markt": "rund 3 %",
+     "marktHinweis": "bis Juni 2027, Stand 17. Dezember",
+     "wer": "Die Börse rechnet mit"
+    },
+    "satz": "An der Börse wurde nach der Entscheidung im Dezember mit ungefähr einer weiteren Erhöhung bis Juni gerechnet. Dann läge der Einlagenzins bei rund 3 Prozent. Die Notenbank selbst verspricht nichts.",
+    "fragen": [
+     [
+      "4. Februar: die nächste Entscheidung",
+      "Dann sagt die Europäische Zentralbank, ob der Zins bleibt. Viele achten noch mehr auf die Sitzung im März, weil es dann neue Prognosen gibt."
+     ],
+     [
+      "Wie schnell steigen die Preise?",
+      "Im November waren es im Euroraum 3,7 Prozent. Das Ziel der Notenbank sind 2 Prozent."
+     ],
+     [
+      "Bleibt nach der Inflation etwas übrig?",
+      "Bei rund 2,7 Prozent Zins und 3,7 Prozent Inflation kann man sich nach einem Jahr trotzdem etwas weniger kaufen."
+     ]
+    ],
+    "andere": "Steigende Zinsen helfen diesem ETF. Aktien, Gold und Immobilienfirmen haben es dann oft schwerer, weil sicheres Geld mehr bringt."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Kaum Schwankung",
+      "Der Wert steigt bei Zinsen über null fast jeden Tag ein kleines Stück."
+     ],
+     [
+      "Der Zins kommt schnell an",
+      "Erhöht die Notenbank, bekommt der ETF das nach wenigen Tagen. Beim Tagesgeld entscheidet die Bank selbst."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Es geht auch wieder runter",
+      "Senkt die Notenbank, sinkt der Ertrag genauso schnell. Niemand kann sich den Zins von heute sichern."
+     ],
+     [
+      "Keine Einlagensicherung",
+      "Das Geld liegt getrennt vom Vermögen des Anbieters. Ein Schutz wie beim Sparkonto ist das aber nicht."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Aktiencheck, EZB-Entscheidung vom 17. Dezember",
+     "url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-dezember-2026-ergebnis"
+    },
+    {
+     "name": "Aktiencheck, Geldmarkt-ETF und Tagesgeld, Stand 21. Dezember",
+     "url": "https://aktiencheck.de/artikel/geldmarkt-etf-oder-tagesgeld"
+    },
+    {
+     "name": "Europäische Zentralbank, der Zins €STR (Englisch)",
+     "url": "https://data.ecb.europa.eu/data/datasets/EST/EST.B.EU000A2X2A25.WT"
+    },
+    {
+     "name": "Europäische Zentralbank, Leitzinsen seit 1999 (Englisch)",
+     "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    }
+   ],
+   "halt": {
+    "satz": "Es kommt fast nur auf eine einzige Zahl an.",
+    "punkte": [
+     [
+      "Der Zins der Notenbank",
+      "Alles andere ist hier Nebensache. Firmen, Kurse und Gewinne spielen keine Rolle."
+     ],
+     [
+      "Die Kosten",
+      "Bei bekannten ETFs sind es rund 0,1 Prozent im Jahr. Das geht vom Zins ab."
+     ],
+     [
+      "Der Tauschpartner",
+      "Hinter dem Swap steht eine Bank. Fällt sie aus, darf der Schaden nach EU-Regeln nur einen kleinen Teil betreffen."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "Anlage",
+     "Zins",
+     "Schutz"
+    ],
+    "zeilen": [
+     [
+      "a-geldmarkt",
+      "Geldmarkt",
+      "täglich neu",
+      "Geld liegt getrennt"
+     ],
+     [
+      "a-overnight",
+      "Overnight",
+      "täglich neu",
+      "Geld liegt getrennt"
+     ],
+     [
+      null,
+      "Tagesgeld",
+      "von der Bank",
+      "bis 100.000 Euro"
+     ],
+     [
+      null,
+      "Festgeld",
+      "steht fest",
+      "bis 100.000 Euro"
+     ]
+    ],
+    "lesen": [
+     [
+      "Overnight und Geldmarkt",
+      "Beide folgen dem €STR und laufen fast gleich. Es unterscheiden sich vor allem Anbieter und Kosten."
+     ],
+     [
+      "ETF und Festgeld",
+      "Beim Festgeld steht der Zins fest, dafür kommt man lange nicht an das Geld. Hier ändert er sich, dafür kann man an jedem Börsentag verkaufen."
+     ]
+    ]
+   }
+  },
+  "a-gold": {
+   "paar": "edelmetalle",
+   "zahlen": {
+    "titel": "Wer kauft Gold?",
+    "reihen": [
+     {
+      "name": "Käufer",
+      "einheit": "Tonnen im dritten Quartal 2026",
+      "werte": [
+       [
+        "Staaten",
+        321
+       ],
+       [
+        "Schmuck",
+        313
+       ],
+       [
+        "Barren",
+        268
+       ],
+       [
+        "Fonds",
+        211
+       ],
+       [
+        "Technik",
+        85
+       ]
+      ],
+      "satz": "Gold macht keinen Gewinn, deshalb gibt es keine Quartalszahlen. Es zählt, wer kauft. „Staaten“ sind hier ihre Notenbanken, bei „Barren“ zählen Münzen mit. Notenbanken nahmen 42 Prozent mehr als ein Jahr davor. Schmuck war so schwach wie in keinem dritten Quartal seit dem Jahr 2000."
+     },
+     {
+      "name": "Seit 2010",
+      "einheit": "Tonnen im Jahr, Käufe minus Verkäufe",
+      "werte": [
+       [
+        "Früher",
+        473
+       ],
+       [
+        "2024",
+        1045
+       ],
+       [
+        "2025",
+        863
+       ],
+       [
+        "Bis Sep 26",
+        675
+       ]
+      ],
+      "satz": "Seit 2022 kaufen Notenbanken viel mehr Gold als früher. Der erste Balken ist der Schnitt der Jahre 2010 bis 2021. Der letzte zählt nur neun Monate und liegt über dem gleichen Zeitraum von 2025."
+     },
+     {
+      "name": "2026",
+      "einheit": "Prozent seit Jahresanfang, Stand Ende November",
+      "werte": [
+       [
+        "Gold",
+        -16
+       ],
+       [
+        "US-Dollar",
+        6.5
+       ]
+      ],
+      "satz": "Gold steuert auf sein schwächstes Jahr seit 2013 zu. Zur gleichen Zeit wurde der Dollar stärker, und in den USA stiegen die Zinsen."
+     }
+    ]
+   },
+   "ausblick": {
+    "naechstes": {},
+    "satz": "Der Verband der Goldbranche nennt für 2027 keinen festen Preis, sondern beschreibt, was passieren könnte. Bleibt die Lage gleich, erwartet er keine großen Sprünge. Steigen Zinsen und Dollar weiter, könnte Gold fallen. Kommt eine Krise, könnte es steigen.",
+    "fragen": [
+     [
+      "27. Januar: die US-Notenbank",
+      "An der Börse rechnen die meisten mit einer weiteren Erhöhung. Spannender ist, was sie über die Zeit danach sagt."
+     ],
+     [
+      "Kaufen Notenbanken weiter?",
+      "Allein China und Polen nahmen im dritten Quartal rund 100 Tonnen."
+     ],
+     [
+      "Kommt Geld in die Fonds?",
+      "Goldfonds verloren im zweiten Quartal Geld und bekamen im dritten viel dazu. Das dreht schnell."
+     ]
+    ],
+    "andere": "Fällt Gold, fällt Silber meistens stärker. Für Aktien heißt ein fallender Goldpreis nichts Eindeutiges: Es kann Ruhe bedeuten oder steigende Zinsen."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Notenbanken kaufen seit Jahren",
+      "Sie wollen weniger vom Dollar abhängen. Der Verband erwartet, dass sie 2026 mindestens so viel kaufen wie 2025."
+     ],
+     [
+      "Etwas anderes als Aktien",
+      "Gold hängt nicht an Gewinnen von Firmen. An manchen schlechten Börsentagen steigt es deshalb."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Es bringt nichts ein",
+      "Gold zahlt weder Zins noch Dividende. Verdient ist nur etwas, wenn später jemand mehr zahlt."
+     ],
+     [
+      "Sicher heißt nicht ruhig",
+      "2026 schwankte Gold fast so stark wie in der Finanzkrise 2008."
+     ]
+    ],
+    "privat": "Private Käufer hielten sich zuletzt zurück. Barren und Münzen verkauften sich im dritten Quartal 19 Prozent schlechter als ein Jahr davor. In China war es umgekehrt."
+   },
+   "quellen": [
+    {
+     "name": "World Gold Council, Nachfrage im dritten Quartal (Englisch)",
+     "url": "https://www.gold.org/news-and-events/press-releases/central-bank-buying-and-etf-inflows-support-gold-demand-q3"
+    },
+    {
+     "name": "World Gold Council, Ausblick auf 2027 (Englisch)",
+     "url": "https://www.gold.org/goldhub/research/gold-outlook-2027"
+    },
+    {
+     "name": "World Gold Council, Notenbanken 2025 (Englisch)",
+     "url": "https://gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2025/central-banks"
+    },
+    {
+     "name": "World Gold Council, Notenbanken 2024 (Englisch)",
+     "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2024/central-banks"
+    },
+    {
+     "name": "Global Economy Charts, Gold im dritten Quartal (Englisch)",
+     "url": "https://globaleconomycharts.com/2026/11/04/gold-demand-trends-q3-2026-central-banks-etfs-jewellery/"
+    },
+    {
+     "name": "Clash Report, Gold im Jahr 2026 (Englisch)",
+     "url": "https://clashreport.com/focus/articles/gold-heads-for-its-worst-year-since-2013-as-rate-hikes-and-the-dollar-bite-2t576tdi3mr"
+    },
+    {
+     "name": "Momentum, Gold und Silber am 30. Januar (Englisch)",
+     "url": "https://momentum.id/research/gold-flash-2026-01-31"
+    }
+   ],
+   "halt": {
+    "satz": "Vier Kräfte ziehen am Goldpreis, oft in verschiedene Richtungen.",
+    "punkte": [
+     [
+      "Was Geld sonst bringt",
+      "Hohe Zinsen machen Gold weniger attraktiv."
+     ],
+     [
+      "Angst und Unsicherheit",
+      "In Krisen suchen viele Sicherheit. Das hilft Gold oft, aber nicht immer."
+     ],
+     [
+      "Große Käufer",
+      "Notenbanken und Fonds bewegen viele Tonnen auf einmal."
+     ],
+     [
+      "Neues Gold",
+      "Aus Minen kommt jedes Jahr ungefähr gleich viel. Bei hoher Nachfrage lässt sich das kaum steigern."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "Anlage",
+     "Was den Preis bewegt",
+     "Schwankt"
+    ],
+    "zeilen": [
+     [
+      "a-gold",
+      "Gold",
+      "Zinsen, Notenbanken",
+      "mittel bis stark"
+     ],
+     [
+      "a-silber",
+      "Silber",
+      "Zinsen, Industrie",
+      "sehr stark"
+     ],
+     [
+      "a-bitcoin",
+      "Bitcoin",
+      "Stimmung, Zinsen",
+      "extrem"
+     ]
+    ],
+    "lesen": [
+     [
+      "Gold und Silber",
+      "Beide hängen an Zinsen und Dollar. Silber wird aber zu mehr als der Hälfte in der Industrie gebraucht und ist ein viel kleinerer Markt."
+     ],
+     [
+      "Gold und Bitcoin",
+      "Manche nennen Bitcoin digitales Gold. 2026 fielen beide, Bitcoin aber rund dreimal so stark. Notenbanken kaufen Gold in großen Mengen, Bitcoin kaum."
+     ]
+    ]
+   }
+  },
+  "a-silber": {
+   "paar": "edelmetalle",
+   "zahlen": {
+    "titel": "Wer braucht Silber?",
+    "reihen": [
+     {
+      "name": "Verbrauch",
+      "einheit": "Millionen Unzen im Jahr 2026",
+      "werte": [
+       [
+        "Industrie",
+        640,
+        "markt"
+       ],
+       [
+        "Alles andere",
+        440,
+        "markt"
+       ]
+      ],
+      "satz": "Silber macht keinen Gewinn, deshalb gibt es keine Quartalszahlen. Wichtig ist, wer es braucht. Mehr als die Hälfte geht in die Industrie, der Rest wird zu Schmuck, Münzen und Barren.",
+      "wer": "Schätzung des Silver Institute"
+     },
+     {
+      "name": "Lücke",
+      "einheit": "Millionen Unzen, die im Jahr fehlen",
+      "werte": [
+       [
+        "2025",
+        40.3
+       ],
+       [
+        "2026",
+        35,
+        "markt"
+       ]
+      ],
+      "satz": "Seit sechs Jahren wird mehr Silber verbraucht, als neu dazukommt. Der Rest kommt aus alten Vorräten. Trotzdem fiel der Preis 2026 stark. Ein Mangel allein reicht also nicht.",
+      "wer": "Schätzung vom November"
+     },
+     {
+      "name": "Solar",
+      "einheit": "Millionen Unzen Silber für Solarmodule",
+      "werte": [
+       [
+        "2025",
+        187
+       ],
+       [
+        "2026",
+        151,
+        "markt"
+       ]
+      ],
+      "satz": "Als Silber teuer wurde, suchten Hersteller nach Wegen, weniger davon zu brauchen. Das drückt die Nachfrage auch dann noch, wenn der Preis wieder sinkt.",
+      "wer": "Schätzung vom April"
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "So viel mehr Silber wird verbraucht, als dazukommt",
+    "naechstes": {
+     "markt": "35 Mio. Unzen zu wenig",
+     "marktHinweis": "für 2026, Stand November",
+     "wer": "Das Silver Institute erwartet"
+    },
+    "satz": "Das Silver Institute erwartet auch für 2026 eine Lücke, aber eine kleinere als gedacht. Manche Fachleute halten es für möglich, dass 2027 erstmals wieder genug Silber da ist.",
+    "fragen": [
+     [
+      "Wie viel Silber braucht Solar noch?",
+      "Jedes Jahr steckt weniger davon in einem Modul."
+     ],
+     [
+      "Was macht die US-Notenbank am 27. Januar?",
+      "Steigende Zinsen drückten den Preis 2026 am meisten."
+     ],
+     [
+      "Verkaufen die Fonds weiter?",
+      "2026 gaben Fonds viel Silber ab. Das war mehr, als am Markt fehlte."
+     ]
+    ],
+    "andere": "Silber folgt meist Gold, nur stärker. Für Hersteller von Solarmodulen ist billigeres Silber gut."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Die Industrie braucht es",
+      "Solar, Autos und Elektronik kommen kaum ohne Silber aus."
+     ],
+     [
+      "Es kommt wenig nach",
+      "Silber fällt meist nebenbei an, wenn andere Metalle gefördert werden. Die Menge lässt sich nicht einfach erhöhen."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Hersteller weichen aus",
+      "War Silber teuer, nahmen sie weniger oder andere Metalle."
+     ],
+     [
+      "Extreme Schwankungen",
+      "Kurz vor Weihnachten kostete Silber mehr als 60 Prozent weniger als beim Höchststand im Januar."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "Bellmare Capital, Silver Institute im November (Englisch)",
+     "url": "https://bellmarecapital.com/research/silver-sixth-deficit-year-december-2026/"
+    },
+    {
+     "name": "Discovery Alert, Silber und der Mangel (Englisch)",
+     "url": "https://discoveryalert.com/analysis/silver-price-outlook-2027-december-2026/"
+    },
+    {
+     "name": "Coinpaper, Edelmetalle im Jahr 2026 (Englisch)",
+     "url": "https://coinpaper.com/41331/silver-is-down-40-in-2026-what-happened-to-precious-metals"
+    },
+    {
+     "name": "Momentum, Gold und Silber am 30. Januar (Englisch)",
+     "url": "https://momentum.id/research/gold-flash-2026-01-31"
+    }
+   ],
+   "halt": {
+    "satz": "Silber hat zwei Gesichter: Es ist Edelmetall und Rohstoff für Fabriken.",
+    "punkte": [
+     [
+      "Industrie",
+      "Läuft die Wirtschaft schlecht, wird weniger gebraucht."
+     ],
+     [
+      "Zinsen",
+      "Wie Gold zahlt Silber nichts. Hohe Zinsen schaden ihm."
+     ],
+     [
+      "Wetten mit geliehenem Geld",
+      "An der Terminbörse setzen viele mit wenig eigenem Geld. Fällt der Preis, müssen sie verkaufen, und er fällt noch schneller."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "Anlage",
+     "Was den Preis bewegt",
+     "Schwankt"
+    ],
+    "zeilen": [
+     [
+      "a-gold",
+      "Gold",
+      "Zinsen, Notenbanken",
+      "mittel bis stark"
+     ],
+     [
+      "a-silber",
+      "Silber",
+      "Zinsen, Industrie",
+      "sehr stark"
+     ],
+     [
+      "a-bitcoin",
+      "Bitcoin",
+      "Stimmung, Zinsen",
+      "extrem"
+     ]
+    ],
+    "lesen": [
+     [
+      "Silber und Gold",
+      "Bei Gold stützen Notenbanken den Preis. Silber kaufen sie kaum. Dafür hängt es stärker an der Wirtschaft."
+     ],
+     [
+      "Warum Silber stärker schwankt",
+      "Der Markt ist viel kleiner. Schon weniger Geld bewegt den Preis deutlich."
+     ]
+    ]
+   }
+  },
+  "a-bitcoin": {
+   "paar": "krypto-bitcoin",
+   "zahlen": {
+    "titel": "Was bewegt den Preis?",
+    "reihen": [
+     {
+      "name": "Fonds",
+      "einheit": "Milliarden Dollar, die in US-Fonds auf Bitcoin flossen",
+      "werte": [
+       [
+        "2024",
+        35.3
+       ],
+       [
+        "2025",
+        21.4
+       ],
+       [
+        "2026",
+        -7.5
+       ]
+      ],
+      "satz": "Bitcoin macht keinen Gewinn, deshalb gibt es keine Quartalszahlen. Es zählt, ob Geld hinein- oder herausfließt. 2026 ist das erste Jahr mit einem Minus. Allein im November gingen 6,2 Milliarden Dollar heraus. Stand ist der 24. Dezember."
+     },
+     {
+      "name": "Abstürze",
+      "einheit": "Prozent, vom höchsten Preis bis zum tiefsten, nach dem Jahr vom Hoch",
+      "werte": [
+       [
+        "2013",
+        -85
+       ],
+       [
+        "2017",
+        -83
+       ],
+       [
+        "2021",
+        -77
+       ],
+       [
+        "Jetzt",
+        -61
+       ]
+      ],
+      "satz": "So tiefe Stürze gab es schon mehrmals. Bisher kam danach jedes Mal ein neues Hoch, es dauerte aber oft Jahre. Eine Garantie ist das nicht. Der letzte Balken zeigt den Stand am 26. Dezember."
+     },
+     {
+      "name": "Abstand",
+      "einheit": "Prozent unter dem jeweils höchsten Preis, Stand Mitte bis Ende Dezember 2026",
+      "werte": [
+       [
+        "Bitcoin",
+        -61
+       ],
+       [
+        "Ether",
+        -69
+       ],
+       [
+        "XRP",
+        -79
+       ],
+       [
+        "Solana",
+        -81
+       ]
+      ],
+      "satz": "Alle vier großen Namen stehen weit unter ihrem höchsten Preis aus dem Jahr 2025. Bitcoin fiel dabei am wenigsten. Nach 80 Prozent Minus müsste sich ein Preis verfünffachen, um wieder oben zu sein."
+     }
+    ]
+   },
+   "ausblick": {
+    "naechstes": {},
+    "satz": "Eine seriöse Prognose für den Preis gibt es nicht, deshalb steht hier keine Zahl. Was man wissen kann: welche Termine und Themen den Preis als Nächstes bewegen können.",
+    "fragen": [
+     [
+      "27. Januar: die US-Notenbank",
+      "Höhere Zinsen waren 2026 einer der Hauptgründe für das Minus."
+     ],
+     [
+      "Wie sicher bleibt die Verschlüsselung?",
+      "Die großen Netzwerke arbeiten an neuer Technik gegen künftige Quantencomputer. Der Umbau dauert Jahre."
+     ],
+     [
+      "Kommen klare Regeln in den USA?",
+      "Ein Gesetz dafür scheiterte 2026 im Senat. Am 3. Januar beginnt ein neuer Kongress, dann müsste es von vorn losgehen."
+     ]
+    ],
+    "andere": "Fällt Bitcoin stark, trifft das auch Firmen, die viel davon besitzen, und oft Technikaktien. Der MSCI World merkt davon wenig."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Die Menge ist begrenzt",
+      "Es kann nie mehr als 21 Millionen Bitcoin geben. Rund 20 Millionen davon sind schon da."
+     ],
+     [
+      "Große Anbieter sind dabei",
+      "Fonds von BlackRock, Fidelity und Morgan Stanley machen den Kauf einfach. Seit 2024 floss unterm Strich viel Geld hinein."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Totalverlust ist möglich",
+      "Hinter dem Preis steht keine Firma mit Gewinn. Er hält nur, solange genug Menschen kaufen wollen."
+     ],
+     [
+      "Lange Durststrecken",
+      "An mehr als vier von zehn Tagen seit 2011 lag Bitcoin mindestens 50 Prozent unter seinem früheren Hoch."
+     ]
+    ],
+    "privat": "Ein bekannter Stimmungsmesser stand am 26. Dezember bei 15 von 100. Das heißt „extreme Angst“. Anfang Dezember war er noch tiefer. Aus US-Fonds auf Bitcoin und Ether zogen Anleger 2026 unterm Strich Geld ab.",
+    "privatHinweis": "Diese Stimmung sagt nicht, wohin der Preis geht"
+   },
+   "quellen": [
+    {
+     "name": "Cryptonews, Geld in Bitcoin-Fonds bis 24. Dezember (Englisch)",
+     "url": "https://cryptonews.com/news/us-spot-bitcoin-etfs-first-annual-net-outflow-2026/"
+    },
+    {
+     "name": "Hodlometer, alle großen Abstürze von Bitcoin (Englisch)",
+     "url": "https://hodlometer.com/learn/bitcoin-drawdown-history/"
+    },
+    {
+     "name": "CryptoTicker, Kryptomarkt am 26. Dezember (Englisch)",
+     "url": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
+    },
+    {
+     "name": "Decrypt, das Jahr von Bitcoin (Englisch)",
+     "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors"
+    },
+    {
+     "name": "crypto.news, Stand beim US-Gesetz Clarity Act (Englisch)",
+     "url": "https://crypto.news/us/clarity-act/"
+    },
+    {
+     "name": "CryptoTimes, Gründe für den Absturz (Englisch)",
+     "url": "https://www.cryptotimes.io/insights/inside-december-crypto-turmoil-how-ai-and-quantum-fear-crashed-bitcoin/"
+    }
+   ],
+   "halt": {
+    "satz": "Es gibt keine Firma und keinen Gewinn. Vier Dinge entscheiden.",
+    "punkte": [
+     [
+      "Vertrauen",
+      "Der Preis hält, solange viele glauben, dass andere später kaufen."
+     ],
+     [
+      "Geld von großen Fonds",
+      "Sie bewegen Milliarden in beide Richtungen."
+     ],
+     [
+      "Zinsen",
+      "Ist sicheres Geld attraktiv, sinkt die Lust auf Risiko."
+     ],
+     [
+      "Regeln",
+      "Gesetze können den Handel leichter machen oder bremsen."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "Währung",
+     "Wofür gedacht",
+     "Wer dahintersteht"
+    ],
+    "zeilen": [
+     [
+      "a-bitcoin",
+      "Bitcoin",
+      "Wert aufbewahren",
+      "niemand allein"
+     ],
+     [
+      "a-ethereum",
+      "Ethereum",
+      "Programme, Finanzen",
+      "viele Entwickler"
+     ],
+     [
+      "a-solana",
+      "Solana",
+      "schnelle Zahlungen",
+      "viele Entwickler"
+     ],
+     [
+      "a-xrp",
+      "XRP",
+      "Zahlungen für Banken",
+      "die Firma Ripple"
+     ]
+    ],
+    "lesen": [
+     [
+      "Bitcoin und die anderen",
+      "Bitcoin soll vor allem Wert speichern. Ethereum und Solana sind Netzwerke, auf denen Programme laufen."
+     ],
+     [
+      "Bitcoin und Gold",
+      "Bei beiden zählt nur, was andere zahlen. Gold gibt es seit Jahrtausenden, und Notenbanken kaufen es. Bitcoin gibt es seit 2009."
+     ]
+    ]
+   }
+  },
+  "a-ethereum": {
+   "paar": "krypto-ethereum",
+   "zahlen": {
+    "titel": "Was bewegt den Preis?",
+    "reihen": [
+     {
+      "name": "Fonds",
+      "einheit": "Milliarden Dollar, die in US-Fonds auf Ether flossen",
+      "werte": [
+       [
+        "2024",
+        2.7
+       ],
+       [
+        "2025",
+        9.7
+       ],
+       [
+        "2026",
+        -1.7
+       ]
+      ],
+      "satz": "Ether macht keinen Gewinn, deshalb gibt es keine Quartalszahlen. Es zählt, ob Geld hinein- oder herausfließt. 2026 zogen Anleger mehr ab, als sie einzahlten. Die Fonds gibt es seit Juli 2024, Stand ist der 24. Dezember."
+     },
+     {
+      "name": "Abstürze",
+      "einheit": "Prozent, vom höchsten Preis bis zum tiefsten, nach dem Jahr vom Hoch",
+      "werte": [
+       [
+        "2018",
+        -94
+       ],
+       [
+        "2021",
+        -82
+       ],
+       [
+        "Jetzt",
+        -69
+       ]
+      ],
+      "satz": "Der erste große Absturz lag je nach Quelle zwischen 92 und 94 Prozent. Danach dauerte es rund drei Jahre bis zum alten Preis. Der letzte Balken zeigt den Stand am 21. Dezember."
+     },
+     {
+      "name": "Abstand",
+      "einheit": "Prozent unter dem jeweils höchsten Preis, Stand Mitte bis Ende Dezember 2026",
+      "werte": [
+       [
+        "Bitcoin",
+        -61
+       ],
+       [
+        "Ether",
+        -69
+       ],
+       [
+        "XRP",
+        -79
+       ],
+       [
+        "Solana",
+        -81
+       ]
+      ],
+      "satz": "Alle vier großen Namen stehen weit unter ihrem höchsten Preis aus dem Jahr 2025. Bitcoin fiel dabei am wenigsten. Nach 80 Prozent Minus müsste sich ein Preis verfünffachen, um wieder oben zu sein."
+     }
+    ]
+   },
+   "ausblick": {
+    "naechstes": {},
+    "satz": "Eine seriöse Prognose für den Preis gibt es nicht, deshalb steht hier keine Zahl. Für das Netzwerk ist Anfang 2027 ein großer Umbau geplant. Er heißt Glamsterdam und wurde schon einmal verschoben.",
+    "fragen": [
+     [
+      "Kommt der Umbau pünktlich?",
+      "Als möglicher Tag wird der 26. Januar genannt. Fest ist er nicht. Danach soll das Netzwerk mehr schaffen."
+     ],
+     [
+      "Wie sicher bleibt die Verschlüsselung?",
+      "Die großen Netzwerke arbeiten an neuer Technik gegen künftige Quantencomputer. Der Umbau dauert Jahre."
+     ],
+     [
+      "Kommen klare Regeln in den USA?",
+      "Ein Gesetz dafür scheiterte 2026 im Senat. Am 3. Januar beginnt ein neuer Kongress, dann müsste es von vorn losgehen."
+     ]
+    ],
+    "andere": "Fällt Ether, fallen meist auch viele kleinere Währungen. Aktien und breite ETFs spüren davon wenig."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Es wird benutzt",
+      "Digitale Dollar, Kredite und andere Programme laufen darauf. Das bringt Gebühren."
+     ],
+     [
+      "Man kann damit etwas verdienen",
+      "Wer Ether im Netzwerk festlegt, bekommt eine Belohnung. Das nennt man Staking."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Totalverlust ist möglich",
+      "Hinter dem Preis steht keine Firma mit Gewinn. Er hält nur, solange genug Menschen kaufen wollen."
+     ],
+     [
+      "Viel Konkurrenz",
+      "Solana und andere sind schneller und billiger. Nutzer können wechseln."
+     ]
+    ],
+    "privat": "Ein bekannter Stimmungsmesser stand am 26. Dezember bei 15 von 100. Das heißt „extreme Angst“. Anfang Dezember war er noch tiefer. Aus US-Fonds auf Bitcoin und Ether zogen Anleger 2026 unterm Strich Geld ab.",
+    "privatHinweis": "Diese Stimmung sagt nicht, wohin der Preis geht"
+   },
+   "quellen": [
+    {
+     "name": "Cryptonews, Geld in Bitcoin-Fonds bis 24. Dezember (Englisch)",
+     "url": "https://cryptonews.com/news/us-spot-bitcoin-etfs-first-annual-net-outflow-2026/"
+    },
+    {
+     "name": "Cointurk, Ether am 21. Dezember (Englisch)",
+     "url": "https://en.coin-turk.com/ethereum-trades-69yuzde-below-record-etfs-see-92-million-inflow-in-december/"
+    },
+    {
+     "name": "CryptoTicker, Kryptomarkt am 26. Dezember (Englisch)",
+     "url": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
+    },
+    {
+     "name": "Cointurk, der Umbau Glamsterdam (Englisch)",
+     "url": "https://en.coin-turk.com/ethereum-etf-withdrawals-plunge-99-6yuzde-as-glamsterdam-upgrade-nears/"
+    },
+    {
+     "name": "crypto.news, Stand beim US-Gesetz Clarity Act (Englisch)",
+     "url": "https://crypto.news/us/clarity-act/"
+    },
+    {
+     "name": "CryptoTimes, Gründe für den Absturz (Englisch)",
+     "url": "https://www.cryptotimes.io/insights/inside-december-crypto-turmoil-how-ai-and-quantum-fear-crashed-bitcoin/"
+    }
+   ],
+   "halt": {
+    "satz": "Der Preis hängt am Netzwerk und an der Stimmung.",
+    "punkte": [
+     [
+      "Bitcoin",
+      "Die Richtung kommt meistens von dort."
+     ],
+     [
+      "Nutzung",
+      "Je mehr auf Ethereum passiert, desto mehr Ether wird gebraucht."
+     ],
+     [
+      "Festgelegte Ether",
+      "Viele haben ihre Ether festgelegt. Holen sie sie zurück, können mehr davon auf den Markt kommen."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "Währung",
+     "Wofür gedacht",
+     "Wer dahintersteht"
+    ],
+    "zeilen": [
+     [
+      "a-bitcoin",
+      "Bitcoin",
+      "Wert aufbewahren",
+      "niemand allein"
+     ],
+     [
+      "a-ethereum",
+      "Ethereum",
+      "Programme, Finanzen",
+      "viele Entwickler"
+     ],
+     [
+      "a-solana",
+      "Solana",
+      "schnelle Zahlungen",
+      "viele Entwickler"
+     ],
+     [
+      "a-xrp",
+      "XRP",
+      "Zahlungen für Banken",
+      "die Firma Ripple"
+     ]
+    ],
+    "lesen": [
+     [
+      "Ethereum und Bitcoin",
+      "Bitcoin ist eher ein Speicher. Ethereum ist eher ein Computer, den viele gemeinsam nutzen."
+     ],
+     [
+      "Ethereum und Solana",
+      "Beide wollen dasselbe. Ethereum ist größer und älter, Solana schneller."
+     ]
+    ]
+   }
+  },
+  "a-solana": {
+   "paar": "krypto-solana",
+   "zahlen": {
+    "titel": "Was bewegt den Preis?",
+    "reihen": [
+     {
+      "name": "Abstand",
+      "einheit": "Prozent unter dem jeweils höchsten Preis, Stand Mitte bis Ende Dezember 2026",
+      "werte": [
+       [
+        "Bitcoin",
+        -61
+       ],
+       [
+        "Ether",
+        -69
+       ],
+       [
+        "XRP",
+        -79
+       ],
+       [
+        "Solana",
+        -81
+       ]
+      ],
+      "satz": "Alle vier großen Namen stehen weit unter ihrem höchsten Preis aus dem Jahr 2025. Bitcoin fiel dabei am wenigsten. Nach 80 Prozent Minus müsste sich ein Preis verfünffachen, um wieder oben zu sein."
+     },
+     {
+      "name": "Tempo",
+      "einheit": "Sekunden, bis eine Zahlung endgültig ist",
+      "werte": [
+       [
+        "Früher",
+        12.8
+       ],
+       [
+        "Seit Oktober",
+        0.15
+       ]
+      ],
+      "satz": "Solana macht keinen Gewinn, deshalb gibt es keine Quartalszahlen. Man kann aber sehen, wie gut das Netzwerk arbeitet. Ein großer Umbau hat es im Oktober fast hundertmal schneller gemacht.",
+      "stellen": 2
+     }
+    ]
+   },
+   "ausblick": {
+    "naechstes": {},
+    "satz": "Eine seriöse Prognose für den Preis gibt es nicht, deshalb steht hier keine Zahl. Fest geplant ist etwas anderes: Bis Ende März 2027 soll das Netzwerk besser gegen Quantencomputer geschützt sein.",
+    "fragen": [
+     [
+      "Nutzen Firmen das Netzwerk wirklich?",
+      "Western Union will seinen digitalen Dollar in mehr als 40 Ländern anbieten."
+     ],
+     [
+      "Klappt der neue Schutz bis März?",
+      "Nutzer sollen dafür einen zweiten Schlüssel hinterlegen können."
+     ],
+     [
+      "Kommen klare Regeln in den USA?",
+      "Ein Gesetz dafür scheiterte 2026 im Senat. Am 3. Januar beginnt ein neuer Kongress, dann müsste es von vorn losgehen."
+     ]
+    ],
+    "andere": "Fällt Bitcoin, fällt Solana meistens stärker. Aktien und breite ETFs spüren davon nichts."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Schnell und billig",
+      "Zahlungen kosten sehr wenig und sind in weniger als einer Sekunde fertig."
+     ],
+     [
+      "Geld kam trotz Minus",
+      "Seit Herbst 2025 flossen mehr als eine Milliarde Dollar in US-Fonds auf Solana."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Totalverlust ist möglich",
+      "Hinter dem Preis steht keine Firma mit Gewinn. Er hält nur, solange genug Menschen kaufen wollen."
+     ],
+     [
+      "Viel Spielerei",
+      "Ein großer Teil vom Handel dreht sich um Spaßwährungen. Dabei verlieren viele Menschen Geld."
+     ]
+    ],
+    "privat": "Ein bekannter Stimmungsmesser stand am 26. Dezember bei 15 von 100. Das heißt „extreme Angst“. Anfang Dezember war er noch tiefer. Aus US-Fonds auf Bitcoin und Ether zogen Anleger 2026 unterm Strich Geld ab.",
+    "privatHinweis": "Diese Stimmung sagt nicht, wohin der Preis geht"
+   },
+   "quellen": [
+    {
+     "name": "Decrypt bei Yahoo Finance, das Jahr von Solana (Englisch)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/solana-2026-faster-ever-despite-140103950.html"
+    },
+    {
+     "name": "CryptoTicker, Kryptomarkt am 26. Dezember (Englisch)",
+     "url": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
+    },
+    {
+     "name": "crypto.news, Stand beim US-Gesetz Clarity Act (Englisch)",
+     "url": "https://crypto.news/us/clarity-act/"
+    },
+    {
+     "name": "CryptoTimes, Gründe für den Absturz (Englisch)",
+     "url": "https://www.cryptotimes.io/insights/inside-december-crypto-turmoil-how-ai-and-quantum-fear-crashed-bitcoin/"
+    },
+    {
+     "name": "Boletim Bitcoin, der Absturz am 5. Dezember (Englisch)",
+     "url": "https://boletimbitcoin.com/en/ethereum-solana-xrp-plunge-december-2026/"
+    }
+   ],
+   "halt": {
+    "satz": "Drei Dinge zählen besonders.",
+    "punkte": [
+     [
+      "Bitcoin und die Stimmung",
+      "Sie geben die Richtung vor. Kleinere Währungen schwanken stärker."
+     ],
+     [
+      "Nutzung",
+      "Mehr Zahlungen bringen mehr Gebühren in SOL."
+     ],
+     [
+      "Neue SOL",
+      "Jedes Jahr kommen neue dazu. Das drückt den Preis ein wenig, wenn die Nachfrage nicht mitwächst."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "Währung",
+     "Wofür gedacht",
+     "Wer dahintersteht"
+    ],
+    "zeilen": [
+     [
+      "a-bitcoin",
+      "Bitcoin",
+      "Wert aufbewahren",
+      "niemand allein"
+     ],
+     [
+      "a-ethereum",
+      "Ethereum",
+      "Programme, Finanzen",
+      "viele Entwickler"
+     ],
+     [
+      "a-solana",
+      "Solana",
+      "schnelle Zahlungen",
+      "viele Entwickler"
+     ],
+     [
+      "a-xrp",
+      "XRP",
+      "Zahlungen für Banken",
+      "die Firma Ripple"
+     ]
+    ],
+    "lesen": [
+     [
+      "Solana und Ethereum",
+      "Beide sind Netzwerke für Programme und Zahlungen. Solana ist schneller, Ethereum größer."
+     ],
+     [
+      "Solana und XRP",
+      "Beide wollen Zahlungen schneller machen. Hinter XRP steht vor allem eine Firma, hinter Solana viele Entwickler."
+     ]
+    ]
+   }
+  },
+  "a-xrp": {
+   "paar": "krypto-xrp",
+   "zahlen": {
+    "titel": "Was bewegt den Preis?",
+    "reihen": [
+     {
+      "name": "Abstand",
+      "einheit": "Prozent unter dem jeweils höchsten Preis, Stand Mitte bis Ende Dezember 2026",
+      "werte": [
+       [
+        "Bitcoin",
+        -61
+       ],
+       [
+        "Ether",
+        -69
+       ],
+       [
+        "XRP",
+        -79
+       ],
+       [
+        "Solana",
+        -81
+       ]
+      ],
+      "satz": "Alle vier großen Namen stehen weit unter ihrem höchsten Preis aus dem Jahr 2025. Bitcoin fiel dabei am wenigsten. Nach 80 Prozent Minus müsste sich ein Preis verfünffachen, um wieder oben zu sein."
+     },
+     {
+      "name": "Verteilung",
+      "einheit": "Milliarden XRP, Stand Ende Dezember 2026",
+      "werte": [
+       [
+        "Gesperrt bei Ripple",
+        30.8
+       ],
+       [
+        "Alle übrigen",
+        69
+       ]
+      ],
+      "satz": "XRP macht keinen Gewinn, deshalb gibt es keine Quartalszahlen. Wichtig ist, wie viele es gibt. Knapp ein Drittel liegt gesperrt bei Ripple. Davon wird jeden Monat ein Teil frei."
+     }
+    ]
+   },
+   "ausblick": {
+    "naechstes": {},
+    "satz": "Eine seriöse Prognose für den Preis gibt es nicht, deshalb steht hier keine Zahl. Ein Datum steht aber fest: Am 1. Januar wird bei Ripple eine Milliarde XRP frei. Bisher sperrte die Firma einen großen Teil davon jedes Mal wieder.",
+    "fragen": [
+     [
+      "Was macht Ripple mit den freien XRP?",
+      "Verkauft die Firma viele, drückt das auf den Preis. Sperrt sie sie wieder, ändert sich wenig."
+     ],
+     [
+      "Braucht man XRP noch?",
+      "Ripple setzt immer mehr auf seinen digitalen Dollar. Davon hat XRP nicht automatisch etwas."
+     ],
+     [
+      "Kommen klare Regeln in den USA?",
+      "Ein Gesetz dafür scheiterte 2026 im Senat. Am 3. Januar beginnt ein neuer Kongress, dann müsste es von vorn losgehen."
+     ]
+    ],
+    "andere": "Fällt Bitcoin, fällt XRP fast immer mit. Aktien und breite ETFs spüren davon nichts."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Die Firma ist anerkannt",
+      "Ripple durfte im Oktober in den USA eine eigene Bank gründen, die Kundengelder verwahrt."
+     ],
+     [
+      "Geld aus Fonds",
+      "Seit November 2025 floss mehr als eine Milliarde Dollar in US-Fonds auf XRP."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Totalverlust ist möglich",
+      "Hinter dem Preis steht keine Firma mit Gewinn. Er hält nur, solange genug Menschen kaufen wollen."
+     ],
+     [
+      "Erfolg der Firma, nicht der Währung",
+      "2026 bekam Ripple viele neue Partner. XRP verlor trotzdem stark an Wert."
+     ]
+    ],
+    "privat": "Ein bekannter Stimmungsmesser stand am 26. Dezember bei 15 von 100. Das heißt „extreme Angst“. Anfang Dezember war er noch tiefer. Aus US-Fonds auf Bitcoin und Ether zogen Anleger 2026 unterm Strich Geld ab.",
+    "privatHinweis": "Diese Stimmung sagt nicht, wohin der Preis geht"
+   },
+   "quellen": [
+    {
+     "name": "Decrypt bei Yahoo Finance, das Jahr von XRP (Englisch)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/xrp-2026-ripple-becomes-bank-170103816.html"
+    },
+    {
+     "name": "CryptoTicker, Kryptomarkt am 26. Dezember (Englisch)",
+     "url": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
+    },
+    {
+     "name": "crypto.news, Stand beim US-Gesetz Clarity Act (Englisch)",
+     "url": "https://crypto.news/us/clarity-act/"
+    },
+    {
+     "name": "Boletim Bitcoin, der Absturz am 5. Dezember (Englisch)",
+     "url": "https://boletimbitcoin.com/en/ethereum-solana-xrp-plunge-december-2026/"
+    },
+    {
+     "name": "The Crypto Basic, XRP am 25. Dezember (Englisch)",
+     "url": "https://thecryptobasic.com/2026/12/25/xrp-climbs-5-to-0-83-on-christmas-day-beating-bitcoin-ethereum-and-solana/"
+    }
+   ],
+   "halt": {
+    "satz": "XRP hängt stärker an einer einzigen Firma als die anderen.",
+    "punkte": [
+     [
+      "Ripple",
+      "Was die Firma entscheidet, betrifft fast jeden Besitzer."
+     ],
+     [
+      "Bitcoin",
+      "Die große Richtung kommt trotzdem von dort."
+     ],
+     [
+      "Regeln",
+      "Gerichte und Behörden in den USA haben den Preis schon oft bewegt."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "Währung",
+     "Wofür gedacht",
+     "Wer dahintersteht"
+    ],
+    "zeilen": [
+     [
+      "a-bitcoin",
+      "Bitcoin",
+      "Wert aufbewahren",
+      "niemand allein"
+     ],
+     [
+      "a-ethereum",
+      "Ethereum",
+      "Programme, Finanzen",
+      "viele Entwickler"
+     ],
+     [
+      "a-solana",
+      "Solana",
+      "schnelle Zahlungen",
+      "viele Entwickler"
+     ],
+     [
+      "a-xrp",
+      "XRP",
+      "Zahlungen für Banken",
+      "die Firma Ripple"
+     ]
+    ],
+    "lesen": [
+     [
+      "XRP und Bitcoin",
+      "Bei Bitcoin hat niemand allein das Sagen. Bei XRP hat Ripple großen Einfluss, weil die Firma so viel davon hält."
+     ],
+     [
+      "XRP und digitale Dollar",
+      "Ein digitaler Dollar soll immer einen Dollar wert sein. XRP schwankt stark, das ist beim Bezahlen ein Nachteil."
+     ]
+    ]
+   }
   }
  },
  "achten": {
@@ -18586,6 +23075,346 @@
     "Pfund und Franken",
     "Sie bleiben stark, dann sind diese Aktien in Euro mehr wert.",
     "Sie fallen gegenüber dem Euro."
+   ]
+  ],
+  "a-aristokraten": [
+   [
+    "Die Erhöhungen",
+    "Die großen Firmen erhöhen ihre Dividende weiter jedes Jahr.",
+    "Eine bekannte Firma friert sie ein oder kürzt."
+   ],
+   [
+    "Zinsen in den USA",
+    "Sie steigen nicht weiter.",
+    "Sie steigen schnell. Dann verlieren solche Aktien oft an Wert."
+   ],
+   [
+    "Der Dollar",
+    "Er wird stärker, das hilft beim Umrechnen in Euro.",
+    "Er wird schwächer."
+   ]
+  ],
+  "a-highdiv": [
+   [
+    "Die Dividenden",
+    "Mehr Firmen erhöhen, als gedacht wurde.",
+    "Viele kürzen gleichzeitig, wie es in einer Krise passiert."
+   ],
+   [
+    "Banken und Öl",
+    "Banken verdienen gut, und Öl bleibt teuer.",
+    "Kredite fallen aus, oder der Ölpreis sinkt stark."
+   ],
+   [
+    "Zinsen",
+    "Sie bleiben stabil.",
+    "Sie steigen schnell, dann wird sicheres Geld zur Konkurrenz."
+   ]
+  ],
+  "a-dividende": [
+   [
+    "Der Ölpreis",
+    "Er bleibt hoch, dann verdienen Exxon Mobil, Shell und TotalEnergies gut.",
+    "Er fällt stark. Dann sinken Gewinne und oft auch Kurse."
+   ],
+   [
+    "Banken und Versicherer",
+    "Höhere Zinsen bringen ihnen mehr ein.",
+    "Viele Kunden können Kredite nicht zurückzahlen."
+   ],
+   [
+    "Die Auswahl",
+    "Im Juni und Dezember kommen stabile Zahler dazu.",
+    "Große Firmen fliegen raus, weil sie gekürzt haben."
+   ]
+  ],
+  "a-select100": [
+   [
+    "Die Auszahlung je Anteil",
+    "Sie steigt wieder über den Wert vom Vorjahr.",
+    "Mehrere Firmen kürzen, dann sinkt sie."
+   ],
+   [
+    "Banken und Versicherer",
+    "Sie machen rund ein Drittel aus und verdienen gut.",
+    "Es gibt Probleme mit Krediten."
+   ],
+   [
+    "Großbritannien und Asien",
+    "Die Wirtschaft dort läuft besser als gedacht.",
+    "Schwache Währungen drücken den Wert in Euro."
+   ]
+  ],
+  "a-jgpi": [
+   [
+    "Unruhe an der Börse",
+    "Die Kurse schwanken etwas mehr, ohne tief zu fallen. Dann steigen die Gebühren.",
+    "Es wird sehr ruhig. Dann gibt es weniger auszuzahlen."
+   ],
+   [
+    "Große Sprünge",
+    "Der Markt steigt langsam und gleichmäßig.",
+    "Er springt steil nach oben, und der ETF bleibt zurück."
+   ],
+   [
+    "Kurs und Auszahlung zusammen",
+    "Beides zusammen steigt.",
+    "Es wird viel ausgezahlt, aber der Kurs sinkt über Jahre."
+   ]
+  ],
+  "a-halbleiter": [
+   [
+    "Große US-Firmen",
+    "Sie heben ihre Ausgaben für Rechenzentren an.",
+    "Eine von ihnen kürzt. Das trifft meist alle Chipfirmen am selben Tag."
+   ],
+   [
+    "Speicherpreise",
+    "Sie bleiben hoch.",
+    "Sie fallen. Das zeigt sich zuerst bei Micron, Samsung und SK Hynix."
+   ],
+   [
+    "Regeln für China",
+    "Verkäufe werden leichter.",
+    "Neue Verbote kommen dazu."
+   ]
+  ],
+  "a-kietf": [
+   [
+    "Die vier großen Käufer",
+    "Sie berichten, dass KI ihnen mehr Umsatz bringt.",
+    "Sie geben mehr aus und verdienen kaum mehr."
+   ],
+   [
+    "Speicher und Chips",
+    "Die Nachfrage bleibt höher als das Angebot.",
+    "Es gibt plötzlich genug, und die Preise fallen."
+   ],
+   [
+    "Neue Regeln",
+    "Staaten schaffen klare Regeln, mit denen Firmen planen können.",
+    "Verbote oder Klagen bremsen den Einsatz."
+   ]
+  ],
+  "a-tech": [
+   [
+    "Nvidia, Apple, Microsoft",
+    "Alle drei verdienen mehr, als erwartet wurde.",
+    "Eine enttäuscht. Dann fällt oft die ganze Branche mit."
+   ],
+   [
+    "Ausgaben für Rechenzentren",
+    "Sie steigen weiter.",
+    "Große Kunden kürzen."
+   ],
+   [
+    "Regeln für den Chiphandel",
+    "Die Politik lässt mehr Verkäufe zu.",
+    "Neue Verbote oder Zölle kommen."
+   ]
+  ],
+  "a-cyber": [
+   [
+    "Budgets der Kunden",
+    "Firmen und Staaten geben 2027 mehr aus, wie es erwartet wird.",
+    "Neue Verträge werden verschoben."
+   ],
+   [
+    "Die Übernahme",
+    "Die Behörden stimmen zu.",
+    "Sie wird verboten, dann fällt meist die Firma, die gekauft werden sollte."
+   ],
+   [
+    "Neue KI-Werkzeuge",
+    "Sie helfen den Schutzfirmen, mehr zu verkaufen.",
+    "Sie ersetzen Produkte, für die Kunden heute zahlen."
+   ]
+  ],
+  "a-robotik": [
+   [
+    "Aufträge der Industrie",
+    "Siemens, ABB und Keyence melden mehr Bestellungen.",
+    "Kunden verschieben neue Fabriken."
+   ],
+   [
+    "China",
+    "Dort wird weiter viel gebaut.",
+    "Die Wirtschaft schwächelt, oder heimische Hersteller verdrängen andere."
+   ],
+   [
+    "Technikaktien",
+    "Chips und Software laufen gut.",
+    "Sie fallen, dann fällt der ETF mit, obwohl kein Roboter weniger verkauft wurde."
+   ]
+  ],
+  "a-ruestung": [
+   [
+    "Neue Haushalte",
+    "Staaten geben mehr aus als geplant.",
+    "Pläne werden gekürzt oder verschoben."
+   ],
+   [
+    "Lieferungen",
+    "Die Firmen liefern schneller und machen aus Aufträgen Umsatz.",
+    "Es gibt Verzögerungen, wie im November bei Rheinmetall."
+   ],
+   [
+    "Krieg und Frieden",
+    "Die Lage bleibt angespannt, dann bleibt der Bedarf hoch.",
+    "Es gibt Verhandlungen. Dann fallen die Kurse oft zuerst."
+   ]
+  ],
+  "a-cleanenergy": [
+   [
+    "Zinsen",
+    "Sie steigen nicht weiter.",
+    "Sie steigen schnell, dann werden neue Projekte verschoben."
+   ],
+   [
+    "Förderung",
+    "Staaten verlängern ihre Programme.",
+    "Sie werden gestrichen oder gekürzt."
+   ],
+   [
+    "Preise für Anlagen",
+    "Hersteller können höhere Preise durchsetzen.",
+    "Es gibt zu viele Module, und alle verdienen weniger."
+   ]
+  ],
+  "a-geldmarkt": [
+   [
+    "Die Termine der Notenbank",
+    "Sie erhöht, dann kommt mehr dazu.",
+    "Sie senkt, dann kommt weniger dazu."
+   ],
+   [
+    "Die Inflation",
+    "Sie bleibt hoch. Dann bleiben meist auch die Zinsen hoch, aber das Leben wird teurer.",
+    "Sie fällt schnell. Dann sinken die Zinsen oft bald auch."
+   ],
+   [
+    "Die Kosten",
+    "Je niedriger, desto mehr vom Zins bleibt übrig.",
+    "Bei sehr niedrigen Zinsen können sie den Ertrag auffressen."
+   ]
+  ],
+  "a-overnight": [
+   [
+    "Die Termine der Notenbank",
+    "Sie erhöht, dann kommt mehr dazu.",
+    "Sie senkt, dann kommt weniger dazu."
+   ],
+   [
+    "Die Inflation",
+    "Sie bleibt hoch. Dann bleiben meist auch die Zinsen hoch, aber das Leben wird teurer.",
+    "Sie fällt schnell. Dann sinken die Zinsen oft bald auch."
+   ],
+   [
+    "Die Kosten",
+    "Je niedriger, desto mehr vom Zins bleibt übrig.",
+    "Bei sehr niedrigen Zinsen können sie den Ertrag auffressen."
+   ]
+  ],
+  "a-gold": [
+   [
+    "Zinsen in den USA",
+    "Sie sinken oder steigen langsamer als gedacht.",
+    "Sie steigen weiter. Dann wird sicheres Geld zur Konkurrenz."
+   ],
+   [
+    "Der Dollar",
+    "Er wird schwächer.",
+    "Er wird stärker. In Euro spürst du davon weniger."
+   ],
+   [
+    "Käufe der Notenbanken",
+    "Die Zahlen Ende Januar zeigen wieder viele Tonnen.",
+    "Große Käufer machen Pause oder verkaufen."
+   ]
+  ],
+  "a-silber": [
+   [
+    "Gold",
+    "Es steigt. Silber zieht oft stärker mit.",
+    "Es fällt. Dann fällt Silber meistens noch mehr."
+   ],
+   [
+    "Die Industrie",
+    "Fabriken laufen gut und bestellen mehr.",
+    "Ein Abschwung kommt, oder Solarfirmen sparen weiter Silber ein."
+   ],
+   [
+    "Zinsen und Dollar",
+    "Beide geben nach.",
+    "Beide steigen, wie 2026."
+   ]
+  ],
+  "a-bitcoin": [
+   [
+    "Geld in Fonds",
+    "Über Wochen fließt mehr hinein als heraus.",
+    "Anleger ziehen Geld ab. Im November war das besonders deutlich."
+   ],
+   [
+    "Zinsen in den USA",
+    "Sie steigen nicht weiter.",
+    "Am 27. Januar oder danach kommen weitere Erhöhungen."
+   ],
+   [
+    "Die Verschlüsselung",
+    "Entwickler einigen sich auf einen sicheren Umbau.",
+    "Neue Forschung zeigt eine echte Schwäche."
+   ]
+  ],
+  "a-ethereum": [
+   [
+    "Geld in Fonds",
+    "Über Wochen fließt mehr hinein als heraus.",
+    "Anleger ziehen Geld ab. Im November war das besonders deutlich."
+   ],
+   [
+    "Zinsen in den USA",
+    "Sie steigen nicht weiter.",
+    "Am 27. Januar oder danach kommen weitere Erhöhungen."
+   ],
+   [
+    "Der Umbau",
+    "Er klappt ohne Pannen, und Gebühren sinken.",
+    "Er wird wieder verschoben, oder es gibt Fehler."
+   ]
+  ],
+  "a-solana": [
+   [
+    "Bitcoin",
+    "Er steigt. Solana steigt dann oft stärker.",
+    "Er fällt. Solana fällt dann oft stärker."
+   ],
+   [
+    "Echte Nutzung",
+    "Mehr Firmen zahlen und überweisen über das Netzwerk.",
+    "Es bleibt vor allem bei Spaßwährungen."
+   ],
+   [
+    "Pannen",
+    "Das Netzwerk läuft nach dem Umbau stabil.",
+    "Es fällt aus. Das ist früher mehrmals passiert."
+   ]
+  ],
+  "a-xrp": [
+   [
+    "Bitcoin",
+    "Er steigt, dann steigt XRP meistens mit.",
+    "Er fällt, dann fällt XRP fast immer mit."
+   ],
+   [
+    "Ripple",
+    "Partner nutzen für Zahlungen wirklich XRP.",
+    "Sie nehmen lieber den digitalen Dollar."
+   ],
+   [
+    "Regeln in den USA",
+    "Ein neues Gesetz schafft Klarheit.",
+    "Klagen gegen die neue Bank von Ripple haben Erfolg."
    ]
   ]
  }

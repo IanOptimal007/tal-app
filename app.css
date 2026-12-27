@@ -444,6 +444,7 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
 .auf-t summary::after{content:"+";position:absolute;right:0;top:-4px;font-size:1.5rem;line-height:1.3;color:var(--petrol);transition:transform .35s var(--weich)}.auf-t[open] summary::after{transform:rotate(45deg)}
 .auf-t summary .schau{margin-right:-30px}
 .tage+.merke{margin-top:20px}
+.tief p+.merke{margin-top:18px}
 .wann-t{font-size:.9375rem;font-weight:600;color:var(--petrol)}
 .box .tage h3{margin:0 0 10px;color:var(--ink);font-size:1.0625rem;font-weight:600;line-height:1.35}
 .auf-t>p{margin-top:10px;color:var(--grau)}
@@ -487,7 +488,7 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
 .tief .ich th{padding-left:10px;border-radius:10px 0 0 10px}.tief .ich td:last-child{padding-right:10px;border-radius:0 10px 10px 0}
 .tief th:last-child,.tief td:last-child{padding-left:12px;padding-right:10px}
 .tief .einheit+ul,.tief .einheit+p,.tief table+ul,.tief h2+p+ul{margin-top:16px}
-.tief .firmen td{white-space:nowrap}
+.tief .firmen td{white-space:nowrap}.tief .firmen td:last-child{white-space:normal}
 .tief .anteile{margin-top:12px}
 .tief .anteile li{display:grid;grid-template-columns:5em 1fr;align-items:center;gap:8px;margin:0;padding:4px 0;border:0}
 .anteile li{grid-template-columns:5em 1fr 3em!important}
