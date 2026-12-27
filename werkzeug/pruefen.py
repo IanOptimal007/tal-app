@@ -279,7 +279,7 @@ for n in ('inhalt.json', 'anlagen.json', 'fakten.json', 'tage.json', 'firmen.jso
         if p.endswith(('.url', 'hinweis')): continue
         if re.search(PRIVAT, t, re.I): fehler(f'{n} {p}: persoenlich? "{t[:80]}"')
         if re.search(RAT, t, re.I): fehler(f'{n} {p}: klingt nach Rat: "{t[:80]}"')
-for n in ('app.js', 'wahl.js', 'extra.js', 'tiefe.js', 'post.js', 'sw.js', 'index.html'):
+for n in ('app.js', 'wahl.js', 'extra.js', 'tiefe.js', 'post.js', 'besuch.js', 'sw.js', 'index.html'):
     if 'depot-' in open(os.path.join(W, n), encoding='utf-8').read(): fehler(f'{n}: Speicher-Vorsatz "depot-" gehoert einer anderen Seite')
     if 'localStorage.clear' in open(os.path.join(W, n), encoding='utf-8').read(): fehler(f'{n}: nie den ganzen Speicher loeschen')
 for t in F: print('FEHLER  ', t)

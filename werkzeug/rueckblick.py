@@ -14,6 +14,7 @@ def neu(d, r):
     for n in jetzt.values():
         if n['datum'] < ab: continue
         x = {'id': n['id'], 'datum': n['datum'], 'satz': n['kurz'], 'fuer': sorted(n['fuer']), 'quelle': n['quellen'][0]}
+        if n.get('seit'): x['seit'] = n['seit']      # für „Seit deinem letzten Besuch“
         if n.get('themen'): x['themen'] = sorted(n['themen'])
         e.append(x)
     return {'ereignisse': sorted(e, key=lambda x: (x['datum'], x.get('id', ''), x['fuer']), reverse=True)}

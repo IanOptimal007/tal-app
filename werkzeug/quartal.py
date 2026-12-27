@@ -101,6 +101,7 @@ def einbauen(p):
             if z: z.update({k: v for k, v in x['zeile'].items() if k in z})
         if x.get('meinungen'): a['meinungen'] = {**a['meinungen'], **x['meinungen']}
         if x.get('achten'): t['achten'][i] = x['achten']
+        a['vom'] = str(ausgabetag())      # daran erkennt „Seit deinem letzten Besuch“ neue Zahlen
         neu = x.get('quellen') or []; urls = {q['url'] for q in neu}
         a['quellen'] = (neu + [q for q in a['quellen'] if q['url'] not in urls])[:8]
     for s in probleme: print('FEHLER  ', s)

@@ -81,5 +81,5 @@ const Tiefe = (() => {
     const b = e.target.closest?.('.wahlleiste button'), n = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!b || !n) return;
     e.stopImmediatePropagation(); e.preventDefault(); const l = [...b.parentNode.children]; waehle(l[(l.indexOf(b) + n + l.length) % l.length], true);
   }, true);
-  return { laden(t, anlagen, dates) { T = t; termine = dates || []; aktien = new Set(anlagen.filter(a => a.gruppe.startsWith('aktie')).map(a => a.id)); zinsen = new Set(anlagen.filter(a => a.gruppe === 'zins').map(a => a.id)); namen = Object.fromEntries(anlagen.filter(a => !a.ruht).map(a => [a.id, a.titel])); }, seite, achten, termin, sprung };
+  return { laden(t, anlagen, dates) { T = t; termine = dates || []; aktien = new Set(anlagen.filter(a => a.gruppe.startsWith('aktie')).map(a => a.id)); zinsen = new Set(anlagen.filter(a => a.gruppe === 'zins').map(a => a.id)); namen = Object.fromEntries(anlagen.filter(a => !a.ruht).map(a => [a.id, a.titel])); }, seite, achten, termin, sprung, vom: id => T?.anlagen?.[id]?.vom };
 })();

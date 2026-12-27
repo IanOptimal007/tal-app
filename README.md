@@ -94,6 +94,14 @@ ETFs, Zinsen, Gold, Silber und Krypto melden keine Quartalszahlen. Ihre Ersatz-Z
 - Ist `stand` älter als gestern, steht „Noch nichts Neues“ mit dem Datum da, nie „ruhig“. Heutige Termine mit festem Tag zählen trotzdem.
 - Wer die Karte geöffnet hat, sieht „Das hast du schon gelesen“ (`talapp-gelesen`). Der Code steht in `status()` in `app.js`.
 
+### Seit deinem letzten Besuch
+
+- Über dem Tagesstatus steht, was seit dem letzten Besuch zu den eigenen Anlagen dazukam, auch über mehrere Ausgaben: Nachrichten (`seit`, sonst `datum`), neue Zahlen (`vom` an einer Anlage in `tiefe.json`), geänderte Termine (`geaendert`), der Wochenüberblick, „Was wurde daraus?“ und Meldungen, die nur noch im Rückblick stehen. Gab es nichts, steht das da. „Alles Neue ansehen“ öffnet die ganze Liste (`#seit`).
+- Ein neuer Besuch beginnt auf der Startseite, wenn die App mehr als 30 Minuten nicht zu sehen war. Gemerkt werden nur Zeit und Ausgabe (`talapp-besuch`), nur auf dem Gerät.
+- Der Tagesstatus gilt für heute, dieser Hinweis für die Zeit seit dem letzten Besuch. Damit sie sich nicht widersprechen, sagt der Status nicht „Du brauchst heute nichts zu lesen“, solange noch etwas Ungelesenes daliegt. Sagt der Status schon alles, bleibt der Hinweis weg.
+- `quartal.py` setzt `vom` selbst. Wer Zahlen in `tiefe.json` anders erneuert, setzt es auf den Tag der Ausgabe, aber nur bei Anlagen, deren Zahlen sich geändert haben.
+- Der Code steht in `besuch.js`, was als neu zählt in `neuesSeit` in `app.js`.
+
 ### Wochenüberblick
 
 - `wochen` in `inhalt.json`: einmal in der Woche, was passiert ist, wie es zusammenspielt und worüber man sich deshalb informieren könnte. Für alle derselbe Text. Geschrieben wird er im Lauf am Sonntag für Montag bis Sonntag, fällt der aus, am Montag oder Dienstag. `abend.py lesen` sagt, wenn er fällig ist, und zeigt, was in der Woche schon geprüft wurde und welche Themen die Wochen davor hatten. In die Datei für `einbauen` kommt er als `woche`, ohne `id`, `datum`, `von` und `bis`. Die letzten acht bleiben stehen.
@@ -163,6 +171,7 @@ Vor jedem Veröffentlichen: `python3 werkzeug/pruefen.py <alte inhalt.json>`
 - Startbildschirm: `#auftakt` in `index.html`, Ablauf in `Intro` (`app.js`), Bewegung in `app.css`. Er läuft bei jedem Öffnen der Startseite rund drei Sekunden, Antippen überspringt ihn. Nicht bei Links auf eine einzelne Seite und nicht bei „Bewegung reduzieren“.
 - `wahl.js`: Auswahl der Anlagen mit Suche, Gruppen und Kennungen
 - `tiefe.js`: Zahlen, Zusammenhänge und Konkurrenz aus `tiefe.json`
+- `besuch.js`: „Seit deinem letzten Besuch“
 - `post.js` Mitteilungen in der App, `sw.js` Empfang auf dem Gerät. `sw.js` speichert nichts und hält keine Seiten zurück
 - `extra.js`: Firmen in mehreren Anlagen, Tagebuch, Vorlesen
 - `winter.js` Schneefall und Rauch, `schneehaus.js` Schnee zum Anfassen, `leben.js` Fensterlicht, Briefkasten, Fuchs, Sternschnuppe, `himmel.js` Polarlicht, Vögel, Schlitten, `feuerwerk.js` Silvester
@@ -170,4 +179,4 @@ Vor jedem Veröffentlichen: `python3 werkzeug/pruefen.py <alte inhalt.json>`
 
 ## Vorschau
 
-An die Adresse anhängen: `#bild-morgen-ruhig` (morgen, mittag, abend, nacht und ruhig, bewegt), `#tag-heiligabend`, `#tag-silvester`, `#willkommen`, `#fakt`, `#neu`, `#auswahl`
+An die Adresse anhängen: `#bild-morgen-ruhig` (morgen, mittag, abend, nacht und ruhig, bewegt), `#tag-heiligabend`, `#tag-silvester`, `#willkommen`, `#fakt`, `#neu`, `#auswahl`, `#besuch-2026-12-23` (so sieht es aus, wenn man an dem Tag zuletzt da war)
