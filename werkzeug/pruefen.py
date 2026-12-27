@@ -234,6 +234,11 @@ if tf and d:  # Zahlen, Zusammenhaenge, Konkurrenz und Meinungen je Firma
         if not x['meinungen']['dafuer'] or not x['meinungen']['dagegen']: fehler(f'tiefe/{i}: beide Seiten muessen zu Wort kommen')
         if x['meinungen'].get('privatHinweis') and not x['meinungen'].get('privat'): fehler(f'tiefe/{i}: Hinweis zu privaten Anlegern ohne Aussage')
         if not x['ausblick']['naechstes'].get('firma') and not x['ausblick']['naechstes'].get('markt'): hinweis(f'tiefe/{i}: keine Erwartung fuer das naechste Quartal')
+        for j in (x.get('firmen') or {}).get('ids', []):  # Tabelle grosser Firmen: Zahlen kommen aus deren eigener Tiefe
+            if j not in tf['anlagen']: fehler(f'tiefe/{i}: "{j}" hat keine eigenen Zahlen')
+        for z in (x.get('aehnlich') or {}).get('zeilen', []):
+            if len(z) != len(x['aehnlich']['spalten']) + 1: fehler(f'tiefe/{i}: Zeile und Spalten passen nicht')
+        if x.get('aehnlich') and i not in [z[0] for z in x['aehnlich']['zeilen']]: fehler(f'tiefe/{i}: steht nicht im eigenen Vergleich')
         for r in x['zahlen']['reihen']:
             for w in r['werte']:
                 if len(w) > 2 and w[2] not in ('firma', 'markt'): fehler(f'tiefe/{i}/{r["name"]}: Prognose von wem?')

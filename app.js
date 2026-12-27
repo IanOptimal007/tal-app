@@ -816,7 +816,7 @@ const auftakt = document.documentElement.classList.contains('start');
 if (auftakt) Intro.zeige(); else $('zoom').classList.add('heran');
 Promise.all([...['inhalt', 'landschaften', 'fakten', 'tage', 'anlagen'].map(f => lade(f + '.json')), lade('firmen.json').catch(() => null), lade('rueckblick.json').catch(() => null), lade('tiefe.json').catch(() => null)]).then(([d, l, f, b, a, firmen, rueck, tief]) => {
   festeSeiten = a.anlagen; setze(d, rueck);
-  Extra.laden(firmen); Tiefe.laden(tief, d.anlagen); Wahl.laden({ anlagen: d.anlagen, gruppen: GRUPPEN, gewaehlt: auswahl, fertig: gewaehlt }); L = l; F = f; B = b; auffrischen(); weg();
+  Extra.laden(firmen); Tiefe.laden(tief, d.anlagen, d.termine); Wahl.laden({ anlagen: d.anlagen, gruppen: GRUPPEN, gewaehlt: auswahl, fertig: gewaehlt }); L = l; F = f; B = b; auffrischen(); weg();
   Post.start({ speicher: Speicher, auswahl, oeffne: ausMitteilung });
   if (auftakt && location.hash !== '#willkommen') Intro.spiele();
 }).catch(e => {

@@ -45,7 +45,16 @@ Dafür gibt es `werkzeug/abend.py`. Niemand muss dabei die ganze `inhalt.json` l
 
 `seit` an einer Nachricht ist der Abend, an dem sie zum ersten Mal hier stand. `vom` an einer Lage ist der Tag, an dem sie geschrieben wurde. Beides setzt das Werkzeug. Etwas wirklich Neues bekommt immer eine neue Kennung. Bleibt die App im Hintergrund offen, holt sie die neue Ausgabe beim Zurückkommen (`holeNeues` in `app.js`).
 
-`tiefe.json` wird nur nach neuen Quartalszahlen angepasst.
+#### Neue Quartalszahlen
+
+`tiefe.json` ändert sich abends nur, wenn eine Firma gemeldet hat. Das kommt zuletzt, nach Nachrichten und Terminen, und darf die Ausgabe nie aufhalten.
+
+1. `python3 werkzeug/quartal.py lesen` zeigt, welche Firmen gemeldet haben und hier noch alt sind, höchstens fünf am Abend. Der Rest steht an den nächsten Abenden wieder da. Steht dort „nichts zu tun“, ist dieser Teil fertig.
+2. Je Firma die Mitteilung der Firma suchen. Eintragen, was dort steht: Umsatz, Gewinn und die übrigen Reihen, soweit gemeldet, den Vergleich mit dem Vorjahr und die neue Prognose. Dazu, was der Markt vorher erwartet hatte. Nur was belegt ist, der Rest bleibt weg. Meldet eine Firma halbjährlich oder nur das ganze Jahr, bleibt es bei dem, was sie meldet. Nie ein Quartal selbst ausrechnen, ohne es zu sagen.
+3. Alles in eine kleine Datei, der Aufbau steht oben in `quartal.py`. `python3 werkzeug/quartal.py einbauen <Datei>` prüft und baut ein. Es nimmt das neue Quartal dazu, lässt das älteste weg und entfernt überholte Prognosen.
+4. Danach prüfen wie immer. Meldet `pruefen.py` einen Fehler in der Tiefe, der sich nicht beheben lässt: `git checkout -- tiefe.json` und ohne sie veröffentlichen. Die Firma steht am nächsten Abend wieder in der Liste.
+
+`bis` in `ausblick` ist der letzte Tag des Quartals, das als Nächstes gemeldet wird. Daran erkennt das Werkzeug, was fehlt. Es muss deshalb jedes Mal weiterrücken.
 
 ### Nachrichten
 
@@ -115,7 +124,10 @@ Morgens um 8 Uhr, passend zu den eigenen Anlagen und nur, wenn für sie „Heute
 - Was nicht sicher belegt ist, bleibt weg. Fehlen dürfen: `ereignisse` (leere Liste), `anteil`, `zuletzt`, `naechstes.firma`, `naechstes.markt`, `privat` und in der Tabelle jede Zahl (`null` wird ein Strich).
 - `einheit` in `ausblick` und `vergleiche` ist „Umsatz in Milliarden Dollar“, wenn nichts anderes dasteht.
 - Ein Termin mit `firma` zeigt die Erwartungen auch auf seiner Seite.
-- Nach neuen Quartalszahlen anpassen: `zahlen`, `ausblick` und die Zeile der Firma im `vergleich`. Fehlt eine Firma, bleibt ihre Seite einfach kürzer.
+- ETFs, Rohstoffe und Krypto melden keine Quartalszahlen. Sie bekommen stattdessen, was dort genauso wichtig ist, unter eigenem Titel (`zahlen.titel`, bei ETFs die Gewinne der Firmen darin). Dazu kommen `firmen` (große Firmen darin), `halt` (wovon es abhängt) und `aehnlich` (Tabelle mit Verwandten statt `vergleich`).
+- Die Tabelle zu `firmen` füllt sich selbst: Umsatz und Plus im Jahr stammen aus der Tiefe der Firma, das Datum aus dem Termin mit `firma`. Dort muss nach neuen Quartalszahlen nichts geändert werden.
+- Bei Indizes keine genauen Anteile und keine Kurstabellen, nur Größenordnungen („fast drei Viertel“).
+- Nach neuen Quartalszahlen: siehe „Neue Quartalszahlen“ bei „Ausgabe am Abend“. Fehlt eine Firma, bleibt ihre Seite einfach kürzer.
 
 Vor jedem Veröffentlichen: `python3 werkzeug/pruefen.py <alte inhalt.json>`
 

@@ -65,7 +65,10 @@ def texte():
     T += [y for l in (tf.get('achten') or {}).values() for e in l for y in e]
     for x in tf['anlagen'].values():
         a, m = x['ausblick'], x['meinungen']
-        T += [r['satz'] for r in x['zahlen']['reihen']] + [a['satz'], a['andere'], m.get('privat'), m.get('privatHinweis')] + [y for l in a['fragen'] + m['dafuer'] + m['dagegen'] for y in l]
+        T += [x['zahlen'].get('titel')] + [r['satz'] for r in x['zahlen']['reihen']] + [a['satz'], a['andere'], m.get('privat'), m.get('privatHinweis')] + [y for l in a['fragen'] + m['dafuer'] + m['dagegen'] for y in l]
+        for k in ('firmen', 'halt'):
+            if x.get(k): T += [x[k]['satz']] + [y for l in x[k].get('punkte', []) for y in l]
+        T += [y for l in (x.get('aehnlich') or {}).get('lesen', []) for y in l]
     return {summe(t): glatt(t) for t in T if t and glatt(t)}
 def main():
     T = texte(); os.makedirs(Z, exist_ok=True); da = {f[:-4] for f in os.listdir(Z) if f.endswith('.mp3')}

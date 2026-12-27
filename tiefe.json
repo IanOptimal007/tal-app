@@ -2409,6 +2409,228 @@
      "url": "https://aktiencheck.de/artikel/immobilienaktien-vonovia-leg-tag-aroundtown-zinsen-erholung-seit-oktober"
     }
    ]
+  },
+  "index-us": {
+   "von": [
+    "a-sp500",
+    "a-nvidia"
+   ],
+   "namen": [
+    "Nvidia",
+    "S&P 500"
+   ],
+   "intro": "Im S&P 500 stecken rund 500 Firmen. Trotzdem kann eine einzige den ganzen Index mitziehen. Zwei Tage im November zeigen das gut.",
+   "ereignisse": [
+    {
+     "datum": "2026-11-20",
+     "titel": "Ein Bericht über Nvidia trifft alle",
+     "werte": [
+      -14.0,
+      -3.7
+     ],
+     "satz": "Nvidia verlor 14 Prozent, und fast die ganze Chipbranche fiel mit. Auch Firmen ohne eigene Nachricht gaben nach. Einen einzigen gesicherten Grund gibt es nicht."
+    },
+    {
+     "datum": "2026-11-23",
+     "titel": "Drei Tage später geht es zurück",
+     "werte": [
+      31.5,
+      4.7
+     ],
+     "satz": "Nvidia holte seinen Chef zurück und sprang nach oben. Der S&P 500 hatte seinen ersten guten Tag nach sieben schlechten. So viel hing an einer Branche."
+    }
+   ],
+   "merke": "Viele Firmen im Index heißt nicht, dass alle gleich viel zählen. Frag bei einem großen Tag: War es der ganze Markt oder waren es ein paar Riesen?",
+   "kette": [
+    {
+     "titel": "Große Kunden, große Lieferanten",
+     "text": "Microsoft, Amazon, Alphabet und Meta kaufen Chips von Nvidia. Sparen sie dort, fehlt Nvidia der Umsatz. Beide Seiten stecken im selben Index.",
+     "ids": [
+      "a-microsoft",
+      "a-amazon",
+      "a-alphabet",
+      "a-meta",
+      "a-nvidia"
+     ]
+    },
+    {
+     "titel": "Teures Öl hilft wenigen und kostet viele",
+     "text": "Ölfirmen verdienen daran mehr. Für Fluglinien, Transport und viele Käufer wird es teurer.",
+     "ids": []
+    },
+    {
+     "titel": "Zinsen wirken auf fast alle",
+     "text": "Steigen sie, werden Kredite teurer. Außerdem sind Gewinne, die erst in vielen Jahren kommen, dann weniger wert. Das trifft Technikfirmen oft stärker.",
+     "ids": [
+      "a-jpmorgan"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "The Company Chronicle, Börse am 20. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-3-7-percent-nasdaq-5-3-percent-nvidia-14-percent-vix-35-november-20-2026"
+    },
+    {
+     "name": "The Company Chronicle, Börse am 23. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-snaps-seven-day-slide-4-7-percent-nvidia-31-percent-november-23-2026"
+    }
+   ]
+  },
+  "index-dax": {
+   "von": [
+    "a-dax",
+    "a-sap",
+    "a-siemensenergy"
+   ],
+   "namen": [
+    "SAP",
+    "DAX"
+   ],
+   "intro": "Im DAX stecken nur 40 Firmen. Deshalb kann ein schlechter Tag bei einer großen den ganzen Index nach unten ziehen.",
+   "ereignisse": [
+    {
+     "datum": "2026-01-29",
+     "titel": "SAP enttäuscht, der DAX fällt mit",
+     "werte": [
+      -16,
+      -2.1
+     ],
+     "satz": "SAP gewann weniger neue Aufträge für die Cloud als erhofft. Fast die Hälfte vom Minus im DAX kam allein von dieser Aktie."
+    },
+    {
+     "datum": "2026-11-11",
+     "titel": "Ein Rekordjahr hebt den Index nur wenig",
+     "werte": [
+      10.8,
+      1.1
+     ],
+     "satz": "Siemens Energy sprang nach guten Zahlen nach oben. Der DAX stieg auch, aber viel weniger, weil die anderen Firmen nicht so stark zulegten.",
+     "namen": [
+      "Siemens Energy",
+      "DAX"
+     ]
+    },
+    {
+     "datum": "2026-11-23",
+     "titel": "Eine Nachricht aus den USA hilft auch hier",
+     "werte": [
+      31.5,
+      2.2
+     ],
+     "satz": "Nvidia steckt nicht im DAX. Trotzdem stieg er kräftig, als der Chef dort zurückkam. Vorn lagen Infineon und Siemens Energy, die an Rechenzentren verdienen.",
+     "namen": [
+      "Nvidia",
+      "DAX"
+     ]
+    }
+   ],
+   "merke": "Der DAX ist nicht die deutsche Wirtschaft. Frag zuerst, welche große Firma sich bewegt hat, und dann, was in Deutschland los ist.",
+   "kette": [
+    {
+     "titel": "Rechenzentren brauchen Strom und Chips",
+     "text": "Siemens Energy baut die Technik für den Strom, Infineon die Chips, die ihn steuern. Zweifel an künstlicher Intelligenz treffen deshalb auch den DAX.",
+     "ids": [
+      "a-siemensenergy",
+      "a-infineon",
+      "a-siemens"
+     ]
+    },
+    {
+     "titel": "Zinsen spalten den Index",
+     "text": "Höhere Zinsen helfen Banken und Versicherern oft. Für Vonovia werden Kredite dann teurer.",
+     "ids": [
+      "a-allianz",
+      "a-munichre",
+      "a-vonovia"
+     ]
+    },
+    {
+     "titel": "Zölle treffen vor allem Autos und Industrie",
+     "text": "Wer viel in die USA verkauft, spürt neue Zölle direkt. Die Autofirmen haben im DAX aber nur noch wenig Gewicht.",
+     "ids": [
+      "a-vw",
+      "a-bmw",
+      "a-mercedes"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Der Aktionär, DAX am 29. Januar",
+     "url": "https://www.deraktionaer.de/artikel/aktien/dax-schluss-sap-einbruch-belastet-gesamtmarkt-20394531.html"
+    },
+    {
+     "name": "ms-aktuell, Börse am 11. November",
+     "url": "https://ms-aktuell.de/welt/dax-unter-rekordhoch-11-11-2026/"
+    },
+    {
+     "name": "Goldesel, DAX am 23. November",
+     "url": "https://goldesel.de/artikel/abendupdate-23-11-dax-schliesst-nach-huang-rueckkehr-215-hoeher-nasdaq-100-vor-bestem-tag-des-jahres-us-oel-unter-80-dollar"
+    },
+    {
+     "name": "The Company Chronicle, Börse am 23. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-snaps-seven-day-slide-4-7-percent-nvidia-31-percent-november-23-2026"
+    }
+   ]
+  },
+  "index-welt": {
+   "von": [
+    "a-world",
+    "a-sp500",
+    "a-dax"
+   ],
+   "namen": [
+    "S&P 500",
+    "DAX"
+   ],
+   "intro": "Im MSCI World stecken Firmen aus 23 Ländern. Die Börsen dieser Länder bewegen sich oft in dieselbe Richtung, aber selten gleich stark.",
+   "ereignisse": [
+    {
+     "datum": "2026-11-23",
+     "titel": "Alles steigt, die USA am stärksten",
+     "werte": [
+      4.7,
+      2.2
+     ],
+     "satz": "Die Nachricht kam von Nvidia, also aus den USA. Dort war das Plus mehr als doppelt so groß wie in Deutschland. Im MSCI World zählt vor allem, was in den USA passiert."
+    }
+   ],
+   "merke": "Welt heißt hier nicht: überall gleich viel. Frag bei einer Nachricht zuerst, ob sie die großen US-Firmen betrifft.",
+   "kette": [
+    {
+     "titel": "Chips verbinden die Kontinente",
+     "text": "Nvidia entwirft Chips in den USA, ASML baut in den Niederlanden Maschinen dafür. Hergestellt wird viel bei TSMC in Taiwan. TSMC steckt nicht im MSCI World, weil Taiwan dort nicht zu den Industrieländern zählt.",
+     "ids": [
+      "a-nvidia",
+      "a-asml",
+      "a-tsmc"
+     ]
+    },
+    {
+     "titel": "Der Dollar zählt doppelt",
+     "text": "Fast drei Viertel vom Gewicht sind US-Aktien. Wird der Dollar schwächer, ist der ETF in Euro weniger wert, auch wenn sich die Kurse nicht bewegen.",
+     "ids": []
+    },
+    {
+     "titel": "Europa kann ausgleichen, aber nur etwas",
+     "text": "Läuft es in Europa besser als in den USA, hilft das. Weil Europa weniger Gewicht hat, reicht es allein meist nicht.",
+     "ids": [
+      "a-dax",
+      "a-sp500"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "The Company Chronicle, Börse am 23. November (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-snaps-seven-day-slide-4-7-percent-nvidia-31-percent-november-23-2026"
+    },
+    {
+     "name": "Goldesel, DAX am 23. November",
+     "url": "https://goldesel.de/artikel/abendupdate-23-11-dax-schliesst-nach-huang-rueckkehr-215-hoeher-nasdaq-100-vor-bestem-tag-des-jahres-us-oel-unter-80-dollar"
+    }
+   ]
   }
  },
  "vergleiche": {
@@ -3398,7 +3620,8 @@
       "Zuletzt kamen 36 Prozent vom Umsatz von nur drei direkten Kunden."
      ]
     ],
-    "andere": "Die Zahlen von Nvidia sind auch für andere wichtig. Bestellen die Kunden mehr, kann das auch TSMC helfen. Verliert Nvidia Aufträge an Rivalen, können AMD und Broadcom profitieren. Geben die Kunden insgesamt weniger aus, trifft es alle."
+    "andere": "Die Zahlen von Nvidia sind auch für andere wichtig. Bestellen die Kunden mehr, kann das auch TSMC helfen. Verliert Nvidia Aufträge an Rivalen, können AMD und Broadcom profitieren. Geben die Kunden insgesamt weniger aus, trifft es alle.",
+    "bis": "2027-01-31"
    },
    "meinungen": {
     "dafuer": [
@@ -3616,7 +3839,8 @@
       "AMD plant für 2027 mit deutlich weniger verkauften PCs."
      ]
     ],
-    "andere": "Gewinnt AMD große KI-Kunden, kann das Nvidia Aufträge kosten. TSMC baut die Chips für beide und verdient in jedem Fall mit. Schwache Zahlen bei PCs können auch ein Zeichen für Intel sein."
+    "andere": "Gewinnt AMD große KI-Kunden, kann das Nvidia Aufträge kosten. TSMC baut die Chips für beide und verdient in jedem Fall mit. Schwache Zahlen bei PCs können auch ein Zeichen für Intel sein.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -3826,7 +4050,8 @@
       "Dort lag der Umsatz zuletzt unter den Erwartungen."
      ]
     ],
-    "andere": "Verkauft Apple viele Geräte, bekommen TSMC und Broadcom mehr Aufträge für Chips. Für Samsung und Xiaomi ist ein starkes iPhone eher harte Konkurrenz."
+    "andere": "Verkauft Apple viele Geräte, bekommen TSMC und Broadcom mehr Aufträge für Chips. Für Samsung und Xiaomi ist ein starkes iPhone eher harte Konkurrenz.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -4032,7 +4257,8 @@
       "Die Zahl der Nutzer wächst schnell. Wie viele bezahlen, hat Microsoft nicht gesagt."
      ]
     ],
-    "andere": "Gibt Microsoft viel für Rechenzentren aus, verdienen Nvidia, AMD und TSMC daran. Wächst Azure schneller als die Konkurrenz, kann das Amazon und Alphabet Kunden kosten. Beim letzten Mal wuchsen aber alle drei."
+    "andere": "Gibt Microsoft viel für Rechenzentren aus, verdienen Nvidia, AMD und TSMC daran. Wächst Azure schneller als die Konkurrenz, kann das Amazon und Alphabet Kunden kosten. Beim letzten Mal wuchsen aber alle drei.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -4236,7 +4462,8 @@
       "Für 2026 sind 195 bis 205 Milliarden Dollar geplant. 2027 soll es deutlich mehr sein, eine Zahl fehlt noch."
      ]
     ],
-    "andere": "Google entwickelt eigene KI-Chips zusammen mit Broadcom. Wächst die Cloud, bekommt Broadcom mehr Aufträge. Schwache Werbung bei Google kann ein Hinweis für Meta sein, muss es aber nicht: Meta wuchs im selben Quartal schneller."
+    "andere": "Google entwickelt eigene KI-Chips zusammen mit Broadcom. Wächst die Cloud, bekommt Broadcom mehr Aufträge. Schwache Werbung bei Google kann ein Hinweis für Meta sein, muss es aber nicht: Meta wuchs im selben Quartal schneller.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -4442,7 +4669,8 @@
       "Für 2026 plant Amazon rund 220 Milliarden Dollar für den Ausbau. In den letzten zwölf Monaten flossen 42,4 Milliarden mehr ab als herein."
      ]
     ],
-    "andere": "Wächst AWS schnell, wollen viele Firmen KI nutzen. Das ist meist auch für Microsoft, Alphabet und Nvidia ein Zeichen. Ein starkes Weihnachtsgeschäft kann zeigen, dass die Leute in den USA noch gern einkaufen."
+    "andere": "Wächst AWS schnell, wollen viele Firmen KI nutzen. Das ist meist auch für Microsoft, Alphabet und Nvidia ein Zeichen. Ein starkes Weihnachtsgeschäft kann zeigen, dass die Leute in den USA noch gern einkaufen.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -4648,7 +4876,8 @@
       "Es laufen weitere Verfahren zum Schutz von Jugendlichen."
      ]
     ],
-    "andere": "Bestellt Meta viele Chips, hilft das Nvidia, AMD und Broadcom. Wächst die Werbung bei Meta schneller als bei Google, kann das heißen, dass Firmen ihr Werbegeld verschieben."
+    "andere": "Bestellt Meta viele Chips, hilft das Nvidia, AMD und Broadcom. Wächst die Werbung bei Meta schneller als bei Google, kann das heißen, dass Firmen ihr Werbegeld verschieben.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -4848,7 +5077,8 @@
       "Broadcom steht bei Kunden zum Teil dafür gerade, was die Geräte später noch wert sind."
      ]
     ],
-    "andere": "Broadcom baut Chips nach Maß für Google, Meta und andere. Jeder davon kann einen Chip von Nvidia oder AMD ersetzen. Gute Zahlen bei Broadcom sind deshalb nicht für alle Chipfirmen gleich gut. TSMC fertigt für alle."
+    "andere": "Broadcom baut Chips nach Maß für Google, Meta und andere. Jeder davon kann einen Chip von Nvidia oder AMD ersetzen. Gute Zahlen bei Broadcom sind deshalb nicht für alle Chipfirmen gleich gut. TSMC fertigt für alle.",
+    "bis": "2027-01-31"
    },
    "meinungen": {
     "dafuer": [
@@ -5044,7 +5274,8 @@
       "Intel will in den nächsten zwei Quartalen Namen nennen."
      ]
     ],
-    "andere": "Schwache PCs treffen auch AMD. Gewinnt Intel fremde Kunden für seine Fabriken, wäre das neue Konkurrenz für TSMC. Teurer Speicher, der Intel schadet, ist für Micron ein gutes Geschäft."
+    "andere": "Schwache PCs treffen auch AMD. Gewinnt Intel fremde Kunden für seine Fabriken, wäre das neue Konkurrenz für TSMC. Teurer Speicher, der Intel schadet, ist für Micron ein gutes Geschäft.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -5234,7 +5465,8 @@
       "Dort erwartet Micron deutlich weniger verkaufte Geräte."
      ]
     ],
-    "andere": "Teurer Speicher ist gut für Micron und schlecht für alle, die ihn einkaufen, etwa Apple, Xiaomi oder die Hersteller von PCs. Nvidia braucht den Speicher für seine KI-Chips."
+    "andere": "Teurer Speicher ist gut für Micron und schlecht für alle, die ihn einkaufen, etwa Apple, Xiaomi oder die Hersteller von PCs. Nvidia braucht den Speicher für seine KI-Chips.",
+    "bis": "2027-03-04"
    },
    "meinungen": {
     "dafuer": [
@@ -5421,7 +5653,8 @@
       "Die wichtigsten Fabriken stehen dort. China sieht die Insel als eigenes Gebiet."
      ]
     ],
-    "andere": "Baut TSMC mehr Fabriken, bekommt ASML Aufträge, denn die Maschinen dafür kommen von dort. Wächst TSMC, ist das oft auch ein Zeichen, dass Nvidia, AMD, Broadcom und Apple viele Chips bestellen."
+    "andere": "Baut TSMC mehr Fabriken, bekommt ASML Aufträge, denn die Maschinen dafür kommen von dort. Wächst TSMC, ist das oft auch ein Zeichen, dass Nvidia, AMD, Broadcom und Apple viele Chips bestellen.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -5562,7 +5795,8 @@
       "Für die kleineren Modelle rund um den ID. Polo gab es schon im Sommer mehr als 70.000 Bestellungen."
      ]
     ],
-    "andere": "VW kauft bei sehr vielen Zulieferern ein. Läuft es dort schlecht, spüren das Firmen wie Infineon. Für BYD ist eine schwache Marke VW in China eine Chance."
+    "andere": "VW kauft bei sehr vielen Zulieferern ein. Läuft es dort schlecht, spüren das Firmen wie Infineon. Für BYD ist eine schwache Marke VW in China eine Chance.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -5706,7 +5940,8 @@
       "Für 2026 ist er eingerechnet. 2027 soll es ohne diese Kosten besser aussehen."
      ]
     ],
-    "andere": "Eine Warnung von BMW zog im Juni auch Mercedes und VW nach unten. Verkauft BMW viele Elektroautos in Europa, ist das für VW und BYD mehr Konkurrenz."
+    "andere": "Eine Warnung von BMW zog im Juni auch Mercedes und VW nach unten. Verkauft BMW viele Elektroautos in Europa, ist das für VW und BYD mehr Konkurrenz.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -5877,7 +6112,8 @@
       "Der Verkauf reiner Elektroautos stieg zuletzt um 61 Prozent, von einem niedrigen Stand aus."
      ]
     ],
-    "andere": "Mercedes und BMW bauen ähnliche Autos für ähnliche Kunden. Fällt einer, fragt die Börse beim anderen nach. An Daimler Truck hält Mercedes noch einen Anteil, dort lief es zuletzt besser."
+    "andere": "Mercedes und BMW bauen ähnliche Autos für ähnliche Kunden. Fällt einer, fragt die Börse beim anderen nach. An Daimler Truck hält Mercedes noch einen Anteil, dort lief es zuletzt besser.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -6028,7 +6264,8 @@
       "Viele Marken kämpfen dort mit niedrigen Preisen um Kunden."
      ]
     ],
-    "andere": "Wächst BYD in Europa, bekommen VW und andere mehr Konkurrenz. Bei reinen Elektroautos lag BYD im dritten Quartal weltweit mit 17 Prozent vor Tesla mit 11."
+    "andere": "Wächst BYD in Europa, bekommen VW und andere mehr Konkurrenz. Bei reinen Elektroautos lag BYD im dritten Quartal weltweit mit 17 Prozent vor Tesla mit 11.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -6214,7 +6451,8 @@
       "Gespräche über einen Zusammenschluss sind im Dezember geplatzt. Der Kurs fiel an dem Tag um mehr als 10 Prozent."
      ]
     ],
-    "andere": "Verkauft Tesla in Europa mehr, spüren das VW und BMW. Für selbstfahrende Autos kauft Tesla viele Chips, davon hat zum Beispiel Nvidia etwas."
+    "andere": "Verkauft Tesla in Europa mehr, spüren das VW und BMW. Für selbstfahrende Autos kauft Tesla viele Chips, davon hat zum Beispiel Nvidia etwas.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -6383,7 +6621,8 @@
       "Der Markt rechnet mit rund 30 Prozent mehr Umsatz."
      ]
     ],
-    "andere": "Eine Warnung von Rheinmetall zieht oft auch Renk mit, weil Renk Teile für Panzer liefert. Hensoldt hat sich zuletzt eher unabhängig bewegt."
+    "andere": "Eine Warnung von Rheinmetall zieht oft auch Renk mit, weil Renk Teile für Panzer liefert. Hensoldt hat sich zuletzt eher unabhängig bewegt.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -6542,7 +6781,8 @@
       "Es hat jahrelang viel Geld gekostet."
      ]
     ],
-    "andere": "Der wichtigste Konkurrent ist GE Vernova aus den USA. Meldet eine der beiden Firmen viele Aufträge, steigt oft auch die andere. Beide hängen am Ausbau der Stromnetze."
+    "andere": "Der wichtigste Konkurrent ist GE Vernova aus den USA. Meldet eine der beiden Firmen viele Aufträge, steigt oft auch die andere. Beide hängen am Ausbau der Stromnetze.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -6690,7 +6930,8 @@
       "Infineon verkauft viel in Dollar. Ein schwacher Dollar macht den Umsatz in Euro kleiner."
      ]
     ],
-    "andere": "Infineon merkt früh, ob Autofirmen und Rechenzentren mehr oder weniger bestellen. Das kann ein Hinweis auf BMW, VW und auch auf Nvidia sein."
+    "andere": "Infineon merkt früh, ob Autofirmen und Rechenzentren mehr oder weniger bestellen. Das kann ein Hinweis auf BMW, VW und auch auf Nvidia sein.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -6833,7 +7074,8 @@
       "Das zeigt früh, wie es der Wirtschaft geht, vor allem in Deutschland und China."
      ]
     ],
-    "andere": "Siemens liefert an sehr viele Branchen. Bestellen Fabriken weniger, spüren das auch andere Maschinenbauer. Mit Siemens Energy teilt es den Namen, die Firmen sind aber getrennt."
+    "andere": "Siemens liefert an sehr viele Branchen. Bestellen Fabriken weniger, spüren das auch andere Maschinenbauer. Mit Siemens Energy teilt es den Namen, die Firmen sind aber getrennt.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -7004,7 +7246,8 @@
       "SAP rechnet bisher damit, dass der Umsatz dann schneller wächst als 2026."
      ]
     ],
-    "andere": "Läuft es bei SAP gut, ist das oft ein Zeichen, dass Firmen wieder mehr für Software ausgeben. Davon haben auch Microsoft und Amazon etwas, denn viele SAP-Programme laufen in deren Rechenzentren."
+    "andere": "Läuft es bei SAP gut, ist das oft ein Zeichen, dass Firmen wieder mehr für Software ausgeben. Davon haben auch Microsoft und Amazon etwas, denn viele SAP-Programme laufen in deren Rechenzentren.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -7153,7 +7396,8 @@
       "Beim Internet zu Hause gibt es viel Konkurrenz durch günstigere Anbieter."
      ]
     ],
-    "andere": "Für andere Aktien im DAX heißt das wenig. Wächst T-Mobile US, verlieren aber meist die Konkurrenten Verizon und AT&T Kunden."
+    "andere": "Für andere Aktien im DAX heißt das wenig. Wächst T-Mobile US, verlieren aber meist die Konkurrenten Verizon und AT&T Kunden.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -7293,7 +7537,8 @@
       "Ein ruhiger Winter hilft, ein schweres Unwetter kann ein Quartal verderben."
      ]
     ],
-    "andere": "Meldet die Münchener Rück hohe Schäden, kann das auch die Allianz treffen und umgekehrt. Bei der Geldanlage hängen beide an Zinsen und Börse."
+    "andere": "Meldet die Münchener Rück hohe Schäden, kann das auch die Allianz treffen und umgekehrt. Bei der Geldanlage hängen beide an Zinsen und Börse.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -7426,7 +7671,8 @@
       "Sie wird mit den Jahreszahlen bekannt."
      ]
     ],
-    "andere": "Die Hannover Rück und die Swiss Re haben das gleiche Geschäft. Nach einem großen Sturm bewegen sich ihre Kurse oft zusammen. Die Allianz trifft es meist schwächer."
+    "andere": "Die Hannover Rück und die Swiss Re haben das gleiche Geschäft. Nach einem großen Sturm bewegen sich ihre Kurse oft zusammen. Die Allianz trifft es meist schwächer.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -7614,7 +7860,8 @@
       "Der Markt rechnet mit rund 56 Prozent mehr Umsatz."
      ]
     ],
-    "andere": "Zahlt sich KI bei den Kunden von Palantir aus, macht das auch anderen Softwarefirmen Hoffnung. Es kann für sie aber auch heißen, dass ein starker Konkurrent wächst."
+    "andere": "Zahlt sich KI bei den Kunden von Palantir aus, macht das auch anderen Softwarefirmen Hoffnung. Es kann für sie aber auch heißen, dass ein starker Konkurrent wächst.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -7812,7 +8059,8 @@
       "Peter Rice kommt von außen und soll wieder mehr Hits in den USA bringen."
      ]
     ],
-    "andere": "Schwache Zahlen von Netflix ziehen Disney nicht immer mit. Erhöht Netflix die Preise, haben es andere Dienste aber leichter, das auch zu tun."
+    "andere": "Schwache Zahlen von Netflix ziehen Disney nicht immer mit. Erhöht Netflix die Preise, haben es andere Dienste aber leichter, das auch zu tun.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -7999,7 +8247,8 @@
       "Zuletzt waren es weltweit 11 Prozent mehr. Ein Teil davon kam durch die zusätzliche Woche."
      ]
     ],
-    "andere": "Starke Zahlen bei Disney zeigen, dass die Leute Geld für Freizeit ausgeben. Verdient Disney mehr mit Streaming, wird es für Netflix ein stärkerer Gegner."
+    "andere": "Starke Zahlen bei Disney zeigen, dass die Leute Geld für Freizeit ausgeben. Verdient Disney mehr mit Streaming, wird es für Netflix ein stärkerer Gegner.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -8185,7 +8434,8 @@
       "Für 2026 erwartet Coca-Cola mindestens 11 Prozent mehr Gewinn je Aktie."
      ]
     ],
-    "andere": "Starke Zahlen von Coca-Cola heißen nicht, dass es Pepsi auch gut geht. 2026 lief es oft umgekehrt. Beide zeigen aber, ob die Leute noch Markenware kaufen."
+    "andere": "Starke Zahlen von Coca-Cola heißen nicht, dass es Pepsi auch gut geht. 2026 lief es oft umgekehrt. Beide zeigen aber, ob die Leute noch Markenware kaufen.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -8375,7 +8625,8 @@
       "Pepsi hat weitere Einsparungen angekündigt. Mit dem Geld sollen neue Produkte bezahlt werden."
      ]
     ],
-    "andere": "Verkauft Pepsi weniger Snacks, liegt das oft an sparsamen Kunden. Das können auch Coca-Cola, Walmart und McDonald’s spüren."
+    "andere": "Verkauft Pepsi weniger Snacks, liegt das oft an sparsamen Kunden. Das können auch Coca-Cola, Walmart und McDonald’s spüren.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -8561,7 +8812,8 @@
       "Der Markt rechnet mit rund 12 Prozent mehr Gewinn je Aktie."
      ]
     ],
-    "andere": "Walmart zeigt früh, wie es den Haushalten in den USA geht. Läuft es dort gut, weil alle sparen, ist das für McDonald’s oder Nike nicht unbedingt ein gutes Zeichen."
+    "andere": "Walmart zeigt früh, wie es den Haushalten in den USA geht. Läuft es dort gut, weil alle sparen, ist das für McDonald’s oder Nike nicht unbedingt ein gutes Zeichen.",
+    "bis": "2027-01-31"
    },
    "meinungen": {
     "dafuer": [
@@ -8748,7 +9000,8 @@
       "Skye Anderson wurde im August ernannt."
      ]
     ],
-    "andere": "Bleiben Gäste mit wenig Geld bei McDonald’s weg, ist das ein Zeichen für den ganzen Konsum. Walmart kann davon sogar etwas haben, weil mehr zu Hause gekocht wird."
+    "andere": "Bleiben Gäste mit wenig Geld bei McDonald’s weg, ist das ein Zeichen für den ganzen Konsum. Walmart kann davon sogar etwas haben, weil mehr zu Hause gekocht wird.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -8932,7 +9185,8 @@
       "Nike rechnet mit 1,15 bis 1,35 Dollar je Aktie für das Geschäftsjahr."
      ]
     ],
-    "andere": "Ein schwaches Nike kann adidas und Puma helfen, weil in den Läden Platz frei wird. Es kann aber auch zeigen, dass die Leute insgesamt weniger für Sportmode ausgeben."
+    "andere": "Ein schwaches Nike kann adidas und Puma helfen, weil in den Läden Platz frei wird. Es kann aber auch zeigen, dass die Leute insgesamt weniger für Sportmode ausgeben.",
+    "bis": "2027-02-28"
    },
    "meinungen": {
     "dafuer": [
@@ -9120,7 +9374,8 @@
       "Vor Gericht und in der Politik wird darüber seit Jahren gestritten."
      ]
     ],
-    "andere": "Gute Zahlen von Visa zeigen, dass die Leute Geld ausgeben. Das ist oft auch ein gutes Zeichen für Mastercard, Reisefirmen und Läden."
+    "andere": "Gute Zahlen von Visa zeigen, dass die Leute Geld ausgeben. Das ist oft auch ein gutes Zeichen für Mastercard, Reisefirmen und Läden.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -9296,7 +9551,8 @@
       "Zuletzt waren es 1,5 Milliarden Dollar in einem Quartal. Dadurch verteilt sich der Gewinn auf weniger Aktien."
      ]
     ],
-    "andere": "Schwache Zahlen von PayPal heißen nicht, dass weniger bezahlt wird. Oft wechseln Kunden nur den Weg. Davon können Apple oder Kartennetze wie Visa etwas haben."
+    "andere": "Schwache Zahlen von PayPal heißen nicht, dass weniger bezahlt wird. Oft wechseln Kunden nur den Weg. Davon können Apple oder Kartennetze wie Visa etwas haben.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -9451,7 +9707,8 @@
       "Die Bank rechnet für 2026 ohne den Handel mit rund 97,2 Milliarden Dollar."
      ]
     ],
-    "andere": "JPMorgan gibt oft den Ton für alle Banken an. Steigen die Ausfälle bei Krediten, ist das auch eine Warnung für Läden und Reisefirmen."
+    "andere": "JPMorgan gibt oft den Ton für alle Banken an. Steigen die Ausfälle bei Krediten, ist das auch eine Warnung für Läden und Reisefirmen.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -9612,7 +9869,8 @@
       "Im dritten Quartal waren es 9,6 Milliarden Dollar."
      ]
     ],
-    "andere": "Kauft oder verkauft Berkshire eine große Beteiligung, bewegt das oft deren Kurs. Viele Anleger schauen sich ab, was die Firma tut."
+    "andere": "Kauft oder verkauft Berkshire eine große Beteiligung, bewegt das oft deren Kurs. Viele Anleger schauen sich ab, was die Firma tut.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -9759,7 +10017,8 @@
       "Die neue Rakete soll Starts viel billiger machen. Rückschläge gehören bei Tests dazu."
      ]
     ],
-    "andere": "Baut SpaceX mehr Rechenzentren, verdienen Nvidia und andere Chipfirmen mit. Für Mobilfunker wie die Telekom kann Starlink Konkurrenz und Partner zugleich sein."
+    "andere": "Baut SpaceX mehr Rechenzentren, verdienen Nvidia und andere Chipfirmen mit. Für Mobilfunker wie die Telekom kann Starlink Konkurrenz und Partner zugleich sein.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -9955,7 +10214,8 @@
       "Das hängt davon ab, ob die Ausgaben für KI hoch bleiben."
      ]
     ],
-    "andere": "Hebt ASML den Ausblick an, heißt das: TSMC, Micron und andere planen neue Fabriken. Es ist oft ein frühes Zeichen für die ganze Chipbranche."
+    "andere": "Hebt ASML den Ausblick an, heißt das: TSMC, Micron und andere planen neue Fabriken. Es ist oft ein frühes Zeichen für die ganze Chipbranche.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -10144,7 +10404,8 @@
       "Neue Wirkstoffe müssen sich erst in Studien beweisen. Zuletzt gab es auch Rückschläge."
      ]
     ],
-    "andere": "Gute Nachrichten von Novo sind für Eli Lilly nicht immer schlecht. Wächst der ganze Markt, haben beide etwas davon. Geht es um Marktanteile, verliert der eine, was der andere gewinnt."
+    "andere": "Gute Nachrichten von Novo sind für Eli Lilly nicht immer schlecht. Wächst der ganze Markt, haben beide etwas davon. Geht es um Marktanteile, verliert der eine, was der andere gewinnt.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -10301,7 +10562,8 @@
       "Vor Zinsen, Steuern und Abschreibungen will Hensoldt rund 19 Prozent vom Umsatz behalten."
      ]
     ],
-    "andere": "Hensoldt baut Radare und Sensoren, Rheinmetall Panzer und Munition. Eine Warnung von Rheinmetall trifft Hensoldt deshalb nicht immer. Mehr Geld vom Staat hilft allen."
+    "andere": "Hensoldt baut Radare und Sensoren, Rheinmetall Panzer und Munition. Eine Warnung von Rheinmetall trifft Hensoldt deshalb nicht immer. Mehr Geld vom Staat hilft allen.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -10440,7 +10702,8 @@
       "Beim Geschäft mit Rüstung bleibt mehr übrig als bei den Lagern für die Industrie."
      ]
     ],
-    "andere": "Renk liefert Getriebe für viele Panzer. Verschiebt Rheinmetall ein Projekt, können auch Teile von Renk später gebraucht werden. Deshalb fallen beide Aktien oft zusammen."
+    "andere": "Renk liefert Getriebe für viele Panzer. Verschiebt Rheinmetall ein Projekt, können auch Teile von Renk später gebraucht werden. Deshalb fallen beide Aktien oft zusammen.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -10568,7 +10831,8 @@
       "Für das laufende Quartal sind es 5 Milliarden Dollar."
      ]
     ],
-    "andere": "Läuft es bei Shell besonders gut, ist Energie meist teuer. Das spüren Firmen wie die Lufthansa oder BASF bei ihren Kosten."
+    "andere": "Läuft es bei Shell besonders gut, ist Energie meist teuer. Das spüren Firmen wie die Lufthansa oder BASF bei ihren Kosten.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -10722,7 +10986,8 @@
       "Fracht und Technik liefen gut, bei den Passagieren sank das Ergebnis."
      ]
     ],
-    "andere": "Klagt die Lufthansa über teures Kerosin, trifft das auch andere Fluglinien. Starke Fracht bei der Lufthansa passt dagegen gut zu starken Zahlen von DHL."
+    "andere": "Klagt die Lufthansa über teures Kerosin, trifft das auch andere Fluglinien. Starke Fracht bei der Lufthansa passt dagegen gut zu starken Zahlen von DHL.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -10868,7 +11133,8 @@
       "Dort sank der Gewinn von 218 auf 150 Millionen Euro."
      ]
     ],
-    "andere": "DHL bewegt Waren in der ganzen Welt. Gute Zahlen gelten deshalb als Zeichen, dass der Handel läuft. Läuft es schlecht, schauen viele auch auf andere Firmen, die viel exportieren."
+    "andere": "DHL bewegt Waren in der ganzen Welt. Gute Zahlen gelten deshalb als Zeichen, dass der Handel läuft. Läuft es schlecht, schauen viele auch auf andere Firmen, die viel exportieren.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -11014,7 +11280,8 @@
       "Dieser Bereich verdiente zuletzt mehr und fing einen Teil der Schwäche auf."
      ]
     ],
-    "andere": "Liefert Airbus spät, bekommen Fluglinien wie die Lufthansa ihre sparsamen neuen Flugzeuge später. Der größte Konkurrent ist Boeing aus den USA."
+    "andere": "Liefert Airbus spät, bekommen Fluglinien wie die Lufthansa ihre sparsamen neuen Flugzeuge später. Der größte Konkurrent ist Boeing aus den USA.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -11164,7 +11431,8 @@
       "BASF bereitet das vor. Dann wäre sie ein eigenes Unternehmen."
      ]
     ],
-    "andere": "BASF beliefert fast jede Branche. Bestellen die Autofirmen weniger Lack und Kunststoff, spürt BASF das früh. Mehr Bestellungen können umgekehrt ein erstes gutes Zeichen für die Industrie sein."
+    "andere": "BASF beliefert fast jede Branche. Bestellen die Autofirmen weniger Lack und Kunststoff, spürt BASF das früh. Mehr Bestellungen können umgekehrt ein erstes gutes Zeichen für die Industrie sein.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -11350,7 +11618,8 @@
       "Sie müssen ältere ersetzen, deren Verkäufe sinken."
      ]
     ],
-    "andere": "Johnson & Johnson ist bei Medikamenten und Medizintechnik zugleich groß. Schwache Technik kann heißen, dass Kliniken weniger operieren. Das hätte auch mit Versicherungen wie UnitedHealth zu tun."
+    "andere": "Johnson & Johnson ist bei Medikamenten und Medizintechnik zugleich groß. Schwache Technik kann heißen, dass Kliniken weniger operieren. Das hätte auch mit Versicherungen wie UnitedHealth zu tun.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -11513,7 +11782,8 @@
       "Auch Pfizer forscht daran. Novo Nordisk und Eli Lilly sind dort weit voraus."
      ]
     ],
-    "andere": "Den Impfstoff verkauft Pfizer zusammen mit BioNTech. Sinkt die Nachfrage, trifft das beide. Pfizer hat aber viele andere Mittel, BioNTech bisher kaum."
+    "andere": "Den Impfstoff verkauft Pfizer zusammen mit BioNTech. Sinkt die Nachfrage, trifft das beide. Pfizer hat aber viele andere Mittel, BioNTech bisher kaum.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -11703,7 +11973,8 @@
       "Die US-Regierung legt fest, wie viel es für die Versicherung älterer Menschen gibt."
      ]
     ],
-    "andere": "Meldet UnitedHealth hohe Kosten, fallen oft auch andere Versicherungen. Für Hersteller von Medikamenten und Technik kann es dagegen heißen, dass viel behandelt wird."
+    "andere": "Meldet UnitedHealth hohe Kosten, fallen oft auch andere Versicherungen. Für Hersteller von Medikamenten und Technik kann es dagegen heißen, dass viel behandelt wird.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -11848,7 +12119,8 @@
       "Preise für Getreide und Pflanzenschutz bestimmen das Agrargeschäft."
      ]
     ],
-    "andere": "Bayer ist halb Arzneifirma und halb Agrarfirma. Eine Nachricht über Medikamente sagt deshalb nur etwas über einen Teil. Beim Pflanzenschutz ist auch BASF ein Konkurrent."
+    "andere": "Bayer ist halb Arzneifirma und halb Agrarfirma. Eine Nachricht über Medikamente sagt deshalb nur etwas über einen Teil. Beim Pflanzenschutz ist auch BASF ein Konkurrent.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -12030,7 +12302,8 @@
       "Dann müsste die Firma mehr Rabatt geben."
      ]
     ],
-    "andere": "Verkauft Procter & Gamble mehr und nicht nur teurer, ist das auch für Unilever ein gutes Zeichen. Es kann aber auch heißen, dass Kunden die Marke gewechselt haben."
+    "andere": "Verkauft Procter & Gamble mehr und nicht nur teurer, ist das auch für Unilever ein gutes Zeichen. Es kann aber auch heißen, dass Kunden die Marke gewechselt haben.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -12153,7 +12426,8 @@
       "Ärmere, wachsende Länder brachten zuletzt 9,5 Prozent mehr."
      ]
     ],
-    "andere": "Unilever und Procter & Gamble stehen oft im selben Regal. Schwache Verkäufe in Europa können beide treffen. In Indien ist Unilever viel stärker."
+    "andere": "Unilever und Procter & Gamble stehen oft im selben Regal. Schwache Verkäufe in Europa können beide treffen. In Indien ist Unilever viel stärker.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -12322,7 +12596,8 @@
       "Nur so steigt der Gewinn trotz weniger Raucher."
      ]
     ],
-    "andere": "Altria und BAT treffen in den USA direkt aufeinander. Rauchen dort weniger Leute, spüren es beide. Bei BAT gleichen andere Länder das zum Teil aus."
+    "andere": "Altria und BAT treffen in den USA direkt aufeinander. Rauchen dort weniger Leute, spüren es beide. Bei BAT gleichen andere Länder das zum Teil aus.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -12418,7 +12693,8 @@
       "Bisher verdient BAT das meiste Geld noch mit Zigaretten."
      ]
     ],
-    "andere": "Verkauft BAT viele Nikotinbeutel, wächst der ganze Markt. Davon kann auch Altria etwas haben. Es heißt aber auch mehr Konkurrenz für deren Marke."
+    "andere": "Verkauft BAT viele Nikotinbeutel, wächst der ganze Markt. Davon kann auch Altria etwas haben. Es heißt aber auch mehr Konkurrenz für deren Marke.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -12600,7 +12876,8 @@
       "3M zahlt über Jahre für Ohrstöpsel und Chemikalien, für die es verklagt wurde."
      ]
     ],
-    "andere": "3M verkauft an fast jede Industrie. Bestellen Fabriken weniger, sieht man es dort früh, ähnlich wie bei BASF. Baut Amazon mehr Rechenzentren, hilft das inzwischen auch 3M."
+    "andere": "3M verkauft an fast jede Industrie. Bestellen Fabriken weniger, sieht man es dort früh, ähnlich wie bei BASF. Baut Amazon mehr Rechenzentren, hilft das inzwischen auch 3M.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -12737,7 +13014,8 @@
       "Dann bekämen E.ON und RWE viel Geld auf einmal."
      ]
     ],
-    "andere": "Schlechte Nachrichten für RWE, etwa wenig Wind, betreffen E.ON kaum. Neue Regeln für Stromnetze treffen umgekehrt vor allem E.ON."
+    "andere": "Schlechte Nachrichten für RWE, etwa wenig Wind, betreffen E.ON kaum. Neue Regeln für Stromnetze treffen umgekehrt vor allem E.ON.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -12869,7 +13147,8 @@
       "Rechenzentren und der Ausstieg aus der Kohle machen Strom knapper."
      ]
     ],
-    "andere": "RWE und E.ON werden oft zusammen genannt. Hohe Strompreise helfen aber vor allem RWE. Bei Regeln für Netze ist es umgekehrt."
+    "andere": "RWE und E.ON werden oft zusammen genannt. Hohe Strompreise helfen aber vor allem RWE. Bei Regeln für Netze ist es umgekehrt.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -13009,7 +13288,8 @@
       "Vonovia nennt das die wichtigste Aufgabe."
      ]
     ],
-    "andere": "Bewegt sich Vonovia wegen der Zinsen, bewegen sich andere Immobilienfirmen meist mit. Bei Nachrichten aus Berlin trifft es vor allem Firmen mit vielen Wohnungen dort."
+    "andere": "Bewegt sich Vonovia wegen der Zinsen, bewegen sich andere Immobilienfirmen meist mit. Bei Nachrichten aus Berlin trifft es vor allem Firmen mit vielen Wohnungen dort.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -13192,7 +13472,8 @@
       "Alibaba will sie getrennt an die Börse bringen und dabei die Mehrheit behalten."
      ]
     ],
-    "andere": "Baut Alibaba viele Rechenzentren, zeigt das: Auch in China ist KI gefragt. Mehr eigene Chips von Alibaba wären dagegen Konkurrenz für Nvidia."
+    "andere": "Baut Alibaba viele Rechenzentren, zeigt das: Auch in China ist KI gefragt. Mehr eigene Chips von Alibaba wären dagegen Konkurrenz für Nvidia.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -13348,7 +13629,8 @@
       "Der durchschnittliche Preis stieg auf den Rekord von fast 1.500 Yuan."
      ]
     ],
-    "andere": "Klagt Xiaomi über teuren Speicher, verdienen Firmen wie Micron daran gut. Auch Apple braucht für seine Geräte viel Speicher."
+    "andere": "Klagt Xiaomi über teuren Speicher, verdienen Firmen wie Micron daran gut. Auch Apple braucht für seine Geräte viel Speicher.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -13485,7 +13767,8 @@
       "Der erste Eindruck war laut LVMH gut."
      ]
     ],
-    "andere": "Schwache Zahlen von LVMH ziehen meist die ganze Branche mit, zum Beispiel Hermès und Kering. Wächst nur Sephora, sagt das über teure Taschen wenig."
+    "andere": "Schwache Zahlen von LVMH ziehen meist die ganze Branche mit, zum Beispiel Hermès und Kering. Wächst nur Sephora, sagt das über teure Taschen wenig.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -13602,7 +13885,8 @@
       "Im April wurde das erste Erz aus der Mine Simandou verkauft."
      ]
     ],
-    "andere": "Fällt Rio Tinto ohne eigene Neuigkeit, liegt es oft am Kupfer- oder Erzpreis. Dann fallen meist auch die anderen Bergbaufirmen."
+    "andere": "Fällt Rio Tinto ohne eigene Neuigkeit, liegt es oft am Kupfer- oder Erzpreis. Dann fallen meist auch die anderen Bergbaufirmen.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -13742,7 +14026,8 @@
       "Ende 2025 waren es 17,2 Milliarden Euro, zuletzt 16,2."
      ]
     ],
-    "andere": "Fällt BioNTech nach einer Studie von Moderna, geht es um die gemeinsame Technik mRNA. Pfizer bewegt sich bei solchen Nachrichten kaum, weil es viele andere Mittel hat."
+    "andere": "Fällt BioNTech nach einer Studie von Moderna, geht es um die gemeinsame Technik mRNA. Pfizer bewegt sich bei solchen Nachrichten kaum, weil es viele andere Mittel hat.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -13886,7 +14171,8 @@
       "Bei der größeren Bauart fehlen zurzeit neue Aufträge."
      ]
     ],
-    "andere": "Gute Nachrichten zu Wasserstoff bewegen oft die ganze Branche. Für Siemens Energy ist das nur ein kleiner Teil, für Nel ist es alles."
+    "andere": "Gute Nachrichten zu Wasserstoff bewegen oft die ganze Branche. Für Siemens Energy ist das nur ein kleiner Teil, für Nel ist es alles.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -14003,7 +14289,8 @@
       "Sie prüft, ob die Firma 2025 wichtige Nachrichten richtig gemeldet hat."
      ]
     ],
-    "andere": "Bekommt DroneShield einen großen Auftrag, zeigt das: Staaten geben Geld für die Abwehr von Drohnen aus. Das kann auch für Hensoldt und Rheinmetall ein gutes Zeichen sein."
+    "andere": "Bekommt DroneShield einen großen Auftrag, zeigt das: Staaten geben Geld für die Abwehr von Drohnen aus. Das kann auch für Hensoldt und Rheinmetall ein gutes Zeichen sein.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -14149,7 +14436,8 @@
       "In der Kasse lagen zuletzt 503 Millionen Dollar."
      ]
     ],
-    "andere": "Steigt D-Wave stark, steigen oft auch IonQ und Rigetti. Für Alphabet oder Microsoft spielen Quantencomputer im Geschäft noch kaum eine Rolle."
+    "andere": "Steigt D-Wave stark, steigen oft auch IonQ und Rigetti. Für Alphabet oder Microsoft spielen Quantencomputer im Geschäft noch kaum eine Rolle.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -14296,7 +14584,8 @@
       "Rund drei Viertel der Miete kommen aus einzelnen Läden."
      ]
     ],
-    "andere": "Fällt Realty Income wegen der Zinsen, fallen meist auch andere Immobilienfirmen. Auch Vonovia in Deutschland kennt dieses Problem."
+    "andere": "Fällt Realty Income wegen der Zinsen, fallen meist auch andere Immobilienfirmen. Auch Vonovia in Deutschland kennt dieses Problem.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -14441,7 +14730,8 @@
       "Im letzten Quartal waren es 0,9 Prozent mehr."
      ]
     ],
-    "andere": "Main Street hängt an kleineren Firmen in den USA. Geht es denen schlecht, merkt man es dort früher als bei großen Konzernen. Auch Banken wie JPMorgan achten auf solche Ausfälle."
+    "andere": "Main Street hängt an kleineren Firmen in den USA. Geht es denen schlecht, merkt man es dort früher als bei großen Konzernen. Auch Banken wie JPMorgan achten auf solche Ausfälle.",
+    "bis": "2026-12-31"
    },
    "meinungen": {
     "dafuer": [
@@ -14479,6 +14769,670 @@
      "url": "https://247wallst.com/investing/2026/12/05/5-monthly-dividend-stocks-to-buy-in-december/"
     }
    ]
+  },
+  "a-sp500": {
+   "paar": "index-us",
+   "zahlen": {
+    "titel": "Was verdienen die Firmen darin?",
+    "reihen": [
+     {
+      "name": "Gewinne",
+      "einheit": "Prozent mehr als im selben Quartal ein Jahr davor",
+      "werte": [
+       [
+        "Dez 25",
+        14.2
+       ],
+       [
+        "Mär 26",
+        27.7
+       ],
+       [
+        "Jun 26",
+        52.0
+       ],
+       [
+        "Sep 26",
+        32.9
+       ],
+       [
+        "Dez 26",
+        29.1,
+        "markt"
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Aber man kann die Gewinne aller Firmen darin zusammenzählen. Im dritten Quartal waren sie rund ein Drittel höher als ein Jahr davor."
+     },
+     {
+      "name": "Jahre",
+      "einheit": "Prozent mehr Gewinn als im Jahr davor",
+      "werte": [
+       [
+        "2016–25",
+        8.6
+       ],
+       [
+        "2026",
+        34.3,
+        "markt"
+       ],
+       [
+        "2027",
+        16.4,
+        "markt"
+       ]
+      ],
+      "satz": "Der erste Balken ist der Schnitt der zehn Jahre bis 2025. 2026 wird also ein ungewöhnlich starkes Jahr. Für 2027 rechnet der Markt mit weniger Tempo, aber immer noch viel."
+     },
+     {
+      "name": "Preis",
+      "einheit": "Kurs geteilt durch den Gewinn, der für ein Jahr erwartet wird (KGV)",
+      "werte": [
+       [
+        "10 Jahre",
+        19.1
+       ],
+       [
+        "5 Jahre",
+        19.7
+       ],
+       [
+        "Sep 26",
+        19.0
+       ],
+       [
+        "Dez 26",
+        16.9
+       ]
+      ],
+      "satz": "Das zeigt, wie viel man für einen Dollar Gewinn bezahlt. Die ersten beiden Balken sind der Schnitt der letzten zehn und fünf Jahre. Seit September fielen die Kurse, die erwarteten Gewinne stiegen. Deshalb ist die Zahl gesunken."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Gewinn aller Firmen zusammen, Prozent mehr als ein Jahr davor",
+    "zuletzt": {
+     "erwartet": 29.1,
+     "gemeldet": 32.9
+    },
+    "naechstes": {
+     "quartal": "bis Dezember 2026",
+     "markt": "+29 %",
+     "marktHinweis": "Stand 18. Dezember"
+    },
+    "satz": "Der Markt rechnet für das letzte Quartal 2026 mit rund 29 Prozent mehr Gewinn. Die ersten großen Firmen melden ab Mitte Januar, die meisten bis Ende Februar.",
+    "fragen": [
+     [
+      "Wächst der Gewinn auch ohne Chips?",
+      "Ohne Nvidia und Micron würden die Gewinne 2027 nur um 9,5 Prozent wachsen statt um 16,4."
+     ],
+     [
+      "Verdienen die anderen weiter gut?",
+      "Im dritten Quartal wuchsen die übrigen Firmen zusammen schneller als die sieben großen Technikfirmen. Das gab es zuletzt Ende 2022 nicht."
+     ],
+     [
+      "Bleibt das Öl teuer?",
+      "Ein Teil vom Plus kommt von Ölfirmen. Sinkt der Preis, fällt er wieder weg."
+     ]
+    ],
+    "andere": "Was im S&P 500 passiert, spürst du fast genauso im MSCI World und noch stärker im Nasdaq-100. Dort haben dieselben großen Firmen viel Gewicht.",
+    "bis": "2026-12-31"
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Das Wachstum ist breiter geworden",
+      "Nicht mehr nur die großen Technikfirmen verdienen deutlich mehr."
+     ],
+     [
+      "Der Preis ist gesunken",
+      "Gemessen am erwarteten Gewinn kostet der Index weniger als im Schnitt der letzten zehn Jahre."
+     ]
+    ],
+    "dagegen": [
+     [
+      "2026 ist schwer zu wiederholen",
+      "Allianz Research rechnet 2027 nur mit rund 8 Prozent mehr Gewinn. Das ist weniger, als der Markt erwartet."
+     ],
+     [
+      "Viel hängt an künstlicher Intelligenz",
+      "Mehr als die Hälfte vom Gewinnplus 2026 kommt aus der Technik. Bringen die teuren Rechenzentren zu wenig ein, trifft das viele große Firmen zugleich."
+     ]
+    ],
+    "privat": "Im ETF-Handel in Frankfurt wurden Mitte Dezember etwas mehr S&P-500-ETFs gekauft als verkauft, obwohl die Kurse davor deutlich gefallen waren."
+   },
+   "quellen": [
+    {
+     "name": "FactSet, Gewinne im S&P 500, 18. Dezember (Englisch, PDF)",
+     "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826A.pdf"
+    },
+    {
+     "name": "FactSet, drittes Quartal, 20. November (Englisch, PDF)",
+     "url": "https://insight.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf"
+    },
+    {
+     "name": "FactSet, 13. November (Englisch, PDF)",
+     "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_111326.pdf"
+    },
+    {
+     "name": "FactSet, zweites Quartal, 28. August (Englisch, PDF)",
+     "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_082826.pdf"
+    },
+    {
+     "name": "FactSet, erstes Quartal, 15. Mai (Englisch, PDF)",
+     "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_051526.pdf"
+    },
+    {
+     "name": "FactSet, Ende 2025 (Englisch, PDF)",
+     "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_022726.pdf"
+    },
+    {
+     "name": "Allianz Research, Ausblick vom 16. Dezember (Englisch, PDF)",
+     "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/economic-research/publications/specials/en/2026/december/Economic-outlook-Q4-2026-Allianz.pdf"
+    },
+    {
+     "name": "Zinsenvergleich, zehn größte Firmen im S&P 500",
+     "url": "https://www.zinsenvergleich.at/sp-500-klumpenrisiko-10-aktien-tragen-38-des-index-%E2%8C%80-sind-24-146632/"
+    },
+    {
+     "name": "Deutsche Börse bei onvista, ETF-Handel am 16. Dezember",
+     "url": "https://www.onvista.de/news/2026/12-16-deutsche-boerse-news-weltindizes-sorgen-fuer-kaufueberhang-etf-handel-0-10-26593068"
+    }
+   ],
+   "firmen": {
+    "ids": [
+     "a-apple",
+     "a-nvidia",
+     "a-microsoft",
+     "a-amazon",
+     "a-alphabet",
+     "a-broadcom",
+     "a-meta",
+     "a-tesla"
+    ],
+    "satz": "Diese acht gehören zu den größten im Index. Melden sie Ende Januar und im Februar, bewegen sie oft auch deinen ETF. Nvidia und Broadcom kommen später dran."
+   },
+   "halt": {
+    "satz": "Je mehr eine Firma an der Börse wert ist, desto mehr zählt sie im Index.",
+    "punkte": [
+     [
+      "Wenige Riesen",
+      "Die zehn größten Firmen machen zusammen mehr als ein Drittel aus. Früher war es lange Zeit etwa ein Viertel."
+     ],
+     [
+      "Eine große Branche",
+      "Technik ist mit Abstand am größten. Dazu kommen Firmen wie Amazon, Alphabet und Meta, die offiziell zu anderen Branchen zählen, aber auch an Technik hängen."
+     ],
+     [
+      "Ein Land",
+      "Alle Firmen kommen aus den USA. Viele verkaufen aber in die ganze Welt."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "Index",
+     "Firmen, rund",
+     "Woher"
+    ],
+    "zeilen": [
+     [
+      "a-sp500",
+      "S&P 500",
+      "500",
+      "USA"
+     ],
+     [
+      "a-nasdaq",
+      "Nasdaq-100",
+      "100",
+      "fast nur USA"
+     ],
+     [
+      "a-world",
+      "MSCI World",
+      "1.250",
+      "23 Länder"
+     ]
+    ],
+    "lesen": [
+     [
+      "S&P 500 und MSCI World",
+      "Beide bewegen sich oft ähnlich, denn US-Firmen machen im MSCI World fast drei Viertel aus."
+     ],
+     [
+      "S&P 500 und Nasdaq-100",
+      "Im Nasdaq-100 fehlen Banken und Versicherer. Technik zählt dort noch mehr, deshalb schwankt er oft stärker."
+     ]
+    ]
+   }
+  },
+  "a-dax": {
+   "paar": "index-dax",
+   "zahlen": {
+    "titel": "Was verdienen die Firmen darin?",
+    "reihen": [
+     {
+      "name": "Gewinne",
+      "einheit": "Prozent mehr als im selben Quartal ein Jahr davor, vor Zinsen und Steuern",
+      "werte": [
+       [
+        "Dez 25",
+        -14.0
+       ],
+       [
+        "Mär 26",
+        4.4
+       ],
+       [
+        "Jun 26",
+        16.0
+       ],
+       [
+        "Sep 26",
+        4.6
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Aber man kann die Gewinne der Firmen darin zusammenzählen. Zuletzt waren es 37,7 Milliarden Euro, das sind 4,6 Prozent mehr als ein Jahr davor."
+     },
+     {
+      "name": "Umsatz",
+      "einheit": "Prozent mehr als im selben Quartal ein Jahr davor",
+      "werte": [
+       [
+        "Dez 25",
+        -3.3
+       ],
+       [
+        "Mär 26",
+        -3.7
+       ],
+       [
+        "Jun 26",
+        4.6
+       ],
+       [
+        "Sep 26",
+        4.5
+       ]
+      ],
+      "satz": "Umsatz ist alles, was die Firmen verkauft haben. Nach einem schwachen Start wuchs er 2026 wieder. Am stärksten half das Geschäft in Nordamerika."
+     },
+     {
+      "name": "Preis",
+      "einheit": "Kurs geteilt durch den Gewinn, der für ein Jahr erwartet wird (KGV)",
+      "werte": [
+       [
+        "Schnitt",
+        13.3
+       ],
+       [
+        "Ende 25",
+        15.6
+       ],
+       [
+        "Nov 26",
+        14.3
+       ]
+      ],
+      "satz": "Das zeigt, wie viel man für einen Euro Gewinn bezahlt. Der erste Balken ist der Schnitt der Jahresenden seit 2016. Im Lauf von 2026 stiegen die erwarteten Gewinne schneller als die Kurse, deshalb ist die Zahl gesunken."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Gewinn aller Firmen im Jahr 2027, Vergleich mit 2026",
+    "naechstes": {
+     "markt": "+6 bis +14 %",
+     "marktHinweis": "je nach Bank, Stand Ende Dezember"
+    },
+    "satz": "Bei 2027 sind sich die Banken nicht einig. Die Commerzbank rechnet mit 6 bis 8 Prozent mehr Gewinn, die Deutsche Bank mit gut 14. SAP und die Deutsche Bank melden Ende Januar, die meisten anderen im Februar und März.",
+    "fragen": [
+     [
+      "Kommen die Autofirmen aus dem Tief?",
+      "Volkswagen machte im dritten Quartal 5,9 Milliarden Euro Verlust. Das drückt die Summe für den ganzen DAX."
+     ],
+     [
+      "Wird aus Aufträgen des Staats Umsatz?",
+      "Deutschland gibt mehr für Straßen, Netze und Verteidigung aus. In den Zahlen sieht man das nach und nach."
+     ],
+     [
+      "Was passiert mit den Zöllen?",
+      "Neue Zölle der USA treffen Firmen, die viel dorthin verkaufen."
+     ]
+    ],
+    "andere": "Läuft es bei SAP, Siemens und der Allianz gut, hilft das auch dem EURO STOXX 50. Dort gehören sie ebenfalls zu den großen.",
+    "bis": "2026-12-31"
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Viele Firmen wachsen wieder",
+      "Im dritten Quartal verkauften 32 von 38 untersuchten Firmen mehr als ein Jahr davor."
+     ],
+     [
+      "Es ist nicht nur Technik",
+      "Versicherer, Industrie, Energie und Software tragen den Index gemeinsam."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Das Plus ist ungleich verteilt",
+      "EY sieht vor allem Rüstung, Rechenzentren und Energie wachsen. In der Autobranche bleibt es schwierig."
+     ],
+     [
+      "Wenige Firmen bestimmen viel",
+      "Fünf Firmen machen fast die Hälfte aus. Geht bei einer etwas schief, spürt es der ganze Index."
+     ]
+    ]
+   },
+   "quellen": [
+    {
+     "name": "EY, drittes Quartal 2026",
+     "url": "https://www.ey.com/de_de/newsroom/2026/11/ey-analyse-dax40-q3-2026"
+    },
+    {
+     "name": "EY, zweites Quartal 2026",
+     "url": "https://www.ey.com/de_de/newsroom/2026/08/ey-analyse-dax40-q2-2026"
+    },
+    {
+     "name": "EY, erstes Quartal 2026",
+     "url": "https://www.ey.com/de_de/newsroom/2026/05/ey-analyse-dax40-q1"
+    },
+    {
+     "name": "EY, Jahr 2025",
+     "url": "https://www.ey.com/de_de/newsroom/2026/03/ey-analyse-dax40-gesamtjahr-2025"
+    },
+    {
+     "name": "AktienCheck, Preis des DAX, 20. Dezember",
+     "url": "https://aktiencheck.de/artikel/dax-einstieg-oder-ueberbewertet-kgv-vergleich-dezember-2026-20-12-2026"
+    },
+    {
+     "name": "AktienCheck, große Firmen im DAX",
+     "url": "https://aktiencheck.de/artikel/dax-klumpenrisiko-sap-siemens-allianz"
+    },
+    {
+     "name": "Portfolio-Lab, Porträt des DAX",
+     "url": "https://portfolio-lab.de/wissen/dax"
+    },
+    {
+     "name": "finanzen.net, Annahmen der Banken für 2027",
+     "url": "https://www.finanzen.net/ratgeber/news/dax-prognose-2027-was-hinter-den-banken-zielen-steckt-23-12-2026-01/"
+    }
+   ],
+   "firmen": {
+    "ids": [
+     "a-sap",
+     "a-siemens",
+     "a-allianz",
+     "a-airbus",
+     "a-siemensenergy",
+     "a-telekom",
+     "a-munichre",
+     "a-infineon",
+     "a-dhl"
+    ],
+    "satz": "Diese neun gehören zu den größten im DAX. Volkswagen, BMW und Mercedes fehlen hier, weil sie im DAX weniger zählen, als viele denken."
+   },
+   "halt": {
+    "satz": "Je mehr die frei gehandelten Aktien einer Firma wert sind, desto mehr zählt sie im DAX.",
+    "punkte": [
+     [
+      "Drei Schwergewichte",
+      "SAP, Siemens und Allianz machen zusammen fast ein Drittel aus. Die zehn größten kommen auf fast zwei Drittel."
+     ],
+     [
+      "Industrie, Versicherer und Technik",
+      "Diese drei Branchen haben mehr als die Hälfte vom Gewicht. Autofirmen spielen nur noch eine kleine Rolle."
+     ],
+     [
+      "Die Welt mehr als Deutschland",
+      "Nur rund ein Fünftel vom Umsatz kommt aus Deutschland. Deshalb kann der DAX steigen, obwohl es hier schlecht läuft."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "Index",
+     "Firmen, rund",
+     "Woher"
+    ],
+    "zeilen": [
+     [
+      "a-dax",
+      "DAX",
+      "40",
+      "Deutschland"
+     ],
+     [
+      "a-eurostoxx",
+      "EURO STOXX 50",
+      "50",
+      "Euroländer"
+     ],
+     [
+      "a-europa",
+      "STOXX Europe 600",
+      "600",
+      "ganz Europa"
+     ]
+    ],
+    "lesen": [
+     [
+      "DAX und EURO STOXX 50",
+      "Große deutsche Firmen stecken in beiden. Im EURO STOXX 50 kommen vor allem französische Firmen und ASML aus den Niederlanden dazu."
+     ],
+     [
+      "Eine Besonderheit beim DAX",
+      "In den Nachrichten zählt der DAX die Dividenden mit. Der S&P 500 tut das nicht. Deshalb kann man ihre Punkte nicht einfach vergleichen."
+     ]
+    ]
+   }
+  },
+  "a-world": {
+   "paar": "index-welt",
+   "zahlen": {
+    "titel": "Was verdienen die Firmen darin?",
+    "reihen": [
+     {
+      "name": "Jahr 2026",
+      "einheit": "Prozent mehr Gewinn als 2025",
+      "werte": [
+       [
+        "USA",
+        34.3,
+        "markt"
+       ],
+       [
+        "Euroraum",
+        17.0,
+        "markt"
+       ]
+      ],
+      "satz": "Ein ETF meldet selbst keine Quartalszahlen. Aber man kann die Gewinne der Firmen zusammenzählen. In den USA wuchsen sie 2026 etwa doppelt so schnell wie im Euroraum."
+     },
+     {
+      "name": "Jahr 2027",
+      "einheit": "Prozent mehr Gewinn als 2026",
+      "werte": [
+       [
+        "USA",
+        16.4,
+        "markt"
+       ],
+       [
+        "Euroraum",
+        12.0,
+        "markt"
+       ]
+      ],
+      "satz": "2027 soll es überall langsamer gehen, und der Abstand soll kleiner werden. Das sind Erwartungen. Sie ändern sich mit jedem Quartal."
+     },
+     {
+      "name": "Preis",
+      "einheit": "Kurs geteilt durch den Gewinn, der für ein Jahr erwartet wird (KGV)",
+      "werte": [
+       [
+        "Ende 25",
+        20
+       ],
+       [
+        "Dez 26",
+        17
+       ]
+      ],
+      "satz": "Das zeigt, wie viel man für einen Dollar Gewinn bezahlt. 2026 stiegen die Gewinne viel schneller als die Kurse. Deshalb ist die Zahl gesunken."
+     }
+    ]
+   },
+   "ausblick": {
+    "einheit": "Gewinn der Firmen im Jahr 2027, Vergleich mit 2026",
+    "naechstes": {
+     "markt": "+16 % USA, +12 % Euroraum",
+     "marktHinweis": "Stand Dezember"
+    },
+    "satz": "Der Markt rechnet 2027 weiter mit mehr Gewinn, aber mit weniger Tempo als 2026. Die meisten großen Firmen melden zwischen Ende Januar und Ende Februar.",
+    "fragen": [
+     [
+      "Bringen die Rechenzentren genug ein?",
+      "Große US-Firmen geben dafür sehr viel Geld aus. Bleiben die Einnahmen zurück, trifft das die größten Firmen im Index."
+     ],
+     [
+      "Holt der Rest der Welt auf?",
+      "Der Abstand zwischen den USA und anderen Industrieländern soll 2027 kleiner werden."
+     ],
+     [
+      "Wie weit steigen die Zinsen?",
+      "Die Notenbanken in den USA und im Euroraum haben sie zuletzt erhöht. Das macht Kredite teurer."
+     ]
+    ],
+    "andere": "Wer auch einen ETF auf den S&P 500 hat, besitzt viele Firmen doppelt. Bei schlechten Nachrichten aus den USA fallen dann oft beide."
+   },
+   "meinungen": {
+    "dafuer": [
+     [
+      "Die Gewinne tragen",
+      "Gemessen am erwarteten Gewinn kostet der Index weniger als vor einem Jahr."
+     ],
+     [
+      "Viele Firmen aus vielen Ländern",
+      "Fällt eine einzelne Firma aus, merkt man das hier weniger als bei 40 oder 100 Aktien."
+     ]
+    ],
+    "dagegen": [
+     [
+      "Sehr viel USA",
+      "Manche stört, dass ein Welt-ETF so stark an einem Land und seinen Technikfirmen hängt."
+     ],
+     [
+      "Die Hoffnungen sind hoch",
+      "Allianz Research rechnet 2027 in den USA und im Euroraum nur mit rund 8 Prozent mehr Gewinn, der Markt mit deutlich mehr."
+     ]
+    ],
+    "privat": "Mitte Dezember wurden im Handel in Frankfurt vor allem weltweite ETFs gekauft, darunter der MSCI World. Bei neuen Sparplänen der Consorsbank lag 2026 erstmals der FTSE All-World vorn. Die Bank erklärt das mit der Kritik am hohen US-Anteil."
+   },
+   "quellen": [
+    {
+     "name": "FactSet, Gewinne im S&P 500, 18. Dezember (Englisch, PDF)",
+     "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826A.pdf"
+    },
+    {
+     "name": "Allianz Research, Ausblick vom 16. Dezember (Englisch, PDF)",
+     "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/economic-research/publications/specials/en/2026/december/Economic-outlook-Q4-2026-Allianz.pdf"
+    },
+    {
+     "name": "Fidelity bei Investment Week (Englisch, Werbung eines Anbieters)",
+     "url": "https://www.investmentweek.co.uk/sponsored/4539890/partner-insight-earnings-test-2027"
+    },
+    {
+     "name": "Cambridge Associates, Ausblick 2027 (Englisch)",
+     "url": "https://www.cambridgeassociates.com/insight/2027-outlook-capitalize-on-diverging-markets-to-add-value/"
+    },
+    {
+     "name": "ms-aktuell, wie der MSCI World verteilt ist",
+     "url": "https://ms-aktuell.de/welt/klumpenrisiko-msci-world-20-12-2026/"
+    },
+    {
+     "name": "extraETF, beliebte Sparpläne 2026",
+     "url": "https://extraetf.com/de/news/beliebteste-etf-sparplaene-2026-ftse-all-world-ueberholt-msci-world"
+    },
+    {
+     "name": "Deutsche Börse bei onvista, ETF-Handel am 16. Dezember",
+     "url": "https://www.onvista.de/news/2026/12-16-deutsche-boerse-news-weltindizes-sorgen-fuer-kaufueberhang-etf-handel-0-10-26593068"
+    }
+   ],
+   "firmen": {
+    "ids": [
+     "a-apple",
+     "a-nvidia",
+     "a-microsoft",
+     "a-amazon",
+     "a-alphabet",
+     "a-asml",
+     "a-sap",
+     "a-siemens"
+    ],
+    "satz": "Die ersten fünf sind US-Riesen und gehören zu den größten im Index. ASML, SAP und Siemens sind Beispiele aus Europa. Sie zählen viel weniger."
+   },
+   "halt": {
+    "satz": "Je mehr eine Firma an der Börse wert ist, desto mehr zählt sie im Index. Das gilt auch für die Länder.",
+    "punkte": [
+     [
+      "USA",
+      "Fast drei Viertel vom Gewicht sind US-Firmen. Danach folgen mit großem Abstand Japan und Großbritannien."
+     ],
+     [
+      "Technik",
+      "Mehr als ein Viertel entfällt auf Technikfirmen. Danach kommen Banken und Versicherer, Industrie und Gesundheit."
+     ],
+     [
+      "Zehn große Firmen",
+      "Sie machen zusammen gut ein Viertel aus, bei rund 1.250 Firmen insgesamt."
+     ]
+    ]
+   },
+   "aehnlich": {
+    "spalten": [
+     "Index",
+     "Firmen, rund",
+     "Mit Schwellenländern"
+    ],
+    "zeilen": [
+     [
+      "a-world",
+      "MSCI World",
+      "1.250",
+      "nein"
+     ],
+     [
+      "a-acwi",
+      "MSCI ACWI",
+      "2.400",
+      "ja"
+     ],
+     [
+      "a-allworld",
+      "FTSE All-World",
+      "4.200",
+      "ja"
+     ],
+     [
+      "a-sp500",
+      "S&P 500",
+      "500",
+      "nein"
+     ]
+    ],
+    "lesen": [
+     [
+      "MSCI World und FTSE All-World",
+      "Im FTSE All-World kommen Länder wie China, Indien und Taiwan dazu. Die großen US-Firmen stecken in beiden."
+     ],
+     [
+      "MSCI World und S&P 500",
+      "Der S&P 500 enthält nur US-Firmen. Weil sie auch im MSCI World fast drei Viertel ausmachen, laufen beide oft ähnlich."
+     ]
+    ]
+   }
   }
  },
  "achten": {
@@ -15376,6 +16330,57 @@
     "Handel und Firmenübernahmen",
     "Gutes Zeichen: Es ist viel los, das bringt Gebühren.",
     "Schlechtes Zeichen: Firmen warten ab."
+   ]
+  ],
+  "a-sp500": [
+   [
+    "Gewinne der großen Firmen",
+    "Viele melden mehr, als erwartet wurde, und heben ihre Ziele an.",
+    "Mehrere Riesen enttäuschen in derselben Woche."
+   ],
+   [
+    "Zinsen der Notenbank Fed",
+    "Sie bleiben stabil oder sinken.",
+    "Die Fed erhöht öfter, als der Markt denkt."
+   ],
+   [
+    "Der Dollar",
+    "Er wird stärker. Dann ist der ETF in Euro mehr wert.",
+    "Er wird schwächer. Das kostet dich etwas, auch wenn die Kurse gleich bleiben."
+   ]
+  ],
+  "a-dax": [
+   [
+    "SAP, Siemens und Allianz",
+    "Sie bestätigen oder erhöhen ihre Ziele.",
+    "Eine von ihnen enttäuscht, dann fällt oft der ganze DAX."
+   ],
+   [
+    "Geschäft im Ausland",
+    "Aufträge aus den USA und Asien nehmen zu.",
+    "Zölle oder ein starker Euro machen deutsche Waren dort teurer."
+   ],
+   [
+    "Zinsen der EZB",
+    "Sie bleiben stabil, das macht Planung leichter.",
+    "Sie steigen schneller als gedacht."
+   ]
+  ],
+  "a-world": [
+   [
+    "Die großen US-Technikfirmen",
+    "Sie verdienen mehr, als erwartet wurde.",
+    "Mehrere enttäuschen gleichzeitig."
+   ],
+   [
+    "Der Dollar",
+    "Er wird stärker. Dann ist der ETF in Euro mehr wert.",
+    "Er wird schwächer, dann verlierst du beim Umrechnen."
+   ],
+   [
+    "Breite",
+    "Auch Banken, Industrie und Firmen aus Europa und Japan legen zu.",
+    "Nur noch wenige Riesen steigen, der Rest fällt."
    ]
   ]
  }
