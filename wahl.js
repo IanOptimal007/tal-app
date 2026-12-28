@@ -115,7 +115,7 @@ const Wahl = (() => {
   function kennungen(a) {
     const l = a.kennungen || []; if (!l.length) return '';
     const aktie = a.gruppe.startsWith('aktie'), eine = k => `<li><b>${esc(k.name)}</b><span>${[k.isin && `ISIN ${k.isin}`, k.wkn && `WKN ${k.wkn}`, k.kuerzel?.length && `Kürzel ${k.kuerzel.join(', ')}`].filter(Boolean).map(esc).join(' · ')}</span></li>`;
-    return `<div class="block box kennungen"><h2>${aktie ? 'Kennungen' : 'Dazu gehören zum Beispiel'}</h2>${aktie ? '' : `<p>Für ${l.length === 1 ? 'dieses Produkt' : 'diese Produkte'} gilt die Erklärung auf dieser Seite. Die Liste ist nicht vollständig und keine Empfehlung.</p>`}<ul>${l.map(eine).join('')}</ul></div>`;
+    return `<div class="block box kennungen"><h2>${aktie ? 'Kennungen' : 'Dazu gehören zum Beispiel'}</h2>${aktie ? '' : `<p>Für ${l.length === 1 ? 'dieses Produkt' : 'diese Produkte'} gilt die Erklärung auf dieser Seite. Die Liste ist nicht vollständig.</p>`}<ul>${l.map(eine).join('')}</ul></div>`;
   }
   return {
     laden(o) { ({ anlagen: alle, gruppen, gewaehlt, fertig } = o); this.neu(); },

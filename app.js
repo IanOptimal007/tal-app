@@ -404,8 +404,9 @@ $('detail').addEventListener('scroll', rollt, { passive: true });
 const karte = (e, extra = '') => `<a class="karte" href="#${esc(e.id)}"><div class="kopf"><h3>${esc(e.titel)}</h3>${extra}</div><p>${esc(e.zeile)}</p></a>`;
 const marke = t => `<span class="marke">${t}</span>`;
 
-const kiHinweis = '<a class="ki" href="#w-ki"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l1.700 5.300L19 11l-5.300 1.700L12 18l-1.700-5.300L5 11l5.300-1.700zM18.500 16.500l.7 1.800 1.800.7-1.800.7-.7 1.800-.7-1.800-1.800-.7 1.800-.7z"/></svg><span>Texte und Stimme sind mit KI gemacht</span></a>';
-const stand = () => `<p class="stand">Stand: ${esc(D.standText)}<br>Neues kommt von Sonntag bis Freitag spät am Abend, sobald es geprüft ist.<br>Testversion. Hier wird nur erklärt und nichts empfohlen.</p>`;
+/* Der einzige Hinweis auf KI in der ganzen App, klein und ganz unten bei „Wissen“ (so gewünscht). Nirgends sonst wiederholen, pruefen.py achtet darauf */
+const kiHinweis = '<p class="nennung ki">Texte und Stimme sind mit KI gemacht. Die App erklärt nur und empfiehlt nichts. <a href="#w-ki">Mehr dazu</a></p>';
+const stand = () => `<p class="stand">Stand: ${esc(D.standText)}</p>`;
 const ersteWahl = '<a class="karte" href="#auswahl"><h3>Anlagen auswählen</h3><p>Danach steht hier, was dazu passt.</p></a>';
 const reihe = l => l.length < 2 ? l[0] || '' : l.slice(0, -1).join(', ') + ' und ' + l.at(-1);
 
@@ -447,7 +448,7 @@ const wirkungKurz = n => wirkungen(n).map(e => {
 const namen = m => `<ul class="namen">${m.map((a, i) => `<li data-lies="${esc(a.titel)}">${i && i === m.length - 1 ? 'und ' : ''}${esc(a.titel)}${i < m.length - 2 ? ',' : ''}</li>`).join(' ')}</ul>`;
 function wirkungBox(n) {
   const l = wirkungen(n); if (!l.length) return '';
-  return `<div class="block box deutung">${l.map(e => `<section class="w-${e.lage}"><div class="wirkung">${wirkungZeichen(e.lage)}<h2>${WIRKUNG[e.lage][0]}</h2></div>${[...e.gruende].map(([w, m]) => `<div class="weshalb">${namen(m)}${p(w.satz)}</div>`).join('')}</section>`).join('')}<p class="klein">Das ist eine Einschätzung. Der Kurs kann sich trotzdem anders bewegen.</p></div>`;
+  return `<div class="block box deutung">${l.map(e => `<section class="w-${e.lage}"><div class="wirkung">${wirkungZeichen(e.lage)}<h2>${WIRKUNG[e.lage][0]}</h2></div>${[...e.gruende].map(([w, m]) => `<div class="weshalb">${namen(m)}${p(w.satz)}</div>`).join('')}</section>`).join('')}</div>`;
 }
 /* Ändert die Nachricht auf Dauer etwas, oder bewegt sie vor allem kurz den Kurs? Eine Antwort je Nachricht, für alle gleich */
 const DAUER = { ja: ['Ändert langfristig eher etwas', 'Eher ja.'], nein: ['Ändert langfristig eher nichts', 'Eher nein.'], offen: ['Langfristig noch offen', 'Das ist noch offen.'] };
@@ -511,7 +512,7 @@ function zeichneStatus() {
   $('besuch').innerHTML = Besuch.html(s);
   z.innerHTML = `<div class="stufe"><svg viewBox="0 0 24 24" aria-hidden="true">${ZEICHEN[s.fertig ? 1 : s.stufe]}</svg><h2 id="heute-titel" tabindex="-1">${titel}</h2></div>${saetze.map(p).join('')}
     ${x ? `<a class="karte dunkel ziel" href="#${esc(x.id)}"><h3>${esc(s.termin ? x.heute : x.titel)}</h3><p>${esc(s.termin ? x.zeile : x.kurz)}</p><p class="trifft">${esc(grund(x))}</p>${s.termin ? '' : wirkungKurz(x) + dauerKurz(x)}<span class="mehrlesen">${s.fertig ? 'Noch einmal lesen' : s.termin ? 'Zum Termin' : 'Zur Nachricht'}</span></a>` : ''}
-    <div class="leistung">${Extra.knopf}<a class="ki klein" href="#w-ki">Mit KI gemacht</a></div>`;
+    <div class="leistung">${Extra.knopf}</div>`;
   $('dran').innerHTML = heuteDran().filter(t => t !== x).map(t => `<a class="karte heutedran" href="#${esc(t.id)}"><h3>${esc(t.heute)}</h3><p>${esc(t.zeile)}</p><p class="trifft">${esc(grund(t))}</p></a>`).join('');
   ueberschrift(); zeichneNachrichten();
 }
@@ -535,7 +536,7 @@ function zeichneNachrichten() {
 
 function zeichne() {
   const gewaehlt = auswahl(), g = D.anlagen.filter(a => gewaehlt.includes(a.id)), k = kommende();
-  $('heute-karte').innerHTML = !gewaehlt.length ? `<h2 id="heute-titel" tabindex="-1">Welche Anlagen hast du?</h2>${Wahl.html()}${kiHinweis}<p class="schluss" id="schluss" hidden></p>`
+  $('heute-karte').innerHTML = !gewaehlt.length ? `<h2 id="heute-titel" tabindex="-1">Welche Anlagen hast du?</h2>${Wahl.html()}<p class="schluss" id="schluss" hidden></p>`
     : `<div id="besuch"></div><section id="status" aria-label="Status für heute"></section><div id="dran"></div>${wochenKarte()}
     <section id="news" aria-label="Nachrichten"></section>${darausKarten()}${Post.platz('frage')}${stand()}<p class="schluss" id="schluss">${schluss()}</p>`;
   if (gewaehlt.length) zeichneStatus(); else ueberschrift();
@@ -554,14 +555,16 @@ function zeichne() {
   $('v-anlagen').innerHTML = `${band()}<h1>Deine Anlagen.</h1><div class="liste">${!g.length ? ersteWahl : g.map(a => karte(a, a.vielLos && !alt() ? marke('Viel los') : '')).join('')}${dop.firmen.length ? karte({ id: 'doppelt', titel: 'Steckt mehrfach drin', zeile: dop.firmen.length === 1 ? `${dop.firmen[0].name} steckt in mehreren deiner Anlagen.` : dop.firmen.length === 2 ? `${reihe(dop.firmen.map(f => f.name))} stecken in mehreren deiner Anlagen.` : `${dop.firmen.slice(0, 2).map(f => f.name).join(', ')} und andere Firmen stecken in mehreren deiner Anlagen.` }).replace('karte', 'karte dunkel') : ''}</div>${g.length ? '<a class="aendern" href="#auswahl">Auswahl ändern</a>' : ''}${stand()}`;
 
   const w = D.wissen;
-  $('v-wissen').innerHTML = `${band()}<h1>Gut zu wissen.</h1><div class="liste">${karte(w.sturm).replace('karte', 'karte dunkel')}${karte(w.ki)}</div>
+  $('v-wissen').innerHTML = `${band()}<h1>Gut zu wissen.</h1><div class="liste">${karte(w.sturm).replace('karte', 'karte dunkel')}</div>
     <div class="begriffe"><h2>Begriffe</h2>${w.begriffe.map((b, i) => `<div class="begriff"><button type="button" id="b${i}" aria-expanded="false" aria-controls="f${i}">${esc(b.frage)}</button><div class="falte" id="f${i}"><p>${esc(b.antwort)}</p></div></div>`).join('')}</div>
     <div class="begriffe" id="fakten"></div>
     ${Extra.tagebuch(D.tagebuch)}
     ${Post.platz('schalter')}
     <div class="begriffe"><div class="mitbild"><img src="icon-192.png" alt="" width="64" height="64"><h2>${esc(w.handy.titel)}</h2></div>${w.handy.anleitungen.map((a, i) => `<div class="begriff"><button type="button" id="h${i}" aria-expanded="false" aria-controls="g${i}">${esc(a.frage)}</button><div class="falte" id="g${i}"><ol>${a.schritte.map(s => `<li>${esc(s)}</li>`).join('')}</ol></div></div>`).join('')}</div>
     ${stand()}
-    <p class="nennung">Fuchs: PixelMannen (CC0), Animation: tomkranis (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>), glTF: AsoboStudio und scurest, bearbeitet.</p>`;
+    <p class="nennung">Neues kommt von Sonntag bis Freitag spät am Abend, sobald es geprüft ist.</p>
+    <p class="nennung">Fuchs: PixelMannen (CC0), Animation: tomkranis (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>), glTF: AsoboStudio und scurest, bearbeitet.</p>
+    ${kiHinweis}`;
   if ($('tb-mehr')) $('tb-mehr').onclick = () => { Extra.alleTage(); zeichne(); };
   zeichneFakten(); leuchten();
 }
@@ -591,9 +594,8 @@ function wocheSeite(w) {
   const frueher = wochen().filter(x => x.datum < w.datum).slice(0, 7);
   return box('Was ist passiert?', `<ul class="rueck ereignisse">${w.ereignisse.map(ereignis).join('')}</ul>`)
     + `<div class="block box meins"><h2>So hängt es zusammen</h2>${w.zusammen.map(z => `<div><h3>${esc(z.titel)}</h3>${p(z.text)}</div>`).join('')}</div>`
-    + `<div class="block"><h2>Darüber kannst du dich informieren</h2>${p(w.blick.length ? 'Diese Themen fallen durch die Ereignisse der Woche auf. Das ist ein Hinweis zum Nachlesen und kein Rat zum Kaufen oder Verkaufen.' : w.ruhig)}</div>`
+    + `<div class="block"><h2>Darüber kannst du dich informieren</h2>${p(w.blick.length ? 'Diese Themen fallen durch die Ereignisse der Woche auf.' : w.ruhig)}</div>`
     + w.blick.map(blick).join('')
-    + `<div class="block">${p('Wie die Ereignisse zusammenspielen, ist eine Einschätzung. Es kann auch anders kommen.')}</div>`
     + (frueher.length ? `<div class="block box ansteht"><h2>Frühere Wochen</h2><div class="verweise">${frueher.map(x => `<a href="#${esc(x.id)}"><small>${zeitraum(x)}</small><b>${esc(x.titel)}</b></a>`).join('')}</div></div>` : '')
     + quellen(w.quellen);
 }
@@ -731,7 +733,7 @@ let anim = null;
 function oeffne(id, inhalt) {
   const d = $('detail'), war = offen; offen = id;
   anim?.cancel(); anim = null; rollt();
-  d.innerHTML = `${band()}<button type="button" class="zurueck" id="zurueck">${breit() ? 'Schließen' : 'Zurück'}</button><h1 id="d-titel" tabindex="-1">${esc(inhalt[1])}</h1>${inhalt[3] || ''}${id === 'auswahl' ? '' : `<div class="leistung">${Extra.knopf}${id === D.wissen.ki.id ? '' : '<a class="ki klein" href="#w-ki">Mit KI gemacht</a>'}</div>`}${inhalt[4] || ''}${inhalt[2]}`;
+  d.innerHTML = `${band()}<button type="button" class="zurueck" id="zurueck">${breit() ? 'Schließen' : 'Zurück'}</button><h1 id="d-titel" tabindex="-1">${esc(inhalt[1])}</h1>${inhalt[3] || ''}${id === 'auswahl' ? '' : `<div class="leistung">${Extra.knopf}</div>`}${inhalt[4] || ''}${inhalt[2]}`;
   Extra.stopp();
   document.querySelectorAll('.karte.offen').forEach(k => k.classList.remove('offen')); document.querySelector(`#v-${tab} a.karte[href="#${CSS.escape(id)}"]`)?.classList.add('offen');
   d.style.top = breit() ? '' : scrollY + 'px'; d.hidden = false; d.scrollTop = 0; if (Voll.an) scrollTo(0, 0); if (!breit()) hintergrund(true);

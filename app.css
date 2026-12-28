@@ -137,7 +137,8 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 .mit p{font-weight:500}
 .tafel .quellen{margin-top:18px}
 .tafel h2+.leise{margin-top:4px}
-.nennung{margin-top:28px;font-size:.8125rem;line-height:1.45;color:var(--grau)}.nennung a{color:inherit;white-space:nowrap}
+.nennung{margin-top:28px;font-size:.8125rem;line-height:1.45;color:var(--grau)}.nennung a{color:inherit;white-space:nowrap}.nennung.ki{margin-top:12px}.nennung.ki a{display:inline-block;padding:12px 8px;margin:-12px -8px}
+.stand+.nennung{margin-top:4px}
 .fertig{display:block;width:100%;min-height:52px;margin-top:12px;border-radius:99px;background:var(--petrol);color:#fff;font-weight:600;text-align:center}
 .falte>div{overflow:hidden;color:var(--grau)}.falte>div p+p{margin-top:8px}.falte b{color:var(--ink);font-weight:600}
 .falte .quellen{margin:10px 0 14px}
@@ -336,7 +337,6 @@ html:not(.breit) #detail>.zurueck{top:12px}
 #n-mehr{width:100%}.aendern:active{background:var(--flaeche)}
 .breit .aendern:hover,.breit .wahl .liste button:hover{background:#ecedf0}.breit .wahl [aria-checked=true]:hover{background:#e0eaee}
 #heute-titel{outline:none}
-#test{display:block;pointer-events:none;margin-bottom:6px;font-size:.8125rem;font-weight:500;line-height:1.4;opacity:.85}
 .breit .vorlesen:not(.an):hover{background:#e9ebee}
 /* ---------- Suche und Gruppen in der Auswahl ---------- */
 .suche{display:flex;align-items:center;gap:10px;margin-top:20px;padding:0 18px;border-radius:99px;background:var(--flaeche);transition:box-shadow .25s,background .25s}
@@ -387,10 +387,6 @@ html:not(.breit) #detail>.zurueck{top:12px}
 #status>p{margin-top:4px;color:var(--grau);text-wrap:pretty}.stufe+p{margin-top:10px!important}
 .ziel{margin-top:18px}.mehrlesen{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:600}
 .mehrlesen::after{content:"";width:8px;height:8px;border:solid;border-width:2px 2px 0 0;transform:rotate(45deg)}
-.ki{display:inline-flex;align-items:center;gap:7px;min-height:44px;margin-top:6px;color:var(--petrol);font-size:.9375rem;font-weight:600;text-decoration:none}
-.ki svg{flex:none;width:21px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round}
-.ki span{text-decoration:underline;text-decoration-color:rgba(23,50,61,.28);text-underline-offset:4px}
-.ki.klein{margin:14px 0 0;text-decoration:underline;text-decoration-color:rgba(23,50,61,.28);text-underline-offset:4px}
 .leistung{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px}
 .heutedran{margin-top:14px}
 #news{margin-top:30px}#news>p{margin-top:4px;color:var(--grau)}#news .liste{margin-top:14px}
@@ -407,7 +403,6 @@ html:not(.breit) #detail>.zurueck{top:12px}
 .wirkung.dauer{--ton:var(--grau);font-weight:500}.wirkung.dauer i,.dunkel .wirkung.dauer i{background:none;color:inherit}.wirkung.dauer svg{width:22px;height:22px;stroke-width:2}
 .antwort{font-weight:700}
 .weshalb{margin-top:10px}.weshalb+.weshalb{margin-top:16px}.box .namen{font-weight:700;color:var(--ink)}.box .namen li{display:inline;margin:0;padding:0;border:0}
-.deutung>.klein{margin-top:18px;font-size:.9375rem;color:var(--grau)}
 /* ---------- Nachricht und Anlage ---------- */
 .einsatz p{font-size:1.25rem;line-height:1.42;letter-spacing:-.01em;font-weight:500}
 .meins{background:#e9f0f3!important}.meins h2{margin-bottom:0!important}
@@ -419,7 +414,7 @@ html:not(.breit) #detail>.zurueck{top:12px}
 .verweise small{display:block;font-size:.9375rem;color:var(--grau)}.verweise b{font-weight:600;color:var(--petrol)}
 .box .chips{margin-top:8px}.paar+.paar{margin-top:10px}
 .mehrfach small{display:block;font-size:1rem;color:var(--grau)}.mehrfach .chips span{padding:5px 13px;font-size:.9375rem;color:var(--ink)}
-.breit .verweise a:hover b,.breit .ki:hover{text-decoration:underline;text-underline-offset:4px}
+.breit .verweise a:hover b{text-decoration:underline;text-underline-offset:4px}
 .breit .stufe{display:flex;align-items:center;gap:12px}
 .stufe svg{flex:none;width:34px;padding:3px;border-radius:50%;background:var(--petrol);fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 .sheet .stufe h2{font-size:1.75rem;line-height:1.15;letter-spacing:-.025em}

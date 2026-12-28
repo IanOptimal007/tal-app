@@ -273,15 +273,20 @@ if tf and d:  # Zahlen, Zusammenhaenge, Konkurrenz und Meinungen je Firma
         if t.get('firma') and t['firma'] not in tf['anlagen']: fehler(f'termine/{t["id"]}: firma steht nicht in tiefe.json')
 # Alles, was jemand liest: nichts Persoenliches, keine Empfehlung
 RAT = r'\b(kaufe?n? jetzt|nicht verkaufen|solltest|sollten Sie|musst du|du musst|empfehl\w*|lohnt sich|am besten|gute Nachricht|Kursziel\w*|dabei ?bleiben|durchhalten|passt zu dir|dein Plan|deinem Plan|geduld\w*|bessere (Wahl|Entscheidung)|guter Weg|günstig bewertet|unterbewertet|überbewertet|Einstiegschance\w*|Kaufgelegenheit\w*|jetzt halten|Analyst\w*|Kurspotenzial\w*)\b'
+# Der Hinweis auf KI und „empfiehlt nichts“ steht nur einmal, unten bei „Wissen“ (Ian, 28.12.2026). In den Texten nicht wiederholen
+HINWEIS = r'(\b(Texte?|Stimme|App)\b[^.]{0,40}\bmit KI (gemacht|erstellt|geschrieben)|Testversion|\bist (nur )?(eine|unsere) Einschätzung\b|kein(e|en)? (Rat zum|Anlageberatung|Kaufempfehlung|Handlungsempfehlung)|empfiehlt nichts|nichts empfohlen)'
 PRIVAT = r'\b(Mama|Mutter|Muttertag|Ian|Mein Tal|Mein Depot|zweiter Kauf|Dein Weg)\b'
 for n in ('inhalt.json', 'anlagen.json', 'fakten.json', 'tage.json', 'firmen.json', 'rueckblick.json', 'tiefe.json', 'werkzeug/fest.json', 'manifest.json'):
     for p, t in texte(lade(os.path.join(W, n)) or {}):
         if p.endswith(('.url', 'hinweis')): continue
         if re.search(PRIVAT, t, re.I): fehler(f'{n} {p}: persoenlich? "{t[:80]}"')
         if re.search(RAT, t, re.I): fehler(f'{n} {p}: klingt nach Rat: "{t[:80]}"')
+        if 'wissen.ki' not in p and re.search(HINWEIS, t, re.I): fehler(f'{n} {p}: Hinweis steht schon einmal bei Wissen, hier weglassen: "{t[:80]}"')
 for n in ('app.js', 'wahl.js', 'extra.js', 'tiefe.js', 'post.js', 'besuch.js', 'sw.js', 'index.html'):
     if 'depot-' in open(os.path.join(W, n), encoding='utf-8').read(): fehler(f'{n}: Speicher-Vorsatz "depot-" gehoert einer anderen Seite')
     if 'localStorage.clear' in open(os.path.join(W, n), encoding='utf-8').read(): fehler(f'{n}: nie den ganzen Speicher loeschen')
+code = ''.join(open(os.path.join(W, n), encoding='utf-8').read() for n in ('app.js', 'wahl.js', 'extra.js', 'tiefe.js', 'post.js', 'besuch.js', 'index.html'))
+if len(re.findall(HINWEIS, code, re.I)) != 2 or code.count('${kiHinweis}') != 1: fehler('Code: Der Hinweis auf KI gehört genau einmal in die App, unten bei Wissen (kiHinweis in app.js)')
 for t in F: print('FEHLER  ', t)
 for t in H: print('Hinweis ', t)
 print(f'{len(F)} Fehler, {len(H)} Hinweise'); sys.exit(1 if F else 0)

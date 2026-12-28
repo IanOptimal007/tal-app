@@ -12,7 +12,7 @@ Eine Info-App für Menschen, die gerade anfangen, Geld anzulegen. Man wählt aus
 - Nie Wörter wie „günstig bewertet“ oder „Einstiegschance“, keine Kaufurteile von Analysten, keine Ranglisten. Erlaubt ist nur die Einstufung einer Nachricht je Anlage („Eher gut für“, siehe `wirkung`).
 - Erlaubt sind belegte Angaben mit Quelle und Datum zu Firmenzahlen, Prognosen der Firma, Erwartungen des Marktes und zur Stimmung, damit man es selbst einschätzen kann. Zuversicht und Zweifel stehen immer nebeneinander.
 - Keine Kurs- und Indextabellen, keine genauen Anteile der Firmen in ETFs. Die Rechte daran sind nicht geklärt.
-- Es bleibt gut sichtbar, dass Texte und Stimme mit KI entstehen.
+- Dass Texte und Stimme mit KI entstehen und die App nichts empfiehlt, steht genau einmal: klein ganz unten bei „Wissen“, mit der Seite „So entstehen die Texte“ dahinter. Nirgends sonst wiederholen, auch nicht in Nachrichten, Terminen, Lagen oder im Wochenüberblick, also kein „Das ist nur eine Einschätzung“ oder „kein Rat zum Kaufen“. Dafür bleiben die Texte selbst vorsichtig („könnte“, „spricht eher für“). `pruefen.py` achtet darauf.
 - Nichts Persönliches. Der Ordner und die Seite sind öffentlich.
 - Alles Gemerkte liegt nur im Browser (Ausnahme: „Mitteilungen“), mit dem Vorsatz `talapp-`. Unter derselben Adresse laufen andere Seiten, deshalb nie den ganzen Speicher löschen.
 - Mitteilungen sind freiwillig und kommen höchstens einmal am Tag. Nur wer sie einschaltet, dessen Auswahl wird verschlüsselt gespeichert, siehe „Mitteilungen“.
