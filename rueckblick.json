@@ -102,7 +102,7 @@
   {
    "id": "n-chips",
    "datum": "2026-12-24",
-   "satz": "Trump will ein Gesetz unterschreiben, das starke KI-Chips von China fernhält.",
+   "satz": "Trump unterschreibt das Gesetz nicht, das starke KI-Chips von China fernhält, lässt es aber gelten.",
    "fuer": [
     "a-acwi",
     "a-allworld",
@@ -120,8 +120,8 @@
     "a-world"
    ],
    "quelle": {
-    "name": "ABC News (Englisch)",
-    "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+    "name": "ABC News, 27. Dezember (Englisch)",
+    "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
    },
    "themen": [
     "chips"

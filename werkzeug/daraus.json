@@ -216,7 +216,7 @@
     "chips"
    ],
    "titel": "Neues Chip-Gesetz in den USA",
-   "kurz": "Trump will ein Gesetz unterschreiben, das starke KI-Chips von China fernhält.",
+   "kurz": "Trump unterschreibt das Gesetz nicht, das starke KI-Chips von China fernhält, lässt es aber gelten.",
    "bedeutet": "Firmen, die solche Chips oder Maschinen dafür bauen, könnten weniger nach China verkaufen. China hat Gegenmaßnahmen angekündigt.",
    "wirkung": [
     {
@@ -296,12 +296,16 @@
    ],
    "langfristig": {
     "lage": "ja",
-    "satz": "Ein Gesetz wirkt über Jahre, nicht nur ein paar Tage. Für Chipfirmen könnte China als Kunde kleiner werden. In Kraft ist es aber noch nicht."
+    "satz": "Ein Gesetz wirkt über Jahre, nicht nur ein paar Tage. Für Chipfirmen könnte China als Kunde kleiner werden. In Kraft ist es noch nicht, aber Trump hält es nicht auf."
    },
    "quellen": [
     {
-     "name": "ABC News (Englisch)",
-     "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+     "name": "ABC News, 27. Dezember (Englisch)",
+     "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+    },
+    {
+     "name": "ARIVA mit dpa-AFX, 27. Dezember",
+     "url": "https://www.ariva.de/news/trump-will-gesetz-zu-chip-exporten-doch-nicht-unterzeichnen-12252294"
     },
     {
      "name": "Arab News mit Reuters (Englisch)",

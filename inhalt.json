@@ -321,8 +321,8 @@
     "chips"
    ],
    "titel": "Neues Chip-Gesetz in den USA",
-   "kurz": "Trump will ein Gesetz unterschreiben, das starke KI-Chips von China fernhält.",
-   "passiert": "Das Parlament der USA hat strengere Regeln für den Verkauf von KI-Chips nach China beschlossen, ohne Gegenstimme. Präsident Trump sagte am 24. Dezember, dass er das Gesetz unterschreiben will. Bis zum Mittag des 27. Dezember war keine Unterschrift bekannt, in Kraft ist es also noch nicht.",
+   "kurz": "Trump unterschreibt das Gesetz nicht, das starke KI-Chips von China fernhält, lässt es aber gelten.",
+   "passiert": "Das Parlament der USA hat strengere Regeln für den Verkauf von KI-Chips nach China beschlossen, ohne Gegenstimme. Am 24. Dezember wollte Präsident Trump das Gesetz noch unterschreiben. Am 27. Dezember sagte er: Er unterschreibt nicht, hält es aber auch nicht auf. Damit gilt es ohne seine Unterschrift, sobald die Frist abläuft, wohl am 1. Januar.",
    "bedeutet": "Firmen, die solche Chips oder Maschinen dafür bauen, könnten weniger nach China verkaufen. China hat Gegenmaßnahmen angekündigt.",
    "wirkung": [
     {
@@ -402,7 +402,7 @@
    ],
    "langfristig": {
     "lage": "ja",
-    "satz": "Ein Gesetz wirkt über Jahre, nicht nur ein paar Tage. Für Chipfirmen könnte China als Kunde kleiner werden. In Kraft ist es aber noch nicht."
+    "satz": "Ein Gesetz wirkt über Jahre, nicht nur ein paar Tage. Für Chipfirmen könnte China als Kunde kleiner werden. In Kraft ist es noch nicht, aber Trump hält es nicht auf."
    },
    "fuer": {
     "a-nvidia": "Nvidia ist direkt betroffen. Die stärksten Chips der Firma dürften dann nicht mehr an Firmen in China gehen. Für ältere Modelle bleibt eine Erlaubnis möglich.",
@@ -422,8 +422,12 @@
    },
    "quellen": [
     {
-     "name": "ABC News (Englisch)",
-     "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+     "name": "ABC News, 27. Dezember (Englisch)",
+     "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+    },
+    {
+     "name": "ARIVA mit dpa-AFX, 27. Dezember",
+     "url": "https://www.ariva.de/news/trump-will-gesetz-zu-chip-exporten-doch-nicht-unterzeichnen-12252294"
     },
     {
      "name": "Arab News mit Reuters (Englisch)",
@@ -1799,15 +1803,19 @@
    "datum": "2027-01-01",
    "unbestaetigt": true,
    "titel": "Frist für das Chip-Gesetz",
-   "zeile": "Trump kann auch früher unterschreiben.",
+   "zeile": "Danach gilt es auch ohne Trumps Unterschrift.",
    "heute": "Heute endet wohl die Frist für das Chip-Gesetz.",
-   "worum": "Das Parlament der USA will starke KI-Chips von China fernhalten. Trump sagte am 24. Dezember, dass er das Gesetz unterschreiben will. Mehrere Medien nennen den 1. Januar als letzten Tag dafür, eines den 2. Januar. Am 1. Januar haben die Börsen geschlossen.",
+   "worum": "Das Parlament der USA will starke KI-Chips von China fernhalten. Trump sagte am 27. Dezember, dass er das Gesetz nicht unterschreibt, es aber auch nicht aufhält. Läuft die Frist ab, gilt es ohne ihn. Mehrere Medien nennen den 1. Januar als letzten Tag, eines den 2. Januar. Am 1. Januar haben die Börsen geschlossen.",
    "gut": "Die Regeln sind klar, und China antwortet nicht mit neuen Beschränkungen. Dann bleibt es an der Börse eher ruhig.",
    "wenigerGut": "China antwortet mit Gegenmaßnahmen, zum Beispiel bei wichtigen Rohstoffen. Dann können Chip-Aktien wie Nvidia stark schwanken.",
    "quellen": [
     {
-     "name": "Yahoo mit Reuters (Englisch)",
-     "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
+     "name": "ABC News, 27. Dezember (Englisch)",
+     "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+    },
+    {
+     "name": "Dr. Web, Frist bis zum 1. Januar",
+     "url": "https://www.drweb.de/trump-chip-gesetz-ohne-unterschrift/"
     },
     {
      "name": "Stock Analysis (Englisch)",
@@ -4000,12 +4008,12 @@
  ],
  "geaendert": [
   {
-   "datum": "2026-12-24",
+   "datum": "2026-12-27",
    "ziel": "t-chips",
    "titel": "Chip-Gesetz in den USA",
-   "vorher": "Trump ließ es offen",
-   "jetzt": "Trump will unterschreiben",
-   "warum": "Trump hat sich am 24. Dezember in einem Gespräch mit dem Sender NBC festgelegt. In Kraft war das Gesetz da noch nicht."
+   "vorher": "Trump will unterschreiben",
+   "jetzt": "Gilt bald ohne seine Unterschrift",
+   "warum": "Trump hat es sich am 27. Dezember anders überlegt. Er unterschreibt das Gesetz nicht, hält es aber auch nicht auf."
   },
   {
    "datum": "2026-12-23",
@@ -4481,7 +4489,7 @@
   },
   "a-halbleiter": {
    "zeile": "US-Gesetz zum Chiphandel mit China drückte Chipaktien.",
-   "zuletzt": "Am 22. Dezember beschloss der US-Kongress Regeln, die starke KI-Chips von China fernhalten sollen. Am 24. Dezember kündigte Präsident Trump an, zu unterschreiben. Mehrere Chipaktien gaben nach.",
+   "zuletzt": "Am 22. Dezember beschloss der US-Kongress Regeln, die starke KI-Chips von China fernhalten sollen. Mehrere Chipaktien gaben nach. Präsident Trump lässt das Gesetz ohne seine Unterschrift gelten.",
    "vielLos": true,
    "quellen": [
     {
@@ -4491,6 +4499,10 @@
     {
      "name": "Investing.com, 24. Dezember",
      "url": "https://de.investing.com/news/stock-market-news/sp-500-und-halbleiteraktien-unter-druck-trump-kundigt-unterzeichnung-von-gesetz-zu-chipexportkontrollen-an-3822867"
+    },
+    {
+     "name": "ARIVA mit dpa-AFX, 27. Dezember",
+     "url": "https://www.ariva.de/news/trump-will-gesetz-zu-chip-exporten-doch-nicht-unterzeichnen-12252294"
     }
    ]
   },
@@ -5573,7 +5585,7 @@
   },
   "a-nvidia": {
    "zeile": "Drei bewegte Tage vor Weihnachten.",
-   "zuletzt": "Trump will das Chip-Gesetz unterschreiben. Behörden untersuchen, ob Nvidia die Exportregeln eingehalten hat. Die Firma hat ein Notfallteam benannt für den Fall, dass Chef Jensen Huang ausfällt.",
+   "zuletzt": "Trump unterschreibt das Chip-Gesetz nicht, lässt es aber gelten. Behörden untersuchen, ob Nvidia die Exportregeln eingehalten hat. Die Firma hat ein Notfallteam benannt für den Fall, dass Chef Jensen Huang ausfällt.",
    "vielLos": true,
    "quellen": [
     {
@@ -5585,8 +5597,8 @@
      "url": "https://www.onvista.de/news/2026/12-23-s-p-senkt-bonitaetsnote-fuer-nvidia-sorgen-ueber-unternehmensfuehrung-0-20-26596247"
     },
     {
-     "name": "ABC News (Englisch)",
-     "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+     "name": "ABC News, 27. Dezember (Englisch)",
+     "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
     },
     {
      "name": "infranken.de",
@@ -5926,7 +5938,7 @@
     {
      "datum": "2026-12-21",
      "titel": "Strenges Chip-Gesetz beschlossen",
-     "satz": "Das Parlament der USA will starke KI-Chips und Maschinen für Chips von China fernhalten. Trump sagte am 24. Dezember, dass er unterschreiben will.",
+     "satz": "Das Parlament der USA will starke KI-Chips und Maschinen für Chips von China fernhalten. Trump unterschreibt das Gesetz nicht, hält es aber auch nicht auf.",
      "quelle": {
       "name": "Arab News mit Reuters (Englisch)",
       "url": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718"
@@ -6029,7 +6041,7 @@
      "titel": "Seltene Erden",
      "warum": "Diese Metalle stecken zum Beispiel in Motoren von Elektroautos und in Bauteilen für Chips. Von allem, was Deutschland davon außerhalb der EU einkauft, kamen von Januar bis August 2026 rund 97 Prozent direkt aus China. Liefert China weniger, könnten das Autofirmen und Hersteller von Elektronik spüren.",
      "dagegen": "Bisher ist es eine Drohung. Der Handelsfrieden gilt weiter. In die EU lieferte China bis September 2026 sogar 23 Prozent mehr als im Jahr davor.",
-     "achten": "Unterschreibt Trump das Chip-Gesetz, und wie antwortet China darauf? Einen Teil seiner Regeln für die Ausfuhr hat China nur bis zum 10. Juli 2027 ausgesetzt. Danach könnte es strenger werden.",
+     "achten": "Das Chip-Gesetz gilt wohl ab Anfang Januar. Wie antwortet China darauf? Einen Teil seiner Regeln für die Ausfuhr hat China nur bis zum 10. Juli 2027 ausgesetzt. Danach könnte es strenger werden.",
      "anlagen": [],
      "artikel": [
       {
@@ -6044,6 +6056,10 @@
     }
    ],
    "quellen": [
+    {
+     "name": "ABC News, 27. Dezember (Englisch)",
+     "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+    },
     {
      "name": "Arab News mit Reuters (Englisch)",
      "url": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718"
