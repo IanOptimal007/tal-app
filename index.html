@@ -13,7 +13,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="preload" href="schrift/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="schrift/inter.css">
-<link rel="stylesheet" href="app.css?v=2612290">
+<link rel="stylesheet" href="app.css?v=2612291">
 <script>
 /* Startbildschirm: sofort dunkel, damit vorher nichts aufblitzt. Den Rest macht Intro in app.js.
    Dieselbe Farbe wie --nacht in app.css, damit der Streifen hinter der Uhr nicht absticht */
@@ -47,7 +47,19 @@ if (['', '#', '#heute', '#willkommen'].includes(location.hash) && !matchMedia('(
           </div>
         </div></div>
         <div class="sky" id="sky">
-          <a id="lampe" href="#fakt" aria-label="Fakt des Tages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17.5h6M10 20.5h4M8.6 14.6a6 6 0 1 1 6.8 0c-.6.5-.9 1.1-.9 1.9v1h-5v-1c0-.8-.3-1.4-.9-1.9Z"/></svg></a>
+          <a id="glocke" href="#neu" aria-label="Mitteilungen"><svg viewBox="0 0 32 32" aria-hidden="true">
+            <defs>
+              <linearGradient id="gl-metall" x1="0" x2="1"><stop offset="0" class="g1"/><stop offset=".3" class="g2"/><stop offset=".62" class="g3"/><stop offset="1" class="g4"/></linearGradient>
+              <linearGradient id="gl-rand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="g2"/><stop offset="1" class="g4"/></linearGradient>
+              <radialGradient id="gl-kugel" cx=".38" cy=".6" r=".6"><stop offset="0" class="g2"/><stop offset="1" class="g4"/></radialGradient>
+            </defs>
+            <circle cx="16" cy="25.600" r="2.900" fill="url(#gl-kugel)"/>
+            <circle cx="16" cy="5.200" r="1.700" fill="none" stroke="url(#gl-rand)" stroke-width="1.500"/>
+            <path d="M16 6.400c-4.700 0-7.400 3.500-7.600 8-.2 4.200-1 6.200-2.900 8.100h21c-1.900-1.900-2.700-3.900-2.900-8.100-.2-4.500-2.900-8-7.600-8z" fill="url(#gl-metall)"/>
+            <path d="M12.600 9.700c-1.500 1.500-1.900 3.500-2 5.700-.1 1.700-.3 3-.7 4.200" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="1.100" stroke-linecap="round"/>
+            <path d="M8 19.200h16" stroke="#17323d" stroke-opacity=".22" stroke-width=".8"/>
+            <rect x="4.300" y="21.700" width="23.400" height="2.700" rx="1.350" fill="url(#gl-rand)"/>
+          </svg></a>
           <p id="gruss"></p>
           <h1 id="lage"></h1>
           <div id="gleich"></div>
@@ -74,17 +86,17 @@ if (['', '#', '#heute', '#willkommen'].includes(location.hash) && !matchMedia('(
   </nav>
   <div id="blatt" role="dialog" aria-modal="true" aria-labelledby="bl-titel" hidden></div>
 </div>
-<script src="winter.js?v=2612290"></script>
-<script src="leben.js?v=2612290"></script>
-<script src="arbeiter.js?v=2612290"></script>
-<script src="schneehaus.js?v=2612290"></script>
-<script src="feuerwerk.js?v=2612290"></script>
-<script src="himmel.js?v=2612290"></script>
-<script src="extra.js?v=2612290"></script>
-<script src="tiefe.js?v=2612290"></script>
-<script src="wahl.js?v=2612290"></script>
-<script src="post.js?v=2612290"></script>
-<script src="besuch.js?v=2612290"></script>
-<script src="app.js?v=2612290"></script>
+<script src="winter.js?v=2612291"></script>
+<script src="leben.js?v=2612291"></script>
+<script src="arbeiter.js?v=2612291"></script>
+<script src="schneehaus.js?v=2612291"></script>
+<script src="feuerwerk.js?v=2612291"></script>
+<script src="himmel.js?v=2612291"></script>
+<script src="extra.js?v=2612291"></script>
+<script src="tiefe.js?v=2612291"></script>
+<script src="wahl.js?v=2612291"></script>
+<script src="post.js?v=2612291"></script>
+<script src="besuch.js?v=2612291"></script>
+<script src="app.js?v=2612291"></script>
 </body>
 </html>

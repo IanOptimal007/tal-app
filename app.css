@@ -111,22 +111,23 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 #leben,#arbeiter{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 #arbeiter{top:53%;height:43%}
 #haus>button{position:absolute;display:block;pointer-events:auto;border-radius:12px;touch-action:manipulation}
-@keyframes atmen{50%{opacity:.45}}
 #blase{position:absolute;right:5%;max-width:min(74%,280px);padding:11px 16px;border-radius:20px;background:#fff;color:var(--ink);font-size:1rem;font-weight:500;line-height:1.35;box-shadow:0 6px 22px rgba(20,35,45,.22);opacity:0;visibility:hidden;transform:translateY(8px) scale(.96);transform-origin:80% 100%;transition:opacity .3s,transform .4s var(--weich),visibility .3s}
 #blase::after{content:"";position:absolute;right:42px;bottom:-6px;width:14px;height:14px;border-radius:3px;background:#fff;transform:rotate(45deg)}
 #blase.an{opacity:1;visibility:visible;transform:none}
 
-/* Fakt des Tages */
-#lampe{position:relative;z-index:1;float:right;display:grid;place-items:center;width:48px;height:48px;margin:-6px -8px 4px 12px;border-radius:50%;background:rgba(255,255,255,.2);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.28);color:#fff}
-#lampe svg{width:25px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-#lampe::before{content:"";position:absolute;inset:0;border-radius:50%;background:rgba(255,226,160,.3);box-shadow:0 0 20px 5px rgba(255,220,150,.6);opacity:0;transition:opacity .8s}
-#lampe.an{color:#fff3d6}
-#lampe.an::before{opacity:1;animation:atmen 4s ease-in-out infinite}
-#lampe svg{position:relative}
-#lampe.neu{color:#5b430c;background:rgba(255,226,150,.94);box-shadow:inset 0 0 0 1px rgba(255,250,225,.9)}
-#lampe.neu svg{fill:rgba(255,250,220,.9)}
-#lampe.neu::before{opacity:1;background:rgba(255,232,165,.5);box-shadow:0 0 30px 11px rgba(255,212,115,.9);animation:rufen 2.4s ease-in-out infinite}
-@keyframes rufen{0%,100%{opacity:.5;transform:scale(.96)}50%{opacity:1;transform:scale(1.12)}}
+/* Glocke: Mitteilungen */
+#glocke{position:relative;z-index:1;float:right;display:grid;place-items:center;width:48px;height:48px;margin:-6px -8px 4px 12px;border-radius:50%;background:rgba(255,255,255,.2);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.28);color:#fff}
+/* Metall der Glocke von Licht zu Schatten: silbrig, bei Neuem golden */
+#glocke svg{position:relative;width:29px;height:29px;filter:drop-shadow(0 2px 2px rgba(8,20,48,.4))}
+#glocke .g1{stop-color:#dfe7ee}#glocke .g2{stop-color:#fff}#glocke .g3{stop-color:#e3eaf0}#glocke .g4{stop-color:#97a8b8}
+#glocke.neu .g1{stop-color:#eebd58}#glocke.neu .g2{stop-color:#fff0c4}#glocke.neu .g3{stop-color:#f0c163}#glocke.neu .g4{stop-color:#b0741c}
+#glocke stop{transition:stop-color .8s}
+#glocke::before{content:"";position:absolute;inset:0;border-radius:50%;background:rgba(255,226,160,.3);box-shadow:0 0 20px 5px rgba(255,220,150,.6);opacity:0;transition:opacity .8s}
+/* Etwas Neues: ein dezenter goldener Schein rund um die Glocke, der langsam atmet. Bei reduzierter Bewegung steht er still */
+#glocke.neu{color:#ffe3a3;box-shadow:inset 0 0 0 1px rgba(255,217,138,.75)}
+#glocke.neu::before{background:none;box-shadow:0 0 10px 1px rgba(255,205,110,.55),0 0 30px 9px rgba(246,184,76,.38);opacity:1;animation:schein 4.8s ease-in-out infinite}
+@keyframes schein{0%,100%{opacity:.5}50%{opacity:1}}
+.faktheute{margin-top:36px}.faktheute h2{margin-bottom:12px;font-size:1.4rem;letter-spacing:-.015em}
 .tafel .liste{margin-top:16px}.tafel .mehrdazu{margin-top:14px}
 #blatt{position:fixed;z-index:20;inset:0;display:grid;padding:24px 18px;overflow-y:auto;overscroll-behavior:contain;background:rgba(12,24,34,.5);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 .tafel{width:100%;max-width:440px;margin:auto;padding:28px 26px 22px;border-radius:32px;background:#fff;box-shadow:0 20px 60px rgba(10,20,30,.3)}
@@ -254,7 +255,8 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 .breit .sky{z-index:1;inset:0 auto auto 0;padding:calc(var(--rand) + 12px) 0 0 calc(var(--rand) + 16px)}
 .breit .sky p{font-size:1.25rem}
 .breit .sky h1{max-width:9.5em;margin-top:6px;font-size:clamp(2.6rem,4.1vw,4rem);line-height:1.04;text-shadow:0 2px 30px rgba(8,20,48,.25)}
-.breit #lampe{position:absolute;left:calc(var(--rand) + 16px);top:calc(100vh - var(--rand) - 56px);float:none;margin:0;width:56px;height:56px}
+.breit #glocke svg{width:33px;height:33px}
+.breit #glocke{position:absolute;left:calc(var(--rand) + 16px);top:calc(100vh - var(--rand) - 56px);float:none;margin:0;width:56px;height:56px}
 .breit #gleich{display:block;position:absolute;left:calc(var(--rand) + 86px);top:calc(100vh - var(--rand) - 56px)}
 .breit #gleich a{display:grid;width:max-content;grid-template-columns:max-content max-content;gap:0 10px;align-content:center;height:56px;padding:0 24px;border-radius:99px;background:rgba(255,255,255,.82);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);box-shadow:0 8px 30px rgba(20,35,45,.16);color:var(--ink);line-height:1.25;text-decoration:none;transition:background .3s}
 .breit #gleich a:hover{background:#fff}

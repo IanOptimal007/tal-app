@@ -30,7 +30,7 @@ Die App ist eine eigenständige Kopie der Seite in mein-depot. Die wird von hier
 | `inhalt.json` | Was sich täglich ändert: `lage` je Anlage, Nachrichten, Termine, Wochenüberblick, dazu Wissen und Tagebuch |
 | `firmen.json` | Welche bekannten Firmen in mehreren Anlagen stecken, nur Namen und keine Anteile |
 | `tiefe.json` | Mehr Tiefe je Firma: Zusammenhänge, Zahlen, Erwartungen, Konkurrenz, Meinungen |
-| `fakten.json` | Fakt des Tages |
+| `fakten.json` | Fakt des Tages, steht unter „Wissen“ |
 | `tage.json` | Besondere Tage und die Sätze des Schneemanns |
 | `landschaften.json` | Jahreszeiten, Bilder, Farben, Tippflächen |
 
@@ -84,7 +84,7 @@ ETFs, Zinsen, Gold, Silber und Krypto melden keine Quartalszahlen. Ihre Ersatz-Z
 - `wichtig` nennt die Anlagen und Themen aus `fuer` und `themen`, für die eine Nachricht wichtig ist: `["a-nvidia", "chips"]`. Für alle anderen zählt `gewicht`, höchstens als 2. So kann etwas für Nvidia wichtig und für den MSCI World nur gut zu wissen sein. Maßstab ist die einzelne Anlage: Quartalszahlen, eine geänderte Prognose, ein großer Auftrag oder Rückschlag, ein Chefwechsel, neue Gesetze, ein ungewöhnlich großer Kurssprung. Weder künstlich selten noch zum Auffüllen. `gewicht` 3 ohne `wichtig` nur, wenn es wirklich für jede genannte Anlage wichtig ist.
 - `ueber` nennt die Firmen, um die es geht, bei Nachrichten und Terminen zu einzelnen Firmen: `["a-sap"]`. Wer die Firma nur über einen ETF hat, sieht das weiter unten als Randnotiz und bekommt keine Mitteilung. Bewegt es wirklich den ganzen ETF, belegt durch eine Quelle, kommt der ETF mit unter `wichtig`. Für andere Einzelaktien (Konkurrenz, Zulieferer) ändert `ueber` nichts.
 - Unter der Überschrift steht immer, warum man etwas sieht: „Betrifft Nvidia“ oder „Betrifft deinen DAX, SAP steckt darin“ (`grund` in `app.js`). Das Zweite steht nur da, wenn die Firma in `firmen.json` bei diesem ETF belegt ist.
-- `neuAb` ist das Datum, ab dem eine Nachricht in dieser Ausgabe als neu gilt. Es zählt `seit`, ohne `seit` das `datum`. Neues zu den eigenen Anlagen lässt die Lampe oben rechts pulsieren und steht dort, bis es gelesen ist. Danach zeigt sie den Fakt des Tages.
+- `neuAb` ist das Datum, ab dem eine Nachricht in dieser Ausgabe als neu gilt. Es zählt `seit`, ohne `seit` das `datum`. Neues zu den eigenen Anlagen gibt der Glocke oben rechts (am MacBook unten links) einen dezenten goldenen Schein und steht dort, bis man es gesehen hat. Danach steht dort „Gerade nichts Neues“ mit den letzten drei Nachrichten zu den eigenen Anlagen.
 
 ### Tagesstatus auf der Startseite
 
