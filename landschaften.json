@@ -14,7 +14,7 @@
       "bereit": true,
       "ordner": "bilder/winter",
       "vorn": "bilder/winter/vorn.webp",
-      "rauch": [0.6085, 0.46],
+      "rauch": [0.6085, 0.487],
       "himmel": {
         "morgen-ruhig": {
           "farbe": "#427cbe",
