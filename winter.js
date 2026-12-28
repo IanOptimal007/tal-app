@@ -25,7 +25,7 @@ const Winter = (() => {
     const dt = letzte ? Math.min(t - letzte, 60) / 1000 : 0; letzte = t; T += dt;
     x.clearRect(0, 0, b, h);
     const boe = (o.sturm ? .055 : .012) + Math.sin(T * .31) * .012 + Math.sin(T * .83 + 1) * (o.sturm ? .02 : .006);   // Wind kommt in Böen
-    const quellen = o.rauch ? [[o.rauch[0], o.rauch[1], 1], ...(o.breit && o.dorf ? o.dorf : [])] : [];
+    const quellen = o.rauch ? [[o.rauch[0], o.rauch[1], 1], ...(o.dorf || []).filter(d => o.breit || d[0] > 0)] : [];
     quellen.forEach(([qx, qy, gr], nr) => { for (const p of puffs) {
       if (!nr) { p.t += dt / 9; if (p.t > 1) { p.t -= 1; p.s = R() * 6.28; } }
       const q = (p.t + nr * .37) % 1, g = (7 + 40 * q) * u / 390 * gr;

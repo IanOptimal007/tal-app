@@ -108,7 +108,7 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 /* Das Haus lebt: Flächen sitzen in Anteilen auf dem Bild */
 #feuer,#dach,#haus,#nachtbild{position:absolute;inset:0;width:100%;height:100%}
 #feuer,#dach,#haus,#nachtbild{pointer-events:none}
-#leben{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#leben,#arbeiter{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 #haus>button{position:absolute;display:block;pointer-events:auto;border-radius:12px;touch-action:manipulation}
 @keyframes atmen{50%{opacity:.45}}
 #blase{position:absolute;right:5%;max-width:min(74%,280px);padding:11px 16px;border-radius:20px;background:#fff;color:var(--ink);font-size:1rem;font-weight:500;line-height:1.35;box-shadow:0 6px 22px rgba(20,35,45,.22);opacity:0;visibility:hidden;transform:translateY(8px) scale(.96);transform-origin:80% 100%;transition:opacity .3s,transform .4s var(--weich),visibility .3s}
@@ -185,18 +185,18 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 .los #nachtbild i:last-child,.los #nachtboden i:last-of-type{animation-duration:.6s}
 #nachtboden::after{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(rgba(10,18,48,0) 40px,rgba(10,18,48,.6) 420px)}
 .start #snow{opacity:.6;-webkit-mask-image:linear-gradient(#000 78%,transparent 97%);mask-image:linear-gradient(#000 78%,transparent 97%)}
-.start .sky,.start #leben{opacity:0}
+.start .sky,.start #leben,.start #arbeiter{opacity:0}
 .start .boden{transform:translateY(100vh)}
 .start #nav{transform:translate(-50%,200%)}
 .hoch #snow{opacity:1;transition:opacity 1.4s .3s}
 /* Die Nacht blendet erst aus, wenn die Karte die Naht verdeckt */
 .hoch #nachtbild{opacity:0;transition:opacity 1.1s .9s ease-in-out}
-.hoch #leben{opacity:1;transition:opacity 1.1s .9s ease-in-out}
+.hoch #leben,.hoch #arbeiter{opacity:1;transition:opacity 1.1s .9s ease-in-out}
 .hoch .boden{transform:none;transition:transform 1.4s cubic-bezier(.2,.75,.2,1)}
 .hoch #nav{transform:translate(-50%,0);transition:transform 1.3s .2s cubic-bezier(.2,.75,.2,1)}
 .hoch .sky{opacity:1;transition:opacity 1.1s .8s ease}
 .flott .boden,.flott #nav,.flott .sky,.flott #snow{transition-duration:.8s;transition-delay:.05s}
-.flott #nachtbild,.flott #leben{transition-duration:.4s;transition-delay:.55s}
+.flott #nachtbild,.flott #leben,.flott #arbeiter{transition-duration:.4s;transition-delay:.55s}
 @keyframes an{to{opacity:1}}
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}.scene div{transform:none}}
@@ -244,7 +244,7 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 .breit .hero{position:fixed;inset:0;aspect-ratio:auto}
 .breit #tief{inset:auto;left:calc(42.5vw - var(--bw)/2);bottom:calc(var(--bw)*-.095);width:var(--bw);height:calc(var(--bw)*1.45)}
 /* Alles Breite reicht 0,8 Handybreiten nach links und 0,75 nach rechts über das Handybild hinaus */
-.breit .scene,.breit #luft,.breit #snow,.breit #leben,.breit #nachtbild{left:-80%;right:auto;width:255%}
+.breit .scene,.breit #luft,.breit #snow,.breit #leben,.breit #arbeiter,.breit #nachtbild{left:-80%;right:auto;width:255%}
 .breit .scene div::after{display:none}
 .breit .hero::after{content:"";position:absolute;inset:0 40% 55% 0;pointer-events:none;background:radial-gradient(90% 100% at 0 0,rgba(8,20,48,.38),transparent)}
 .breit .sky{z-index:1;inset:0 auto auto 0;padding:calc(var(--rand) + 12px) 0 0 calc(var(--rand) + 16px)}

@@ -177,6 +177,12 @@ Vor jedem Veröffentlichen: `python3 werkzeug/pruefen.py <alte inhalt.json>`
 - `winter.js` Schneefall und Rauch, `schneehaus.js` Schnee zum Anfassen, `leben.js` Fensterlicht, Briefkasten, Fuchs, Sternschnuppe, `himmel.js` Polarlicht, Vögel, Schlitten, `feuerwerk.js` Silvester
 - `bilder/winter`: Handybilder 1000 x 1450. `bilder/winter/weit`: Panorama, 2,55 Handybilder breit. Das Handybild liegt darin deckungsgleich ab 0,8 Breiten von links.
 
+## Dorf und Arbeiter
+
+Ab dem Tag in `ausbau.ab` (`landschaften.json`, Winter) gelten die Felder in `ausbau` statt der normalen: Bilder mit Dorf, Schuppen und vier Leuten, die `arbeiter.js` bewegt. Fehlt `ausbau`, bleibt alles beim alten Winter. Reine Optik: kein Spiel, keine Belohnungen, keine Beträge. An unruhigen Tagen und nachts sind weniger oder keine Leute da, das steht je Person in `stimmungen`.
+
+Bilder, Plan und `arbeiter.js` entstehen in mein-depot und werden hier nie von Hand geändert. Neue Fassung holen: `python3 werkzeug/winter.py /pfad/zu/mein-depot`, danach `?v=` in `index.html` erhöhen.
+
 ## Vorschau
 
-An die Adresse anhängen: `#bild-morgen-ruhig` (morgen, mittag, abend, nacht und ruhig, bewegt), `#tag-heiligabend`, `#tag-silvester`, `#willkommen`, `#fakt`, `#neu`, `#auswahl`, `#besuch-2026-12-23` (so sieht es aus, wenn man an dem Tag zuletzt da war)
+An die Adresse anhängen: `#bild-morgen-ruhig` (morgen, mittag, abend, nacht und ruhig, bewegt), `#tag-heiligabend`, `#tag-silvester`, `#bild-mittag-ruhig-dorf` (Dorf und Arbeiter vor dem Starttag), `#willkommen`, `#fakt`, `#neu`, `#auswahl`, `#besuch-2026-12-23` (so sieht es aus, wenn man an dem Tag zuletzt da war)
