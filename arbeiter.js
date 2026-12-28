@@ -6,12 +6,14 @@
    Bahn:  kasten um den Anker, takt (ms je Bild), weg (Weg je Gangzyklus), bahn [[Ort, x, y], ...], maske = was davor steht.
    mund: Ort des Mundes je Bild, dort entstehen die Atemwolken. */
 const Arbeiter = (() => {
+  const OBEN = .53, HOCH = .43;                                  // Streifen der Leinwand, Anteile der Bildhöhe
   const R = Math.random, REIHE = ['frau', 'bau', 'hack', 'zug'], MASS = { frau: .56, bau: .80, hack: .94, zug: 1 };
-  let o = {}, c, g, b, h, vor, an = false, letzte = 0, schluessel = '', leute = [], wolken = [], spaene = [], puff = null, schein = null, buehne = null;
+  let o = {}, c, g, b, h, vor, an = false, letzte = 0, schluessel = '', leute = [], wolken = [], spaene = [], puff = null, schein = null, buehne = null, boden = null;
   const lade = s => new Promise(ok => { const i = new Image(); i.onload = () => i.decode().then(() => ok(i), () => ok(i)); i.onerror = () => ok(null); i.src = s; });
   const zeit = () => o.stimmung.split('-')[0], links = () => o.breit ? -.86 : -.06, rechts = () => o.breit ? 1.8 : 1.06;
   function hole() {                                              // Bilder zur Tageszeit laden, erst dann tauschen
-    const k = `${o.ordner}/${o.stimmung}/${o.breit}`; if (k === schluessel) return; schluessel = k; leute = []; wolken = []; spaene = []; leer();
+    const k = `${o.ordner}/${o.stimmung}/${o.breit}`; if (k === schluessel) return; schluessel = k; leute = []; wolken = []; spaene = []; boden = null; leer();
+    lade(`${o.ordner}/leben/schatten-${o.stimmung}.webp`).then(i => { if (schluessel === k) { boden = i; if (!an) male(0); } });
     for (const [name, p] of Object.entries(o.plan || {})) if (p.stimmungen.includes(o.stimmung))
       Promise.all([lade(`${o.ordner}/arbeiter/${name}-${o.stimmung}.webp`), p.maske ? lade(`${o.ordner}/arbeiter/${p.maske}`) : null]).then(([i, m]) => {
         if (!i || schluessel !== k) return;
@@ -65,7 +67,7 @@ const Arbeiter = (() => {
   }
   function glanz(x, y, r, a, fl = 1) { schein ||= fleck([[0, 'rgba(255,190,110,1)'], [.35, 'rgba(255,150,70,.42)'], [1, 'rgba(255,120,40,0)']]); g.globalCompositeOperation = 'lighter'; g.globalAlpha = a; g.drawImage(schein, (x - r) * b, y * h - r * b * fl, 2 * r * b, 2 * r * b * fl); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; }
   /* ---- Zeichnen */
-  function leer() { if (g) g.clearRect(-vor * b, 0, c.clientWidth, h); }
+  function leer() { if (g) g.clearRect(-vor * b, OBEN * h, c.clientWidth, HOCH * h + 1); }
   function laeufer(l, dt) {
     const p = l.p; if (l.pause > 0) return; const [u, v] = stelle(p, l.w), [dx, dy, w, z] = p.kasten, x = u + dx, y = v + dy, [sp, bw, bh] = p.raster, licht = p.licht?.includes(o.stimmung) && p.lampe?.[l.n], hell = zeit() === 'nacht' ? 1 : .6;
     if (x > rechts() + .02 || x + w < links() - .02) return;
@@ -81,6 +83,7 @@ const Arbeiter = (() => {
   }
   function male(dt) {
     leer(); if (!g) return;
+    if (boden) g.drawImage(boden, .36 * b, .70 * h, .24 * b, .20 * h);          // Schatten des Briefkastens liegt unter allen, der Kasten selbst (leben.js) steht davor
     for (const l of leute) {
       if (dt) { weiter(l, dt); l.da = Math.min(1, l.da + dt / 700); }
       if (l.p.bahn) { laeufer(l, dt); continue; }
@@ -91,9 +94,9 @@ const Arbeiter = (() => {
   }
   function lauf(t) { if (!an) return; requestAnimationFrame(lauf); if (t - letzte < 15) return; const dt = letzte ? Math.min(t - letzte, 100) : 0; letzte = t; male(dt); }
   function mass() {
-    const p = Math.min(devicePixelRatio || 1, o.breit ? 2 : 3), W = c.clientWidth; h = c.clientHeight; b = o.breit ? W / 2.55 : W; vor = o.breit ? .8 : 0;
-    const w = Math.round(W * p), z = Math.round(h * p); if (c.width !== w || c.height !== z) { c.width = w; c.height = z; }
-    g = c.getContext('2d'); g.setTransform(p, 0, 0, p, vor * b * p, 0); g.imageSmoothingQuality = 'high'; if (!an) male(0);
+    const p = Math.min(devicePixelRatio || 1, o.breit ? 2 : 3), W = c.clientWidth; h = c.clientHeight / HOCH; b = o.breit ? W / 2.55 : W; vor = o.breit ? .8 : 0;
+    const w = Math.round(W * p), z = Math.round(c.clientHeight * p); if (c.width !== w || c.height !== z) { c.width = w; c.height = z; }
+    g = c.getContext('2d'); g.setTransform(p, 0, 0, p, vor * b * p, -OBEN * h * p); g.imageSmoothingQuality = 'high'; if (!an) male(0);
   }
   return {
     start(opt) { o = opt; c = opt.canvas; mass(); hole(); if (o.still) { an = false; wolken = []; spaene = []; leute.forEach(l => { l.n = 0; l.da = 1; if (l.p.bahn) { l.w = ort(l.p, l.p.stand); l.pause = 0; } }); male(0); } else if (!an) { an = true; letzte = 0; requestAnimationFrame(lauf); } },
