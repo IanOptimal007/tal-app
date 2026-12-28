@@ -13,12 +13,12 @@
 <link rel="manifest" href="manifest.json">
 <link rel="preload" href="schrift/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="schrift/inter.css">
-<link rel="stylesheet" href="app.css?v=2612289">
+<link rel="stylesheet" href="app.css?v=2612290">
 <script>
-/* Startbildschirm: sofort schwarz, damit vorher nichts aufblitzt. Den Rest macht Intro in app.js.
-   theme-color bleibt Himmelsfarbe: iOS behält sonst das Schwarz oben hinter der Uhr */
+/* Startbildschirm: sofort dunkel, damit vorher nichts aufblitzt. Den Rest macht Intro in app.js.
+   Dieselbe Farbe wie --nacht in app.css, damit der Streifen hinter der Uhr nicht absticht */
 if (['', '#', '#heute', '#willkommen'].includes(location.hash) && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  document.documentElement.classList.add('start');
+  document.documentElement.classList.add('start'); document.querySelector('meta[name=theme-color]').content = '#050a18';
 }
 </script>
 </head>
@@ -74,17 +74,17 @@ if (['', '#', '#heute', '#willkommen'].includes(location.hash) && !matchMedia('(
   </nav>
   <div id="blatt" role="dialog" aria-modal="true" aria-labelledby="bl-titel" hidden></div>
 </div>
-<script src="winter.js?v=2612289"></script>
-<script src="leben.js?v=2612289"></script>
-<script src="arbeiter.js?v=2612289"></script>
-<script src="schneehaus.js?v=2612289"></script>
-<script src="feuerwerk.js?v=2612289"></script>
-<script src="himmel.js?v=2612289"></script>
-<script src="extra.js?v=2612289"></script>
-<script src="tiefe.js?v=2612289"></script>
-<script src="wahl.js?v=2612289"></script>
-<script src="post.js?v=2612289"></script>
-<script src="besuch.js?v=2612289"></script>
-<script src="app.js?v=2612289"></script>
+<script src="winter.js?v=2612290"></script>
+<script src="leben.js?v=2612290"></script>
+<script src="arbeiter.js?v=2612290"></script>
+<script src="schneehaus.js?v=2612290"></script>
+<script src="feuerwerk.js?v=2612290"></script>
+<script src="himmel.js?v=2612290"></script>
+<script src="extra.js?v=2612290"></script>
+<script src="tiefe.js?v=2612290"></script>
+<script src="wahl.js?v=2612290"></script>
+<script src="post.js?v=2612290"></script>
+<script src="besuch.js?v=2612290"></script>
+<script src="app.js?v=2612290"></script>
 </body>
 </html>

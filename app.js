@@ -135,6 +135,8 @@ function landschaft() {
   img.onerror = () => { neu.remove(); if (bild === pfad) bild = ''; };
   img.src = pfad;
 }
+/* Von Farbe a nach b, w von 0 bis 1 */
+const NACHT = '#050a18', mische = (a, b, w) => '#' + [1, 3, 5].map(i => Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - w) + parseInt(b.slice(i, i + 2), 16) * w).toString(16).padStart(2, '0')).join('');
 /* Die Leiste hinter der Uhr hat immer die Farbe dessen, was direkt darunter steht: Himmel, Bild oder weiße Seite */
 const Leiste = {
   oben: '#4a4c84', reihe: null, jetzt: '',
@@ -163,8 +165,8 @@ const Leiste = {
   },
   zeile(y) { const z = this.reihe?.[Math.max(0, Math.min(144, Math.round(y)))]; return z ? '#' + z.map(x => x.toString(16).padStart(2, '0')).join('') : ''; },
   setze() {
-    const f = this.farbe(); if (f === this.jetzt) return; this.jetzt = f;
-    document.querySelector('meta[name=theme-color]').content = f; document.documentElement.style.backgroundColor = breit() ? '' : f; document.documentElement.style.setProperty('--leiste', f);
+    const f = Intro.an ? mische(NACHT, this.farbe(), Intro.hell) : this.farbe(); if (f === this.jetzt) return; this.jetzt = f;
+    document.querySelector('meta[name=theme-color]').content = f; document.documentElement.style.backgroundColor = f; document.documentElement.style.setProperty('--leiste', f);
   }
 };
 const band = () => `<div class="band" aria-hidden="true"><img alt="" src="${esc(bild)}"></div>`;
@@ -331,7 +333,7 @@ function zeichneFakten() {
 /* Bei jedem Öffnen: Der Spruch schwebt Zeile für Zeile auf Schwarz ein, das Schwarz zieht nach unten ab und im Haus gehen die Lichter an.
    Alles passiert auf der echten Startseite: Das Nachtbild liegt deckungsgleich auf der Landschaft */
 const Intro = {
-  an: false, uhr: 0, lauf: null,
+  an: false, uhr: 0, lauf: null, hell: 0,          // hell: wie weit die Leiste hinter der Uhr schon Himmelsfarbe hat
   // Lichter: Startzeit in Sekunden und Stellen im Nachtbild (x, y, Breite, Höhe in Prozent)
   lichter: [[1, [[37.2, 61.8, 5, 4]]], [1.4, [[37.8, 71, 7, 7]]], [1.8, [[53, 71.7, 12, 9]]], [2.2, [[70, 71.5, 14, 10]]],
     [2.5, [[26.8, 66.6], [28.4, 64], [30.3, 60.8], [32.3, 58], [34.3, 55.5]]], [2.7, [[35, 57.2], [36.8, 60.5], [38.6, 63], [40.2, 65.6], [41.5, 67.4]]],
@@ -340,7 +342,7 @@ const Intro = {
   tempo: t => .3 + t * .4,                        // Sekunden nach dem Abziehen des Schwarz
   klasse: document.documentElement.classList,
   zeige() {
-    this.an = true; this.klasse.remove('hoch', 'flott', 'los', 'spricht'); this.klasse.add('start'); scrollTo(0, 0); hintergrund(true); $('nav').inert = true;
+    this.an = true; this.hell = 0; this.klasse.remove('hoch', 'flott', 'los', 'spricht'); this.klasse.add('start'); scrollTo(0, 0); Leiste.setze(); hintergrund(true); $('nav').inert = true;
     // Erst mit geladener Schrift, damit die Buchstaben nicht mitten im Schweben wechseln
     this.gesprochen = Promise.race([document.fonts.load('700 80px Inter', 'Do less'), new Promise(ok => setTimeout(ok, 700))]).catch(() => {})
       .then(() => { this.klasse.add('spricht'); return new Promise(ok => setTimeout(ok, 850)); });
@@ -372,8 +374,16 @@ const Intro = {
     if (!this.an || this.klasse.contains('hoch')) return;
     clearTimeout(this.uhr); this.lauf = null;
     if (flott) this.klasse.add('flott');
-    this.klasse.add('hoch');
+    this.klasse.add('hoch'); this.daemmern(flott ? 550 : 900, flott ? 400 : 1100);
     this.uhr = setTimeout(() => this.fertig(), flott ? 1000 : 2050);
+  },
+  daemmern(warte, dauer) {                        // Die Leiste hinter der Uhr wird im selben Takt hell wie das Bild (.hoch #nachtbild in app.css)
+    const ab = performance.now() + warte, schritt = () => {
+      if (!this.an || !this.klasse.contains('hoch')) return;
+      const t = Math.min(1, Math.max(0, (performance.now() - ab) / dauer)); this.hell = t * t * (3 - 2 * t); Leiste.setze();
+      if (t < 1) requestAnimationFrame(schritt);
+    };
+    requestAnimationFrame(schritt);
   },
   fertig() {
     this.klasse.remove('start', 'spricht', 'los', 'hoch', 'flott'); $('nachtbild').innerHTML = $('nachtboden').innerHTML = '';
