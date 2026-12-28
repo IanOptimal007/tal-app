@@ -179,7 +179,7 @@ Vor jedem Veröffentlichen: `python3 werkzeug/pruefen.py <alte inhalt.json>`
 
 ## Dorf und Arbeiter
 
-Ab dem Tag in `ausbau.ab` (`landschaften.json`, Winter) gelten die Felder in `ausbau` statt der normalen: Bilder mit Dorf, Schuppen und vier Leuten, die `arbeiter.js` bewegt. Fehlt `ausbau`, bleibt alles beim alten Winter. Reine Optik: kein Spiel, keine Belohnungen, keine Beträge. An unruhigen Tagen und nachts sind weniger Leute da, das steht je Person in `stimmungen`.
+Ab dem Tag in `ausbau.ab` (`landschaften.json`, Winter) gelten die Felder in `ausbau` statt der normalen: Bilder mit Dorf, Schuppen und vier Leuten, die `arbeiter.js` bewegt. Fehlt `ausbau`, bleibt alles beim alten Winter. Reine Optik: kein Spiel, keine Belohnungen, keine Beträge. Nachts ist nur die Frau mit der Laterne unterwegs, das steht je Person in `stimmungen`.
 
 Bilder, Plan und `arbeiter.js` entstehen in mein-depot und werden hier nie von Hand geändert. `winter.py` ändert beim Kopieren nur die Leinwand: Sie ist hier ein Streifen statt des ganzen Bildes, damit große Fenster flüssig bleiben. Neue Fassung holen: `python3 werkzeug/winter.py /pfad/zu/mein-depot`, danach `?v=` in `index.html` erhöhen.
 
