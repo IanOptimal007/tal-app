@@ -13,7 +13,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="preload" href="schrift/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="schrift/inter.css">
-<link rel="stylesheet" href="app.css?v=2612284">
+<link rel="stylesheet" href="app.css?v=2612285">
 <script>
 /* Startbildschirm: sofort schwarz, damit vorher nichts aufblitzt. Den Rest macht Intro in app.js */
 if (['', '#', '#heute', '#willkommen'].includes(location.hash) && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -35,6 +35,7 @@ if (['', '#', '#heute', '#willkommen'].includes(location.hash) && !matchMedia('(
           <canvas id="luft" aria-hidden="true"></canvas>
           <canvas id="feuer" aria-hidden="true"></canvas>
           <div id="nachtbild" aria-hidden="true"></div>
+          <canvas id="arbeiter" aria-hidden="true"></canvas>
           <canvas id="leben" aria-hidden="true"></canvas>
           <canvas id="dach" aria-hidden="true"></canvas>
           <canvas id="snow" aria-hidden="true"></canvas>
@@ -72,16 +73,17 @@ if (['', '#', '#heute', '#willkommen'].includes(location.hash) && !matchMedia('(
   </nav>
   <div id="blatt" role="dialog" aria-modal="true" aria-labelledby="bl-titel" hidden></div>
 </div>
-<script src="winter.js?v=2612284"></script>
-<script src="leben.js?v=2612284"></script>
-<script src="schneehaus.js?v=2612284"></script>
-<script src="feuerwerk.js?v=2612284"></script>
-<script src="himmel.js?v=2612284"></script>
-<script src="extra.js?v=2612284"></script>
-<script src="tiefe.js?v=2612284"></script>
-<script src="wahl.js?v=2612284"></script>
-<script src="post.js?v=2612284"></script>
-<script src="besuch.js?v=2612284"></script>
-<script src="app.js?v=2612284"></script>
+<script src="winter.js?v=2612285"></script>
+<script src="leben.js?v=2612285"></script>
+<script src="arbeiter.js?v=2612285"></script>
+<script src="schneehaus.js?v=2612285"></script>
+<script src="feuerwerk.js?v=2612285"></script>
+<script src="himmel.js?v=2612285"></script>
+<script src="extra.js?v=2612285"></script>
+<script src="tiefe.js?v=2612285"></script>
+<script src="wahl.js?v=2612285"></script>
+<script src="post.js?v=2612285"></script>
+<script src="besuch.js?v=2612285"></script>
+<script src="app.js?v=2612285"></script>
 </body>
 </html>

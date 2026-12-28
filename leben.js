@@ -9,7 +9,7 @@ const Leben = (() => {
   // Fenster: Mitte x, y, halbe Breite, halbe Hoehe und der Streifen, den ihr Licht erreicht
   const FENSTER = [{ x: .392, y: .702, b: .052, h: .042, von: 0, bis: .452 }, { x: .528, y: .714, b: .080, h: .046, von: .452, bis: .612 }, { x: .738, y: .706, b: .062, h: .046, von: .612, bis: 1 }];
   const TON = { morgen: ['#ffb48c', .20], mittag: ['#8fb4e8', .06], abend: ['#a87a9c', .55], nacht: ['#5c6ea6', .85] };
-  let o = {}, c, g, b, h, W = 0, vor = 0, vorn = null, buehne = null, an = false, letzte = 0, T = 0, schluessel = '', pic = {}, streifen = [], post = false, gemischt = true;
+  let o = {}, c, g, b, h, W = 0, vor = 0, vorn = null, vornPfad = '', buehne = null, an = false, letzte = 0, T = 0, schluessel = '', pic = {}, streifen = [], post = false, gemischt = true;
   const zu = [0, 0, 0], ziel = [0, 0, 0];                       // 0 = wie im Bild, 1 = umgeschaltet
   let tier = null, naechster = 14 + R() * 16, spuren = [], stern = null, sternIn = 9 + R() * 14, fuchsBild = null, getoent = null, tonStand = '';
   const lade = (s, fertig) => { const i = new Image(); i.onload = () => fertig(i); i.onerror = () => fertig(null); i.src = s; };
@@ -80,6 +80,6 @@ const Leben = (() => {
     fenster(x, y) { const i = FENSTER.findIndex(f => Math.abs(x - f.x) < f.b && Math.abs(y - f.y) < f.h); if (i < 0 || !streifen.length) return false; ziel[i] = ziel[i] ? 0 : 1; return true; },
     tippFuchs(x, y) { if (!tier || Math.abs(x - tier.x) > .12 || y > tier.y + .02 || y < tier.y - .11) return false; tier.steht = 0; tier.war = true; tier.eilig = true; return true; },
     fuchs() { tier = null; komm(); }, stern() { sternIn = 0; },
-    start(opt) { o = opt; c = opt.canvas; mass(); if (!vorn && opt.vorn) lade(opt.vorn, i => { vorn = i; }); if (!fuchsBild) lade(FUCHS, i => { fuchsBild = i; toene(); }); toene(); if (!an) { an = true; letzte = 0; requestAnimationFrame(lauf); } }, stop() { an = false; }
+    start(opt) { o = opt; c = opt.canvas; mass(); const v = opt.vorn || ''; if (v !== vornPfad) { vornPfad = v; vorn = null; if (v) lade(v, i => { if (vornPfad === v) vorn = i; }); } if (!fuchsBild) lade(FUCHS, i => { fuchsBild = i; toene(); }); toene(); if (!an) { an = true; letzte = 0; requestAnimationFrame(lauf); } }, stop() { an = false; }
   };
 })();
