@@ -163,7 +163,7 @@ const Leiste = {
   },
   zeile(y) { const z = this.reihe?.[Math.max(0, Math.min(144, Math.round(y)))]; return z ? '#' + z.map(x => x.toString(16).padStart(2, '0')).join('') : ''; },
   setze() {
-    if (Intro.an) return; const f = this.farbe(); if (f === this.jetzt) return; this.jetzt = f;
+    const f = this.farbe(); if (f === this.jetzt) return; this.jetzt = f;
     document.querySelector('meta[name=theme-color]').content = f; document.documentElement.style.backgroundColor = breit() ? '' : f; document.documentElement.style.setProperty('--leiste', f);
   }
 };
@@ -341,7 +341,6 @@ const Intro = {
   klasse: document.documentElement.classList,
   zeige() {
     this.an = true; this.klasse.remove('hoch', 'flott', 'los', 'spricht'); this.klasse.add('start'); scrollTo(0, 0); hintergrund(true); $('nav').inert = true;
-    document.querySelector('meta[name=theme-color]').content = '#000000';
     // Erst mit geladener Schrift, damit die Buchstaben nicht mitten im Schweben wechseln
     this.gesprochen = Promise.race([document.fonts.load('700 80px Inter', 'Do less'), new Promise(ok => setTimeout(ok, 700))]).catch(() => {})
       .then(() => { this.klasse.add('spricht'); return new Promise(ok => setTimeout(ok, 850)); });
@@ -378,7 +377,7 @@ const Intro = {
   },
   fertig() {
     this.klasse.remove('start', 'spricht', 'los', 'hoch', 'flott'); $('nachtbild').innerHTML = $('nachtboden').innerHTML = '';
-    this.an = false; Leiste.jetzt = ''; Leiste.setze(); hintergrund(false); $('nav').inert = false;
+    this.an = false; Leiste.setze(); hintergrund(false); $('nav').inert = false;
     if (location.hash === '#willkommen') try { history.replaceState(null, '', '#heute'); } catch {}
     Wetter.pruefe();
   }
