@@ -261,8 +261,11 @@ if tf and d:  # Zahlen, Zusammenhaenge, Konkurrenz und Meinungen je Firma
         for r in x['zahlen']['reihen']:
             for w in r['werte']:
                 if len(w) > 2 and w[2] not in ('firma', 'markt'): fehler(f'tiefe/{i}/{r["name"]}: Prognose von wem?')
+    for i, l in tf.get('achten', {}).items():
+        for e in l:
+            if len(e) != 3 or not e[1].startswith('Gutes Zeichen: ') or not e[2].startswith('Schlechtes Zeichen: '): fehler(f'tiefe/achten/{i}: je Punkt Überschrift, "Gutes Zeichen: …" und "Schlechtes Zeichen: …"')
     for a in d['anlagen']:
-        if a['gruppe'].startswith('aktie') and not a.get('ruht') and not 2 <= len(tf.get('achten', {}).get(a['id'], [])) <= 3: fehler(f'tiefe/achten/{a["id"]}: zwei bis drei Punkte')
+        if not a.get('ruht') and not 2 <= len(tf.get('achten', {}).get(a['id'], [])) <= 3: fehler(f'tiefe/achten/{a["id"]}: zwei bis drei Punkte')
     for n, x in [*tf['paare'].items(), *tf['vergleiche'].items(), *tf['anlagen'].items()]:
         if not x.get('quellen'): fehler(f'tiefe/{n}: Quellen fehlen')
     for x in tf['paare'].values():

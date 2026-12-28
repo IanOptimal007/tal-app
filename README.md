@@ -150,7 +150,7 @@ Morgens um 8 Uhr, passend zu den eigenen Anlagen und nur, wenn für sie „Heute
 
 - `tiefe.json` hat drei Teile. `anlagen` enthält je Firma `zahlen`, `ausblick`, `meinungen` und `quellen` und verweist auf ein `paar` und einen `vergleich`. `paare` zeigt zwei Rivalen an denselben Tagen (Schlusskurse in Prozent, mit Quelle). `vergleiche` ist die Tabelle einer Branche und gilt für alle Firmen darin.
 - Eine Zahl mit `firma` ist eine Prognose der Firma, mit `markt` eine Schätzung des Marktes. Beides erscheint gestreift. Die vierte Stelle ist die Spanne nach oben und unten. Verluste stehen als negative Zahl.
-- `achten` nennt je Aktie zwei bis drei Dinge, an denen man merkt, ob es gut oder schlecht läuft: Überschrift, gutes Zeichen, schlechtes Zeichen. Pflicht für jede wählbare Aktie.
+- `achten` nennt je Anlage zwei bis drei Dinge, an denen man merkt, ob es gut oder schlecht läuft: Überschrift, gutes Zeichen, schlechtes Zeichen. Pflicht für jede wählbare Anlage. Jeder Punkt beginnt mit „Gutes Zeichen: “ und „Schlechtes Zeichen: “. Beides soll messbar sein (Prognose, Quartalszahl, Zinsentscheid) und nur Zahlen nennen, die auf derselben Seite belegt sind. Ändern sie sich, ändert sich der Punkt mit.
 - Was nicht sicher belegt ist, bleibt weg. Fehlen dürfen: `ereignisse` (leere Liste), `anteil`, `zuletzt`, `naechstes.firma`, `naechstes.markt`, `privat` und in der Tabelle jede Zahl (`null` wird ein Strich).
 - `einheit` in `ausblick` und `vergleiche` ist „Umsatz in Milliarden Dollar“, wenn nichts anderes dasteht.
 - Ein Termin mit `firma` zeigt die Erwartungen auch auf seiner Seite.

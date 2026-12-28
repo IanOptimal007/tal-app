@@ -22876,545 +22876,545 @@
   "a-sp500": [
    [
     "Gewinne der großen Firmen",
-    "Viele melden mehr, als erwartet wurde, und heben ihre Ziele an.",
-    "Mehrere Riesen enttäuschen in derselben Woche."
+    "Gutes Zeichen: Im vierten Quartal 2026 steigen die Gewinne um 29 Prozent oder mehr. So viel erwartet der Markt.",
+    "Schlechtes Zeichen: Sie bleiben darunter, oder mehrere Riesen senken ihre Ziele."
    ],
    [
     "Zinsen der Notenbank Fed",
-    "Sie bleiben stabil oder sinken.",
-    "Die Fed erhöht öfter, als der Markt denkt."
+    "Gutes Zeichen: Die US-Notenbank lässt den Leitzins, wo er ist, oder senkt ihn.",
+    "Schlechtes Zeichen: Sie erhöht öfter, als an der Börse erwartet wird."
    ],
    [
     "Der Dollar",
-    "Er wird stärker. Dann ist der ETF in Euro mehr wert.",
-    "Er wird schwächer. Das kostet dich etwas, auch wenn die Kurse gleich bleiben."
+    "Gutes Zeichen: Für einen Euro bekommt man weniger Dollar als vorher. Dann sind die US-Aktien in Euro mehr wert.",
+    "Schlechtes Zeichen: Für einen Euro bekommt man mehr Dollar. Dann verlierst du beim Umrechnen."
    ]
   ],
   "a-dax": [
    [
     "SAP, Siemens und Allianz",
-    "Sie bestätigen oder erhöhen ihre Ziele.",
-    "Eine von ihnen enttäuscht, dann fällt oft der ganze DAX."
+    "Gutes Zeichen: Sie bestätigen oder erhöhen ihre Ziele für das Jahr.",
+    "Schlechtes Zeichen: Eine von ihnen senkt ihr Ziel. Dann fällt oft der ganze DAX."
    ],
    [
-    "Geschäft im Ausland",
-    "Aufträge aus den USA und Asien nehmen zu.",
-    "Zölle oder ein starker Euro machen deutsche Waren dort teurer."
+    "Gewinne zusammen",
+    "Gutes Zeichen: Sie wachsen 2027 stärker als die 6 Prozent, mit denen vorsichtige Banken rechnen.",
+    "Schlechtes Zeichen: Sie bleiben darunter. Im dritten Quartal 2026 waren es 4,6 Prozent mehr als ein Jahr davor."
    ],
    [
-    "Zinsen der EZB",
-    "Sie bleiben stabil, das macht Planung leichter.",
-    "Sie steigen schneller als gedacht."
+    "Zölle und Zinsen",
+    "Gutes Zeichen: Neue Zölle der USA bleiben aus, und die EZB erhöht den Zins nicht weiter.",
+    "Schlechtes Zeichen: Neue Zölle oder ein stärkerer Euro machen deutsche Waren im Ausland teurer."
    ]
   ],
   "a-world": [
    [
     "Die großen US-Technikfirmen",
-    "Sie verdienen mehr, als erwartet wurde.",
-    "Mehrere enttäuschen gleichzeitig."
+    "Gutes Zeichen: Microsoft, Nvidia, Apple und andere verdienen mehr, als der Markt vorher erwartet hat.",
+    "Schlechtes Zeichen: Mehrere von ihnen liegen im selben Quartal darunter."
    ],
    [
     "Der Dollar",
-    "Er wird stärker. Dann ist der ETF in Euro mehr wert.",
-    "Er wird schwächer, dann verlierst du beim Umrechnen."
+    "Gutes Zeichen: Für einen Euro bekommt man weniger Dollar als vorher. Dann sind die US-Aktien in Euro mehr wert.",
+    "Schlechtes Zeichen: Für einen Euro bekommt man mehr Dollar. Dann verlierst du beim Umrechnen."
    ],
    [
     "Breite",
-    "Auch Banken, Industrie und Firmen aus Europa und Japan legen zu.",
-    "Nur noch wenige Riesen steigen, der Rest fällt."
+    "Gutes Zeichen: Auch im Euroraum steigen die Gewinne 2027 um rund 12 Prozent, wie es der Markt erwartet.",
+    "Schlechtes Zeichen: Nur noch wenige US-Riesen verdienen mehr, und der Rest bleibt darunter."
    ]
   ],
   "a-allworld": [
    [
     "Die großen US-Technikfirmen",
-    "Sie verdienen mehr, als erwartet wurde.",
-    "Mehrere enttäuschen gleichzeitig."
+    "Gutes Zeichen: Microsoft, Nvidia, Apple und andere verdienen mehr, als der Markt vorher erwartet hat.",
+    "Schlechtes Zeichen: Mehrere von ihnen liegen im selben Quartal darunter."
    ],
    [
     "Schwellenländer",
-    "Auch China und Indien verdienen wieder mehr.",
-    "Nur Chipfirmen wachsen, der Rest bleibt stehen."
+    "Gutes Zeichen: Ihre Gewinne wachsen 2027 um rund 30 Prozent, wie es der Markt erwartet. Auch China und Indien legen zu.",
+    "Schlechtes Zeichen: Nur Chipfirmen wachsen. In China sinken die Gewinne weiter, wie zuletzt um 4 Prozent."
    ],
    [
     "Der Dollar",
-    "Er wird stärker. Dann sind die US-Aktien in Euro mehr wert.",
-    "Er wird schwächer, dann verlierst du beim Umrechnen."
+    "Gutes Zeichen: Für einen Euro bekommt man weniger Dollar als vorher. Dann sind die US-Aktien in Euro mehr wert.",
+    "Schlechtes Zeichen: Für einen Euro bekommt man mehr Dollar. Dann verlierst du beim Umrechnen."
    ]
   ],
   "a-acwi": [
    [
     "Die großen US-Technikfirmen",
-    "Sie verdienen mehr, als erwartet wurde.",
-    "Mehrere enttäuschen gleichzeitig."
+    "Gutes Zeichen: Microsoft, Nvidia, Apple und andere verdienen mehr, als der Markt vorher erwartet hat.",
+    "Schlechtes Zeichen: Mehrere von ihnen liegen im selben Quartal darunter."
    ],
    [
     "TSMC",
-    "Der Umsatz wächst weiter so schnell wie zuletzt.",
-    "Kunden bestellen weniger Chips."
+    "Gutes Zeichen: Der Umsatz wächst weiter, und TSMC bestätigt oder erhöht die eigene Prognose.",
+    "Schlechtes Zeichen: TSMC senkt sie, weil Kunden weniger Chips bestellen."
    ],
    [
     "Der Dollar",
-    "Er wird stärker. Dann sind die US-Aktien in Euro mehr wert.",
-    "Er wird schwächer, dann verlierst du beim Umrechnen."
+    "Gutes Zeichen: Für einen Euro bekommt man weniger Dollar als vorher. Dann sind die US-Aktien in Euro mehr wert.",
+    "Schlechtes Zeichen: Für einen Euro bekommt man mehr Dollar. Dann verlierst du beim Umrechnen."
    ]
   ],
   "a-acwiimi": [
    [
     "Die großen US-Technikfirmen",
-    "Sie verdienen mehr, als erwartet wurde.",
-    "Mehrere enttäuschen gleichzeitig."
+    "Gutes Zeichen: Microsoft, Nvidia, Apple und andere verdienen mehr, als der Markt vorher erwartet hat.",
+    "Schlechtes Zeichen: Mehrere von ihnen liegen im selben Quartal darunter."
    ],
    [
     "Kleine Firmen",
-    "Ihre Gewinne steigen wirklich so, wie es erwartet wird.",
-    "Teure Kredite fressen den Gewinn auf."
+    "Gutes Zeichen: Ihre Gewinne wachsen 2027 schneller als die der großen. Erwartet wurden 17 gegen 14 Prozent.",
+    "Schlechtes Zeichen: Sie wachsen langsamer, weil teure Kredite den Gewinn auffressen."
    ],
    [
     "Der Dollar",
-    "Er wird stärker. Dann sind die US-Aktien in Euro mehr wert.",
-    "Er wird schwächer, dann verlierst du beim Umrechnen."
+    "Gutes Zeichen: Für einen Euro bekommt man weniger Dollar als vorher. Dann sind die US-Aktien in Euro mehr wert.",
+    "Schlechtes Zeichen: Für einen Euro bekommt man mehr Dollar. Dann verlierst du beim Umrechnen."
    ]
   ],
   "a-smallcap": [
    [
     "Zinsen",
-    "Sie steigen nicht weiter oder sinken.",
-    "Sie steigen schneller als gedacht."
+    "Gutes Zeichen: Die US-Notenbank lässt den Leitzins, wo er ist, oder senkt ihn.",
+    "Schlechtes Zeichen: Sie erhöht weiter. Kleine Firmen haben oft Kredite, bei denen der Zins dann mitsteigt."
    ],
    [
     "Gewinne",
-    "Die kleinen Firmen holen auf, wie es erwartet wird.",
-    "Die Erwartungen werden nach unten korrigiert."
+    "Gutes Zeichen: Für 2027 erwartet der Markt weiter rund 17 Prozent mehr Gewinn oder noch mehr.",
+    "Schlechtes Zeichen: Diese Zahl wird nach unten korrigiert."
    ],
    [
     "Wirtschaft",
-    "Firmen und Kunden geben mehr aus.",
-    "Die USA rutschen in einen Abschwung."
+    "Gutes Zeichen: Die Wirtschaft in den USA wächst weiter.",
+    "Schlechtes Zeichen: Sie schrumpft. Kleine Firmen spüren das meist früher als große."
    ]
   ],
   "a-worldsri": [
    [
     "Nvidia und ASML",
-    "Beide verdienen mehr, als erwartet wurde.",
-    "Ihre Kunden geben weniger für Rechenzentren und Chipfabriken aus."
+    "Gutes Zeichen: Beide verdienen mehr, als der Markt vorher erwartet hat.",
+    "Schlechtes Zeichen: Ihre Kunden kürzen die Ausgaben für Rechenzentren und Chipfabriken."
    ],
    [
     "Die Auswahl",
-    "Große Firmen bleiben dabei.",
-    "Eine große Firma verliert ihre gute Note und muss raus."
+    "Gutes Zeichen: Große Firmen behalten ihre gute Note und bleiben dabei.",
+    "Schlechtes Zeichen: Eine große Firma verliert ihre Note und muss raus. Dann muss der ETF ihre Aktien verkaufen."
    ],
    [
     "Der Dollar",
-    "Er wird stärker. Dann sind die US-Aktien in Euro mehr wert.",
-    "Er wird schwächer, dann verlierst du beim Umrechnen."
+    "Gutes Zeichen: Für einen Euro bekommt man weniger Dollar als vorher. Dann sind die US-Aktien in Euro mehr wert.",
+    "Schlechtes Zeichen: Für einen Euro bekommt man mehr Dollar. Dann verlierst du beim Umrechnen."
    ]
   ],
   "a-nasdaq": [
    [
     "Ausgaben für Rechenzentren",
-    "Microsoft, Amazon, Alphabet und Meta geben weiter viel aus und verdienen daran.",
-    "Eine von ihnen kürzt. Dann fallen oft auch die Chipfirmen."
+    "Gutes Zeichen: Amazon, Alphabet, Microsoft und Meta planen für 2027 zusammen mehr als die 730 Milliarden Dollar von 2026.",
+    "Schlechtes Zeichen: Eine der vier Firmen kürzt ihren Plan."
    ],
    [
     "Gewinnschätzungen",
-    "Sie bleiben stabil, auch wenn die Kurse schwanken.",
-    "Sie werden nach unten korrigiert."
+    "Gutes Zeichen: Für 2027 rechnet der Markt weiter mit rund 28 Prozent mehr Gewinn, auch wenn die Kurse schwanken.",
+    "Schlechtes Zeichen: Diese Zahl wird nach unten korrigiert."
    ],
    [
     "Zinsen in den USA",
-    "Sie steigen nicht weiter.",
-    "Sie steigen schneller als gedacht."
+    "Gutes Zeichen: Die US-Notenbank lässt den Leitzins, wo er ist, oder senkt ihn.",
+    "Schlechtes Zeichen: Sie erhöht öfter, als an der Börse erwartet wird."
    ]
   ],
   "a-em": [
    [
     "TSMC, Samsung und SK Hynix",
-    "Sie melden neue Rekorde und volle Auftragsbücher.",
-    "Speicherchips werden billiger oder Kunden bestellen weniger."
+    "Gutes Zeichen: Sie verkaufen mehr als ein Jahr davor, und Speicherchips bleiben teuer.",
+    "Schlechtes Zeichen: Die Preise für Speicherchips fallen. Dann sinken die Gewinne in Südkorea schnell."
    ],
    [
     "China",
-    "Die Menschen geben mehr Geld aus.",
-    "Neue Zölle oder Streit mit den USA."
+    "Gutes Zeichen: Die Gewinne steigen 2027 wieder. Der Markt erwartet rund 18 Prozent mehr.",
+    "Schlechtes Zeichen: Sie sinken weiter, wie zuletzt um 4 Prozent, oder es kommen neue Zölle."
    ],
    [
     "Der Dollar",
-    "Er wird schwächer, das hilft vielen dieser Länder.",
-    "Er steigt weiter."
+    "Gutes Zeichen: Er wird schwächer. Das hilft vielen dieser Länder.",
+    "Schlechtes Zeichen: Er wird noch stärker. Das war schon 2026 eine Last."
    ]
   ],
   "a-eurostoxx": [
    [
     "ASML",
-    "Die Bestellungen für Chipmaschinen steigen.",
-    "Kunden verschieben neue Fabriken."
+    "Gutes Zeichen: ASML bekommt mehr Bestellungen für Chipmaschinen als im Quartal davor.",
+    "Schlechtes Zeichen: Die Bestellungen sinken, weil Kunden neue Fabriken verschieben."
    ],
    [
     "Banken",
-    "Sie verdienen an den höheren Zinsen mehr.",
-    "Mehr Kredite fallen aus."
+    "Gutes Zeichen: Sie nehmen mehr Zinsen ein als im Jahr davor.",
+    "Schlechtes Zeichen: Sie legen mehr Geld für Kredite zurück, die nicht bezahlt werden."
    ],
    [
-    "Energie und Zölle",
-    "Energie wird billiger, neue Zölle bleiben aus.",
-    "Energie bleibt teuer oder die USA verlangen neue Zölle."
+    "Gewinne zusammen",
+    "Gutes Zeichen: Sie wachsen 2027 um rund 12 Prozent, wie es der Markt erwartet, oder mehr.",
+    "Schlechtes Zeichen: Die Erwartung sinkt, etwa durch teure Energie oder neue Zölle der USA."
    ]
   ],
   "a-europa": [
    [
     "Gewinne ohne Energie",
-    "Industrie, Banken und Technik wachsen weiter.",
-    "Nur Ölfirmen verdienen mehr, der Rest bleibt stehen."
+    "Gutes Zeichen: Sie wachsen 2027 um rund 13 Prozent, wie es der Markt erwartet, oder mehr.",
+    "Schlechtes Zeichen: Sie bleiben darunter. Im dritten Quartal 2026 waren es noch 15 Prozent mehr als ein Jahr davor."
    ],
    [
     "Energiepreise",
-    "Öl und Gas werden billiger, das hilft den meisten Firmen.",
-    "Sie steigen weiter."
+    "Gutes Zeichen: Öl und Gas werden billiger. Das hilft den meisten Firmen, nur den Ölfirmen nicht.",
+    "Schlechtes Zeichen: Sie werden teurer. Dann steigen für fast alle anderen die Kosten."
    ],
    [
     "Pfund und Franken",
-    "Sie bleiben stark, dann sind diese Aktien in Euro mehr wert.",
-    "Sie fallen gegenüber dem Euro."
+    "Gutes Zeichen: Ein Pfund oder Franken ist mehr Euro wert als vorher. Dann sind diese Aktien in Euro mehr wert.",
+    "Schlechtes Zeichen: Beide sind weniger Euro wert."
    ]
   ],
   "a-aristokraten": [
    [
     "Die Erhöhungen",
-    "Die großen Firmen erhöhen ihre Dividende weiter jedes Jahr.",
-    "Eine bekannte Firma friert sie ein oder kürzt."
+    "Gutes Zeichen: Die Firmen erhöhen ihre Dividende auch 2027 wieder.",
+    "Schlechtes Zeichen: Eine bekannte Firma erhöht nicht oder kürzt. Dann fliegt sie aus dem Index."
    ],
    [
     "Zinsen in den USA",
-    "Sie steigen nicht weiter.",
-    "Sie steigen schnell. Dann verlieren solche Aktien oft an Wert."
+    "Gutes Zeichen: Die US-Notenbank lässt den Leitzins, wo er ist, oder senkt ihn.",
+    "Schlechtes Zeichen: Sie erhöht weiter. Dann verlieren solche Aktien oft an Wert."
    ],
    [
     "Der Dollar",
-    "Er wird stärker, das hilft beim Umrechnen in Euro.",
-    "Er wird schwächer."
+    "Gutes Zeichen: Für einen Euro bekommt man weniger Dollar als vorher. Dann sind die US-Aktien in Euro mehr wert.",
+    "Schlechtes Zeichen: Für einen Euro bekommt man mehr Dollar. Dann verlierst du beim Umrechnen."
    ]
   ],
   "a-highdiv": [
    [
     "Die Dividenden",
-    "Mehr Firmen erhöhen, als gedacht wurde.",
-    "Viele kürzen gleichzeitig, wie es in einer Krise passiert."
+    "Gutes Zeichen: Fast alle Firmen erhöhen oder halten sie. Im dritten Quartal 2026 waren es weltweit 88 Prozent.",
+    "Schlechtes Zeichen: Dieser Anteil sinkt deutlich, wie es in einer Krise passiert."
    ],
    [
     "Banken und Öl",
-    "Banken verdienen gut, und Öl bleibt teuer.",
-    "Kredite fallen aus, oder der Ölpreis sinkt stark."
+    "Gutes Zeichen: Banken nehmen mehr Zinsen ein, und Öl bleibt teuer.",
+    "Schlechtes Zeichen: Banken legen mehr Geld für Kredite zurück, die nicht bezahlt werden, oder der Ölpreis sinkt stark."
    ],
    [
     "Zinsen",
-    "Sie bleiben stabil.",
-    "Sie steigen schnell, dann wird sicheres Geld zur Konkurrenz."
+    "Gutes Zeichen: Die Notenbanken lassen sie, wo sie sind.",
+    "Schlechtes Zeichen: Sie erhöhen weiter. Dann wird sicheres Geld zur Konkurrenz."
    ]
   ],
   "a-dividende": [
    [
     "Der Ölpreis",
-    "Er bleibt hoch, dann verdienen Exxon Mobil, Shell und TotalEnergies gut.",
-    "Er fällt stark. Dann sinken Gewinne und oft auch Kurse."
+    "Gutes Zeichen: Er bleibt hoch. Dann verdienen Exxon Mobil, Shell und TotalEnergies gut.",
+    "Schlechtes Zeichen: Er fällt stark. Energiefirmen machen hier rund ein Fünftel aus."
    ],
    [
     "Banken und Versicherer",
-    "Höhere Zinsen bringen ihnen mehr ein.",
-    "Viele Kunden können Kredite nicht zurückzahlen."
+    "Gutes Zeichen: Sie nehmen mehr Zinsen ein als im Jahr davor.",
+    "Schlechtes Zeichen: Sie legen mehr Geld für Kredite zurück, die nicht bezahlt werden."
    ],
    [
-    "Die Auswahl",
-    "Im Juni und Dezember kommen stabile Zahler dazu.",
-    "Große Firmen fliegen raus, weil sie gekürzt haben."
+    "Die Auszahlung",
+    "Gutes Zeichen: Der ETF zahlt weiter deutlich mehr als ein ETF auf die ganze Welt. Zuletzt waren es 3,2 gegen 1,4 Prozent vom Kurs.",
+    "Schlechtes Zeichen: Große Firmen kürzen und fliegen bei der Prüfung im Juni oder Dezember raus."
    ]
   ],
   "a-select100": [
    [
     "Die Auszahlung je Anteil",
-    "Sie steigt wieder über den Wert vom Vorjahr.",
-    "Mehrere Firmen kürzen, dann sinkt sie."
+    "Gutes Zeichen: Sie steigt über die 1,53 Euro von 2026.",
+    "Schlechtes Zeichen: Sie sinkt darunter, weil mehrere Firmen kürzen."
    ],
    [
     "Banken und Versicherer",
-    "Sie machen rund ein Drittel aus und verdienen gut.",
-    "Es gibt Probleme mit Krediten."
+    "Gutes Zeichen: Sie halten oder erhöhen ihre Dividende. Sie machen rund ein Drittel aus.",
+    "Schlechtes Zeichen: Sie legen mehr Geld für Kredite zurück, die nicht bezahlt werden."
    ],
    [
     "Großbritannien und Asien",
-    "Die Wirtschaft dort läuft besser als gedacht.",
-    "Schwache Währungen drücken den Wert in Euro."
+    "Gutes Zeichen: Das Pfund und die Währungen in Asien sind mehr Euro wert als vorher.",
+    "Schlechtes Zeichen: Sie sind weniger wert. Das drückt den Kurs und die Auszahlung in Euro."
    ]
   ],
   "a-jgpi": [
    [
     "Unruhe an der Börse",
-    "Die Kurse schwanken etwas mehr, ohne tief zu fallen. Dann steigen die Gebühren.",
-    "Es wird sehr ruhig. Dann gibt es weniger auszuzahlen."
+    "Gutes Zeichen: Die Kurse schwanken etwas mehr, ohne tief zu fallen. Dann bringen die Optionen mehr Gebühren ein.",
+    "Schlechtes Zeichen: Es wird sehr ruhig. Dann sinkt die monatliche Auszahlung."
    ],
    [
     "Große Sprünge",
-    "Der Markt steigt langsam und gleichmäßig.",
-    "Er springt steil nach oben, und der ETF bleibt zurück."
+    "Gutes Zeichen: Der Markt steigt langsam und gleichmäßig.",
+    "Schlechtes Zeichen: Er springt steil nach oben, und der ETF bleibt hinter einem Welt-ETF zurück."
    ],
    [
     "Kurs und Auszahlung zusammen",
-    "Beides zusammen steigt.",
-    "Es wird viel ausgezahlt, aber der Kurs sinkt über Jahre."
+    "Gutes Zeichen: Beides zusammengezählt liegt nach einem Jahr im Plus.",
+    "Schlechtes Zeichen: Es wird viel ausgezahlt, zuletzt 7,3 Prozent im Jahr, aber der Kurs sinkt um mehr als das."
    ]
   ],
   "a-halbleiter": [
    [
-    "Große US-Firmen",
-    "Sie heben ihre Ausgaben für Rechenzentren an.",
-    "Eine von ihnen kürzt. Das trifft meist alle Chipfirmen am selben Tag."
+    "Ausgaben für Rechenzentren",
+    "Gutes Zeichen: Amazon, Alphabet, Microsoft und Meta planen für 2027 zusammen mehr als die 730 Milliarden Dollar von 2026.",
+    "Schlechtes Zeichen: Eine der vier Firmen kürzt ihren Plan."
    ],
    [
     "Speicherpreise",
-    "Sie bleiben hoch.",
-    "Sie fallen. Das zeigt sich zuerst bei Micron, Samsung und SK Hynix."
+    "Gutes Zeichen: Sie bleiben hoch, und Micron, Samsung und SK Hynix melden weiter mehr Umsatz.",
+    "Schlechtes Zeichen: Sie fallen. Das zeigt sich zuerst in den Zahlen dieser drei Firmen."
    ],
    [
-    "Regeln für China",
-    "Verkäufe werden leichter.",
-    "Neue Verbote kommen dazu."
+    "Der ganze Chipmarkt",
+    "Gutes Zeichen: Der Umsatz wächst 2027 um rund 44 Prozent, wie es der Verband WSTS erwartet, oder mehr.",
+    "Schlechtes Zeichen: Der Verband senkt seine Prognose, etwa nach neuen Verboten für den Verkauf nach China."
    ]
   ],
   "a-kietf": [
    [
     "Die vier großen Käufer",
-    "Sie berichten, dass KI ihnen mehr Umsatz bringt.",
-    "Sie geben mehr aus und verdienen kaum mehr."
+    "Gutes Zeichen: Amazon, Alphabet, Microsoft und Meta melden, dass ihr Umsatz durch KI schneller wächst.",
+    "Schlechtes Zeichen: Sie geben mehr aus als die 730 Milliarden Dollar von 2026, aber ihr Umsatz wächst nicht schneller."
    ],
    [
     "Speicher und Chips",
-    "Die Nachfrage bleibt höher als das Angebot.",
-    "Es gibt plötzlich genug, und die Preise fallen."
+    "Gutes Zeichen: Chipfirmen sind weiter lange im Voraus ausverkauft.",
+    "Schlechtes Zeichen: Es gibt genug Chips, und die Preise fallen."
    ],
    [
     "Neue Regeln",
-    "Staaten schaffen klare Regeln, mit denen Firmen planen können.",
-    "Verbote oder Klagen bremsen den Einsatz."
+    "Gutes Zeichen: Staaten schaffen klare Regeln, mit denen Firmen planen können.",
+    "Schlechtes Zeichen: Verbote oder verlorene Prozesse bremsen den Einsatz."
    ]
   ],
   "a-tech": [
    [
-    "Nvidia, Apple, Microsoft",
-    "Alle drei verdienen mehr, als erwartet wurde.",
-    "Eine enttäuscht. Dann fällt oft die ganze Branche mit."
+    "Gewinne der Technikfirmen",
+    "Gutes Zeichen: Im vierten Quartal 2026 steigen sie um 62 Prozent oder mehr. So viel erwartet der Markt in den USA.",
+    "Schlechtes Zeichen: Sie bleiben darunter, oder Nvidia, Apple oder Microsoft enttäuscht. Dann fällt oft die ganze Branche."
    ],
    [
     "Ausgaben für Rechenzentren",
-    "Sie steigen weiter.",
-    "Große Kunden kürzen."
+    "Gutes Zeichen: Amazon, Alphabet, Microsoft und Meta planen für 2027 zusammen mehr als die 730 Milliarden Dollar von 2026.",
+    "Schlechtes Zeichen: Eine der vier Firmen kürzt ihren Plan."
    ],
    [
     "Regeln für den Chiphandel",
-    "Die Politik lässt mehr Verkäufe zu.",
-    "Neue Verbote oder Zölle kommen."
+    "Gutes Zeichen: Die USA erlauben mehr Verkäufe nach China.",
+    "Schlechtes Zeichen: Neue Verbote oder Zölle kommen dazu."
    ]
   ],
   "a-cyber": [
    [
     "Budgets der Kunden",
-    "Firmen und Staaten geben 2027 mehr aus, wie es erwartet wird.",
-    "Neue Verträge werden verschoben."
+    "Gutes Zeichen: Die Ausgaben für Schutz steigen 2027 um rund 12 Prozent, wie es Gartner erwartet, oder mehr.",
+    "Schlechtes Zeichen: Die Schätzung sinkt, oder Firmen melden, dass Kunden Verträge verschieben."
    ],
    [
     "Die Übernahme",
-    "Die Behörden stimmen zu.",
-    "Sie wird verboten, dann fällt meist die Firma, die gekauft werden sollte."
+    "Gutes Zeichen: Die Behörden erlauben CrowdStrike den Kauf von Zscaler.",
+    "Schlechtes Zeichen: Sie verbieten ihn. Dann fällt meist die Firma, die gekauft werden sollte."
    ],
    [
     "Neue KI-Werkzeuge",
-    "Sie helfen den Schutzfirmen, mehr zu verkaufen.",
-    "Sie ersetzen Produkte, für die Kunden heute zahlen."
+    "Gutes Zeichen: Die Schutzfirmen verkaufen damit mehr, und ihr Umsatz wächst weiter.",
+    "Schlechtes Zeichen: Kunden kündigen, weil KI einen Teil der Programme ersetzt."
    ]
   ],
   "a-robotik": [
    [
     "Aufträge der Industrie",
-    "Siemens, ABB und Keyence melden mehr Bestellungen.",
-    "Kunden verschieben neue Fabriken."
+    "Gutes Zeichen: Siemens, ABB und Keyence melden mehr Bestellungen als ein Jahr davor.",
+    "Schlechtes Zeichen: Sie melden weniger, weil Kunden neue Fabriken verschieben."
    ],
    [
-    "China",
-    "Dort wird weiter viel gebaut.",
-    "Die Wirtschaft schwächelt, oder heimische Hersteller verdrängen andere."
+    "Neue Roboter",
+    "Gutes Zeichen: Weltweit kommen im Jahr mehr als 655.000 dazu. So viele erwartete der Verband IFR für 2026.",
+    "Schlechtes Zeichen: Es sind weniger als die 603.000 von 2025, oder China kauft fast nur noch eigene."
    ],
    [
     "Technikaktien",
-    "Chips und Software laufen gut.",
-    "Sie fallen, dann fällt der ETF mit, obwohl kein Roboter weniger verkauft wurde."
+    "Gutes Zeichen: Chip- und Softwarefirmen im ETF verdienen mehr als erwartet.",
+    "Schlechtes Zeichen: Technikaktien fallen. Dann fällt der ETF mit, obwohl kein Roboter weniger verkauft wurde."
    ]
   ],
   "a-ruestung": [
    [
     "Neue Haushalte",
-    "Staaten geben mehr aus als geplant.",
-    "Pläne werden gekürzt oder verschoben."
+    "Gutes Zeichen: Deutschland gibt 2027 wie geplant rund 29 Prozent mehr für Verteidigung aus.",
+    "Schlechtes Zeichen: Der Plan wird gekürzt oder verschoben."
    ],
    [
     "Lieferungen",
-    "Die Firmen liefern schneller und machen aus Aufträgen Umsatz.",
-    "Es gibt Verzögerungen, wie im November bei Rheinmetall."
+    "Gutes Zeichen: Die Firmen liefern pünktlich und erreichen ihr Ziel beim Umsatz.",
+    "Schlechtes Zeichen: Es gibt Verzögerungen, wie im November bei Rheinmetall."
    ],
    [
-    "Krieg und Frieden",
-    "Die Lage bleibt angespannt, dann bleibt der Bedarf hoch.",
-    "Es gibt Verhandlungen. Dann fallen die Kurse oft zuerst."
+    "Aufträge",
+    "Gutes Zeichen: Es kommen mehr neue Aufträge dazu, als ausgeliefert werden. Bei Rheinmetall waren zuletzt 78 Milliarden Euro offen.",
+    "Schlechtes Zeichen: Der Berg an Aufträgen wird kleiner."
    ]
   ],
   "a-cleanenergy": [
    [
     "Zinsen",
-    "Sie steigen nicht weiter.",
-    "Sie steigen schnell, dann werden neue Projekte verschoben."
+    "Gutes Zeichen: Die Notenbanken lassen sie, wo sie sind, oder senken sie.",
+    "Schlechtes Zeichen: Sie erhöhen weiter. Dann werden neue Projekte teurer und oft verschoben."
    ],
    [
     "Förderung",
-    "Staaten verlängern ihre Programme.",
-    "Sie werden gestrichen oder gekürzt."
+    "Gutes Zeichen: Staaten verlängern ihre Programme.",
+    "Schlechtes Zeichen: Sie streichen oder kürzen sie."
    ],
    [
-    "Preise für Anlagen",
-    "Hersteller können höhere Preise durchsetzen.",
-    "Es gibt zu viele Module, und alle verdienen weniger."
+    "Neue Anlagen",
+    "Gutes Zeichen: Weltweit wird wieder mehr gebaut als im Jahr davor, und Hersteller können höhere Preise verlangen.",
+    "Schlechtes Zeichen: Der Neubau sinkt noch einmal. Für 2026 wurden 11 Prozent weniger erwartet."
    ]
   ],
   "a-geldmarkt": [
    [
     "Die Termine der Notenbank",
-    "Sie erhöht, dann kommt mehr dazu.",
-    "Sie senkt, dann kommt weniger dazu."
+    "Gutes Zeichen: Die EZB erhöht den Einlagenzins über 2,75 Prozent. Dann kommt mehr dazu.",
+    "Schlechtes Zeichen: Sie senkt ihn. Dann kommt schon nach wenigen Tagen weniger dazu."
    ],
    [
     "Die Inflation",
-    "Sie bleibt hoch. Dann bleiben meist auch die Zinsen hoch, aber das Leben wird teurer.",
-    "Sie fällt schnell. Dann sinken die Zinsen oft bald auch."
+    "Gutes Zeichen: Sie fällt unter den Zins. Dann kann man sich nach einem Jahr wirklich mehr kaufen.",
+    "Schlechtes Zeichen: Sie bleibt darüber. Im November waren es im Euroraum 3,7 Prozent, der Zins liegt bei rund 2,7."
    ],
    [
     "Die Kosten",
-    "Je niedriger, desto mehr vom Zins bleibt übrig.",
-    "Bei sehr niedrigen Zinsen können sie den Ertrag auffressen."
+    "Gutes Zeichen: Der ETF kostet rund 0,1 Prozent im Jahr oder weniger.",
+    "Schlechtes Zeichen: Er kostet deutlich mehr. Bei sehr niedrigen Zinsen können die Kosten den Ertrag ganz auffressen."
    ]
   ],
   "a-overnight": [
    [
     "Die Termine der Notenbank",
-    "Sie erhöht, dann kommt mehr dazu.",
-    "Sie senkt, dann kommt weniger dazu."
+    "Gutes Zeichen: Die EZB erhöht den Einlagenzins über 2,75 Prozent. Dann kommt mehr dazu.",
+    "Schlechtes Zeichen: Sie senkt ihn. Dann kommt schon nach wenigen Tagen weniger dazu."
    ],
    [
     "Die Inflation",
-    "Sie bleibt hoch. Dann bleiben meist auch die Zinsen hoch, aber das Leben wird teurer.",
-    "Sie fällt schnell. Dann sinken die Zinsen oft bald auch."
+    "Gutes Zeichen: Sie fällt unter den Zins. Dann kann man sich nach einem Jahr wirklich mehr kaufen.",
+    "Schlechtes Zeichen: Sie bleibt darüber. Im November waren es im Euroraum 3,7 Prozent, der Zins liegt bei rund 2,7."
    ],
    [
     "Die Kosten",
-    "Je niedriger, desto mehr vom Zins bleibt übrig.",
-    "Bei sehr niedrigen Zinsen können sie den Ertrag auffressen."
+    "Gutes Zeichen: Der ETF kostet rund 0,1 Prozent im Jahr oder weniger.",
+    "Schlechtes Zeichen: Er kostet deutlich mehr. Bei sehr niedrigen Zinsen können die Kosten den Ertrag ganz auffressen."
    ]
   ],
   "a-gold": [
    [
     "Zinsen in den USA",
-    "Sie sinken oder steigen langsamer als gedacht.",
-    "Sie steigen weiter. Dann wird sicheres Geld zur Konkurrenz."
+    "Gutes Zeichen: Die US-Notenbank erhöht am 27. Januar nicht oder deutet eine Pause an.",
+    "Schlechtes Zeichen: Sie erhöht weiter. Dann wird sicheres Geld zur Konkurrenz."
    ],
    [
     "Der Dollar",
-    "Er wird schwächer.",
-    "Er wird stärker. In Euro spürst du davon weniger."
+    "Gutes Zeichen: Er wird schwächer.",
+    "Schlechtes Zeichen: Er wird stärker, wie 2026 um 6,5 Prozent bis Ende November. In Euro spürst du davon weniger."
    ],
    [
     "Käufe der Notenbanken",
-    "Die Zahlen Ende Januar zeigen wieder viele Tonnen.",
-    "Große Käufer machen Pause oder verkaufen."
+    "Gutes Zeichen: Im vierten Quartal kaufen sie wieder ähnlich viel wie im dritten, da waren es 321 Tonnen. Die Zahlen kommen Ende Januar.",
+    "Schlechtes Zeichen: Es sind deutlich weniger, oder große Käufer verkaufen."
    ]
   ],
   "a-silber": [
    [
     "Gold",
-    "Es steigt. Silber zieht oft stärker mit.",
-    "Es fällt. Dann fällt Silber meistens noch mehr."
+    "Gutes Zeichen: Der Goldpreis steigt. Silber zieht oft stärker mit.",
+    "Schlechtes Zeichen: Er fällt. Dann fällt Silber meistens noch mehr."
    ],
    [
-    "Die Industrie",
-    "Fabriken laufen gut und bestellen mehr.",
-    "Ein Abschwung kommt, oder Solarfirmen sparen weiter Silber ein."
+    "Verbrauch und Angebot",
+    "Gutes Zeichen: Es wird weiter mehr verbraucht, als neu dazukommt. Für 2026 wurde eine Lücke von 35 Millionen Unzen erwartet.",
+    "Schlechtes Zeichen: Die Lücke schließt sich, etwa weil Solarfirmen noch weniger Silber brauchen."
    ],
    [
     "Zinsen und Dollar",
-    "Beide geben nach.",
-    "Beide steigen, wie 2026."
+    "Gutes Zeichen: Die US-Notenbank erhöht am 27. Januar nicht, und der Dollar wird schwächer.",
+    "Schlechtes Zeichen: Beide steigen weiter, wie 2026."
    ]
   ],
   "a-bitcoin": [
    [
     "Geld in Fonds",
-    "Über Wochen fließt mehr hinein als heraus.",
-    "Anleger ziehen Geld ab. Im November war das besonders deutlich."
+    "Gutes Zeichen: Über mehrere Wochen fließt mehr in die US-Fonds hinein als heraus.",
+    "Schlechtes Zeichen: Es fließt weiter Geld ab. 2026 waren es bis zum 24. Dezember 7,5 Milliarden Dollar."
    ],
    [
     "Zinsen in den USA",
-    "Sie steigen nicht weiter.",
-    "Am 27. Januar oder danach kommen weitere Erhöhungen."
+    "Gutes Zeichen: Die US-Notenbank erhöht am 27. Januar nicht.",
+    "Schlechtes Zeichen: Sie erhöht noch einmal oder kündigt weitere Schritte an."
    ],
    [
     "Die Verschlüsselung",
-    "Entwickler einigen sich auf einen sicheren Umbau.",
-    "Neue Forschung zeigt eine echte Schwäche."
+    "Gutes Zeichen: Die Entwickler einigen sich auf einen Umbau, der vor Quantencomputern schützt.",
+    "Schlechtes Zeichen: Neue Forschung zeigt eine echte Schwäche, bevor der Schutz fertig ist."
    ]
   ],
   "a-ethereum": [
    [
     "Geld in Fonds",
-    "Über Wochen fließt mehr hinein als heraus.",
-    "Anleger ziehen Geld ab. Im November war das besonders deutlich."
+    "Gutes Zeichen: Über mehrere Wochen fließt mehr in die US-Fonds hinein als heraus.",
+    "Schlechtes Zeichen: Es fließt weiter Geld ab. 2026 waren es bis zum 24. Dezember 1,7 Milliarden Dollar."
    ],
    [
     "Zinsen in den USA",
-    "Sie steigen nicht weiter.",
-    "Am 27. Januar oder danach kommen weitere Erhöhungen."
+    "Gutes Zeichen: Die US-Notenbank erhöht am 27. Januar nicht.",
+    "Schlechtes Zeichen: Sie erhöht noch einmal oder kündigt weitere Schritte an."
    ],
    [
     "Der Umbau",
-    "Er klappt ohne Pannen, und Gebühren sinken.",
-    "Er wird wieder verschoben, oder es gibt Fehler."
+    "Gutes Zeichen: Glamsterdam startet wie geplant Anfang 2027 und läuft ohne Pannen.",
+    "Schlechtes Zeichen: Der Start wird noch einmal verschoben, oder es gibt Fehler."
    ]
   ],
   "a-solana": [
    [
     "Bitcoin",
-    "Er steigt. Solana steigt dann oft stärker.",
-    "Er fällt. Solana fällt dann oft stärker."
+    "Gutes Zeichen: Bitcoin steigt. Solana steigt dann oft stärker.",
+    "Schlechtes Zeichen: Bitcoin fällt. Solana fällt dann oft stärker."
    ],
    [
     "Echte Nutzung",
-    "Mehr Firmen zahlen und überweisen über das Netzwerk.",
-    "Es bleibt vor allem bei Spaßwährungen."
+    "Gutes Zeichen: Mehr Firmen zahlen über das Netzwerk. Western Union startet wie geplant in mehr als 40 Ländern.",
+    "Schlechtes Zeichen: Solche Pläne werden gestoppt, und es bleibt vor allem bei Spaßwährungen."
    ],
    [
-    "Pannen",
-    "Das Netzwerk läuft nach dem Umbau stabil.",
-    "Es fällt aus. Das ist früher mehrmals passiert."
+    "Technik",
+    "Gutes Zeichen: Der Schutz gegen Quantencomputer ist bis Ende März fertig, und das Netzwerk läuft ohne Ausfall.",
+    "Schlechtes Zeichen: Er wird verschoben, oder das Netzwerk fällt aus. Das ist früher mehrmals passiert."
    ]
   ],
   "a-xrp": [
    [
     "Bitcoin",
-    "Er steigt, dann steigt XRP meistens mit.",
-    "Er fällt, dann fällt XRP fast immer mit."
+    "Gutes Zeichen: Bitcoin steigt. XRP steigt dann meistens mit.",
+    "Schlechtes Zeichen: Bitcoin fällt. XRP fällt dann fast immer mit."
    ],
    [
     "Ripple",
-    "Partner nutzen für Zahlungen wirklich XRP.",
-    "Sie nehmen lieber den digitalen Dollar."
+    "Gutes Zeichen: Partner nutzen für Zahlungen wirklich XRP, und Ripple sperrt den größten Teil der XRP wieder, die jeden Monat frei werden.",
+    "Schlechtes Zeichen: Partner nehmen lieber den digitalen Dollar, oder Ripple gibt mehr XRP an den Markt."
    ],
    [
     "Regeln in den USA",
-    "Ein neues Gesetz schafft Klarheit.",
-    "Klagen gegen die neue Bank von Ripple haben Erfolg."
+    "Gutes Zeichen: Ein Gesetz mit klaren Regeln kommt durch den US-Senat.",
+    "Schlechtes Zeichen: Es scheitert wieder, oder Klagen gegen die neue Bank von Ripple haben Erfolg."
    ]
   ]
  }
