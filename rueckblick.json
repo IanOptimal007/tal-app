@@ -1,6 +1,96 @@
 {
  "ereignisse": [
   {
+   "id": "n-kuba",
+   "datum": "2026-12-28",
+   "satz": "Die USA haben am 28. Dezember eine Werft in Havanna bombardiert, die Börsen reagierten nur wenig.",
+   "fuer": [
+    "a-acwi",
+    "a-allworld",
+    "a-nasdaq",
+    "a-sp500",
+    "a-world"
+   ],
+   "quelle": {
+    "name": "Tagesspiegel, 28. Dezember",
+    "url": "https://www.tagesspiegel.de/internationales/liveblog/trump-spricht-von-32-bomben-auf-kuba-havanna-weist-us-begrundung-fur-angriff-zuruck-und-will-eskalation-vermeiden-16456344.html"
+   },
+   "seit": "2026-12-28",
+   "themen": [
+    "oel"
+   ]
+  },
+  {
+   "id": "n-krypto-mtgox",
+   "datum": "2026-12-28",
+   "satz": "Bitcoin fiel am 28. Dezember zeitweise unter 48.000 Dollar, auch andere Kryptowährungen verloren.",
+   "fuer": [
+    "a-bitcoin",
+    "a-coinbase",
+    "a-ethereum",
+    "a-xrp"
+   ],
+   "quelle": {
+    "name": "The Crypto Basic, 28. Dezember (Englisch)",
+    "url": "https://thecryptobasic.com/2026/12/28/tcb-daily-edition-what-happened-in-crypto-on-december-28-2026/"
+   },
+   "seit": "2026-12-28",
+   "themen": [
+    "krypto"
+   ]
+  },
+  {
+   "id": "n-boerse-2812",
+   "datum": "2026-12-28",
+   "satz": "Der DAX stieg am 28. Dezember zum sechsten Mal in Folge, die US-Börsen gaben leicht nach.",
+   "fuer": [
+    "a-acwi",
+    "a-allworld",
+    "a-dax",
+    "a-nasdaq",
+    "a-sp500",
+    "a-world"
+   ],
+   "quelle": {
+    "name": "ad-hoc-news, 28. Dezember",
+    "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-montag-0-57-prozent-hoeher-bei-26-454-58-punkten/70706903"
+   },
+   "seit": "2026-12-28"
+  },
+  {
+   "id": "n-taiwan",
+   "datum": "2026-12-27",
+   "satz": "Trump nennt einen Angriff Chinas auf Taiwan wegen des neuen Chip-Gesetzes „unvermeidlich“, Taiwan weist das zurück.",
+   "fuer": [
+    "a-acwi",
+    "a-allworld",
+    "a-amd",
+    "a-apple",
+    "a-em",
+    "a-halbleiter",
+    "a-nvidia",
+    "a-tsmc"
+   ],
+   "quelle": {
+    "name": "Malay Mail, 28. Dezember (Englisch)",
+    "url": "https://www.malaymail.com/news/world/2026/12/28/taiwan-blasts-false-remarks-after-trump-reportedly-says-chinese-attack-is-now-inevitable/248741"
+   },
+   "seit": "2026-12-28"
+  },
+  {
+   "id": "n-rwe-kelag",
+   "datum": "2026-12-27",
+   "satz": "Beim österreichischen Versorger Kelag, an dem RWE beteiligt ist, wurden Daten von Kunden gestohlen.",
+   "fuer": [
+    "a-rwe"
+   ],
+   "quelle": {
+    "name": "finanzen.at, 27. Dezember",
+    "url": "https://www.finanzen.at/nachrichten/aktien/rwe-aktie-dennoch-im-plus-kelag-meldet-datendiebstahl-bei-hunderttausenden-kunden-1036852100"
+   },
+   "seit": "2026-12-28"
+  },
+  {
    "id": "n-hormus",
    "datum": "2026-12-27",
    "satz": "Iran meldet brennende Öltanker in der Straße von Hormus, bestätigt ist das bisher nicht.",
@@ -1608,61 +1698,6 @@
    "quelle": {
     "name": "Quartr (Englisch)",
     "url": "https://quartr.com/events/coinbase-global-inc-coin-q3-2026_3erzpY06"
-   }
-  },
-  {
-   "datum": "2026-10-28",
-   "satz": "Der Umsatz im Sommerquartal wuchs um 5,2 Prozent, ohne Wechselkurse und Zukäufe.",
-   "fuer": [
-    "a-unilever"
-   ],
-   "quelle": {
-    "name": "Unilever, 3. Quartal (Englisch)",
-    "url": "https://www.unilever.com/news/press-and-media/press-releases/2026/continued-strong-performance-in-the-third-quarter/"
-   }
-  },
-  {
-   "datum": "2026-10-28",
-   "satz": "Der Umsatz im Sommerquartal wuchs um 20,5 Prozent.",
-   "fuer": [
-    "a-servicenow"
-   ],
-   "quelle": {
-    "name": "ServiceNow, Quartalszahlen (Englisch)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001373715/000137371526000092/erq3fy26.htm"
-   }
-  },
-  {
-   "datum": "2026-10-28",
-   "satz": "Der Umsatz im Sommerquartal wuchs um 19 Prozent, das Cloud-Geschäft Azure um 48 Prozent.",
-   "fuer": [
-    "a-microsoft"
-   ],
-   "quelle": {
-    "name": "SiliconANGLE (Englisch)",
-    "url": "https://siliconangle.com/2026/10/28/microsofts-stock-rises-on-solid-earnings-and-revenue-beat-with-azure-growing-48/"
-   }
-  },
-  {
-   "datum": "2026-10-28",
-   "satz": "Die Bank meldete für das Sommerquartal 1,9 Milliarden Euro Gewinn.",
-   "fuer": [
-    "a-deutschebank"
-   ],
-   "quelle": {
-    "name": "aktiencheck, Zahlen",
-    "url": "https://aktiencheck.de/artikel/deutsche-bank-aktie-rekordgewinn-minus-11-prozent-buchwert-kgv-2026-12-13"
-   }
-  },
-  {
-   "datum": "2026-10-28",
-   "satz": "Der Umsatz im Sommerquartal wuchs um 14 Prozent.",
-   "fuer": [
-    "a-basf"
-   ],
-   "quelle": {
-    "name": "BASF, 3. Quartal 2026",
-    "url": "https://www.basf.com/global/de/media/news-releases/2026/10/p-26-180"
    }
   }
  ]

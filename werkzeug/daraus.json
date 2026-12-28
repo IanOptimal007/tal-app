@@ -375,6 +375,80 @@
    "themen": [
     "chips"
    ]
+  },
+  {
+   "id": "n-taiwan",
+   "datum": "2026-12-27",
+   "gewicht": 2,
+   "wichtig": [
+    "a-tsmc"
+   ],
+   "titel": "Trump warnt vor Angriff auf Taiwan",
+   "kurz": "Trump nennt einen Angriff Chinas auf Taiwan wegen des neuen Chip-Gesetzes „unvermeidlich“, Taiwan weist das zurück.",
+   "bedeutet": "China sieht Taiwan als Teil des eigenen Landes, Taiwan regiert sich selbst. Auf der Insel entstehen die modernsten Chips der Welt. Deshalb achten viele an der Börse auf jedes Wort dazu. Dass ein Angriff bevorsteht, belegt die Aussage nicht.",
+   "wirkung": [
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-tsmc"
+     ],
+     "satz": "Die Firma hat ihren Sitz in Taiwan. Es blieb aber bei Worten, und die Börse dort gab am 28. Dezember nur wenig nach."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-nvidia",
+      "a-amd",
+      "a-apple"
+     ],
+     "satz": "TSMC aus Taiwan stellt Chips für diese Firma her. Ob sich an der Lage dort etwas ändert, ist offen."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-em",
+      "a-halbleiter"
+     ],
+     "satz": "Chipfirmen aus Taiwan haben hier Gewicht. Ob sich an der Lage dort etwas ändert, ist offen."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-allworld",
+      "a-acwi"
+     ],
+     "satz": "Taiwan ist hier nur ein kleinerer Teil. Bisher blieb es bei Worten."
+    }
+   ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "An der Lage selbst hat sich nichts geändert. Neu ist, wie deutlich der US-Präsident darüber spricht. Ob daraus mehr folgt, weiß man noch nicht."
+   },
+   "quellen": [
+    {
+     "name": "Malay Mail, 28. Dezember (Englisch)",
+     "url": "https://www.malaymail.com/news/world/2026/12/28/taiwan-blasts-false-remarks-after-trump-reportedly-says-chinese-attack-is-now-inevitable/248741"
+    },
+    {
+     "name": "Axios, 27. Dezember (Englisch)",
+     "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion"
+    },
+    {
+     "name": "Kalkine, 28. Dezember (Englisch)",
+     "url": "https://kalkine.com/news/technology/what-does-trumps-warning-that-a-chinese-attack-on-taiwan-is-now-inevitable-mean-for-taiwan-semiconductor-nysetsm-as-the-taiex-slips-05"
+    }
+   ],
+   "fuer": [
+    "a-acwi",
+    "a-allworld",
+    "a-amd",
+    "a-apple",
+    "a-em",
+    "a-halbleiter",
+    "a-nvidia",
+    "a-tsmc"
+   ],
+   "themen": []
   }
  ]
 }

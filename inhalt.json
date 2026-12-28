@@ -1,12 +1,353 @@
 {
- "stand": "2026-12-27",
- "standText": "27. Dezember 2026, spät am Abend",
- "neuAb": "2026-12-27",
+ "stand": "2026-12-28",
+ "standText": "28. Dezember 2026, spät am Abend",
+ "neuAb": "2026-12-28",
  "tageslage": "ruhig",
  "heute": {
-  "ueberschrift": "Die Börsen öffnen wieder."
+  "ueberschrift": "DAX im Plus, USA fast gleich"
  },
  "nachrichten": [
+  {
+   "id": "n-taiwan",
+   "datum": "2026-12-27",
+   "gewicht": 2,
+   "wichtig": [
+    "a-tsmc"
+   ],
+   "titel": "Trump warnt vor Angriff auf Taiwan",
+   "kurz": "Trump nennt einen Angriff Chinas auf Taiwan wegen des neuen Chip-Gesetzes „unvermeidlich“, Taiwan weist das zurück.",
+   "passiert": "Das schrieb Trump laut einem Bericht vom 27. Dezember an Abgeordnete seiner Partei. Öffentlich äußerte er sich milder: Das Gesetz sei gefährlich, das Land werde aber einen Weg finden. Taiwans Außenministerium sprach von falschen Aussagen. Die Börse in Taiwan reagierte gelassen und lag am Morgen des 28. Dezember rund 0,5 Prozent tiefer.",
+   "bedeutet": "China sieht Taiwan als Teil des eigenen Landes, Taiwan regiert sich selbst. Auf der Insel entstehen die modernsten Chips der Welt. Deshalb achten viele an der Börse auf jedes Wort dazu. Dass ein Angriff bevorsteht, belegt die Aussage nicht.",
+   "wirkung": [
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-tsmc"
+     ],
+     "satz": "Die Firma hat ihren Sitz in Taiwan. Es blieb aber bei Worten, und die Börse dort gab am 28. Dezember nur wenig nach."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-nvidia",
+      "a-amd",
+      "a-apple"
+     ],
+     "satz": "TSMC aus Taiwan stellt Chips für diese Firma her. Ob sich an der Lage dort etwas ändert, ist offen."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-em",
+      "a-halbleiter"
+     ],
+     "satz": "Chipfirmen aus Taiwan haben hier Gewicht. Ob sich an der Lage dort etwas ändert, ist offen."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-allworld",
+      "a-acwi"
+     ],
+     "satz": "Taiwan ist hier nur ein kleinerer Teil. Bisher blieb es bei Worten."
+    }
+   ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "An der Lage selbst hat sich nichts geändert. Neu ist, wie deutlich der US-Präsident darüber spricht. Ob daraus mehr folgt, weiß man noch nicht."
+   },
+   "fuer": {
+    "a-tsmc": "TSMC ist die größte Firma an Taiwans Börse und stellt viele der modernsten Chips her. Der Streit um die Insel gehört deshalb schon lange zu den Risiken der Firma. Neue Folgen für die Fabriken sind nicht bekannt.",
+    "a-nvidia": "Nvidia entwirft Chips, baut sie aber nicht selbst. Das übernimmt vor allem TSMC in Taiwan. Alles, was die Fabriken dort stören könnte, würde auch Nvidia treffen.",
+    "a-amd": "AMD lässt Chips bei TSMC in Taiwan herstellen, genau wie der Rivale Nvidia. Beide hängen also an denselben Fabriken.",
+    "a-apple": "TSMC stellt auch Chips für Apple her. Apple hängt damit ebenfalls an den Fabriken in Taiwan.",
+    "a-em": "Taiwan ist das Land mit dem größten Gewicht in diesem ETF, und TSMC ist die größte Firma darin. Nachrichten von dort spürt man hier stärker als in einem weltweiten ETF.",
+    "a-halbleiter": "Hier stecken viele Chipfirmen, die in Taiwan herstellen lassen. Nachrichten von dort betreffen deshalb oft mehrere auf einmal.",
+    "a-allworld": "TSMC gehört zum FTSE All-World, ist dort aber nur eine von mehreren Tausend Firmen.",
+    "a-acwi": "TSMC gehört zum MSCI ACWI, ist dort aber nur eine von rund 2.400 Firmen."
+   },
+   "kette": [
+    {
+     "id": "start",
+     "titel": "Trump spricht von einem Angriff auf Taiwan"
+    },
+    {
+     "id": "tsmc",
+     "nach": "start",
+     "weil": "In Taiwan entstehen die modernsten Chips der Welt.",
+     "titel": "Der Chiphersteller TSMC",
+     "mehr": "Taiwans Außenministerium weist die Aussage zurück. Dass die Fabriken gestört sind, hat niemand gemeldet.",
+     "fuer": [
+      "a-tsmc"
+     ]
+    },
+    {
+     "id": "kunden",
+     "nach": "tsmc",
+     "weil": "Viele große Firmen entwerfen Chips nur und lassen sie dort bauen.",
+     "titel": "Kunden von TSMC",
+     "fuer": [
+      "a-nvidia",
+      "a-amd",
+      "a-apple"
+     ]
+    },
+    {
+     "id": "etf",
+     "nach": "tsmc",
+     "weil": "TSMC und seine Kunden stecken in vielen ETFs, mal mit viel und mal mit wenig Gewicht.",
+     "titel": "ETFs mit Chipfirmen",
+     "fuer": [
+      "a-em",
+      "a-halbleiter",
+      "a-allworld",
+      "a-acwi"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Malay Mail, 28. Dezember (Englisch)",
+     "url": "https://www.malaymail.com/news/world/2026/12/28/taiwan-blasts-false-remarks-after-trump-reportedly-says-chinese-attack-is-now-inevitable/248741"
+    },
+    {
+     "name": "Axios, 27. Dezember (Englisch)",
+     "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion"
+    },
+    {
+     "name": "Kalkine, 28. Dezember (Englisch)",
+     "url": "https://kalkine.com/news/technology/what-does-trumps-warning-that-a-chinese-attack-on-taiwan-is-now-inevitable-mean-for-taiwan-semiconductor-nysetsm-as-the-taiex-slips-05"
+    }
+   ],
+   "seit": "2026-12-28"
+  },
+  {
+   "id": "n-kuba",
+   "datum": "2026-12-28",
+   "gewicht": 2,
+   "titel": "USA greifen Ziel in Kuba an",
+   "kurz": "Die USA haben am 28. Dezember eine Werft in Havanna bombardiert, die Börsen reagierten nur wenig.",
+   "passiert": "Trump sagt, dort seien Drohnen und Raketen gewesen, die die USA bedrohen. Kubas Präsident weist das zurück. Bis zum frühen Abend gab es keinen Gegenschlag. Trump kündigte Gespräche an und sagte, vorerst seien keine weiteren Angriffe geplant. Der S&P 500 schloss 0,2 Prozent tiefer als am 24. Dezember.",
+   "bedeutet": "Neue Konflikte machen viele an der Börse vorsichtig. Öl wurde kurz teurer, danach aber wieder billiger. Kuba ist kein großer Lieferant von Öl. Stärker traf es Firmen mit Kreuzfahrten in der Karibik.",
+   "wirkung": [
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-sp500",
+      "a-nasdaq",
+      "a-world",
+      "a-allworld",
+      "a-acwi"
+     ],
+     "satz": "Die US-Börsen gaben am 28. Dezember nur wenig nach. Deutlich traf es vor allem Reedereien mit Kreuzfahrten."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "oel"
+     ],
+     "satz": "Kuba liefert kaum Öl an andere Länder. Der Ölpreis stieg nur kurz und lag am Ende des Tages etwas tiefer."
+    }
+   ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Es war der erste US-Angriff auf Kuba seit 1961. Ob es dabei bleibt oder Gespräche folgen, stand am 28. Dezember noch nicht fest."
+   },
+   "fuer": {
+    "a-sp500": "Der S&P 500 gab leicht nach. Auch das neue Chip-Gesetz drückte an diesem Tag auf die Stimmung.",
+    "a-nasdaq": "Der Nasdaq-100 schloss 0,3 Prozent tiefer. Hier ging es an diesem Tag mehr um das Chip-Gesetz als um Kuba.",
+    "a-world": "Rund sieben von zehn Teilen des MSCI World stecken in US-Firmen. Deshalb zählt vor allem, wie die US-Börsen reagieren. Sie blieben ruhig.",
+    "a-allworld": "Mehr als die Hälfte des FTSE All-World steckt in US-Firmen. Deshalb zählt vor allem, wie die US-Börsen reagieren. Sie blieben ruhig.",
+    "a-acwi": "Mehr als die Hälfte des MSCI ACWI steckt in US-Firmen. Deshalb zählt vor allem, wie die US-Börsen reagieren. Sie blieben ruhig."
+   },
+   "themen": {
+    "oel": "Hier zählt der Ölpreis. Nach dem Angriff stieg er kurz, am Ende kostete Brent 0,7 Prozent weniger als am Handelstag davor. Wichtiger für den Preis bleibt der Nahe Osten."
+   },
+   "quellen": [
+    {
+     "name": "Tagesspiegel, 28. Dezember",
+     "url": "https://www.tagesspiegel.de/internationales/liveblog/trump-spricht-von-32-bomben-auf-kuba-havanna-weist-us-begrundung-fur-angriff-zuruck-und-will-eskalation-vermeiden-16456344.html"
+    },
+    {
+     "name": "Al Jazeera, 28. Dezember (Englisch)",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba"
+    },
+    {
+     "name": "ARIVA mit dpa-AFX, 28. Dezember",
+     "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-etwas-unsicherheit-im-12253143"
+    },
+    {
+     "name": "The Boston Report, 28. Dezember (Englisch)",
+     "url": "https://thebostonreport.com/2026/12/28/stocks-oil-bonds-december-28-2026-cuba-strike"
+    },
+    {
+     "name": "Babypips, 28. Dezember (Englisch)",
+     "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
+    }
+   ],
+   "seit": "2026-12-28"
+  },
+  {
+   "id": "n-krypto-mtgox",
+   "datum": "2026-12-28",
+   "gewicht": 2,
+   "titel": "Bitcoin gibt nach",
+   "kurz": "Bitcoin fiel am 28. Dezember zeitweise unter 48.000 Dollar, auch andere Kryptowährungen verloren.",
+   "passiert": "Am Abend des 28. Dezember lag Bitcoin wieder bei rund 48.600 Dollar, gut 1 Prozent tiefer als am Vortag. Ether verlor rund 2 Prozent, XRP rund 3,6 Prozent. Dazu kam eine auffällige Bewegung: Aus dem Bestand der pleitegegangenen Börse Mt. Gox wurden Bitcoin für rund 1,66 Milliarden Dollar verschoben.",
+   "bedeutet": "Mt. Gox schuldet früheren Kunden noch Bitcoin. Bekommen sie welche zurück und verkaufen sie, kann das auf den Preis drücken. Ob die Bitcoin ausgezahlt oder verkauft werden, war am 28. Dezember nicht bestätigt. Ein Marktbericht nennt auch das Chip-Gesetz der USA als Belastung.",
+   "wirkung": [
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-bitcoin"
+     ],
+     "satz": "Der Preis gab etwas nach, solche Tage sind hier normal. Ob die verschobenen Bitcoin von Mt. Gox verkauft werden, ist offen."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "krypto"
+     ],
+     "satz": "Kleine Verluste an einem Tag sind bei Kryptowährungen normal. Die Bewegung bei Mt. Gox betrifft Bitcoin."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-coinbase"
+     ],
+     "satz": "Angreifer haben der Firma am 25. Dezember eigenes Geld gestohlen. Wie viel, hat Coinbase nicht gesagt."
+    }
+   ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Ein Minus von wenigen Prozent ändert kaum etwas. Offen ist, was mit den Bitcoin von Mt. Gox passiert. Die Frist für Rückzahlungen läuft bis Ende Oktober 2027."
+   },
+   "fuer": {
+    "a-bitcoin": "Die verschobenen Bitcoin stammen aus einer Börse, die vor Jahren pleiteging. Schon 2024 und 2025 bekamen frühere Kunden einen Teil zurück. Für eine neue Auszahlung gibt es noch keine Bestätigung.",
+    "a-ethereum": "Ether fiel am 28. Dezember auf rund 1.550 Dollar. Einen eigenen Grund nennt der Bericht nicht. Oft bewegt sich Ether in dieselbe Richtung wie Bitcoin.",
+    "a-xrp": "XRP fiel am 28. Dezember auf rund 0,76 Dollar und damit stärker als Bitcoin und Ether. Einen eigenen Grund nennt der Bericht nicht.",
+    "a-coinbase": "Coinbase meldet einen Diebstahl durch einen Softwarefehler. Geld der Kunden sei nicht betroffen, die Lücke sei geschlossen. Fachleute schätzen den Schaden auf über 86 Millionen Dollar. Die Aktie fiel am 28. Dezember um 3,6 Prozent."
+   },
+   "themen": {
+    "krypto": "Oft bewegen sich viele Kryptowährungen und Firmen aus diesem Bereich in dieselbe Richtung wie Bitcoin. Ein einzelner Tag sagt aber wenig aus."
+   },
+   "quellen": [
+    {
+     "name": "The Crypto Basic, 28. Dezember (Englisch)",
+     "url": "https://thecryptobasic.com/2026/12/28/tcb-daily-edition-what-happened-in-crypto-on-december-28-2026/"
+    },
+    {
+     "name": "CryptoNews.net zu Mt. Gox (Englisch)",
+     "url": "https://cryptonews.net/news/bitcoin/33955015/"
+    },
+    {
+     "name": "Babypips, 28. Dezember (Englisch)",
+     "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
+    },
+    {
+     "name": "Bitdefender zu Coinbase, 28. Dezember (Englisch)",
+     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/coinbase-christmas-day-hack"
+    },
+    {
+     "name": "ARIVA mit dpa-AFX, 28. Dezember",
+     "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-etwas-unsicherheit-im-12253143"
+    }
+   ],
+   "seit": "2026-12-28"
+  },
+  {
+   "id": "n-boerse-2812",
+   "datum": "2026-12-28",
+   "gewicht": 1,
+   "titel": "DAX höher, US-Börsen etwas tiefer",
+   "kurz": "Der DAX stieg am 28. Dezember zum sechsten Mal in Folge, die US-Börsen gaben leicht nach.",
+   "passiert": "Der DAX schloss 0,6 Prozent höher als am 23. Dezember, dem Handelstag davor. So hoch stand er zuletzt Mitte November. Der S&P 500 verlor 0,2 Prozent, der Nasdaq-100 verlor 0,3 Prozent, jeweils verglichen mit dem 24. Dezember.",
+   "bedeutet": "Zwischen den Feiertagen wird wenig gehandelt. Dann reichen schon kleine Käufe oder Verkäufe, um Kurse zu bewegen. In den USA drückten der Angriff auf Kuba und das Chip-Gesetz etwas auf die Stimmung.",
+   "wirkung": [
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-dax",
+      "a-sp500",
+      "a-nasdaq",
+      "a-world",
+      "a-allworld",
+      "a-acwi"
+     ],
+     "satz": "Es ging um weniger als ein Prozent, und zwischen den Feiertagen wird wenig gehandelt. Das sagt kaum etwas aus."
+    }
+   ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Das war ein einzelner Tag mit wenig Handel. An den Firmen selbst hat sich dadurch nichts geändert."
+   },
+   "fuer": {
+    "a-dax": "Im DAX legte Rheinmetall am stärksten zu, um 3,2 Prozent. BMW und VW verloren jeweils etwas mehr als 1 Prozent.",
+    "a-sp500": "Aktien von Reedereien mit Kreuzfahrten verloren. Chipfirmen legten im Schnitt sogar etwas zu, obwohl das neue Gesetz näher rückt.",
+    "a-nasdaq": "Viele große Technikfirmen verloren etwas. Nvidia hielt sich etwa auf dem Stand vom 24. Dezember.",
+    "a-world": "US-Firmen haben hier das größte Gewicht. Deshalb zählt das kleine Minus dort mehr als das Plus in Frankfurt.",
+    "a-allworld": "US-Firmen haben hier das größte Gewicht. Deshalb zählt das kleine Minus dort mehr als das Plus in Frankfurt.",
+    "a-acwi": "US-Firmen haben hier das größte Gewicht. Deshalb zählt das kleine Minus dort mehr als das Plus in Frankfurt."
+   },
+   "quellen": [
+    {
+     "name": "ad-hoc-news, 28. Dezember",
+     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-montag-0-57-prozent-hoeher-bei-26-454-58-punkten/70706903"
+    },
+    {
+     "name": "ARIVA mit dpa-AFX, 28. Dezember",
+     "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-etwas-unsicherheit-im-12253143"
+    },
+    {
+     "name": "The Company Chronicle, 28. Dezember (Englisch)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+    },
+    {
+     "name": "aktiencheck, 28. Dezember",
+     "url": "https://aktiencheck.de/artikel/dax-check-am-abend-rheinmetall-commerzbank-und-adidas-vorn-bmw-vw-und-mercedes"
+    }
+   ],
+   "seit": "2026-12-28"
+  },
+  {
+   "id": "n-rwe-kelag",
+   "datum": "2026-12-27",
+   "gewicht": 1,
+   "ueber": [
+    "a-rwe"
+   ],
+   "titel": "Datendiebstahl bei RWE-Beteiligung",
+   "kurz": "Beim österreichischen Versorger Kelag, an dem RWE beteiligt ist, wurden Daten von Kunden gestohlen.",
+   "passiert": "Betroffen sein können bis zu 240.000 Kunden. Bei rund 120 von ihnen kamen auch Bankdaten weg. Wer dahintersteckt, ist nicht bekannt. Strom, Gas und Fernwärme liefert Kelag laut eigener Aussage normal weiter.",
+   "bedeutet": "RWE gehört nur ein Teil von Kelag. Der Angriff traf Kelag und nicht RWE selbst.",
+   "wirkung": [
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-rwe"
+     ],
+     "satz": "Der Angriff traf Kelag und nicht RWE selbst. Die Versorgung mit Strom lief laut Kelag weiter."
+    }
+   ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Für RWE eher nicht: Betroffen sind Daten bei einer Beteiligung, nicht die Kraftwerke oder Windparks von RWE."
+   },
+   "fuer": {
+    "a-rwe": "RWE verdient sein Geld vor allem damit, Strom zu erzeugen und zu handeln. Kelag ist eine Beteiligung in Österreich. Folgen für den Gewinn von RWE hat bisher niemand gemeldet."
+   },
+   "quellen": [
+    {
+     "name": "finanzen.at, 27. Dezember",
+     "url": "https://www.finanzen.at/nachrichten/aktien/rwe-aktie-dennoch-im-plus-kelag-meldet-datendiebstahl-bei-hunderttausenden-kunden-1036852100"
+    },
+    {
+     "name": "Salzburg24",
+     "url": "https://www.salzburg24.at/news/oesterreich/cyberangriff-auf-kelag-bis-zu-240000-kundendaten-und-auch-bankdaten-abgegriffen-art-348841"
+    }
+   ],
+   "seit": "2026-12-28"
+  },
   {
    "id": "n-spacex-chips",
    "datum": "2026-12-23",
@@ -265,29 +606,29 @@
    "gewicht": 2,
    "titel": "Unruhe auf wichtigem Weg für Öl",
    "kurz": "Iran meldet brennende Öltanker in der Straße von Hormus, bestätigt ist das bisher nicht.",
-   "passiert": "Laut Iran sind dort am 27. Dezember mehrere Tanker auf Minen gefahren. Die Schiffe nannte Iran nicht. Die USA hatten frühere Meldungen dieser Art zurückgewiesen, und auch ein großer Verband der Reeder widerspricht: Schäden an Schiffen kämen eher von Drohnen oder Raketen. Der Ölpreis der Sorte Brent lag zuletzt, am 24. Dezember, bei 90,80 Dollar je Fass.",
-   "bedeutet": "Durch diese Meerenge am Persischen Golf fahren viele Schiffe mit Öl. Wird der Weg unsicherer, steigt oft der Ölpreis, weil Öl knapper werden könnte. Am Wochenende wurde Öl nicht gehandelt. Eine Reaktion zeigt sich deshalb erst ab dem 28. Dezember.",
+   "passiert": "Laut Iran sind dort am 27. Dezember mehrere Tanker auf Minen gefahren. Die Schiffe nannte Iran nicht. Die USA hatten frühere Meldungen dieser Art zurückgewiesen, und auch ein großer Verband der Reeder widerspricht: Schäden an Schiffen kämen eher von Drohnen oder Raketen. Am 28. Dezember kostete Öl der Sorte Brent am Ende 90,15 Dollar je Fass, 0,7 Prozent weniger als am Handelstag davor.",
+   "bedeutet": "Durch diese Meerenge am Persischen Golf fahren viele Schiffe mit Öl. Wird der Weg unsicherer, steigt oft der Ölpreis, weil Öl knapper werden könnte. Am ersten Handelstag nach der Meldung blieb ein Sprung aber aus.",
    "wirkung": [
     {
-     "lage": "unklar",
+     "lage": "klein",
      "fuer": [
       "oel"
      ],
-     "satz": "Wird Öl knapper, steigt oft der Preis. Ob die Meldung stimmt und ob sie den Preis bewegt, war am 27. Dezember offen."
+     "satz": "Wird Öl knapper, steigt oft der Preis. Am 28. Dezember, dem ersten Handelstag nach der Meldung, fiel er aber leicht."
     },
     {
-     "lage": "unklar",
+     "lage": "klein",
      "fuer": [
       "a-lufthansa"
      ],
-     "satz": "Teureres Öl macht Kerosin teurer. Ob der Preis wegen der Meldung steigt, war am 27. Dezember offen."
+     "satz": "Teureres Öl macht Kerosin teurer. Am 28. Dezember, dem ersten Handelstag nach der Meldung, fiel der Ölpreis aber leicht."
     },
     {
-     "lage": "unklar",
+     "lage": "klein",
      "fuer": [
       "a-rohstoffe"
      ],
-     "satz": "Energie ist ein Teil dieses Korbs. Ob der Ölpreis wegen der Meldung steigt, war am 27. Dezember offen."
+     "satz": "Energie ist ein Teil dieses Korbs. Am 28. Dezember, dem ersten Handelstag nach der Meldung, fiel der Ölpreis aber leicht."
     }
    ],
    "langfristig": {
@@ -309,6 +650,10 @@
     {
      "name": "The Company Chronicle, 27. Dezember (Englisch)",
      "url": "https://thecompanychronicle.com/story/weekend-brief-december-27-2026"
+    },
+    {
+     "name": "The Boston Report, 28. Dezember (Englisch)",
+     "url": "https://thebostonreport.com/2026/12/28/stocks-oil-bonds-december-28-2026-cuba-strike"
     }
    ],
    "seit": "2026-12-27"
@@ -743,90 +1088,6 @@
    "themen": {
     "schwellenlaender": "Taiwan gehört auch zu diesem ETF, hat dort aber viel weniger Gewicht als in einem reinen Schwellenländer-ETF."
    }
-  },
-  {
-   "id": "n-krypto",
-   "datum": "2026-12-24",
-   "gewicht": 2,
-   "titel": "Bitcoin und Ether steigen",
-   "kurz": "Beide Kryptowährungen legten rund um Heiligabend deutlich zu.",
-   "passiert": "Bitcoin stand am 24. Dezember rund 6 Prozent höher als eine Woche davor. Ether stieg binnen 24 Stunden um rund 6 Prozent. Ende November war Bitcoin aber noch deutlich teurer.",
-   "bedeutet": "Kryptowährungen werden auch an Feiertagen gehandelt. Sprünge von mehreren Prozent an einem Tag sind hier normal, nach oben und nach unten.",
-   "wirkung": [
-    {
-     "lage": "gut",
-     "fuer": [
-      "a-bitcoin",
-      "a-ethereum"
-     ],
-     "satz": "Der Preis ist rund um Heiligabend gestiegen. Sprünge von mehreren Prozent sind hier aber normal, nach oben und nach unten."
-    }
-   ],
-   "langfristig": {
-    "lage": "nein",
-    "satz": "Sprünge von mehreren Prozent sind hier normal. An Bitcoin und Ether selbst hat sich dadurch nichts geändert."
-   },
-   "fuer": {
-    "a-bitcoin": "Bitcoin lag am 24. Dezember rund 6 Prozent höher als eine Woche davor.",
-    "a-ethereum": "Ether stieg am 24. Dezember binnen 24 Stunden um rund 6 Prozent."
-   },
-   "quellen": [
-    {
-     "name": "aktiencheck, 24. Dezember",
-     "url": "https://aktiencheck.de/artikel/krypto-tagesbilanz-bitcoin-kurs-liquidationen-heiligabend-24-12-2026-22-uhr"
-    },
-    {
-     "name": "Verbraucherzentrale",
-     "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/kryptoanlagen-was-sind-die-risiken-97354"
-    }
-   ]
-  },
-  {
-   "id": "n-usboerse",
-   "datum": "2026-12-24",
-   "gewicht": 1,
-   "titel": "US-Börsen vor Weihnachten im Plus",
-   "kurz": "Am kurzen Handelstag vor Weihnachten legten die US-Börsen etwas zu.",
-   "passiert": "Der S&P 500 stieg am 24. Dezember um 0,7 Prozent, der Nasdaq-100 um 0,5 Prozent. Zugelegt haben vor allem große Technikfirmen.",
-   "bedeutet": "Rund um die Feiertage wird weniger gehandelt. Einzelne Tage sagen dann noch weniger aus als sonst.",
-   "wirkung": [
-    {
-     "lage": "klein",
-     "fuer": [
-      "a-sp500",
-      "a-nasdaq",
-      "a-world",
-      "a-allworld",
-      "a-acwi",
-      "a-russell",
-      "a-tech"
-     ],
-     "satz": "Es ging nur um weniger als ein Prozent nach oben, und rund um die Feiertage wird wenig gehandelt. Das sagt kaum etwas aus."
-    }
-   ],
-   "langfristig": {
-    "lage": "nein",
-    "satz": "Das war ein einzelner, kurzer Handelstag. An den Firmen selbst hat sich dadurch nichts geändert."
-   },
-   "fuer": {
-    "a-sp500": "Der S&P 500 legte damit den zweiten Tag in Folge zu.",
-    "a-nasdaq": "Der Nasdaq-100 stieg etwas weniger als der breite US-Markt.",
-    "a-world": "Rund sieben von zehn Teilen des MSCI World stecken in US-Firmen. Deren Kurse bestimmen also viel.",
-    "a-allworld": "Mehr als die Hälfte des FTSE All-World steckt in US-Firmen. Deren Kurse bestimmen also viel.",
-    "a-acwi": "Mehr als die Hälfte des MSCI ACWI steckt in US-Firmen. Deren Kurse bestimmen also viel.",
-    "a-russell": "Zugelegt haben vor allem große Technikfirmen. In diesem ETF stecken dagegen kleinere Firmen.",
-    "a-tech": "Technikfirmen bestimmen auch den Nasdaq-100. Er stieg an diesem Tag um 0,5 Prozent."
-   },
-   "quellen": [
-    {
-     "name": "finanzen.at",
-     "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-gewinne-vor-der-weihnachtspause-1036852861"
-    },
-    {
-     "name": "MarketScreener (Englisch)",
-     "url": "https://www.marketscreener.com/news/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains-ce7959dbdb8df321"
-    }
-   ]
   },
   {
    "id": "n-china",
@@ -1265,45 +1526,6 @@
     {
      "name": "aktiencheck, 24. Dezember",
      "url": "https://aktiencheck.de/artikel/oelpreis-brent-90-dollar-heiligabend-wochenbilanz-kriegspraemie-24-12-2026-10"
-    }
-   ]
-  },
-  {
-   "id": "n-europa",
-   "datum": "2026-12-23",
-   "gewicht": 1,
-   "titel": "Europas Börsen vor der Pause im Plus",
-   "kurz": "Am letzten vollen Handelstag vor Weihnachten stiegen die Kurse in Europa.",
-   "passiert": "Der DAX stieg am 23. Dezember um 1,4 Prozent. Es war sein fünfter Gewinntag in Folge. Auch in anderen Ländern Europas ging es an diesem Tag aufwärts.",
-   "bedeutet": "Öl wurde billiger. Das hilft vielen Firmen, weil Energie für sie weniger kostet. Firmen, die Öl verkaufen, hatten es schwerer.",
-   "wirkung": [
-    {
-     "lage": "gut",
-     "fuer": [
-      "a-dax",
-      "a-europa",
-      "a-eurostoxx"
-     ],
-     "satz": "Billigeres Öl senkt für viele Firmen die Kosten. Wer Öl verkauft, hat es dafür schwerer. Ein einzelner Tag sagt aber wenig aus."
-    }
-   ],
-   "langfristig": {
-    "lage": "nein",
-    "satz": "Das war ein guter Tag an der Börse. An den Firmen selbst ändert ein einzelner Tag kaum etwas."
-   },
-   "fuer": {
-    "a-dax": "Der DAX war an diesem Tag stärker als viele andere Börsen in Europa.",
-    "a-europa": "Der STOXX Europe 600 umfasst viele Länder. Gute Tage in einem Land gleichen dort schlechte in einem anderen aus. Diesmal ging es fast überall aufwärts.",
-    "a-eurostoxx": "Der EURO STOXX 50 stieg an diesem Tag um 1,11 Prozent."
-   },
-   "quellen": [
-    {
-     "name": "finanzen.ch",
-     "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-richtung-rekordhoch-1036852037"
-    },
-    {
-     "name": "ARIVA",
-     "url": "https://www.ariva.de/news/roundup-aktien-europa-schluss-aufwaerts-normales-12250809"
     }
    ]
   },
@@ -1896,7 +2118,7 @@
    "titel": "Tesla nennt seine Auslieferungen",
    "zeile": "So viele Autos hat Tesla zuletzt übergeben.",
    "heute": "In diesen Tagen werden die Auslieferungen von Tesla erwartet.",
-   "worum": "Tesla sagt vier Mal im Jahr, wie viele Autos es ausgeliefert hat. Die Zahl für Oktober bis Dezember wird Anfang Januar erwartet. Einen festen Tag hat Tesla nicht genannt.",
+   "worum": "Tesla sagt vier Mal im Jahr, wie viele Autos es ausgeliefert hat. Die Zahl für Oktober bis Dezember wird Anfang Januar erwartet. An der Börse rechnet man mit rund 480.000 Autos. Im Quartal davor waren es 486.532. Einen festen Tag hat Tesla nicht genannt.",
    "gut": "Die Zahl liegt nah an dem, was die meisten erwarten. Dann reagiert der Kurs oft nur wenig.",
    "wenigerGut": "Die Zahl liegt deutlich daneben. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
    "fuer": [
@@ -1906,6 +2128,10 @@
     {
      "name": "aktiencheck, Tesla",
      "url": "https://aktiencheck.de/artikel/tesla-aktienanalyse-assistenzsystem-deutschland-lieferungen-bewertung-23-12-2026"
+    },
+    {
+     "name": "24/7 Wall St. bei Yahoo Finance, 28. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-expects-479-600-121733943.html"
     }
    ],
    "unbestaetigt": true,
@@ -4194,6 +4420,11 @@
  },
  "tagebuch": [
   {
+   "datum": "2026-12-28",
+   "lage": "ruhig",
+   "satz": "Der DAX stieg zum sechsten Mal in Folge. In den USA ging es leicht abwärts, trotz des Angriffs auf Kuba blieb es ruhig."
+  },
+  {
    "datum": "2026-12-24",
    "lage": "ruhig",
    "satz": "Kurzer Handelstag in den USA mit einem kleinen Plus. Frankfurt hatte geschlossen."
@@ -4211,18 +4442,15 @@
  ],
  "lage": {
   "a-allworld": {
-   "zeile": "Ruhig. Große US-Firmen legten vor Weihnachten etwas zu.",
-   "zuletzt": "Die US-Börsen stiegen am 24. Dezember etwas. In Taiwan schwankten Chipfirmen stark, weil die USA strengere Regeln für Chips planen.",
+   "zeile": "Ruhig. Die US-Börsen gaben am 28. Dezember kaum nach.",
+   "zuletzt": "Die US-Börsen schlossen am 28. Dezember etwas tiefer als am 24. Dezember. Weder der US-Angriff auf Kuba noch das Chip-Gesetz sorgten für große Verluste.",
    "quellen": [
     {
-     "name": "finanzen.at",
-     "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-gewinne-vor-der-weihnachtspause-1036852861"
-    },
-    {
-     "name": "ntg24, 24. Dezember",
-     "url": "https://www.ntg24.de/Asien-Schluss-Chip-Erholung-und-Handelsdeal-treiben-Asien-24122026-MF"
+     "name": "ARIVA mit dpa-AFX, 28. Dezember",
+     "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-etwas-unsicherheit-im-12253143"
     }
-   ]
+   ],
+   "vom": "2026-12-28"
   },
   "a-allcap": {
    "zeile": "Ruhig. Die US-Börsen legten vor Weihnachten etwas zu.",
@@ -4243,18 +4471,15 @@
    ]
   },
   "a-acwi": {
-   "zeile": "Ruhig. Große US-Firmen legten vor Weihnachten etwas zu.",
-   "zuletzt": "Die US-Börsen stiegen am 24. Dezember etwas. In Taiwan schwankten Chipfirmen stark, weil die USA strengere Regeln für Chips planen.",
+   "zeile": "Ruhig. Die US-Börsen gaben am 28. Dezember kaum nach.",
+   "zuletzt": "Die US-Börsen schlossen am 28. Dezember etwas tiefer als am 24. Dezember. Weder der US-Angriff auf Kuba noch das Chip-Gesetz sorgten für große Verluste.",
    "quellen": [
     {
-     "name": "finanzen.at",
-     "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-gewinne-vor-der-weihnachtspause-1036852861"
-    },
-    {
-     "name": "ntg24, 24. Dezember",
-     "url": "https://www.ntg24.de/Asien-Schluss-Chip-Erholung-und-Handelsdeal-treiben-Asien-24122026-MF"
+     "name": "ARIVA mit dpa-AFX, 28. Dezember",
+     "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-etwas-unsicherheit-im-12253143"
     }
-   ]
+   ],
+   "vom": "2026-12-28"
   },
   "a-acwiimi": {
    "zeile": "Ruhig. Die US-Börsen legten vor Weihnachten etwas zu.",
@@ -4271,18 +4496,15 @@
    ]
   },
   "a-world": {
-   "zeile": "Ruhig. Große US-Firmen legten vor Weihnachten etwas zu.",
-   "zuletzt": "Die US-Börsen stiegen am 24. Dezember etwas. Das neue Chip-Gesetz der USA betrifft einzelne Firmen darin, vor allem Nvidia.",
+   "zeile": "Ruhig. Die US-Börsen gaben am 28. Dezember kaum nach.",
+   "zuletzt": "Die US-Börsen schlossen am 28. Dezember etwas tiefer als am 24. Dezember. Weder der US-Angriff auf Kuba noch das Chip-Gesetz sorgten für große Verluste.",
    "quellen": [
     {
-     "name": "finanzen.at",
-     "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-gewinne-vor-der-weihnachtspause-1036852861"
-    },
-    {
-     "name": "ABC News (Englisch)",
-     "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+     "name": "ARIVA mit dpa-AFX, 28. Dezember",
+     "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-etwas-unsicherheit-im-12253143"
     }
-   ]
+   ],
+   "vom": "2026-12-28"
   },
   "a-exusa": {
    "zeile": "Keine eigenen Nachrichten.",
@@ -4325,18 +4547,15 @@
    "zuletzt": "Eigene Nachrichten zu dieser ETF-Reihe haben wir nicht gefunden."
   },
   "a-dax": {
-   "zeile": "Fünf Gewinntage in Folge vor Weihnachten.",
-   "zuletzt": "Am 23. Dezember stieg der DAX um 1,4 Prozent. Vor allem Banken und Autofirmen legten zu. SAP verhandelt gerade über den Kauf einer französischen Firma.",
+   "zeile": "Sechs Gewinntage in Folge.",
+   "zuletzt": "Am 28. Dezember schloss der DAX 0,6 Prozent höher als am 23. Dezember. So hoch stand er zuletzt Mitte November. Gehandelt wurde zwischen den Feiertagen nur wenig.",
    "quellen": [
     {
-     "name": "finanzen.ch",
-     "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-richtung-rekordhoch-1036852037"
-    },
-    {
-     "name": "SAP bei Morningstar (Englisch)",
-     "url": "https://www.morningstar.com/news/pr-newswire/20261222ln25435/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning"
+     "name": "ad-hoc-news, 28. Dezember",
+     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-montag-0-57-prozent-hoeher-bei-26-454-58-punkten/70706903"
     }
-   ]
+   ],
+   "vom": "2026-12-28"
   },
   "a-eurostoxx": {
    "zeile": "Am 23. Dezember ging es mit etwas Plus aus dem Handel.",
@@ -4381,40 +4600,30 @@
    "zuletzt": "Eigene Nachrichten zu diesem Index haben wir nicht gefunden."
   },
   "a-nasdaq": {
-   "zeile": "Fünf neue Firmen sind dabei.",
-   "zuletzt": "Am 21. Dezember wurde die Liste neu sortiert, fünf Firmen kamen dazu. Am 24. Dezember stieg der Index um 0,5 Prozent.",
+   "zeile": "Am 28. Dezember ein kleines Minus.",
+   "zuletzt": "Am 28. Dezember schloss der Nasdaq-100 um 0,3 Prozent tiefer als am 24. Dezember. Seit dem 21. Dezember sind fünf neue Firmen dabei.",
    "quellen": [
     {
-     "name": "StockTitan (Englisch)",
-     "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed"
-    },
-    {
-     "name": "Jorgai, Liste der Firmen (Englisch)",
-     "url": "https://jorgai.com/blog/nasdaq-100-changes-december-2026"
-    },
-    {
-     "name": "finanzen.at",
-     "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-gewinne-vor-der-weihnachtspause-1036852861"
+     "name": "ARIVA mit dpa-AFX, 28. Dezember",
+     "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-etwas-unsicherheit-im-12253143"
     }
-   ]
+   ],
+   "vom": "2026-12-28"
   },
   "a-russell": {
    "zeile": "Keine eigenen Nachrichten.",
    "zuletzt": "Eigene Nachrichten zu diesem Index haben wir nicht gefunden."
   },
   "a-sp500": {
-   "zeile": "Vor Weihnachten zwei Tage im Plus.",
-   "zuletzt": "Am 24. Dezember stieg der S&P 500 um 0,7 Prozent. Die Notenbank der USA hat Anfang Dezember die Zinsen erhöht.",
+   "zeile": "Am 28. Dezember ein kleines Minus.",
+   "zuletzt": "Am 28. Dezember schloss der S&P 500 um 0,2 Prozent tiefer als am 24. Dezember. Das neue Chip-Gesetz und der US-Angriff auf Kuba drückten etwas auf die Stimmung.",
    "quellen": [
     {
-     "name": "finanzen.at",
-     "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-new-york-schluss-gewinne-vor-der-weihnachtspause-1036852861"
-    },
-    {
-     "name": "finanzwissen.de",
-     "url": "https://finanzwissen.de/news/fed-zinsentscheid-dezember-2026-zinserhoehung/"
+     "name": "ARIVA mit dpa-AFX, 28. Dezember",
+     "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-etwas-unsicherheit-im-12253143"
     }
-   ]
+   ],
+   "vom": "2026-12-28"
   },
   "a-em": {
    "zeile": "Taiwan schwankte kurz vor Weihnachten stark.",
@@ -4691,18 +4900,15 @@
    ]
   },
   "a-gold": {
-   "zeile": "Rund 16 Prozent unter dem Preis vom Jahresbeginn.",
-   "zuletzt": "Der Preis lag am 24. Dezember etwa 35 Prozent unter seinem Rekord vom Januar. Hohe Zinsen in den USA und ein starker Dollar drückten ihn.",
+   "zeile": "Am 28. Dezember rund 1 Prozent billiger.",
+   "zuletzt": "Am 28. Dezember kostete Gold rund 1 Prozent weniger als am 24. Dezember. Als Gründe nennt ein Marktbericht den starken Dollar und die Sorge vor höheren Zinsen in den USA.",
    "quellen": [
     {
-     "name": "aktiencheck, 24. Dezember",
-     "url": "https://aktiencheck.de/artikel/goldpreis-heiligabend-jahresbilanz-minus-16-prozent-fed-januar-24-12-2026-22-uhr"
-    },
-    {
-     "name": "aktiencheck, Zentralbanken",
-     "url": "https://aktiencheck.de/artikel/goldpreis-zentralbanken-675-tonnen-warum-faellt-gold-24-12-2026-10-uhr"
+     "name": "Babypips, 28. Dezember (Englisch)",
+     "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
     }
-   ]
+   ],
+   "vom": "2026-12-28"
   },
   "a-kupfer": {
    "zeile": "Am 22. Dezember fiel der Preis um 1,0 Prozent.",
@@ -4745,24 +4951,30 @@
    ]
   },
   "a-bitcoin": {
-   "zeile": "Am 24. Dezember höher als eine Woche davor.",
-   "zuletzt": "Am 24. Dezember lag Bitcoin rund 6 Prozent höher als eine Woche davor. Ende November stand der Preis aber noch deutlich höher.",
+   "zeile": "Am 28. Dezember etwas tiefer.",
+   "zuletzt": "Am 28. Dezember fiel Bitcoin zeitweise unter 48.000 Dollar. Aus dem Bestand der pleitegegangenen Börse Mt. Gox wurden viele Bitcoin verschoben. Wofür, ist nicht bekannt.",
    "quellen": [
     {
-     "name": "aktiencheck, 24. Dezember",
-     "url": "https://aktiencheck.de/artikel/krypto-tagesbilanz-bitcoin-kurs-liquidationen-heiligabend-24-12-2026-22-uhr"
+     "name": "The Crypto Basic, 28. Dezember (Englisch)",
+     "url": "https://thecryptobasic.com/2026/12/28/tcb-daily-edition-what-happened-in-crypto-on-december-28-2026/"
+    },
+    {
+     "name": "CryptoNews.net zu Mt. Gox (Englisch)",
+     "url": "https://cryptonews.net/news/bitcoin/33955015/"
     }
-   ]
+   ],
+   "vom": "2026-12-28"
   },
   "a-ethereum": {
-   "zeile": "Am 24. Dezember in 24 Stunden rund 6 Prozent im Plus.",
-   "zuletzt": "Am 24. Dezember stieg Ether binnen 24 Stunden um rund 6 Prozent. Einen eigenen Grund dafür haben wir nicht gefunden.",
+   "zeile": "Am 28. Dezember rund 2 Prozent im Minus.",
+   "zuletzt": "Am 28. Dezember fiel Ether auf rund 1.550 Dollar. Auch Bitcoin gab an diesem Tag nach. Einen eigenen Grund nennt der Bericht nicht.",
    "quellen": [
     {
-     "name": "aktiencheck, 24. Dezember",
-     "url": "https://aktiencheck.de/artikel/krypto-tagesbilanz-bitcoin-kurs-liquidationen-heiligabend-24-12-2026-22-uhr"
+     "name": "The Crypto Basic, 28. Dezember (Englisch)",
+     "url": "https://thecryptobasic.com/2026/12/28/tcb-daily-edition-what-happened-in-crypto-on-december-28-2026/"
     }
-   ]
+   ],
+   "vom": "2026-12-28"
   },
   "a-adidas": {
    "zeile": "Ruhig. Die nächsten Zahlen werden Anfang März erwartet.",
@@ -5018,8 +5230,19 @@
    ]
   },
   "a-rheinmetall": {
-   "zeile": "Im Dezember neue Aufträge, unter anderem von der Bundeswehr.",
-   "zuletzt": "Am 17. Dezember rief die Bundeswehr Munition für über eine Milliarde Euro ab. Von Januar bis September wuchs der Umsatz um 38 Prozent. Am 5. November senkte die Firma aber ihr Umsatzziel für 2026."
+   "zeile": "Ab Sommer 2027 kommt ein neuer Finanzchef.",
+   "zuletzt": "Am 21. Dezember nannte Rheinmetall Philipp Müller als neuen Finanzchef, spätestens ab Juli 2027. Am 28. Dezember stieg die Aktie um 3,2 Prozent, ohne neue Meldung der Firma. Im November hatte sie ihr Umsatzziel für 2026 gesenkt.",
+   "quellen": [
+    {
+     "name": "hartpunkt, 21. Dezember",
+     "url": "https://www.hartpunkt.de/philipp-e-mueller-wird-neuer-finanzvorstand-bei-rheinmetall/"
+    },
+    {
+     "name": "aktiencheck, 28. Dezember",
+     "url": "https://aktiencheck.de/artikel/dax-check-am-abend-rheinmetall-commerzbank-und-adidas-vorn-bmw-vw-und-mercedes"
+    }
+   ],
+   "vom": "2026-12-28"
   },
   "a-rwe": {
    "zeile": "Am 18. Dezember standen alle Fundamente eines neuen Windparks im Meer.",
@@ -5892,14 +6115,19 @@
    "zuletzt": "Am 18. November wurde bekannt: Der Umsatz stieg im Sommerquartal um 8 Prozent. Der bereinigte Gewinn sank um 6 Prozent. Tencent gibt sehr viel Geld für KI aus."
   },
   "a-tsmc": {
-   "zeile": "Im November deutlich mehr Umsatz als im Jahr davor.",
-   "zuletzt": "Am 10. Dezember meldete TSMC für November 63,5 Prozent mehr Umsatz als im Jahr davor. Gegenüber Oktober waren es 4,3 Prozent weniger.",
+   "zeile": "Trumps Aussagen zu Taiwan sorgen für Unruhe.",
+   "zuletzt": "Trump nannte einen Angriff Chinas auf Taiwan „unvermeidlich“, Taiwan weist das zurück. Am 10. Dezember meldete TSMC für November 63,5 Prozent mehr Umsatz als im Jahr davor.",
    "quellen": [
     {
      "name": "TSMC, Umsatz im November (Englisch)",
      "url": "https://pr.tsmc.com/english/news/3361"
+    },
+    {
+     "name": "Malay Mail, 28. Dezember (Englisch)",
+     "url": "https://www.malaymail.com/news/world/2026/12/28/taiwan-blasts-false-remarks-after-trump-reportedly-says-chinese-attack-is-now-inevitable/248741"
     }
-   ]
+   ],
+   "vom": "2026-12-28"
   },
   "a-xiaomi": {
    "zeile": "Im Sommerquartal weniger Umsatz und deutlich weniger Gewinn.",
@@ -5922,14 +6150,15 @@
    ]
   },
   "a-xrp": {
-   "zeile": "Im Dezember zogen Anleger Geld aus US-Fonds ab.",
-   "zuletzt": "Am 21. Dezember lag der Preis bei rund 0,77 Dollar. In der ersten Dezemberhälfte zogen Anleger 36 Millionen Dollar aus US-Fonds auf XRP ab.",
+   "zeile": "Am 28. Dezember stärker im Minus als Bitcoin.",
+   "zuletzt": "Am 28. Dezember fiel XRP um rund 3,6 Prozent auf etwa 0,76 Dollar. Einen eigenen Grund nennt der Bericht nicht.",
    "quellen": [
     {
-     "name": "AktienCheck, 21. Dezember",
-     "url": "https://aktiencheck.de/artikel/solana-kurs-etf-zufluesse-xrp-etf-abfluesse-21-12-2026"
+     "name": "The Crypto Basic, 28. Dezember (Englisch)",
+     "url": "https://thecryptobasic.com/2026/12/28/tcb-daily-edition-what-happened-in-crypto-on-december-28-2026/"
     }
-   ]
+   ],
+   "vom": "2026-12-28"
   },
   "a-walmart": {
    "zeile": "Im Herbst mehr verkauft als erwartet.",
