@@ -4804,7 +4804,7 @@
   },
   "a-bayer": {
    "zeile": "Im November billigte ein US-Gericht den Glyphosat-Vergleich.",
-   "zuletzt": "Ein US-Gericht billigte im November den Vergleich zu Glyphosat-Klagen, also eine Einigung über 7,25 Milliarden Dollar. Er kann noch angefochten werden. Im Sommerquartal wuchs der Umsatz um 4,1 Prozent.",
+   "zuletzt": "Ein US-Gericht billigte im November den Vergleich zu Glyphosat-Klagen, also eine Einigung über 7,25 Milliarden Dollar. Mehrere Anwälte fechten ihn an. Im Sommerquartal wuchs der Umsatz um 4,1 Prozent.",
    "quellen": [
     {
      "name": "chemie.de, 3. Quartal 2026",
@@ -4817,6 +4817,10 @@
     {
      "name": "MarketScreener, Termine",
      "url": "https://de.marketscreener.com/kurs/aktie/BAYER-AG-436063/termine/"
+    },
+    {
+     "name": "ad-hoc-news, Berufung gegen den Vergleich",
+     "url": "https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/bayer-aktie-gegner-legen-berufung-gegen-vergleich-ein/70705456"
     }
    ]
   },

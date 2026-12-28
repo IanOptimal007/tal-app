@@ -6228,7 +6228,7 @@
      ],
      [
       "Starker Ausblick",
-      "Der Umsatz soll sich im laufenden Quartal noch einmal verdoppeln."
+      "Der Umsatz soll im laufenden Quartal rund doppelt so hoch sein wie ein Jahr davor."
      ]
     ],
     "dagegen": [
@@ -6920,7 +6920,7 @@
      "firma": "rund 310",
      "firmaHinweis": "gesenkt am 8. Dezember, 2025 waren es 321,9"
     },
-    "satz": "Neue Zahlen gibt es mit dem Jahresbericht Anfang 2027. Für 2026 rechnet VW nur mit einer kleinen Rendite von höchstens 1 Prozent. Rechnet man die Sonderkosten heraus, wären es rund 3,5 Prozent. Für 2027 erwartet der Markt wieder einen klaren Gewinn.",
+    "satz": "Neue Zahlen gibt es mit dem Jahresbericht Anfang 2027. Für 2026 rechnet VW nur mit einer kleinen Rendite von etwa 1 Prozent. Rechnet man die Sonderkosten heraus, wären es rund 3,5 Prozent. Für 2027 erwartet der Markt wieder einen klaren Gewinn.",
     "fragen": [
      [
       "Wie viel spart der Umbau?",
@@ -6966,8 +6966,8 @@
      "url": "https://www.volkswagen-group.com/de/finanzkennzahlen-18842"
     },
     {
-     "name": "Volkswagen, neue Prognose vom 8. Dezember",
-     "url": "https://www.volkswagen-group.com/de/ad-hoc/volkswagen-ag-aktualisiert-die-prognose-fuer-das-geschaeftsjahr-2026-20701"
+     "name": "ARIVA mit dpa-AFX, neue Prognose vom 8. Dezember",
+     "url": "https://www.ariva.de/news/roundup-vw-passt-prognose-erneut-an-abschluss-12234918"
     },
     {
      "name": "StockAnalysis, Quartalszahlen von VW (Englisch)",
@@ -11109,7 +11109,7 @@
         4.4
        ]
       ],
-      "satz": "Das blieb nach allen Kosten und Steuern. Das letzte Quartal war das erste mit Gewinn seit dem Börsengang. Davor stand immer ein Minus."
+      "satz": "Das blieb nach allen Kosten und Steuern. Das letzte Quartal war das erste mit Gewinn seit dem Börsengang. Im Jahr 2025 stand ein Minus, 2024 noch ein kleiner Gewinn."
      },
      {
       "name": "Bereiche",
@@ -11212,6 +11212,10 @@
     {
      "name": "Freetrade, meistgekaufte Aktien im November (Englisch)",
      "url": "https://freetrade.io/news/top-stocks-december"
+    },
+    {
+     "name": "The Motley Fool, Zahlen vor dem Börsengang (Englisch)",
+     "url": "https://fool.com/research/spacex-stock-ipo-prospectus/"
     }
    ]
   },
@@ -11824,10 +11828,10 @@
     "einheit": "Umsatz in Milliarden Euro",
     "naechstes": {
      "quartal": "bis Dezember 2026",
-     "firma": "2,8 bis 3,2",
-     "firmaHinweis": "Ziel für das Jahr 2030, 2025 waren es rund 1,4"
+     "firma": "rund 1,4",
+     "firmaHinweis": "Ziel für das ganze Jahr 2026, ohne den verkauften Teil"
     },
-    "satz": "Renk verkauft das Geschäft mit Gleitlagern und will sich ganz auf Rüstung konzentrieren. Dadurch sinkt der Umsatz auf dem Papier. Achte bei den nächsten Zahlen darauf, ob der verkaufte Teil noch mitgezählt wird.",
+    "satz": "Für 2026 rechnet Renk mit 240 bis 255 Millionen Euro Gewinn vor Zinsen und Steuern, ohne Sonderlasten. Das Geschäft mit Gleitlagern wird verkauft und zählt ab dem letzten Quartal nicht mehr mit. Dadurch sieht der Umsatz kleiner aus.",
     "fragen": [
      [
       "Kommen die Genehmigungen rechtzeitig?",
@@ -11883,6 +11887,10 @@
     {
      "name": "Goldesel zu Renk und den Waffenruhen",
      "url": "https://goldesel.de/aktien/news/renk-grounpv-aktie-trump-meldet-zwei-ukraine-waffenruhen"
+    },
+    {
+     "name": "RENK, Bericht über neun Monate",
+     "url": "https://www.globenewswire.com/news-release/2026/11/05/3396028/0/de/9m-2026-renk-steigert-auftragseingang-um-mehr-als-30-bei-erneut-%C3%BCberproportionalem-anstieg-des-bereinigten-ebit-operativer-kapazit%C3%A4tshochlauf-parallel-zur-laufenden-produktion.html"
     }
    ]
   },
@@ -12226,9 +12234,13 @@
        [
         "Jun 26",
         1.01
+       ],
+       [
+        "Sep 26",
+        0.91
        ]
       ],
-      "satz": "Das blieb nach allen Kosten und Steuern. Für das letzte Quartal haben wir hier noch keinen geprüften Wert. Vor Zinsen und Steuern waren es rund 1,7 Milliarden Euro, 16 Prozent mehr als ein Jahr davor."
+      "satz": "Das blieb nach allen Kosten und Steuern. Zuletzt waren es 8 Prozent mehr als ein Jahr davor. Vor Zinsen und Steuern waren es rund 1,7 Milliarden Euro, 16 Prozent mehr als ein Jahr davor."
      },
      {
       "name": "Jahre",
@@ -12270,7 +12282,7 @@
      ],
      [
       "Was wird aus Briefen und Paketen in Deutschland?",
-      "Dort sank der Gewinn von 218 auf 150 Millionen Euro."
+      "Dort sank der Gewinn von 218 auf 153 Millionen Euro."
      ]
     ],
     "andere": "DHL bewegt Waren in der ganzen Welt. Gute Zahlen gelten deshalb als Zeichen, dass der Handel läuft. Läuft es schlecht, schauen viele auch auf andere Firmen, die viel exportieren.",
@@ -12314,6 +12326,10 @@
     {
      "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
      "url": "https://finance.yahoo.com/quote/DHL.DE/analysis"
+    },
+    {
+     "name": "DHL, 3. Quartal 2026 (Englisch)",
+     "url": "https://group.dhl.com/en/media-relations/press-releases/2026/dhl-group-financial-figures-q3-2026.html"
     }
    ]
   },
@@ -12409,7 +12425,7 @@
     "fragen": [
      [
       "Werden es 870 Flugzeuge?",
-      "2025 lag Airbus nach neun Monaten bei 507, jetzt waren es 547."
+      "Bis Ende November waren es 709. Für das Ziel müsste Airbus allein im Dezember 161 ausliefern."
      ],
      [
       "Kommen genug Teile an?",
@@ -12461,6 +12477,10 @@
     {
      "name": "boerse-global zu Airbus, November",
      "url": "https://www.boerse-global.de/airbus-aktie-jahresendspurt-zweifel/840486"
+    },
+    {
+     "name": "Travel Extra, Auslieferungen im November (Englisch)",
+     "url": "https://www.travelextra.ie/airbus-requires-161-december-deliveries-to-hit-870-target/"
     }
    ]
   },
@@ -12559,8 +12579,8 @@
     "satz": "BASF hat das Ziel für 2026 auf 7,4 bis 7,8 Milliarden Euro Gewinn vor Zinsen, Steuern und Abschreibungen angehoben. Der Markt hatte aber schon mit 7,6 gerechnet. Manche lasen daraus sogar ein schwaches letztes Quartal.",
     "fragen": [
      [
-      "Kauft BASF den Konkurrenten Evonik?",
-      "BASF will ihn übernehmen, Evonik hat ein erstes Angebot abgelehnt."
+      "Was macht BASF ohne Evonik?",
+      "Am 19. November gab BASF die Übernahme des Konkurrenten auf. Evonik hatte zwei Angebote abgelehnt."
      ],
      [
       "Hält der Vorteil gegenüber Asien?",
@@ -12591,8 +12611,8 @@
       "Liefert Asien wieder normal, wird der Wettbewerb wieder härter."
      ],
      [
-      "Ein großer Kauf ist ein Risiko",
-      "Evonik würde gut elf Milliarden Euro kosten. Ob sich das auszahlt, weiß vorher niemand."
+      "Der große Kauf ist geplatzt",
+      "BASF wollte Evonik übernehmen und damit wachsen. Daraus wird nun nichts."
      ]
     ],
     "privat": "Am Tag der Zahlen hob BASF das Ziel an, und die Aktie stand mittags trotzdem 0,7 Prozent im Minus. Der Markt schaute mehr auf den Rest des Jahres als auf das gute Quartal.",
@@ -12614,6 +12634,10 @@
     {
      "name": "Yahoo Finance, Erwartungen des Marktes (Englisch)",
      "url": "https://finance.yahoo.com/quote/BAS.DE/analysis"
+    },
+    {
+     "name": "BASF, Ende der Übernahme von Evonik",
+     "url": "https://www.basf.com/global/de/media/news-releases/2026/11/p-26-202"
     }
    ]
   },
@@ -13248,7 +13272,7 @@
     "fragen": [
      [
       "Was wird aus den Klagen in den USA?",
-      "Es geht um den Unkrautvernichter Glyphosat. Er kam mit dem Kauf von Monsanto zu Bayer."
+      "Es geht um den Unkrautvernichter Glyphosat. Im November billigte ein Richter eine Einigung über 7,25 Milliarden Dollar. Mehrere Anwälte fechten das an."
      ],
      [
       "Tragen die neuen Medikamente?",
@@ -13280,7 +13304,7 @@
      ],
      [
       "Rechtsstreit",
-      "Solange die Klagen laufen, kann niemand die Kosten sicher ausrechnen."
+      "Die große Einigung wird noch angefochten. Bis das geklärt ist, kann niemand die Kosten sicher ausrechnen."
      ]
     ],
     "privat": "Am 3. November stand die Aktie bei gut 52 Euro und damit nahe am höchsten Stand seit Jahren.",
@@ -13298,6 +13322,10 @@
     {
      "name": "dpa-AFX, Bayer am 3. November",
      "url": "https://live.deutsche-boerse.com/nachrichten/dpa-AFX-Ueberblick-UNTERNEHMEN-vom-03112026---1515-Uhr-d5bbd574-c436-4f12-9eb0-78dcb5e48fc4"
+    },
+    {
+     "name": "ad-hoc-news, Berufung gegen den Vergleich",
+     "url": "https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/bayer-aktie-gegner-legen-berufung-gegen-vergleich-ein/70705456"
     }
    ]
   },
@@ -13725,7 +13753,7 @@
     "fragen": [
      [
       "Wie stark sinkt die Zahl der Zigaretten?",
-      "Im zweiten Quartal waren es 4,5 Prozent weniger als ein Jahr davor."
+      "Im dritten Quartal waren es 2,9 Prozent weniger als ein Jahr davor. Rechnet man Schwankungen in den Lagern heraus, waren es rund 4 Prozent."
      ],
      [
       "Wachsen die Beutel „on!“?",
@@ -13773,6 +13801,10 @@
     {
      "name": "The Motley Fool zu Altria, 30. Juli (Englisch)",
      "url": "https://www.fool.com/investing/2026/07/30/why-altria-stock-is-sinking-today/"
+    },
+    {
+     "name": "Altria, 3. Quartal 2026 (Englisch)",
+     "url": "https://investor.altria.com/press-releases/news-details/2026/Altria-Reports-2026-Third-Quarter-and-Nine-Months-Results-Announces-Expanded-Share-Repurchase-Program-Raises-2026-Full-Year-Earnings-Guidance/default.aspx"
     }
    ]
   },
@@ -14837,7 +14869,7 @@
         80.8
        ]
       ],
-      "satz": "Umsatz ist alles, was verkauft wurde. Er sinkt seit zwei Jahren. In den ersten neun Monaten 2026 waren es 57,2 Milliarden. Ohne Wechselkurse und Verkäufe von Firmenteilen sind das 2 Prozent mehr."
+      "satz": "Umsatz ist alles, was verkauft wurde. Er sinkt seit zwei Jahren. In den ersten neun Monaten 2026 waren es 57,1 Milliarden. Ohne Wechselkurse und Verkäufe von Firmenteilen sind das 2 Prozent mehr."
      },
      {
       "name": "Gewinn",
@@ -15096,7 +15128,7 @@
        ],
        [
         "Sep 26",
-        1290
+        1289
        ]
       ],
       "satz": "Umsatz ist alles, was hereinkam. Der größte Teil kommt im Herbst, wenn gegen Corona geimpft wird. Zuletzt steckten 613 Millionen von einem Partner darin. Das ist kein Verkauf von Medikamenten."
@@ -15284,7 +15316,7 @@
         1314
        ]
       ],
-      "satz": "So viel ist bestellt und noch nicht geliefert. Neu kamen zuletzt 253 Millionen dazu. Fast alles davon betrifft eine kleinere Bauart der Geräte, die PEM heißt."
+      "satz": "So viel ist bestellt und noch nicht geliefert. Bei 568 Millionen davon sieht Nel selbst ein hohes Risiko, dass sie sich verzögern oder ausfallen. Neu kamen zuletzt 253 Millionen dazu. Fast alles davon betrifft eine kleinere Bauart der Geräte, die PEM heißt."
      }
     ]
    },
@@ -15348,6 +15380,10 @@
     {
      "name": "Börse Express zu Nel und den Aufträgen",
      "url": "https://www.boerse-express.com/news/articles/nel-asa-aktie-chefwechsel-im-hintergrund-957221"
+    },
+    {
+     "name": "Nel, Bericht zum 3. Quartal (Englisch, PDF)",
+     "url": "https://96e597bb58d206f85397.b-cdn.net/wp-content/uploads/2026/10/Nel-ASA-Q3-2026-Report.pdf"
     }
    ]
   },
@@ -17286,6 +17322,10 @@
     {
      "name": "The Company Chronicle, Börse am 23. November (Englisch)",
      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-snaps-seven-day-slide-4-7-percent-nvidia-31-percent-november-23-2026"
+    },
+    {
+     "name": "MSCI, World Small Cap am 30. November (Englisch, PDF)",
+     "url": "https://www.msci.com/documents/10199/255599/msci-world-small-cap-index.pdf"
     }
    ],
    "halt": {
@@ -17293,15 +17333,15 @@
     "punkte": [
      [
       "USA",
-      "Sie haben das meiste Gewicht. Danach folgen Japan, Kanada und Großbritannien."
+      "Sie haben das meiste Gewicht. Danach folgen Japan, Großbritannien und Kanada."
      ],
      [
-      "Finanzen, Industrie, Technik",
+      "Industrie, Finanzen, Gesundheit",
       "Diese Branchen liegen vorn. Sie hängen stark daran, wie die Wirtschaft läuft."
      ],
      [
       "Sehr viele Namen",
-      "Rund 3.600 Firmen. Geht eine pleite, merkst du es kaum."
+      "Rund 3.800 Firmen. Geht eine pleite, merkst du es kaum."
      ]
     ]
    },
@@ -17315,7 +17355,7 @@
      [
       "a-smallcap",
       "World Small Cap",
-      "3.600",
+      "3.800",
       "klein"
      ],
      [
@@ -17830,6 +17870,10 @@
     {
      "name": "MLQ, Börsen in Asien am 24. November (Englisch)",
      "url": "https://mlq.ai/news/taiwans-taiex-closes-up-9-and-the-kospi-tops-5000-as-asian-chipmakers-rally-on-huangs-return/"
+    },
+    {
+     "name": "MSCI, Schwellenländer am 30. November (Englisch, PDF)",
+     "url": "https://www.msci.com/documents/10199/255599/msci-emerging-markets-index-usd-net.pdf"
     }
    ],
    "firmen": {
@@ -17846,7 +17890,7 @@
     "punkte": [
      [
       "Drei Chipfirmen",
-      "TSMC, Samsung und SK Hynix machen zusammen rund ein Drittel aus."
+      "TSMC, Samsung und SK Hynix machen zusammen gut ein Viertel aus."
      ],
      [
       "Asien",
@@ -18532,7 +18576,7 @@
      ],
      [
       "Weniger USA",
-      "Gut ein Drittel vom Gewicht. In einem normalen Welt-ETF sind es rund drei Fünftel."
+      "Rund zwei Fünftel vom Gewicht. In einem normalen Welt-ETF sind es rund drei Fünftel."
      ]
     ],
     "dagegen": [
@@ -18566,6 +18610,10 @@
     {
      "name": "Fund Selector Asia zur Studie von Capital Group (Englisch)",
      "url": "https://fundselectorasia.com/global-dividends-rise-7-5-to-strike-q3-record-capital-group-study/"
+    },
+    {
+     "name": "Vanguard, Datenblatt vom 30. November (Englisch, PDF)",
+     "url": "https://fund-docs.vanguard.com/FTSE_All-World_High_Dividend_Yield_UCITS_ETF_USD_Distributing_9506_EU_INT_UK_EN.pdf"
     }
    ],
    "firmen": {
@@ -18588,7 +18636,7 @@
      ],
      [
       "Viele Länder",
-      "Nach den USA folgen Japan, Großbritannien und die Schweiz."
+      "Nach den USA folgen Japan, Großbritannien und Kanada."
      ],
      [
       "Keine Firma ragt heraus",
@@ -18719,7 +18767,7 @@
      ],
      [
       "Anders als ein Welt-ETF",
-      "Die USA machen nur rund ein Viertel aus, Technik fast nichts."
+      "Die USA machen nur rund ein Sechstel aus, Technik fast nichts."
      ]
     ],
     "dagegen": [
@@ -18745,6 +18793,10 @@
     {
      "name": "Janus Henderson, Dividenden weltweit im dritten Quartal (Englisch)",
      "url": "https://www.janushenderson.com/corporate/press-releases/uk-dividends-surge-13-6-as-all-regions-record-gains/"
+    },
+    {
+     "name": "VanEck, Länder und größte Firmen (Englisch, PDF)",
+     "url": "https://www.vaneck.com/nl/en/library/fact-sheets/tdiv-fact-sheet.pdf"
     }
    ],
    "firmen": {
@@ -18764,7 +18816,7 @@
      ],
      [
       "Energie",
-      "Rund ein Fünftel. Exxon Mobil und TotalEnergies stehen weit vorn."
+      "Rund ein Fünftel. Shell und TotalEnergies stehen weit vorn."
      ],
      [
       "Feste Obergrenze",
@@ -20116,12 +20168,11 @@
      },
      {
       "name": "Bund",
-      "einheit": "Prozent mehr Geld für Verteidigung als im Jahr davor, geplant",
+      "einheit": "Prozent mehr Geld für Verteidigung als im Jahr davor",
       "werte": [
        [
         "2027",
-        29,
-        "markt"
+        29
        ],
        [
         "2028",
@@ -20134,7 +20185,7 @@
         "markt"
        ]
       ],
-      "satz": "2027 soll es noch einmal einen großen Sprung geben. Danach wächst der Haushalt langsamer.",
+      "satz": "Der Haushalt für 2027 ist seit dem 27. November beschlossen. Danach soll es langsamer nach oben gehen.",
       "wer": "Plan der Bundesregierung"
      },
      {
@@ -20162,10 +20213,10 @@
     "einheit": "Geld für Verteidigung in Deutschland, Vergleich mit 2026",
     "naechstes": {
      "markt": "+29 %",
-     "marktHinweis": "Haushaltsplan für 2027",
-     "wer": "Deutschland plant"
+     "marktHinweis": "Haushalt für 2027, im November beschlossen",
+     "wer": "Deutschland gibt mehr aus"
     },
-    "satz": "Deutschland plant für 2027 rund 29 Prozent mehr. Danach soll es langsamer steigen. An der Börse zählt oft, ob das Tempo zunimmt oder nachlässt.",
+    "satz": "Der Bundestag hat für 2027 rund 29 Prozent mehr beschlossen. Danach soll es langsamer steigen. An der Börse zählt oft, ob das Tempo zunimmt oder nachlässt.",
     "fragen": [
      [
       "Gibt es Fortschritte beim Frieden?",
@@ -20216,6 +20267,10 @@
     {
      "name": "StockAnalysis, Firmen im Rüstungs-ETF von VanEck (Englisch)",
      "url": "https://stockanalysis.com/quote/etr/DFNS/holdings/"
+    },
+    {
+     "name": "Verteidigungsministerium, Haushalt 2027",
+     "url": "https://www.bmvg.de/de/themen/verteidigungshaushalt/verteidigungsetat-2027-beschlossen-6176878"
     }
    ],
    "firmen": {
@@ -23114,7 +23169,7 @@
   "a-dividende": [
    [
     "Der Ölpreis",
-    "Gutes Zeichen: Er bleibt hoch. Dann verdienen Exxon Mobil, Shell und TotalEnergies gut.",
+    "Gutes Zeichen: Er bleibt hoch. Dann verdienen Shell und TotalEnergies gut.",
     "Schlechtes Zeichen: Er fällt stark. Energiefirmen machen hier rund ein Fünftel aus."
    ],
    [
@@ -23250,8 +23305,8 @@
   "a-ruestung": [
    [
     "Neue Haushalte",
-    "Gutes Zeichen: Deutschland gibt 2027 wie geplant rund 29 Prozent mehr für Verteidigung aus.",
-    "Schlechtes Zeichen: Der Plan wird gekürzt oder verschoben."
+    "Gutes Zeichen: Deutschland gibt die für 2027 beschlossenen 29 Prozent mehr auch wirklich aus.",
+    "Schlechtes Zeichen: Das Geld für später wird gekürzt oder verschoben."
    ],
    [
     "Lieferungen",

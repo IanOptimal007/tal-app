@@ -438,7 +438,7 @@
     }
    ],
    "was": "Der MSCI World Small Cap ist eine Liste kleinerer Firmen aus Industrieländern. Small Cap heißt: Die Firma ist an der Börse vergleichsweise wenig wert.",
-   "drin": "Der iShares-ETF hält rund 3.600 Firmen. Die USA haben am meisten Gewicht, dann Japan, Kanada und Großbritannien. Vorn liegen Finanzen, Industrie, Technik und Gesundheit.",
+   "drin": "Auf der Liste stehen rund 3.800 Firmen. Die USA haben am meisten Gewicht, dann Japan, Großbritannien und Kanada. Vorn liegen Industrie, Finanzen, Gesundheit und Technik.",
    "kosten": "ETFs auf diesen Index kosten laufend zwischen 0,20 und 0,45 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht. Was dein ETF kostet, steht in seinem Datenblatt.",
    "ausschuettung": "Es gibt beides. Manche ETFs zahlen Dividenden aus, andere legen sie wieder an. Im Namen steht oft „Dist“ für Auszahlen oder „Acc“ für Anlegen.",
    "schwankt": "Kleinere Firmen können stärker schwanken als große Konzerne. Fällt der ganze Aktienmarkt, fällt auch dieser ETF. Der Wechselkurs zum Dollar spielt mit.",
@@ -450,6 +450,10 @@
     {
      "name": "justETF, Vergleich Small Caps",
      "url": "https://www.justetf.com/de/how-to/invest-in-size-factor-etfs.html"
+    },
+    {
+     "name": "MSCI, World Small Cap (Englisch, PDF)",
+     "url": "https://www.msci.com/documents/10199/255599/msci-world-small-cap-index.pdf"
     }
    ]
   },
@@ -1276,7 +1280,7 @@
    "quellen": [
     {
      "name": "MSCI (Englisch, PDF)",
-     "url": "https://www.msci.com/documents/10199/c0db0a48-01f2-4ba9-ad01-226fd5678111"
+     "url": "https://www.msci.com/documents/10199/255599/msci-emerging-markets-index-usd-net.pdf"
     },
     {
      "name": "justETF, Emerging Markets",
@@ -1484,7 +1488,7 @@
     }
    ],
    "was": "Dieser Index sammelt Firmen aus aller Welt mit hoher erwarteter Dividende. Dividende ist der Teil vom Gewinn, den eine Firma an ihre Besitzer auszahlt.",
-   "drin": "Der ETF hält rund 2.300 Firmen. Die USA wiegen am meisten, dann Japan, Großbritannien und die Schweiz. Große Namen sind JPMorgan, ExxonMobil und Johnson & Johnson.",
+   "drin": "Der ETF hält rund 2.400 Firmen. Die USA wiegen am meisten, dann Japan, Großbritannien und Kanada. Große Namen sind JPMorgan, ExxonMobil und Johnson & Johnson.",
    "kosten": "Die beiden Vanguard-ETFs auf diesen Index kosten laufend je 0,29 Prozent im Jahr. Das wird im Kurs verrechnet und nicht extra abgebucht.",
    "ausschuettung": "Es gibt beides. Die Variante „Distributing“ zahlt vier Mal im Jahr aus. Die Variante „Acc“ legt das Geld wieder an.",
    "schwankt": "Finanzen, Gesundheit, Industrie und Energie haben viel Gewicht. Fällt der ganze Markt, fällt auch dieser ETF. Dividenden sind nicht garantiert, Firmen können sie kürzen.",
@@ -1496,6 +1500,10 @@
     {
      "name": "justETF, Dividenden-ETFs",
      "url": "https://www.justetf.com/at/how-to/dividend-etfs-world.html"
+    },
+    {
+     "name": "Vanguard, Datenblatt (Englisch, PDF)",
+     "url": "https://fund-docs.vanguard.com/FTSE_All-World_High_Dividend_Yield_UCITS_ETF_USD_Distributing_9506_EU_INT_UK_EN.pdf"
     }
    ]
   },
