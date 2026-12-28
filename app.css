@@ -254,7 +254,7 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 .breit .sky h1{max-width:9.5em;margin-top:6px;font-size:clamp(2.6rem,4.1vw,4rem);line-height:1.04;text-shadow:0 2px 30px rgba(8,20,48,.25)}
 .breit #lampe{position:absolute;left:calc(var(--rand) + 16px);top:calc(100vh - var(--rand) - 56px);float:none;margin:0;width:56px;height:56px}
 .breit #gleich{display:block;position:absolute;left:calc(var(--rand) + 86px);top:calc(100vh - var(--rand) - 56px)}
-.breit #gleich a{display:grid;grid-template-columns:auto auto;gap:0 10px;align-content:center;height:56px;padding:0 24px;border-radius:99px;background:rgba(255,255,255,.82);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);box-shadow:0 8px 30px rgba(20,35,45,.16);color:var(--ink);line-height:1.25;text-decoration:none;transition:background .3s}
+.breit #gleich a{display:grid;width:max-content;grid-template-columns:max-content max-content;gap:0 10px;align-content:center;height:56px;padding:0 24px;border-radius:99px;background:rgba(255,255,255,.82);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);box-shadow:0 8px 30px rgba(20,35,45,.16);color:var(--ink);line-height:1.25;text-decoration:none;transition:background .3s}
 .breit #gleich a:hover{background:#fff}
 .breit #gleich small{grid-column:1/3;font-size:.8125rem;color:var(--grau)}
 .breit #gleich b{font-weight:600}.breit #gleich b,.breit #gleich span{font-size:1rem;white-space:nowrap}.breit #gleich span{color:var(--grau)}

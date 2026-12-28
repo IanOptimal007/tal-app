@@ -897,6 +897,13 @@
       "china"
      ],
      "satz": "Ruhe im Handel kann Firmen aus China helfen. Wie viel diese Firma davon hat, hängt davon ab, was sie in die USA verkauft."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "chips"
+     ],
+     "satz": "Hier zählen vor allem die Regeln für Chips. Die sind von dieser Pause getrennt."
     }
    ],
    "langfristig": {
@@ -941,7 +948,8 @@
    "themen": {
     "china": "China ist Teil der Abmachung. Für Firmen von dort bleiben die Zölle beim Handel mit den USA vorerst gleich.",
     "g-welt": "In diesem ETF stecken viele Firmen, die in die ganze Welt verkaufen. Für sie bleiben die Abgaben vorerst gleich.",
-    "auto": "Autofirmen verkaufen und kaufen weltweit ein. Ein Streit zwischen den USA und China trifft sie oft mit. Hier bleiben die Abgaben vorerst gleich."
+    "auto": "Autofirmen verkaufen und kaufen weltweit ein. Ein Streit zwischen den USA und China trifft sie oft mit. Hier bleiben die Abgaben vorerst gleich.",
+    "chips": "Für Chips gelten eigene Regeln. Die sind von dieser Pause getrennt."
    },
    "kette": [
     {
@@ -1798,7 +1806,11 @@
     "a-acwi",
     "a-nasdaq",
     "a-em",
-    "a-europa"
+    "a-europa",
+    "a-dax",
+    "a-amazon",
+    "a-microsoft",
+    "a-alphabet"
    ],
    "datum": "2027-01-01",
    "unbestaetigt": true,

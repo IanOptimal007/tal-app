@@ -187,7 +187,7 @@ const Wetter = {
 };
 
 /* ---------- Das Haus lebt ---------- */
-const schluss = () => 'Das war alles für heute. ' + (['abend', 'nacht'].includes(zeitJetzt()) ? 'Hab einen schönen Abend.' : 'Genieß deinen Tag.');
+const schluss = () => 'Das war alles für heute. ' + ({ abend: 'Hab einen schönen Abend.', nacht: 'Gute Nacht.' }[zeitJetzt()] || 'Genieß deinen Tag.');
 function haus(b) {
   const f = b.flaechen; $('haus').hidden = !f; if (!f) return;
   for (const [id, r] of [['h-haus', Wetter.dach && !still.matches && f.haus], ['h-schneemann', f.schneemann]]) {
@@ -546,7 +546,7 @@ function zeichne() {
     : `<div id="besuch"></div><section id="status" aria-label="Status für heute"></section><div id="dran"></div>${wochenKarte()}
     <section id="news" aria-label="Nachrichten"></section>${darausKarten()}${Post.platz('frage')}${stand()}<p class="schluss" id="schluss">${schluss()}</p>`;
   if (gewaehlt.length) zeichneStatus(); else ueberschrift();
-  $('gleich').innerHTML = k[0] ? `<a href="#${esc(k[0].id)}"><small>Als Nächstes</small><b>${k[0].ungefaehr ? esc(k[0].ungefaehr) : `${datum(k[0].datum)}, ${inTagen(k[0].datum).replace(/^./, c => c.toLowerCase())}`}</b><span>${esc(k[0].titel)}</span></a>` : '';
+  $('gleich').innerHTML = k[0] ? `<a href="#${esc(k[0].id)}"><small>Als Nächstes</small><b>${k[0].ungefaehr ? esc(k[0].ungefaehr) : `${datum(k[0].datum)}, ${inTagen(k[0].datum).replace(/^./, c => c.toLowerCase())}`}</b> <span>${esc(k[0].titel)}</span></a>` : '';
 
   const gross = k[0], hinweis = t => t.unbestaetigt ? marke('Noch offen') : stufe(t) === 3 ? marke('Wichtig') : '';
   const neu = (D.geaendert || []).filter(g => -abstand(g.datum) <= 30 && passt(D.termine.find(t => t.id === g.ziel))).slice(0, 3);
@@ -669,13 +669,13 @@ function haengtDran(n) {
   return l.length ? `<div class="block box meins"><h2>Wer hängt noch dran?</h2>${l.map(a => `<div><h3><a href="#${esc(a.id)}">${esc(a.titel)}</a></h3>${p(n.fuer[a.id])}</div>`).join('')}</div>` : '';
 }
 /* Rückblick: was bei einer Anlage in den letzten Wochen los war. Aktuelle Nachrichten kommen von selbst dazu,
-   ältere stehen in rueckblick.json. Was nur wenige Anlagen betrifft, geht vor. Ohne Ereignis bleibt der feste Satz. */
+   ältere stehen in rueckblick.json. Was für diese Anlage wichtig ist, geht vor, danach, was nur wenige betrifft. Ohne Ereignis bleibt der feste Satz. */
 function rueckblick(a) {
   const da = new Set(D.nachrichten.map(n => n.id)), neueste = (x, y) => x.datum < y.datum ? 1 : x.datum > y.datum ? -1 : 0;
   const alle = [...D.nachrichten.map(n => ({ ...n, satz: n.kurz, seite: true })), ...D.rueckblick.filter(e => !da.has(e.id))]
     .filter(e => trifft(e, a) && tag(D.stand) - tag(e.datum) < 61 * 864e5);
   if (!alle.length) return box('Was war zuletzt?', p(a.zuletzt));
-  return box('Was war in den letzten Wochen?', `<ul class="rueck">${alle.sort((x, y) => weite(x) - weite(y) || neueste(x, y)).slice(0, 5).sort(neueste).map(e => `<li><b>${e.stand ? 'Stand ' : ''}${datumJahr(e.datum)}</b><span>${esc(e.satz)}</span>${e.seite
+  return box('Was war in den letzten Wochen?', `<ul class="rueck">${alle.sort((x, y) => (stufeBei(y, a) === 3) - (stufeBei(x, a) === 3) || weite(x) - weite(y) || neueste(x, y)).slice(0, 5).sort(neueste).map(e => `<li><b>${e.stand ? 'Stand ' : ''}${datumJahr(e.datum)}</b><span>${esc(e.satz)}</span>${e.seite
     ? `<a href="#${esc(e.id)}" aria-label="Mehr dazu: ${esc(e.titel)}">Mehr dazu</a>` : `<a href="${esc(e.quelle.url)}" target="_blank" rel="noopener noreferrer">Quelle: ${esc(e.quelle.name)}</a>`}${darausZu(e.id) ? `<a href="#${esc(darausZu(e.id).id)}" aria-label="Was wurde daraus: ${esc(darausZu(e.id).damals.titel)}">Was wurde daraus?</a>` : ''}</li>`).join('')}</ul>`);
 }
 const wannText = t => { const d = tag(t.datum); return (t.ungefaehr || `${WOCHENTAGE[d.getDay()]}, ${datumJahr(t.datum)}${t.uhrzeit ? `, ${t.uhrzeit}` : ''}`) + (t.unbestaetigt ? ' (nicht bestätigt)' : ''); };

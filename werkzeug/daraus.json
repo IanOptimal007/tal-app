@@ -68,6 +68,13 @@
       "china"
      ],
      "satz": "Ruhe im Handel kann Firmen aus China helfen. Wie viel diese Firma davon hat, hängt davon ab, was sie in die USA verkauft."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "chips"
+     ],
+     "satz": "Hier zählen vor allem die Regeln für Chips. Die sind von dieser Pause getrennt."
     }
    ],
    "langfristig": {
@@ -112,6 +119,7 @@
    "themen": [
     "auto",
     "china",
+    "chips",
     "g-welt"
    ]
   },
