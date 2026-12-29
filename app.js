@@ -139,7 +139,7 @@ function landschaft() {
 const NACHT = '#050a18', mische = (a, b, w) => '#' + [1, 3, 5].map(i => Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - w) + parseInt(b.slice(i, i + 2), 16) * w).toString(16).padStart(2, '0')).join('');
 /* Die Leiste hinter der Uhr hat immer die Farbe dessen, was direkt darunter steht: Himmel, Bild oder weiße Seite */
 const Leiste = {
-  oben: '#4a4c84', reihe: null, jetzt: '',
+  oben: '#4a4c84', reihe: null, jetzt: '', uhr: 0, offen: false,
   neu(pfad, farbe) {
     this.oben = farbe; this.reihe = null; const i = new Image();
     i.onload = () => {
@@ -166,7 +166,15 @@ const Leiste = {
   zeile(y) { const z = this.reihe?.[Math.max(0, Math.min(144, Math.round(y)))]; return z ? '#' + z.map(x => x.toString(16).padStart(2, '0')).join('') : ''; },
   setze() {
     const f = Intro.an ? mische(NACHT, this.farbe(), Intro.hell) : this.farbe(); if (f === this.jetzt) return; this.jetzt = f;
-    document.querySelector('meta[name=theme-color]').content = f; document.documentElement.style.backgroundColor = f; document.documentElement.style.setProperty('--leiste', f);
+    document.querySelector('meta[name=theme-color]').content = f; document.documentElement.style.backgroundColor = f; document.documentElement.style.setProperty('--leiste', f); this.melde();
+  },
+  /* #uhr gibt dem iPhone die Farbe für den Streifen hinter der Uhr (app.css). Manche iOS-Versionen lesen sie nur neu, wenn das Element neu ist:
+     darum wird es bei jeder neuen Farbe ausgetauscht, höchstens alle 120 ms und immer einmal am Ende */
+  melde(sofort) {
+    if (this.uhr && !sofort) { this.offen = true; return; }
+    clearTimeout(this.uhr); this.offen = false;
+    const alt = $('uhr'), neu = alt.cloneNode(); alt.before(neu); alt.remove();
+    this.uhr = setTimeout(() => { this.uhr = 0; if (this.offen) this.melde(); }, 120);
   }
 };
 const band = () => `<div class="band" aria-hidden="true"><img alt="" src="${esc(bild)}"></div>`;
@@ -302,7 +310,7 @@ function oeffneBlatt(art) {
   b.getAnimations({ subtree: true }).forEach(a => a.cancel());
   b.innerHTML = `<div class="tafel">${neu || `<p class="art">Fakt des Tages</p><h2 id="bl-titel" tabindex="-1">${esc(f.titel)}</h2><p>${esc(f.text)}</p>
     <div class="mit"><h3>Kurz gesagt</h3><p>${esc(f.mitnehmen)}</p></div>${quelle(f.quelle)}`}${neu && !zuletztNeu.length ? '' : Extra.knopf}<button type="button" class="fertig" id="bl-zu">Schließen</button></div>`;
-  b.hidden = false; b.scrollTop = 0; hintergrund(true); $('nav').inert = true;
+  b.hidden = false; b.scrollTop = 0; hintergrund(true); $('nav').inert = true;  Leiste.melde(true);
   $('bl-zu').onclick = schliessen;
   if (!still.matches) {
     b.animate({ opacity: [0, 1] }, { duration: 260 });
@@ -320,7 +328,7 @@ function oeffneBlatt(art) {
 function blattZu() {
   if (!blatt) return;
   const b = $('blatt'), von = blatt === 'fakt' ? 'faktkarte' : 'glocke'; blatt = false; Extra.stopp(); hintergrund(false); $('nav').inert = false;
-  const ende = () => { if (!blatt) { b.hidden = true; b.innerHTML = ''; } };
+  const ende = () => { if (!blatt) { b.hidden = true; b.innerHTML = ''; Leiste.melde(true); } };
   if (still.matches) ende(); else b.animate({ opacity: [1, 0] }, { duration: 220, fill: 'forwards' }).onfinish = e => { ende(); e.target.cancel(); };
   $(von)?.focus({ preventScroll: true });
   Wetter.pruefe();
@@ -853,7 +861,7 @@ function auffrischen() {
   if (gezeichnet !== String(heute())) { gezeichnet = String(heute()); zeichne(); }
   Wetter.pruefe();
 }
-document.addEventListener('visibilitychange', () => { if (document.hidden) Besuch.weg(); auffrischen(); if (D) besucht(); holeNeues(); });
+document.addEventListener('visibilitychange', () => { if (document.hidden) Besuch.weg(); else Leiste.melde(true); auffrischen(); if (D) besucht(); holeNeues(); });
 still.addEventListener('change', () => { if (D) landschaft(); tiefe(); Wetter.pruefe(); });
 addEventListener('resize', () => { if (Winter.laeuft()) Winter.mass(); if (SchneeHaus.laeuft()) SchneeHaus.mass(); if (Leben.laeuft()) Leben.mass(); Arbeiter.mass(); Feuerwerk.mass(); if (Himmel.laeuft()) Himmel.mass(); });
 /* Fenster wird breit oder schmal: Bilder, Leinwände und Seiten neu ordnen */

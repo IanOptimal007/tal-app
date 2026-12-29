@@ -13,7 +13,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="preload" href="schrift/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="schrift/inter.css">
-<link rel="stylesheet" href="app.css?v=2612292">
+<link rel="stylesheet" href="app.css?v=2612293">
 <script>
 /* Startbildschirm: sofort dunkel, damit vorher nichts aufblitzt. Den Rest macht Intro in app.js.
    Dieselbe Farbe wie --nacht in app.css, damit der Streifen hinter der Uhr nicht absticht */
@@ -23,6 +23,7 @@ if (['', '#', '#heute', '#willkommen'].includes(location.hash) && !matchMedia('(
 </script>
 </head>
 <body>
+<div id="uhr" aria-hidden="true"></div>
 <div id="auftakt" lang="en" aria-hidden="true">
   <p class="spruch"><b>Do less.</b><br><b>Invest</b> <b>smarter.</b></p>
   <p class="unter" lang="de">Deine Anlagen, jeden Morgen in&nbsp;einer Minute erklärt.</p>
@@ -86,17 +87,17 @@ if (['', '#', '#heute', '#willkommen'].includes(location.hash) && !matchMedia('(
   </nav>
   <div id="blatt" role="dialog" aria-modal="true" aria-labelledby="bl-titel" hidden></div>
 </div>
-<script src="winter.js?v=2612292"></script>
-<script src="leben.js?v=2612292"></script>
-<script src="arbeiter.js?v=2612292"></script>
-<script src="schneehaus.js?v=2612292"></script>
-<script src="feuerwerk.js?v=2612292"></script>
-<script src="himmel.js?v=2612292"></script>
-<script src="extra.js?v=2612292"></script>
-<script src="tiefe.js?v=2612292"></script>
-<script src="wahl.js?v=2612292"></script>
-<script src="post.js?v=2612292"></script>
-<script src="besuch.js?v=2612292"></script>
-<script src="app.js?v=2612292"></script>
+<script src="winter.js?v=2612293"></script>
+<script src="leben.js?v=2612293"></script>
+<script src="arbeiter.js?v=2612293"></script>
+<script src="schneehaus.js?v=2612293"></script>
+<script src="feuerwerk.js?v=2612293"></script>
+<script src="himmel.js?v=2612293"></script>
+<script src="extra.js?v=2612293"></script>
+<script src="tiefe.js?v=2612293"></script>
+<script src="wahl.js?v=2612293"></script>
+<script src="post.js?v=2612293"></script>
+<script src="besuch.js?v=2612293"></script>
+<script src="app.js?v=2612293"></script>
 </body>
 </html>

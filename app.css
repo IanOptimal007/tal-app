@@ -150,8 +150,14 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 
 
 
-/* iOS nimmt für den Streifen hinter der Uhr die Farbe von html, aber auch von allem, was mit position:fixed oben anliegt, und behält sie dann.
-   Darum liegt oben nie etwas mit position:fixed an. html ist beim Start so dunkel wie #auftakt und wird mit dem Bild hell (Intro.daemmern) */
+/* Streifen hinter der Uhr: Vom Home-Bildschirm geöffnet füllt iOS ihn mit der Systemfarbe, im Dunkelmodus also schwarz, außer oben liegt etwas
+   mit position:fixed an. Dann nimmt es dessen Hintergrundfarbe. Genau dafür ist #uhr da: über 10 Pixel hoch, volle Breite, ganz oben.
+   background-clip:text ohne Text malt nichts, die Farbe gilt trotzdem. Nicht mit opacity, visibility oder display verstecken, dann zählt es nicht.
+   Sonst liegt oben nichts Breites mit position:fixed an */
+#uhr{position:fixed;z-index:2147483647;top:0;left:0;right:0;height:12px;pointer-events:none;background-color:var(--leiste,var(--himmel));-webkit-background-clip:text;background-clip:text}
+.start{--leiste:var(--nacht)}
+/* Offenes Blatt: gleich abgedunkelt wie die Seite darunter */
+:root:has(#blatt:not([hidden])) #uhr{background-color:color-mix(in srgb,var(--leiste,var(--himmel)),#0c1822)}
 /* Startbildschirm: Spruch auf fast schwarzem Nachthimmel. Das Dunkel läuft oben weich aus und zieht nach unten ab, dahinter liegt das Haus in der Nacht */
 #auftakt{display:none;position:absolute;z-index:30;inset:0 0 auto;height:100vh;height:100dvh;overflow:hidden;color:#fff;pointer-events:none}
 .start #auftakt{display:block}
