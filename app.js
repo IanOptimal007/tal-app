@@ -109,7 +109,9 @@ function landschaft() {
   Wetter.opt = { schnee: !!j.schnee, sturm: lage === 'bewegt', nacht: zeit === 'nacht', rauch: b.rauch, breit: !!weit, dorf: b.dorf };
   Himmelszeit = { zeit, klar: lage !== 'bewegt', breit: !!weit, schlitten: !!fest?.schlitten && (zeit === 'abend' || zeit === 'nacht') };
   $('luft').style.setProperty('--maske', b.himmelmaske ? `url("${new URL((weit || b.ordner) + '/' + b.himmelmaske, document.baseURI)}")` : 'none');
-  Wetter.feuer = !!fest?.feuerwerk && (zeit === 'abend' || zeit === 'nacht');
+  Wetter.feuer = !!(fest?.feuerwerk && b.feuer) && (zeit === 'abend' || zeit === 'nacht') ? `${b.feuer}${weit ? '/weit' : ''}` : '';
+  document.documentElement.classList.toggle('feuerwerk', !!Wetter.feuer);
+  if (Wetter.feuer) for (const [n, f] of [['fern', `${weit || b.ordner}/${b.himmelmaske}`], ['nah', `${Wetter.feuer}/vorn.webp`]]) $('feuer-' + n).style.setProperty('--' + n, `url("${new URL(f, document.baseURI)}")`);
   if ($('schluss')) $('schluss').textContent = schluss();
   Wetter.dach = !!(j.schnee && b.dach);
   haus(b); leuchten();
@@ -181,10 +183,12 @@ const band = () => `<div class="band" aria-hidden="true"><img alt="" src="${esc(
 
 /* Schnee und Rauch (winter.js) laufen nur, solange die Landschaft zu sehen ist */
 const Wetter = {
-  opt: null, uhr: 0, stand: '', feuer: false, dach: false,
+  opt: null, uhr: 0, stand: '', feuer: '', dach: false,
   sichtbar() { if (breit()) return !!this.opt && !still.matches && !document.hidden; return this.opt && !still.matches && !document.hidden && tab === 'heute' && !offen && !blatt && scrollY < $('hero').offsetHeight - 34; },
   pruefe() {
-    this.feuer && this.sichtbar() ? Feuerwerk.start($('feuer')) : Feuerwerk.stop();
+    if (this.feuer && this.sichtbar() && !Intro.an) Feuerwerk.start({ licht: $('feuer-licht'), fern: $('feuer-fern'), nah: $('feuer-nah'), ordner: this.feuer, breit: this.opt.breit,
+      bereich: feuerBereich, text: () => ['gruss', 'lage'].map(i => { const r = document.createRange(); r.selectNodeContents($(i)); return r.getBoundingClientRect(); }) });
+    else Feuerwerk.stop();
     if (this.sichtbar() && !Intro.an) Himmel.start({ canvas: $('luft'), ...Himmelszeit }); else Himmel.stop();
     if (!Leute) Arbeiter.weg(); else if (still.matches || (this.sichtbar() && !Intro.an)) Arbeiter.start({ canvas: $('arbeiter'), ...Leute, still: still.matches }); else Arbeiter.stop();
     if (still.matches) { Winter.leer(); schneeStop(true); stehbild(); return; }
@@ -195,6 +199,13 @@ const Wetter = {
     this.uhr = setTimeout(() => { this.uhr = 0; if (this.sichtbar()) { this.stand = JSON.stringify(this.opt); Winter.start($('snow'), this.opt); schneeStart(); } }, 60);
   }
 };
+
+/* Sichtbarer Teil der Landschaft in Handybild-Breiten: Am MacBook verdeckt rechts die Karte einen Teil, dort soll keine Rakete verschwendet werden */
+function feuerBereich() {
+  if (!breit()) return [0, 1];
+  const r = $('tief').getBoundingClientRect(), k = ['boden', 'v-termine', 'v-anlagen', 'v-wissen'].map(i => $(i).getBoundingClientRect()).find(q => q.width);
+  return [Math.max(-.8, -r.left / r.width), Math.min(1.75, ((k ? k.left : innerWidth) - r.left) / r.width)];
+}
 
 /* ---------- Das Haus lebt ---------- */
 const schluss = () => 'Das war alles für heute. ' + ({ abend: 'Hab einen schönen Abend.', nacht: 'Gute Nacht.' }[zeitJetzt()] || 'Genieß deinen Tag.');
@@ -826,7 +837,7 @@ function weg() {
   if (h === 'willkommen') { zu(); zeige('heute'); Intro.spiele(); return; }
   if (h === 'fakt' || h === 'neu') { zu(); zeige(h === 'fakt' ? 'wissen' : 'heute'); oeffneBlatt(h); return; }
   const fest = h.startsWith('tag-') && B.tage.find(t => 'tag-' + t.id === h);
-  if (fest) { vorschauTag = fest.id; vorschau = fest.feuerwerk ? ['nacht', 'ruhig'] : vorschau; zu(); zeige('heute'); landschaft(); Wetter.pruefe(); return; } // z. B. #tag-silvester
+  if (fest) { vorschauTag = fest.id; if (fest.feuerwerk) { vorschau = ['nacht', 'ruhig']; vorschauDorf = true; } zu(); zeige('heute'); landschaft(); Wetter.pruefe(); return; } // z. B. #tag-silvester
   if (h.startsWith('besuch-')) { Besuch.vorschau(h.slice(7)); zu(); zeige('heute'); if (auswahl().length) zeichneStatus(); leuchten(); return; } // Vorschau: letzter Besuch an diesem Tag, z. B. #besuch-2026-12-23
   if (v) { vorschau = [v[1], v[2]]; vorschauDorf = !!v[3]; zu(); zeige('heute'); landschaft(); Wetter.pruefe(); return; } // Vorschau aller Bilder, z. B. #bild-abend-bewegt
   if (h === 'auswahl' && offen !== h) Wahl.neu();

@@ -106,8 +106,13 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 
 
 /* Das Haus lebt: Flächen sitzen in Anteilen auf dem Bild */
-#feuer,#dach,#haus,#nachtbild{position:absolute;inset:0;width:100%;height:100%}
-#feuer,#dach,#haus,#nachtbild{pointer-events:none}
+.feuer,#dach,#haus,#nachtbild{position:absolute;inset:0;width:100%;height:100%}
+.feuer,#dach,#haus,#nachtbild{pointer-events:none}
+/* Feuerwerk: fern liegt hinter den Bergen, nah hinter Bäumen, Dorf und Haus. feuer-licht ist der Widerschein auf Schnee, Dorf und Bergen */
+#feuer-fern{-webkit-mask:var(--fern,none) 0 0/100% 100% no-repeat;mask:var(--fern,none) 0 0/100% 100% no-repeat}
+#feuer-nah{-webkit-mask:var(--nah,none) 0 0/100% 100% no-repeat;mask:var(--nah,none) 0 0/100% 100% no-repeat}
+.start .feuer{opacity:0}
+.feuerwerk .sky p,.feuerwerk .sky h1{text-shadow:0 1px 3px rgba(6,12,34,.55),0 2px 18px rgba(6,12,34,.6)}
 #leben,#arbeiter{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 #arbeiter{top:53%;height:43%}
 #haus>button{position:absolute;display:block;pointer-events:auto;border-radius:12px;touch-action:manipulation}
@@ -255,7 +260,7 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:
 .breit .hero{position:absolute;inset:0;aspect-ratio:auto}
 .breit #tief{inset:auto;left:calc(42.5vw - var(--bw)/2);bottom:calc(var(--bw)*-.095);width:var(--bw);height:calc(var(--bw)*1.45)}
 /* Alles Breite reicht 0,8 Handybreiten nach links und 0,75 nach rechts über das Handybild hinaus */
-.breit .scene,.breit #luft,.breit #snow,.breit #leben,.breit #arbeiter,.breit #nachtbild{left:-80%;right:auto;width:255%}
+.breit .scene,.breit .feuer,.breit #luft,.breit #snow,.breit #leben,.breit #arbeiter,.breit #nachtbild{left:-80%;right:auto;width:255%}
 .breit .scene div::after{display:none}
 .breit .hero::after{content:"";position:absolute;inset:0 40% 55% 0;pointer-events:none;background:radial-gradient(90% 100% at 0 0,rgba(8,20,48,.38),transparent)}
 .breit .sky{z-index:1;inset:0 auto auto 0;padding:calc(var(--rand) + 12px) 0 0 calc(var(--rand) + 16px)}

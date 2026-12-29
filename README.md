@@ -180,9 +180,18 @@ Vor jedem Veröffentlichen: `python3 werkzeug/pruefen.py <alte inhalt.json>`
 
 ## Dorf und Arbeiter
 
-Ab dem Tag in `ausbau.ab` (`landschaften.json`, Winter) gelten die Felder in `ausbau` statt der normalen: Bilder mit Dorf, Schuppen und vier Leuten, die `arbeiter.js` bewegt. Fehlt `ausbau`, bleibt alles beim alten Winter. Reine Optik: kein Spiel, keine Belohnungen, keine Beträge. Nachts ist nur die Frau mit der Laterne unterwegs, das steht je Person in `stimmungen`.
+Ab dem Tag in `ausbau.ab` (`landschaften.json`, Winter: 31. Dezember 2026, damit das Dorf beim Feuerwerk da ist) gelten die Felder in `ausbau` statt der normalen: Bilder mit Dorf, Schuppen und vier Leuten, die `arbeiter.js` bewegt. Fehlt `ausbau`, bleibt alles beim alten Winter. Reine Optik: kein Spiel, keine Belohnungen, keine Beträge. Nachts ist nur die Frau mit der Laterne unterwegs, das steht je Person in `stimmungen`.
 
 Bilder, Plan und `arbeiter.js` entstehen in mein-depot und werden hier nie von Hand geändert. `winter.py` ändert beim Kopieren nur die Leinwand: Sie ist hier ein Streifen statt des ganzen Bildes, damit große Fenster flüssig bleiben. Neue Fassung holen: `python3 werkzeug/winter.py /pfad/zu/mein-depot`, danach `?v=` in `index.html` erhöhen.
+
+## Feuerwerk
+
+Läuft an Tagen mit `feuerwerk: true` (`tage.json`), abends und nachts, nur mit den Dorfbildern (`ausbau.feuer` in `landschaften.json`). Drei Leinwände in `index.html`: `feuer-fern` liegt hinter den Bergen, `feuer-nah` hinter Bäumen, Dorf und Haus, `feuer-licht` ist der Widerschein. `feuer/licht.jpg` enthält acht in 3D gerechnete Graubilder (oben Tal, unten Berge, je vier Lichter von links nach rechts). `feuerwerk.js` färbt sie passend zu Ort und Farbe jeder Explosion ein. Bilder und `feuerwerk.js` kommen über `werkzeug/winter.py` aus mein-depot und passen nur zu den Dorfbildern von dort.
+
+- Neun Sorten stehen in `SORTEN`, was wann kommt und wie lange dazwischen Ruhe ist, in `regie`. In der ersten Stunde des Jahres sind die Pausen kürzer.
+- Hinter der Überschrift ist es zarter, damit sie lesbar bleibt. Kommt ein Gerät nicht nach, sinken Auflösung und Zahl der Funken von selbst.
+- Bei „Bewegung reduzieren“ gibt es kein Feuerwerk. Ansehen: `#tag-silvester`.
+
 
 ## Vorschau
 

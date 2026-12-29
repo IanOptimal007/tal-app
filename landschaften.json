@@ -86,7 +86,8 @@
         ]
       ],
       "ausbau": {
-        "ab": "2027-01-01",
+        "ab": "2026-12-31",
+        "feuer": "bilder/winter/dorf/feuer",
         "ordner": "bilder/winter/dorf",
         "weit": "bilder/winter/dorf/weit",
         "dorf": [
