@@ -1,6 +1,55 @@
 {
  "ereignisse": [
   {
+   "id": "n-micron-china",
+   "datum": "2026-12-29",
+   "satz": "Micron verlor am 29. Dezember 4,5 Prozent, auch wegen Sorgen über einen Konkurrenten aus China.",
+   "fuer": [
+    "a-apple",
+    "a-em",
+    "a-halbleiter",
+    "a-micron"
+   ],
+   "quelle": {
+    "name": "Invezz zu Micron, 29. Dezember (Englisch)",
+    "url": "https://invezz.com/uk/news/2026/12/29/why-micron-shares-are-down-on-tuesday/"
+   },
+   "seit": "2026-12-29"
+  },
+  {
+   "id": "n-google-code",
+   "datum": "2026-12-29",
+   "satz": "Google meldet, dass ein Hacker Programmcode von zwei seiner neuen KI-Modelle gestohlen hat.",
+   "fuer": [
+    "a-alphabet",
+    "a-cyber",
+    "a-nasdaq"
+   ],
+   "quelle": {
+    "name": "The Spokesman-Review mit Reuters, 29. Dezember (Englisch)",
+    "url": "https://www.spokesman.com/stories/2026/dec/29/google-says-hacker-stole-code-of-two-gemini-ai-mod/"
+   },
+   "seit": "2026-12-29"
+  },
+  {
+   "id": "n-boerse-2912",
+   "datum": "2026-12-29",
+   "satz": "Große Technikfirmen zogen die US-Börsen am 29. Dezember etwas nach unten, der DAX legte leicht zu.",
+   "fuer": [
+    "a-acwi",
+    "a-allworld",
+    "a-dax",
+    "a-nasdaq",
+    "a-sp500",
+    "a-world"
+   ],
+   "quelle": {
+    "name": "ARIVA mit dpa-AFX, 29. Dezember",
+    "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-ki-und-chip-sorgen-lasten-12253931"
+   },
+   "seit": "2026-12-29"
+  },
+  {
    "id": "n-kuba",
    "datum": "2026-12-28",
    "satz": "Die USA haben am 28. Dezember eine Werft in Havanna bombardiert, die Börsen reagierten nur wenig.",
@@ -1610,94 +1659,6 @@
    "quelle": {
     "name": "AbbVie, Quartalszahlen (Englisch)",
     "url": "https://www.sec.gov/Archives/edgar/data/0001551152/000155115226000033/abbv-20260930xexhibit991.htm"
-   }
-  },
-  {
-   "datum": "2026-10-29",
-   "satz": "Strategy meldete Zahlen für das Sommerquartal. Die Firma besaß da rund 848.500 Bitcoin.",
-   "fuer": [
-    "a-strategy"
-   ],
-   "quelle": {
-    "name": "Strategy, Quartalszahlen (Englisch)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000105044626000047/mstr-20261029x8kxex9912.htm"
-   }
-  },
-  {
-   "datum": "2026-10-29",
-   "satz": "Starbucks meldete 4 Prozent weniger Umsatz. Das lag vor allem daran, dass die Filialen in China nun mit einem Partner laufen.",
-   "fuer": [
-    "a-starbucks"
-   ],
-   "quelle": {
-    "name": "Starbucks, Jahreszahlen (Englisch)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0000829224/000082922426000154/sbux-09272026xearningsrele.htm"
-   }
-  },
-  {
-   "datum": "2026-10-29",
-   "satz": "Shell meldete mehr Gewinn als im Frühjahrsquartal.",
-   "fuer": [
-    "a-shell"
-   ],
-   "quelle": {
-    "name": "Shell, 3. Quartal (Englisch)",
-    "url": "https://www.morningstar.com/news/globe-newswire/1001280565/shell-plc-publishes-third-quarter-2026-press-release"
-   }
-  },
-  {
-   "datum": "2026-10-29",
-   "satz": "Der Umsatz im Sommerquartal wuchs um 14 Prozent.",
-   "fuer": [
-    "a-mastercard"
-   ],
-   "quelle": {
-    "name": "Mastercard, Quartalszahlen (Englisch)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001141391/000114139126000122/ma09302026-exx991xearnings.htm"
-   }
-  },
-  {
-   "datum": "2026-10-29",
-   "satz": "Der Umsatz im Sommerquartal wuchs aus eigener Kraft um 9,6 Prozent. Für 2026 rechnet die Firma mit mehr Wachstum als vorher.",
-   "fuer": [
-    "a-magnum"
-   ],
-   "quelle": {
-    "name": "Magnum, Quartalszahlen (Englisch)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0002071668/000117184326006949/f6k_102926.htm"
-   }
-  },
-  {
-   "datum": "2026-10-29",
-   "satz": "Der Umsatz im Sommerquartal wuchs um 9 Prozent.",
-   "fuer": [
-    "a-linde"
-   ],
-   "quelle": {
-    "name": "Linde, Dividende (Englisch)",
-    "url": "https://www.investegate.co.uk/announcement/eqs/linde--0m2b/eqs-news-linde-declares-dividend-in-third-qu-/9692145"
-   }
-  },
-  {
-   "datum": "2026-10-29",
-   "satz": "Der Umsatz im Sommerquartal wuchs um 21 Prozent. Das Geschäft mit Rechenzentren wuchs stark.",
-   "fuer": [
-    "a-intel"
-   ],
-   "quelle": {
-    "name": "Intel, Quartalszahlen (Englisch)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0000050863/000005086326000188/q326earningsrelease.htm"
-   }
-  },
-  {
-   "datum": "2026-10-29",
-   "satz": "Der Umsatz im Sommerquartal sank um 35 Prozent. Unterm Strich stand trotzdem ein Gewinn.",
-   "fuer": [
-    "a-coinbase"
-   ],
-   "quelle": {
-    "name": "Quartr (Englisch)",
-    "url": "https://quartr.com/events/coinbase-global-inc-coin-q3-2026_3erzpY06"
    }
   }
  ]

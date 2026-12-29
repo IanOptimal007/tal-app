@@ -1,12 +1,301 @@
 {
- "stand": "2026-12-28",
- "standText": "28. Dezember 2026, spät am Abend",
- "neuAb": "2026-12-28",
+ "stand": "2026-12-29",
+ "standText": "29. Dezember 2026, spät am Abend",
+ "neuAb": "2026-12-29",
  "tageslage": "ruhig",
  "heute": {
-  "ueberschrift": "DAX im Plus, USA fast gleich"
+  "ueberschrift": "Technikfirmen geben nach"
  },
  "nachrichten": [
+  {
+   "id": "n-google-code",
+   "datum": "2026-12-29",
+   "gewicht": 2,
+   "wichtig": [
+    "a-alphabet"
+   ],
+   "ueber": [
+    "a-alphabet"
+   ],
+   "titel": "Hacker stiehlt Code von Googles KI",
+   "kurz": "Google meldet, dass ein Hacker Programmcode von zwei seiner neuen KI-Modelle gestohlen hat.",
+   "passiert": "Der Angreifer kam am 24. und 25. Dezember über die Zugangsdaten eines Mitarbeiters in eine Testumgebung. Dort kopierte er Code der Modelle Gemini 4 Hydrogen und Gemini 4 Carbon. Google hat den Zugang gesperrt und arbeitet mit den Ermittlern zusammen. Hinweise, dass Daten von Kunden oder Nutzern betroffen sind, gibt es laut Google nicht. Die Aktie von Alphabet, der Firma hinter Google, schloss am 29. Dezember 1,6 Prozent tiefer als am Vortag.",
+   "bedeutet": "Entscheidend ist, was genau gestohlen wurde, und das sagt Google bisher nicht. Ein Fachmann erklärt: Geht es nur um die Software, mit der die KI läuft, wäre das weniger schlimm. Geht es um den Kern des Modells, wäre es deutlich ernster, denn der ist am teuersten in der Herstellung. Laut einem Fachmann ist es der erste öffentlich bekannte Diebstahl dieser Art bei einer führenden KI-Firma.",
+   "wirkung": [
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-alphabet"
+     ],
+     "satz": "Gestohlener Code könnte anderen helfen, bei KI aufzuholen. Wie groß der Schaden ist, weiß man noch nicht. Kundendaten sind laut Google nicht betroffen."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-nasdaq"
+     ],
+     "satz": "Alphabet ist hier eine der größten Firmen, aber nur eine von 100. Der Diebstahl betrifft die anderen nicht direkt."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-cyber"
+     ],
+     "satz": "Mehr Angriffe können zu mehr Ausgaben für Schutz führen. Ob dieser Fall den Firmen im ETF neue Aufträge bringt, ist offen."
+    }
+   ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Es kommt darauf an, was genau kopiert wurde und ob es jemand nutzen kann. Beides war am 29. Dezember nicht bekannt."
+   },
+   "fuer": {
+    "a-alphabet": "Alphabet steckt sehr viel Geld in KI und steht dort in hartem Wettbewerb. Gerade deshalb ist der Code wertvoll. Das Modell Carbon bietet Google aus Sicherheitsgründen nicht öffentlich an, weil es sich besonders gut mit Computersicherheit auskennt.",
+    "a-nasdaq": "Alphabet gehört zu den größten Firmen im Nasdaq-100. Der Index schloss am 29. Dezember 0,6 Prozent tiefer. Daran waren auch Chipfirmen beteiligt.",
+    "a-cyber": "Firmen, die vor Angriffen auf Computer schützen, legten am 29. Dezember zu. Ein amerikanischer ETF mit solchen Firmen stieg um 2,3 Prozent. Als Grund nennt ein Bericht, dass KI Angriffe schneller macht."
+   },
+   "kette": [
+    {
+     "id": "start",
+     "titel": "Code von Googles KI gestohlen"
+    },
+    {
+     "id": "alphabet",
+     "nach": "start",
+     "weil": "Google hat viel Geld in diese Modelle gesteckt, und der Code ist geheim.",
+     "titel": "Alphabet, die Firma hinter Google",
+     "mehr": "Zwei Tage vor Google hatte auch die KI-Firma Mistral aus Frankreich einen Sicherheitsvorfall gemeldet. Ob beides zusammenhängt, ist nicht geklärt.",
+     "fuer": [
+      "a-alphabet"
+     ]
+    },
+    {
+     "id": "index",
+     "nach": "alphabet",
+     "weil": "Alphabet gehört zu den größten Firmen im Index.",
+     "titel": "Im Index kommt nur ein Teil davon an",
+     "fuer": [
+      "a-nasdaq"
+     ]
+    },
+    {
+     "id": "schutz",
+     "nach": "start",
+     "weil": "Google berichtet von mehreren Versuchen, an den Code verschiedener KI-Firmen zu kommen.",
+     "titel": "Schutz vor Angriffen wird wichtiger",
+     "fuer": [
+      "a-cyber"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "The Spokesman-Review mit Reuters, 29. Dezember (Englisch)",
+     "url": "https://www.spokesman.com/stories/2026/dec/29/google-says-hacker-stole-code-of-two-gemini-ai-mod/"
+    },
+    {
+     "name": "Yahoo Finance zu Google, 29. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html"
+    },
+    {
+     "name": "ARIVA mit dpa-AFX, 29. Dezember",
+     "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-ki-und-chip-sorgen-lasten-12253931"
+    },
+    {
+     "name": "StockTitan, 29. Dezember (Englisch)",
+     "url": "https://stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    }
+   ],
+   "seit": "2026-12-29"
+  },
+  {
+   "id": "n-micron-china",
+   "datum": "2026-12-29",
+   "gewicht": 2,
+   "wichtig": [
+    "a-micron"
+   ],
+   "ueber": [
+    "a-micron"
+   ],
+   "titel": "Micron fällt weiter",
+   "kurz": "Micron verlor am 29. Dezember 4,5 Prozent, auch wegen Sorgen über einen Konkurrenten aus China.",
+   "passiert": "Es war der siebte Handelstag in Folge mit Verlust. Das US-Verteidigungsministerium hat den Speicherhersteller CXMT aus China von einer schwarzen Liste genommen. Auf ihr stehen Firmen, die mit Chinas Militär verbunden sein sollen. Dazu kommt eine neue Schätzung: Die Marktforscher von TrendForce erwarten, dass die Preise für normalen Arbeitsspeicher von Januar bis März nur noch um 3 bis 8 Prozent steigen.",
+   "bedeutet": "Micron hat zuletzt sehr viel verdient, weil Speicherchips knapp und teuer waren. Kommt ein weiterer großer Anbieter dazu, könnten Käufer bessere Preise verlangen. Die Preise steigen laut der Schätzung aber weiter, nur langsamer. Eine Beratungsfirma erwartet, dass CXMT zunächst eher normalen Speicher betrifft und weniger den besonderen Speicher für KI.",
+   "wirkung": [
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-micron"
+     ],
+     "satz": "Mehr Konkurrenz und langsamer steigende Preise könnten den Gewinn bremsen. Der besondere Speicher für KI ist laut Micron für 2027 aber schon ausverkauft."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-halbleiter"
+     ],
+     "satz": "Es geht um Speicherchips, also nur um einen Teil der Branche. Viele Firmen darin bauen andere Chips oder Maschinen."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-em"
+     ],
+     "satz": "Hier stecken Speicherhersteller aus Südkorea drin, für die CXMT ein Konkurrent ist. SK Hynix gab am 28. Dezember in den USA nach, stieg aber am 29. Dezember in Seoul."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-apple"
+     ],
+     "satz": "Mehr Anbieter könnten Speicher für Geräte wie das iPhone billiger machen. Ob Apple bei CXMT kauft, ist nicht bestätigt."
+    }
+   ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Ein starker Anbieter aus China könnte die Preise auf Dauer drücken. CXMT kann aber wieder auf die Liste kommen, und andere Verbote bleiben."
+   },
+   "fuer": {
+    "a-micron": "Zuversicht und Zweifel liegen hier weit auseinander. Für das Quartal bis Anfang Dezember meldete Micron 63,6 Milliarden Dollar Umsatz, nach 13,6 Milliarden im Jahr davor. Für das nächste Quartal erwartet die Firma rund 68 Milliarden. Viele fragen sich aber, wie lange die Preise für Speicher so hoch bleiben.",
+    "a-halbleiter": "Ein großer Chip-ETF in den USA verlor am 29. Dezember 1,7 Prozent. Neben Micron ging es dabei auch um das neue Gesetz, das starke KI-Chips von China fernhalten soll.",
+    "a-em": "Südkorea hat hier viel Gewicht, und dort sitzt SK Hynix, einer der großen Hersteller von Speicher. Die Aktie stieg in Seoul am 29. Dezember um 2,0 Prozent. Das zeigt: Der Rückgang bei Micron überträgt sich nicht einfach.",
+    "a-apple": "Apple braucht viel Speicher und kauft seit Langem bei Micron. CXMT wird in Berichten als möglicher weiterer Lieferant genannt."
+   },
+   "kette": [
+    {
+     "id": "start",
+     "titel": "CXMT ist von der schwarzen Liste weg"
+    },
+    {
+     "id": "konkurrenz",
+     "nach": "start",
+     "weil": "Firmen in den USA könnten nun leichter Speicher aus China kaufen.",
+     "titel": "Mehr Konkurrenz bei Speicherchips",
+     "mehr": "Die Streichung hat mit einem Fehler im Verfahren zu tun. Sie heißt nicht, dass es keine Verbindung zum Militär gibt. Ab dem 23. Dezember 2027 dürfen Lieferanten der US-Regierung keine Geräte mit Chips von CXMT mehr liefern."
+    },
+    {
+     "id": "micron",
+     "nach": "konkurrenz",
+     "weil": "Gibt es mehr Anbieter, können Käufer härter über Preise verhandeln.",
+     "titel": "Micron",
+     "fuer": [
+      "a-micron"
+     ]
+    },
+    {
+     "id": "korea",
+     "nach": "konkurrenz",
+     "weil": "Auch die großen Hersteller aus Südkorea verkaufen diesen Speicher.",
+     "titel": "Speicherhersteller in Südkorea",
+     "fuer": [
+      "a-em"
+     ]
+    },
+    {
+     "id": "etf",
+     "nach": "micron",
+     "weil": "Speicher ist nur ein Teil der Chipbranche.",
+     "titel": "In Chip-ETFs kommt ein Teil davon an",
+     "fuer": [
+      "a-halbleiter"
+     ]
+    },
+    {
+     "id": "kaeufer",
+     "nach": "konkurrenz",
+     "weil": "Was für Hersteller schlecht ist, kann für Käufer von Speicher gut sein.",
+     "titel": "Firmen, die Speicher einkaufen",
+     "fuer": [
+      "a-apple"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Invezz zu Micron, 29. Dezember (Englisch)",
+     "url": "https://invezz.com/uk/news/2026/12/29/why-micron-shares-are-down-on-tuesday/"
+    },
+    {
+     "name": "Yahoo Finance zu Speicherpreisen, 29. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-sees-memory-price-gains-203942757.html"
+    },
+    {
+     "name": "Yahoo Finance zu CXMT, 28. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html"
+    },
+    {
+     "name": "Tech Times zu CXMT, 28. Dezember (Englisch)",
+     "url": "https://www.techtimes.com/articles/333087/20261228/pentagon-drops-chinese-chipmaker-cxmt-military-list-federal-chip-ban-still-names-it.htm"
+    },
+    {
+     "name": "CP24, 29. Dezember (Englisch)",
+     "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+    },
+    {
+     "name": "StockTitan, 29. Dezember (Englisch)",
+     "url": "https://stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    },
+    {
+     "name": "ntg24, 29. Dezember",
+     "url": "https://www.ntg24.de/Asien-Schluss-Chipwerte-erholen-sich-nach-dem-Ausverkauf-29122026-MF"
+    }
+   ],
+   "seit": "2026-12-29"
+  },
+  {
+   "id": "n-boerse-2912",
+   "datum": "2026-12-29",
+   "gewicht": 1,
+   "titel": "US-Technik schwächer, DAX hält sich",
+   "kurz": "Große Technikfirmen zogen die US-Börsen am 29. Dezember etwas nach unten, der DAX legte leicht zu.",
+   "passiert": "Der S&P 500 schloss 0,3 Prozent tiefer als am Vortag, der Nasdaq-100 verlor 0,6 Prozent. Der DAX stieg um 0,15 Prozent. Für ihn war es der siebte Gewinntag in Folge.",
+   "bedeutet": "In den USA nennen Berichte zwei Sorgen: das neue Chip-Gesetz, das wohl ab dem 1. Januar gilt, und mögliche strengere Regeln für KI-Firmen. Kurz vor dem Jahreswechsel wird aber wenig gehandelt, dann bewegen sich Kurse leichter als sonst.",
+   "wirkung": [
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-dax",
+      "a-sp500",
+      "a-nasdaq",
+      "a-world",
+      "a-allworld",
+      "a-acwi"
+     ],
+     "satz": "Es ging um weniger als ein Prozent, und kurz vor dem Jahreswechsel wird wenig gehandelt. Das sagt kaum etwas aus."
+    }
+   ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Das war ein einzelner Tag mit wenig Handel. An den meisten Firmen hat sich dadurch nichts geändert."
+   },
+   "fuer": {
+    "a-dax": "Vorn lagen Siemens Energy mit einem Plus von 1,8 Prozent, Volkswagen und Rheinmetall. Henkel verlor mit 1,1 Prozent am meisten. Der 30. Dezember ist in Frankfurt der letzte Handelstag des Jahres, bis etwa 14 Uhr.",
+    "a-sp500": "Etwas mehr als die Hälfte der Firmen im S&P 500 gab nach. Micron verlor 4,5 Prozent, Alphabet 1,6 Prozent und Nvidia 1,2 Prozent. In New York wird auch am 31. Dezember gehandelt.",
+    "a-nasdaq": "Hier haben Technikfirmen besonders viel Gewicht. Deshalb war das Minus größer als im S&P 500. Micron verlor 4,5 Prozent, Alphabet 1,6 Prozent und Nvidia 1,2 Prozent.",
+    "a-world": "US-Firmen haben hier das größte Gewicht. Deshalb zählt das kleine Minus dort mehr als das kleine Plus in Frankfurt.",
+    "a-allworld": "US-Firmen haben hier das größte Gewicht. Deshalb zählt das kleine Minus dort mehr als das kleine Plus in Frankfurt.",
+    "a-acwi": "US-Firmen haben hier das größte Gewicht. Deshalb zählt das kleine Minus dort mehr als das kleine Plus in Frankfurt."
+   },
+   "quellen": [
+    {
+     "name": "ARIVA mit dpa-AFX, 29. Dezember",
+     "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-ki-und-chip-sorgen-lasten-12253931"
+    },
+    {
+     "name": "CP24, 29. Dezember (Englisch)",
+     "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+    },
+    {
+     "name": "finanzen.net mit dpa-AFX, 29. Dezember",
+     "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-jahresendrally-auf-sparflamme-16136916"
+    },
+    {
+     "name": "ms-aktuell, 29. Dezember",
+     "url": "https://ms-aktuell.de/welt/dax-aktuell-schluss-29-12-2026/"
+    }
+   ],
+   "seit": "2026-12-29"
+  },
   {
    "id": "n-taiwan",
    "datum": "2026-12-27",
@@ -127,7 +416,7 @@
    "gewicht": 2,
    "titel": "USA greifen Ziel in Kuba an",
    "kurz": "Die USA haben am 28. Dezember eine Werft in Havanna bombardiert, die Börsen reagierten nur wenig.",
-   "passiert": "Trump sagt, dort seien Drohnen und Raketen gewesen, die die USA bedrohen. Kubas Präsident weist das zurück. Bis zum frühen Abend gab es keinen Gegenschlag. Trump kündigte Gespräche an und sagte, vorerst seien keine weiteren Angriffe geplant. Der S&P 500 schloss 0,2 Prozent tiefer als am 24. Dezember.",
+   "passiert": "Trump sagt, dort seien Drohnen und Raketen gewesen, die die USA bedrohen. Kubas Präsident weist das zurück und will laut einem Bericht vom 29. Dezember nicht zurückschlagen. Kuba hat die offiziellen Beziehungen zu den USA abgebrochen. Trump kündigte Gespräche an und sagte, vorerst seien keine weiteren Angriffe geplant. Der S&P 500 schloss am 28. Dezember 0,2 Prozent tiefer als am 24. Dezember.",
    "bedeutet": "Neue Konflikte machen viele an der Börse vorsichtig. Öl wurde kurz teurer, danach aber wieder billiger. Kuba ist kein großer Lieferant von Öl. Stärker traf es Firmen mit Kreuzfahrten in der Karibik.",
    "wirkung": [
     {
@@ -161,7 +450,7 @@
     "a-acwi": "Mehr als die Hälfte des MSCI ACWI steckt in US-Firmen. Deshalb zählt vor allem, wie die US-Börsen reagieren. Sie blieben ruhig."
    },
    "themen": {
-    "oel": "Hier zählt der Ölpreis. Nach dem Angriff stieg er kurz, am Ende kostete Brent 0,7 Prozent weniger als am Handelstag davor. Wichtiger für den Preis bleibt der Nahe Osten."
+    "oel": "Hier zählt der Ölpreis. Nach dem Angriff stieg er nur kurz. Am 29. Dezember kostete Brent am Ende 89,37 Dollar je Fass, 0,9 Prozent weniger als am Vortag. Wichtiger für den Preis bleibt der Nahe Osten."
    },
    "quellen": [
     {
@@ -183,6 +472,18 @@
     {
      "name": "Babypips, 28. Dezember (Englisch)",
      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
+    },
+    {
+     "name": "t-online zu Kuba",
+     "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101595292/kuba-trump-kuendigt-gespraeche-an-und-droht-mit-weiteren-angriffen.html"
+    },
+    {
+     "name": "Seoul Economic Daily, 29. Dezember (Englisch)",
+     "url": "https://en.sedaily.com/world/2026/12/29/trump-calls-cuba-strikes-phase-one-cuba-vows-to-defend"
+    },
+    {
+     "name": "CP24, 29. Dezember (Englisch)",
+     "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
     }
    ],
    "seit": "2026-12-28"
@@ -193,7 +494,7 @@
    "gewicht": 2,
    "titel": "Bitcoin gibt nach",
    "kurz": "Bitcoin fiel am 28. Dezember zeitweise unter 48.000 Dollar, auch andere Kryptowährungen verloren.",
-   "passiert": "Am Abend des 28. Dezember lag Bitcoin wieder bei rund 48.600 Dollar, gut 1 Prozent tiefer als am Vortag. Ether verlor rund 2 Prozent, XRP rund 3,6 Prozent. Dazu kam eine auffällige Bewegung: Aus dem Bestand der pleitegegangenen Börse Mt. Gox wurden Bitcoin für rund 1,66 Milliarden Dollar verschoben.",
+   "passiert": "Am Abend des 28. Dezember lag Bitcoin wieder bei rund 48.600 Dollar, gut 1 Prozent tiefer als am Vortag. Am 29. Dezember fiel er noch einmal kurz unter 48.000 Dollar und stand am Abend bei rund 48.200 Dollar. Auch Ether und XRP gaben an beiden Tagen nach. Dazu kam eine auffällige Bewegung: Aus dem Bestand der pleitegegangenen Börse Mt. Gox wurden Bitcoin für rund 1,66 Milliarden Dollar verschoben.",
    "bedeutet": "Mt. Gox schuldet früheren Kunden noch Bitcoin. Bekommen sie welche zurück und verkaufen sie, kann das auf den Preis drücken. Ob die Bitcoin ausgezahlt oder verkauft werden, war am 28. Dezember nicht bestätigt. Ein Marktbericht nennt auch das Chip-Gesetz der USA als Belastung.",
    "wirkung": [
     {
@@ -251,60 +552,10 @@
     {
      "name": "ARIVA mit dpa-AFX, 28. Dezember",
      "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-etwas-unsicherheit-im-12253143"
-    }
-   ],
-   "seit": "2026-12-28"
-  },
-  {
-   "id": "n-boerse-2812",
-   "datum": "2026-12-28",
-   "gewicht": 1,
-   "titel": "DAX höher, US-Börsen etwas tiefer",
-   "kurz": "Der DAX stieg am 28. Dezember zum sechsten Mal in Folge, die US-Börsen gaben leicht nach.",
-   "passiert": "Der DAX schloss 0,6 Prozent höher als am 23. Dezember, dem Handelstag davor. So hoch stand er zuletzt Mitte November. Der S&P 500 verlor 0,2 Prozent, der Nasdaq-100 verlor 0,3 Prozent, jeweils verglichen mit dem 24. Dezember.",
-   "bedeutet": "Zwischen den Feiertagen wird wenig gehandelt. Dann reichen schon kleine Käufe oder Verkäufe, um Kurse zu bewegen. In den USA drückten der Angriff auf Kuba und das Chip-Gesetz etwas auf die Stimmung.",
-   "wirkung": [
-    {
-     "lage": "klein",
-     "fuer": [
-      "a-dax",
-      "a-sp500",
-      "a-nasdaq",
-      "a-world",
-      "a-allworld",
-      "a-acwi"
-     ],
-     "satz": "Es ging um weniger als ein Prozent, und zwischen den Feiertagen wird wenig gehandelt. Das sagt kaum etwas aus."
-    }
-   ],
-   "langfristig": {
-    "lage": "nein",
-    "satz": "Das war ein einzelner Tag mit wenig Handel. An den Firmen selbst hat sich dadurch nichts geändert."
-   },
-   "fuer": {
-    "a-dax": "Im DAX legte Rheinmetall am stärksten zu, um 3,2 Prozent. BMW und VW verloren jeweils etwas mehr als 1 Prozent.",
-    "a-sp500": "Aktien von Reedereien mit Kreuzfahrten verloren. Chipfirmen legten im Schnitt sogar etwas zu, obwohl das neue Gesetz näher rückt.",
-    "a-nasdaq": "Viele große Technikfirmen verloren etwas. Nvidia hielt sich etwa auf dem Stand vom 24. Dezember.",
-    "a-world": "US-Firmen haben hier das größte Gewicht. Deshalb zählt das kleine Minus dort mehr als das Plus in Frankfurt.",
-    "a-allworld": "US-Firmen haben hier das größte Gewicht. Deshalb zählt das kleine Minus dort mehr als das Plus in Frankfurt.",
-    "a-acwi": "US-Firmen haben hier das größte Gewicht. Deshalb zählt das kleine Minus dort mehr als das Plus in Frankfurt."
-   },
-   "quellen": [
-    {
-     "name": "ad-hoc-news, 28. Dezember",
-     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-montag-0-57-prozent-hoeher-bei-26-454-58-punkten/70706903"
     },
     {
-     "name": "ARIVA mit dpa-AFX, 28. Dezember",
-     "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-etwas-unsicherheit-im-12253143"
-    },
-    {
-     "name": "The Company Chronicle, 28. Dezember (Englisch)",
-     "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
-    },
-    {
-     "name": "aktiencheck, 28. Dezember",
-     "url": "https://aktiencheck.de/artikel/dax-check-am-abend-rheinmetall-commerzbank-und-adidas-vorn-bmw-vw-und-mercedes"
+     "name": "The Crypto Basic, 29. Dezember (Englisch)",
+     "url": "https://thecryptobasic.com/2026/12/29/tcb-daily-edition-what-happened-in-crypto-on-december-29-2026/"
     }
    ],
    "seit": "2026-12-28"
@@ -750,7 +1001,7 @@
     "satz": "Ein Gesetz wirkt über Jahre, nicht nur ein paar Tage. Für Chipfirmen könnte China als Kunde kleiner werden. In Kraft ist es noch nicht, aber Trump hält es nicht auf."
    },
    "fuer": {
-    "a-nvidia": "Nvidia ist direkt betroffen. Die stärksten Chips der Firma dürften dann nicht mehr an Firmen in China gehen. Für ältere Modelle bleibt eine Erlaubnis möglich.",
+    "a-nvidia": "Nvidia ist direkt betroffen. Die stärksten Chips der Firma dürften dann nicht mehr an Firmen in China gehen. Für ältere Modelle bleibt eine Erlaubnis möglich. In der eigenen Prognose für das laufende Quartal hat Nvidia laut einem Bericht schon keine Verkäufe von Chips für Rechenzentren in China eingeplant.",
     "a-amd": "AMD fiel am 22. Dezember um 5,8 Prozent und damit stärker als Nvidia. Das Gesetz gilt für beide. Dass auch der Rivale betroffen ist, half hier nicht.",
     "a-broadcom": "Broadcom fiel am 22. Dezember um 2,7 Prozent, weniger als Nvidia und AMD. Auch Broadcom verdient viel mit Chips für künstliche Intelligenz.",
     "a-world": "Nvidia ist im MSCI World eine der größten Firmen, aber nur eine von rund 1.250. Auch andere Chipfirmen stecken darin.",
@@ -813,6 +1064,10 @@
     {
      "name": "onvista mit dpa-AFX, 27. Dezember",
      "url": "https://www.onvista.de/news/2026/12-27-china-haelt-ergebnisse-zu-us-handelshemmnissen-vorerst-zurueck-0-10-26597286"
+    },
+    {
+     "name": "Invezz zu Nvidia, 29. Dezember (Englisch)",
+     "url": "https://invezz.com/news/2026/12/29/nvidia-stock-faces-a-new-years-day-test-after-trumps-latest-china-decision/"
     }
    ],
    "themen": {
@@ -1937,48 +2192,6 @@
     {
      "name": "aktiencheck, Volkswagen",
      "url": "https://aktiencheck.de/artikel/volkswagen-aktie-sparziele-bis-2030-schon-2027-zehn-hebel"
-    }
-   ]
-  },
-  {
-   "id": "n-microsoft",
-   "datum": "2026-12-16",
-   "gewicht": 2,
-   "ueber": [
-    "a-microsoft"
-   ],
-   "titel": "Störungen bei Microsoft",
-   "kurz": "Am 13. Dezember fiel ein Teil der Microsoft-Cloud weltweit rund elf Stunden aus.",
-   "passiert": "In der Cloud speichern Firmen ihre Daten und lassen Programme laufen. Am 13. Dezember kamen viele nicht mehr daran. Eine Fluglinie in Indien strich mehr als 260 Flüge. Am 14. Dezember gab es eine zweite Störung, vor allem in Europa.",
-   "bedeutet": "Die Cloud ist für Microsoft ein sehr wichtiges Geschäft. Kunden erwarten, dass sie immer läuft.",
-   "wirkung": [
-    {
-     "lage": "schlecht",
-     "fuer": [
-      "a-microsoft"
-     ],
-     "satz": "Kunden erwarten, dass die Cloud immer läuft. Fällt sie aus, kann das Vertrauen kosten. Der Kurs hat sich seitdem aber wieder erholt."
-    }
-   ],
-   "langfristig": {
-    "lage": "nein",
-    "satz": "Zwei Störungen allein ändern am Geschäft wohl wenig. Anders wäre es, wenn sie sich häufen und Kunden deshalb wechseln."
-   },
-   "fuer": {
-    "a-microsoft": "Seitdem hat sich der Kurs wieder erholt. Am 24. Dezember stieg er um 1,4 Prozent."
-   },
-   "quellen": [
-    {
-     "name": "GeekWire (Englisch)",
-     "url": "https://geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps"
-    },
-    {
-     "name": "24/7 Wall St. (Englisch)",
-     "url": "https://247wallst.com/investing/2026/12/15/microsoft-stock-hits-its-lowest-since-july-after-a-second-outage-in-2-days/"
-    },
-    {
-     "name": "Kalkine (Englisch)",
-     "url": "https://kalkine.com/news/general-news/gemini-helium-launch-and-a-holiday-rebound-frame-mega-cap-tech-apple-nasdaqaapl-alphabet-nasdaqgoogl-close-higher"
     }
    ]
   }
@@ -4420,6 +4633,11 @@
  },
  "tagebuch": [
   {
+   "datum": "2026-12-29",
+   "lage": "ruhig",
+   "satz": "Der DAX stieg leicht, zum siebten Mal in Folge. In den USA gaben große Technik- und Chipfirmen etwas nach."
+  },
+  {
    "datum": "2026-12-28",
    "lage": "ruhig",
    "satz": "Der DAX stieg zum sechsten Mal in Folge. In den USA ging es leicht abwärts, trotz des Angriffs auf Kuba blieb es ruhig."
@@ -5439,23 +5657,24 @@
    "zuletzt": "Am 9. Dezember meldete Adobe die Zahlen für das Geschäftsjahr 2026. Der Umsatz stieg um 12 Prozent. Im letzten Quartal waren es 11 Prozent."
   },
   "a-alphabet": {
-   "zeile": "In vier Tagen um 10,5 Prozent gestiegen, bis 21. Dezember.",
-   "zuletzt": "Am 18. Dezember kam die neue KI Gemini Helium heraus. Von Juli bis September hat sich der Umsatz mit der Cloud gegenüber dem Vorjahr etwa verdoppelt. Gleichzeitig waren die Ausgaben für Rechenzentren sehr hoch.",
+   "zeile": "Ein Hacker hat Code von Googles KI gestohlen.",
+   "zuletzt": "Am 29. Dezember meldete Google den Diebstahl von Code zweier KI-Modelle. Was genau fehlt, ist offen. Am 18. Dezember war die neue KI Gemini Helium herausgekommen, danach stieg die Aktie deutlich.",
    "vielLos": true,
    "quellen": [
     {
+     "name": "The Spokesman-Review mit Reuters, 29. Dezember (Englisch)",
+     "url": "https://www.spokesman.com/stories/2026/dec/29/google-says-hacker-stole-code-of-two-gemini-ai-mod/"
+    },
+    {
+     "name": "Yahoo Finance zu Google, 29. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html"
+    },
+    {
      "name": "24/7 Wall St. (Englisch)",
      "url": "https://247wallst.com/investing/2026/12/22/wall-street-is-piling-into-alphabet-stock-up-10-5-in-4-days-on-gemini-helium/"
-    },
-    {
-     "name": "Benzinga (Englisch)",
-     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64385409/whats-going-on-with-alphabet-stock-today-4"
-    },
-    {
-     "name": "Kalkine (Englisch)",
-     "url": "https://kalkine.com/news/general-news/gemini-helium-launch-and-a-holiday-rebound-frame-mega-cap-tech-apple-nasdaqaapl-alphabet-nasdaqgoogl-close-higher"
     }
-   ]
+   ],
+   "vom": "2026-12-29"
   },
   "a-altria": {
    "zeile": "Altria will Imperial Brands mit einem Partner kaufen.",
@@ -5772,15 +5991,24 @@
    ]
   },
   "a-micron": {
-   "zeile": "Am 17. Dezember kamen Zahlen mit sehr viel mehr Umsatz.",
-   "zuletzt": "Am 17. Dezember meldete Micron für das Quartal bis Anfang Dezember mehr als vier Mal so viel Umsatz wie im Jahr davor. Als Grund nannte die Firma die Nachfrage durch KI.",
+   "zeile": "Seit den Zahlen vom 17. Dezember fällt die Aktie.",
+   "zuletzt": "Am 17. Dezember meldete Micron mehr als vier Mal so viel Umsatz wie im Jahr davor. Trotzdem gab die Aktie danach nach, am 29. Dezember um 4,5 Prozent. Berichte nennen neue Konkurrenz aus China und langsamer steigende Preise für Speicher.",
    "vielLos": true,
    "quellen": [
     {
-     "name": "Micron, Quartalszahlen (Englisch)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+     "name": "Invezz zu Micron, 29. Dezember (Englisch)",
+     "url": "https://invezz.com/uk/news/2026/12/29/why-micron-shares-are-down-on-tuesday/"
+    },
+    {
+     "name": "Yahoo Finance zu Speicherpreisen, 29. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-sees-memory-price-gains-203942757.html"
+    },
+    {
+     "name": "CP24, 29. Dezember (Englisch)",
+     "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
     }
-   ]
+   ],
+   "vom": "2026-12-29"
   },
   "a-microsoft": {
    "zeile": "Nach den Störungen vom Dezember wieder im Plus.",

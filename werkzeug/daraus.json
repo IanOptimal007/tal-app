@@ -354,6 +354,10 @@
     {
      "name": "onvista mit dpa-AFX, 27. Dezember",
      "url": "https://www.onvista.de/news/2026/12-27-china-haelt-ergebnisse-zu-us-handelshemmnissen-vorerst-zurueck-0-10-26597286"
+    },
+    {
+     "name": "Invezz zu Nvidia, 29. Dezember (Englisch)",
+     "url": "https://invezz.com/news/2026/12/29/nvidia-stock-faces-a-new-years-day-test-after-trumps-latest-china-decision/"
     }
    ],
    "fuer": [
@@ -447,6 +451,156 @@
     "a-halbleiter",
     "a-nvidia",
     "a-tsmc"
+   ],
+   "themen": []
+  },
+  {
+   "id": "n-google-code",
+   "datum": "2026-12-29",
+   "gewicht": 2,
+   "wichtig": [
+    "a-alphabet"
+   ],
+   "ueber": [
+    "a-alphabet"
+   ],
+   "titel": "Hacker stiehlt Code von Googles KI",
+   "kurz": "Google meldet, dass ein Hacker Programmcode von zwei seiner neuen KI-Modelle gestohlen hat.",
+   "bedeutet": "Entscheidend ist, was genau gestohlen wurde, und das sagt Google bisher nicht. Ein Fachmann erklärt: Geht es nur um die Software, mit der die KI läuft, wäre das weniger schlimm. Geht es um den Kern des Modells, wäre es deutlich ernster, denn der ist am teuersten in der Herstellung. Laut einem Fachmann ist es der erste öffentlich bekannte Diebstahl dieser Art bei einer führenden KI-Firma.",
+   "wirkung": [
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-alphabet"
+     ],
+     "satz": "Gestohlener Code könnte anderen helfen, bei KI aufzuholen. Wie groß der Schaden ist, weiß man noch nicht. Kundendaten sind laut Google nicht betroffen."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-nasdaq"
+     ],
+     "satz": "Alphabet ist hier eine der größten Firmen, aber nur eine von 100. Der Diebstahl betrifft die anderen nicht direkt."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-cyber"
+     ],
+     "satz": "Mehr Angriffe können zu mehr Ausgaben für Schutz führen. Ob dieser Fall den Firmen im ETF neue Aufträge bringt, ist offen."
+    }
+   ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Es kommt darauf an, was genau kopiert wurde und ob es jemand nutzen kann. Beides war am 29. Dezember nicht bekannt."
+   },
+   "quellen": [
+    {
+     "name": "The Spokesman-Review mit Reuters, 29. Dezember (Englisch)",
+     "url": "https://www.spokesman.com/stories/2026/dec/29/google-says-hacker-stole-code-of-two-gemini-ai-mod/"
+    },
+    {
+     "name": "Yahoo Finance zu Google, 29. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html"
+    },
+    {
+     "name": "ARIVA mit dpa-AFX, 29. Dezember",
+     "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-ki-und-chip-sorgen-lasten-12253931"
+    },
+    {
+     "name": "StockTitan, 29. Dezember (Englisch)",
+     "url": "https://stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    }
+   ],
+   "fuer": [
+    "a-alphabet",
+    "a-cyber",
+    "a-nasdaq"
+   ],
+   "themen": []
+  },
+  {
+   "id": "n-micron-china",
+   "datum": "2026-12-29",
+   "gewicht": 2,
+   "wichtig": [
+    "a-micron"
+   ],
+   "ueber": [
+    "a-micron"
+   ],
+   "titel": "Micron fällt weiter",
+   "kurz": "Micron verlor am 29. Dezember 4,5 Prozent, auch wegen Sorgen über einen Konkurrenten aus China.",
+   "bedeutet": "Micron hat zuletzt sehr viel verdient, weil Speicherchips knapp und teuer waren. Kommt ein weiterer großer Anbieter dazu, könnten Käufer bessere Preise verlangen. Die Preise steigen laut der Schätzung aber weiter, nur langsamer. Eine Beratungsfirma erwartet, dass CXMT zunächst eher normalen Speicher betrifft und weniger den besonderen Speicher für KI.",
+   "wirkung": [
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-micron"
+     ],
+     "satz": "Mehr Konkurrenz und langsamer steigende Preise könnten den Gewinn bremsen. Der besondere Speicher für KI ist laut Micron für 2027 aber schon ausverkauft."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-halbleiter"
+     ],
+     "satz": "Es geht um Speicherchips, also nur um einen Teil der Branche. Viele Firmen darin bauen andere Chips oder Maschinen."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-em"
+     ],
+     "satz": "Hier stecken Speicherhersteller aus Südkorea drin, für die CXMT ein Konkurrent ist. SK Hynix gab am 28. Dezember in den USA nach, stieg aber am 29. Dezember in Seoul."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-apple"
+     ],
+     "satz": "Mehr Anbieter könnten Speicher für Geräte wie das iPhone billiger machen. Ob Apple bei CXMT kauft, ist nicht bestätigt."
+    }
+   ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Ein starker Anbieter aus China könnte die Preise auf Dauer drücken. CXMT kann aber wieder auf die Liste kommen, und andere Verbote bleiben."
+   },
+   "quellen": [
+    {
+     "name": "Invezz zu Micron, 29. Dezember (Englisch)",
+     "url": "https://invezz.com/uk/news/2026/12/29/why-micron-shares-are-down-on-tuesday/"
+    },
+    {
+     "name": "Yahoo Finance zu Speicherpreisen, 29. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-sees-memory-price-gains-203942757.html"
+    },
+    {
+     "name": "Yahoo Finance zu CXMT, 28. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html"
+    },
+    {
+     "name": "Tech Times zu CXMT, 28. Dezember (Englisch)",
+     "url": "https://www.techtimes.com/articles/333087/20261228/pentagon-drops-chinese-chipmaker-cxmt-military-list-federal-chip-ban-still-names-it.htm"
+    },
+    {
+     "name": "CP24, 29. Dezember (Englisch)",
+     "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+    },
+    {
+     "name": "StockTitan, 29. Dezember (Englisch)",
+     "url": "https://stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    },
+    {
+     "name": "ntg24, 29. Dezember",
+     "url": "https://www.ntg24.de/Asien-Schluss-Chipwerte-erholen-sich-nach-dem-Ausverkauf-29122026-MF"
+    }
+   ],
+   "fuer": [
+    "a-apple",
+    "a-em",
+    "a-halbleiter",
+    "a-micron"
    ],
    "themen": []
   }
