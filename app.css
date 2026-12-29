@@ -537,3 +537,8 @@ a.besuch:active{transform:scale(.972);background:#dbe6ea}.breit a.besuch:hover{b
 .besuch.leer{padding:0;background:none;color:var(--grau);font-size:1rem}
 .news small i{font-style:normal;font-weight:600}.news small i::before{content:"·";margin:0 7px;font-weight:400;color:var(--grau)}.news small .frisch{color:var(--petrol)}
 .neues .liste{margin-top:14px}
+/* Auf Karten zählt zuerst der Text. Die Anmerkungen darunter bleiben klein */
+.karte .trifft{margin-top:12px;font-size:.8125rem;font-weight:500}
+.karte .wirkung{gap:7px;margin-top:6px;font-size:.8125rem;font-weight:500}
+.karte .wirkung i{width:16px;height:16px}.karte .wirkung svg{width:10px;height:10px}.karte .wirkung.dauer svg{width:16px;height:16px}
+.karte.news>p{color:var(--ink)}.karte.ziel>p:not(.trifft){color:#fff}
