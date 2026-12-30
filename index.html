@@ -5,7 +5,17 @@
 <title>Tal-App</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<meta name="theme-color" content="#4a4c84">
+<script>
+/* Farbe hinter der Uhr: von Anfang an der Himmel der jetzigen Tageszeit, sonst blitzt oben kurz Lila auf.
+   app.js merkt sich die Farben des letzten Besuchs (himmel), beim ersten Mal gelten die aus dem Winter */
+{
+  let m; try { m = JSON.parse(localStorage.getItem('talapp-himmel')); } catch {}
+  if (!m?.farben || !m.stunden) m = { stunden: { morgen: 6, mittag: 10, abend: 16, nacht: 20 }, farben: { morgen: '#427cbe', mittag: '#2369bf', abend: '#4a4c84', nacht: '#0a112d' } };
+  const h = new Date().getHours(), s = m.stunden, f = m.farben[h >= s.nacht || h < s.morgen ? 'nacht' : h >= s.abend ? 'abend' : h >= s.mittag ? 'mittag' : 'morgen'];
+  const t = document.createElement('meta'); t.name = 'theme-color'; t.content = f; document.head.append(t);
+  document.documentElement.style.setProperty('--himmel', f);
+}
+</script>
 <meta name="apple-mobile-web-app-title" content="Tal-App">
 <meta name="application-name" content="Tal-App">
 <link rel="icon" type="image/png" href="icon-192.png">
@@ -13,17 +23,16 @@
 <link rel="manifest" href="manifest.json">
 <link rel="preload" href="schrift/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="schrift/inter.css">
-<link rel="stylesheet" href="app.css?v=2612294">
+<link rel="stylesheet" href="app.css?v=2612295">
 <script>
-/* Startbildschirm: sofort dunkel, damit vorher nichts aufblitzt. Den Rest macht Intro in app.js.
-   Dieselbe Farbe wie --nacht in app.css, damit der Streifen hinter der Uhr nicht absticht */
+/* Startbildschirm: sofort dunkel, damit vorher nichts aufblitzt. Den Rest macht Intro in app.js. */
 if (['', '#', '#heute', '#willkommen'].includes(location.hash) && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  document.documentElement.classList.add('start'); document.querySelector('meta[name=theme-color]').content = '#050a18';
+  document.documentElement.classList.add('start');
 }
 </script>
 </head>
 <body>
-<div id="uhr" aria-hidden="true"></div>
+<div id="uhrband" aria-hidden="true"></div>
 <div id="auftakt" lang="en" aria-hidden="true">
   <p class="spruch"><b>Do less.</b><br><b>Invest</b> <b>smarter.</b></p>
   <p class="unter" lang="de">Deine Anlagen, jeden Morgen in&nbsp;einer Minute erklärt.</p>
@@ -89,17 +98,17 @@ if (['', '#', '#heute', '#willkommen'].includes(location.hash) && !matchMedia('(
   </nav>
   <div id="blatt" role="dialog" aria-modal="true" aria-labelledby="bl-titel" hidden></div>
 </div>
-<script src="winter.js?v=2612294"></script>
-<script src="leben.js?v=2612294"></script>
-<script src="arbeiter.js?v=2612294"></script>
-<script src="schneehaus.js?v=2612294"></script>
-<script src="feuerwerk.js?v=2612294"></script>
-<script src="himmel.js?v=2612294"></script>
-<script src="extra.js?v=2612294"></script>
-<script src="tiefe.js?v=2612294"></script>
-<script src="wahl.js?v=2612294"></script>
-<script src="post.js?v=2612294"></script>
-<script src="besuch.js?v=2612294"></script>
-<script src="app.js?v=2612294"></script>
+<script src="winter.js?v=2612295"></script>
+<script src="leben.js?v=2612295"></script>
+<script src="arbeiter.js?v=2612295"></script>
+<script src="schneehaus.js?v=2612295"></script>
+<script src="feuerwerk.js?v=2612295"></script>
+<script src="himmel.js?v=2612295"></script>
+<script src="extra.js?v=2612295"></script>
+<script src="tiefe.js?v=2612295"></script>
+<script src="wahl.js?v=2612295"></script>
+<script src="post.js?v=2612295"></script>
+<script src="besuch.js?v=2612295"></script>
+<script src="app.js?v=2612295"></script>
 </body>
 </html>

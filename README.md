@@ -168,8 +168,8 @@ Vor jedem Veröffentlichen: `python3 werkzeug/pruefen.py <alte inhalt.json>`
 ## Aufbau
 
 - `app.js`, `app.css`: Seiten, Auswahl und Gestaltung. Ab 960 Pixel Breite gilt die Klasse `breit` (MacBook).
-- Startbildschirm: `#auftakt` in `index.html`, Ablauf in `Intro` (`app.js`), Bewegung in `app.css`. Er läuft bei jedem Öffnen der Startseite rund drei Sekunden, Antippen überspringt ihn. Nicht bei Links auf eine einzelne Seite und nicht bei „Bewegung reduzieren“. Der Streifen hinter der Uhr hat beim Start dieselbe dunkle Farbe wie der Bildschirm (`--nacht`) und wird mit dem Bild hell.
-- Streifen hinter der Uhr am iPhone: Seine Farbe gibt das unsichtbare Element `#uhr` vor (`app.css`), `Leiste` in `app.js` hält sie aktuell. Ohne `#uhr` wird der Streifen im Dunkelmodus schwarz. `theme-color` und der Hintergrund von `html` reichen dafür nicht.
+- Startbildschirm: `#auftakt` in `index.html`, Ablauf in `Intro` (`app.js`), Bewegung in `app.css`. Er läuft bei jedem Öffnen der Startseite rund drei Sekunden, Antippen überspringt ihn. Nicht bei Links auf eine einzelne Seite und nicht bei „Bewegung reduzieren“.
+- Streifen hinter der Uhr am iPhone: gleiche Lösung wie in Mein Tal, dort zuerst ändern und dann hierher kopieren. `theme-color` und der Hintergrund von `html` haben schon vor dem ersten Bild die Himmelsfarbe der Tageszeit (Skript in `index.html`) und sind am Handy nie dunkel. `Leiste.melde` tauscht das unsichtbare `#uhrband` bei jeder neuen Farbe aus, damit iOS sie neu liest.
 - `wahl.js`: Auswahl der Anlagen mit Suche, Gruppen und Kennungen
 - `tiefe.js`: Zahlen, Zusammenhänge und Konkurrenz aus `tiefe.json`
 - `besuch.js`: „Seit deinem letzten Besuch“

@@ -122,6 +122,7 @@ function landschaft() {
   SchneeHaus.bild(Wetter.dach ? `${b.dach}/dach-${name}.webp` : '');
   document.documentElement.style.setProperty('--himmel', h.farbe);
   Leiste.neu(pfad, h.farbe);
+  if (!vorschau) Speicher.merke('himmel', { stunden: j.stunden, farben: Object.fromEntries(Object.keys(j.stunden).map(z => [z, b.himmel[`${z}-${lage}`].farbe])) });
   document.documentElement.style.setProperty('--quer', `url("${new URL(`${b.weit || b.ordner}/${name}.jpg`, document.baseURI)}")`);
   document.querySelectorAll('.band img').forEach(i => { i.src = pfad; });
   const scene = $('scene'), neu = document.createElement('div'), img = new Image();
@@ -137,11 +138,9 @@ function landschaft() {
   img.onerror = () => { neu.remove(); if (bild === pfad) bild = ''; };
   img.src = pfad;
 }
-/* Von Farbe a nach b, w von 0 bis 1 */
-const NACHT = '#050a18', mische = (a, b, w) => '#' + [1, 3, 5].map(i => Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - w) + parseInt(b.slice(i, i + 2), 16) * w).toString(16).padStart(2, '0')).join('');
 /* Die Leiste hinter der Uhr hat immer die Farbe dessen, was direkt darunter steht: Himmel, Bild oder weiße Seite */
 const Leiste = {
-  oben: '#4a4c84', reihe: null, jetzt: '', uhr: 0, offen: false,
+  oben: document.querySelector('meta[name=theme-color]').content, reihe: null, jetzt: '',
   neu(pfad, farbe) {
     this.oben = farbe; this.reihe = null; const i = new Image();
     i.onload = () => {
@@ -167,16 +166,19 @@ const Leiste = {
   },
   zeile(y) { const z = this.reihe?.[Math.max(0, Math.min(144, Math.round(y)))]; return z ? '#' + z.map(x => x.toString(16).padStart(2, '0')).join('') : ''; },
   setze() {
-    const f = Intro.an ? mische(NACHT, this.farbe(), Intro.hell) : this.farbe(); if (f === this.jetzt) return; this.jetzt = f;
-    document.querySelector('meta[name=theme-color]').content = f; document.documentElement.style.backgroundColor = f; document.documentElement.style.setProperty('--leiste', f); this.melde();
+    if (Intro.an) return; const f = this.farbe(); if (f === this.jetzt) return; this.jetzt = f;
+    document.querySelector('meta[name=theme-color]').content = f; document.documentElement.style.backgroundColor = breit() ? '' : f; document.documentElement.style.setProperty('--leiste', f);
+    this.melde();
   },
-  /* #uhr gibt dem iPhone die Farbe für den Streifen hinter der Uhr (app.css). Manche iOS-Versionen lesen sie nur neu, wenn das Element neu ist:
-     darum wird es bei jeder neuen Farbe ausgetauscht, höchstens alle 120 ms und immer einmal am Ende */
-  melde(sofort) {
-    if (this.uhr && !sofort) { this.offen = true; return; }
-    clearTimeout(this.uhr); this.offen = false;
-    const alt = $('uhr'), neu = alt.cloneNode(); alt.before(neu); alt.remove();
-    this.uhr = setTimeout(() => { this.uhr = 0; if (this.offen) this.melde(); }, 120);
+  /* iOS liest die Farbe nur neu, wenn oben ein festes Element dazukommt oder verschwindet. Eine geänderte Farbe allein merkt es nicht:
+     Nachts geöffnet blieb der Streifen am Mittag fast schwarz. Darum wird das Band bei jeder neuen Farbe ausgetauscht, höchstens alle 200 ms */
+  uhr: 0,
+  melde() { if (!this.uhr && !breit()) this.uhr = setTimeout(() => { this.uhr = 0; this.tausche(); }, 200); },
+  tausche() {
+    const alt = $('uhrband'), neu = alt.cloneNode(), f = this.jetzt || this.oben; neu.style.backgroundColor = f;
+    // Ganz oben und auf Weiß ist der Ton derselbe wie darunter: Dort zwei Bilder lang wirklich gemalt, das erkennt iOS am sichersten
+    neu.classList.toggle('voll-da', !Intro.an && !blatt && (scrollY <= 2 || f === '#ffffff'));
+    alt.replaceWith(neu); requestAnimationFrame(() => requestAnimationFrame(() => neu.classList.remove('voll-da')));
   }
 };
 const band = () => `<div class="band" aria-hidden="true"><img alt="" src="${esc(bild)}"></div>`;
@@ -321,7 +323,7 @@ function oeffneBlatt(art) {
   b.getAnimations({ subtree: true }).forEach(a => a.cancel());
   b.innerHTML = `<div class="tafel">${neu || `<p class="art">Fakt des Tages</p><h2 id="bl-titel" tabindex="-1">${esc(f.titel)}</h2><p>${esc(f.text)}</p>
     <div class="mit"><h3>Kurz gesagt</h3><p>${esc(f.mitnehmen)}</p></div>${quelle(f.quelle)}`}${neu && !zuletztNeu.length ? '' : Extra.knopf}<button type="button" class="fertig" id="bl-zu">Schließen</button></div>`;
-  b.hidden = false; b.scrollTop = 0; hintergrund(true); $('nav').inert = true;  Leiste.melde(true);
+  b.hidden = false; b.scrollTop = 0; hintergrund(true); $('nav').inert = true; Leiste.melde();
   $('bl-zu').onclick = schliessen;
   if (!still.matches) {
     b.animate({ opacity: [0, 1] }, { duration: 260 });
@@ -339,7 +341,7 @@ function oeffneBlatt(art) {
 function blattZu() {
   if (!blatt) return;
   const b = $('blatt'), von = blatt === 'fakt' ? 'faktkarte' : 'glocke'; blatt = false; Extra.stopp(); hintergrund(false); $('nav').inert = false;
-  const ende = () => { if (!blatt) { b.hidden = true; b.innerHTML = ''; Leiste.melde(true); } };
+  const ende = () => { if (!blatt) { b.hidden = true; b.innerHTML = ''; Leiste.melde(); } };
   if (still.matches) ende(); else b.animate({ opacity: [1, 0] }, { duration: 220, fill: 'forwards' }).onfinish = e => { ende(); e.target.cancel(); };
   $(von)?.focus({ preventScroll: true });
   Wetter.pruefe();
@@ -360,7 +362,7 @@ function zeichneFakten() {
 /* Bei jedem Öffnen: Der Spruch schwebt Zeile für Zeile auf Schwarz ein, das Schwarz zieht nach unten ab und im Haus gehen die Lichter an.
    Alles passiert auf der echten Startseite: Das Nachtbild liegt deckungsgleich auf der Landschaft */
 const Intro = {
-  an: false, uhr: 0, lauf: null, hell: 0,          // hell: wie weit die Leiste hinter der Uhr schon Himmelsfarbe hat
+  an: false, uhr: 0, lauf: null,
   // Lichter: Startzeit in Sekunden und Stellen im Nachtbild (x, y, Breite, Höhe in Prozent)
   lichter: [[1, [[37.2, 61.8, 5, 4]]], [1.4, [[37.8, 71, 7, 7]]], [1.8, [[53, 71.7, 12, 9]]], [2.2, [[70, 71.5, 14, 10]]],
     [2.5, [[26.8, 66.6], [28.4, 64], [30.3, 60.8], [32.3, 58], [34.3, 55.5]]], [2.7, [[35, 57.2], [36.8, 60.5], [38.6, 63], [40.2, 65.6], [41.5, 67.4]]],
@@ -369,7 +371,7 @@ const Intro = {
   tempo: t => .3 + t * .4,                        // Sekunden nach dem Abziehen des Schwarz
   klasse: document.documentElement.classList,
   zeige() {
-    this.an = true; this.hell = 0; this.klasse.remove('hoch', 'flott', 'los', 'spricht'); this.klasse.add('start'); scrollTo(0, 0); Leiste.setze(); hintergrund(true); $('nav').inert = true;
+    this.an = true; this.klasse.remove('hoch', 'flott', 'los', 'spricht'); this.klasse.add('start'); scrollTo(0, 0); hintergrund(true); $('nav').inert = true;
     // Erst mit geladener Schrift, damit die Buchstaben nicht mitten im Schweben wechseln
     this.gesprochen = Promise.race([document.fonts.load('700 80px Inter', 'Do less'), new Promise(ok => setTimeout(ok, 700))]).catch(() => {})
       .then(() => { this.klasse.add('spricht'); return new Promise(ok => setTimeout(ok, 850)); });
@@ -401,20 +403,12 @@ const Intro = {
     if (!this.an || this.klasse.contains('hoch')) return;
     clearTimeout(this.uhr); this.lauf = null;
     if (flott) this.klasse.add('flott');
-    this.klasse.add('hoch'); this.daemmern(flott ? 550 : 900, flott ? 400 : 1100);
+    this.klasse.add('hoch');
     this.uhr = setTimeout(() => this.fertig(), flott ? 1000 : 2050);
-  },
-  daemmern(warte, dauer) {                        // Die Leiste hinter der Uhr wird im selben Takt hell wie das Bild (.hoch #nachtbild in app.css)
-    const ab = performance.now() + warte, schritt = () => {
-      if (!this.an || !this.klasse.contains('hoch')) return;
-      const t = Math.min(1, Math.max(0, (performance.now() - ab) / dauer)); this.hell = t * t * (3 - 2 * t); Leiste.setze();
-      if (t < 1) requestAnimationFrame(schritt);
-    };
-    requestAnimationFrame(schritt);
   },
   fertig() {
     this.klasse.remove('start', 'spricht', 'los', 'hoch', 'flott'); $('nachtbild').innerHTML = $('nachtboden').innerHTML = '';
-    this.an = false; Leiste.setze(); hintergrund(false); $('nav').inert = false;
+    this.an = false; Leiste.jetzt = ''; Leiste.setze(); hintergrund(false); $('nav').inert = false;
     if (location.hash === '#willkommen') try { history.replaceState(null, '', '#heute'); } catch {}
     Wetter.pruefe();
   }
@@ -872,7 +866,8 @@ function auffrischen() {
   if (gezeichnet !== String(heute())) { gezeichnet = String(heute()); zeichne(); }
   Wetter.pruefe();
 }
-document.addEventListener('visibilitychange', () => { if (document.hidden) Besuch.weg(); else Leiste.melde(true); auffrischen(); if (D) besucht(); holeNeues(); });
+for (const [o, e] of [[document, 'visibilitychange'], [window, 'pageshow']]) o.addEventListener(e, () => { if (D && !document.hidden) { Leiste.setze(); Leiste.melde(); } });
+document.addEventListener('visibilitychange', () => { if (document.hidden) Besuch.weg(); auffrischen(); if (D) besucht(); holeNeues(); });
 still.addEventListener('change', () => { if (D) landschaft(); tiefe(); Wetter.pruefe(); });
 addEventListener('resize', () => { if (Winter.laeuft()) Winter.mass(); if (SchneeHaus.laeuft()) SchneeHaus.mass(); if (Leben.laeuft()) Leben.mass(); Arbeiter.mass(); Feuerwerk.mass(); if (Himmel.laeuft()) Himmel.mass(); });
 /* Fenster wird breit oder schmal: Bilder, Leinwände und Seiten neu ordnen */
