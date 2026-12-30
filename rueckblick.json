@@ -1,6 +1,121 @@
 {
  "ereignisse": [
   {
+   "id": "n-spacex-ki",
+   "datum": "2026-12-30",
+   "satz": "SpaceX soll seine KI Grok mit den Modellen des Rivalen Anthropic trainiert haben, der sperrte den Zugang.",
+   "fuer": [
+    "a-spacex"
+   ],
+   "quelle": {
+    "name": "Yahoo Finance mit Reuters, 30. Dezember (Englisch)",
+    "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html"
+   },
+   "seit": "2026-12-30"
+  },
+  {
+   "id": "n-oel-3012",
+   "datum": "2026-12-30",
+   "satz": "Öl der Sorte Brent fiel am 30. Dezember um 2,6 Prozent, weil die Lager in den USA voller wurden.",
+   "fuer": [
+    "a-lufthansa",
+    "a-rohstoffe"
+   ],
+   "quelle": {
+    "name": "GV Wire mit Reuters, 30. Dezember (Englisch)",
+    "url": "https://gvwire.com/2026/12/30/oil-down-3-as-us-inventories-rise-prices-still-up-sharply-for-year/"
+   },
+   "seit": "2026-12-30",
+   "themen": [
+    "oel"
+   ]
+  },
+  {
+   "id": "n-fed-protokoll",
+   "datum": "2026-12-30",
+   "satz": "Fast alle in der US-Notenbank halten weitere Zinserhöhungen für wahrscheinlich nötig.",
+   "fuer": [
+    "a-acwi",
+    "a-allworld",
+    "a-em",
+    "a-gold",
+    "a-nasdaq",
+    "a-realty",
+    "a-sp500",
+    "a-tech",
+    "a-world"
+   ],
+   "quelle": {
+    "name": "WACH, 30. Dezember (Englisch)",
+    "url": "https://wach.com/news/nation-world/fed-minutes-more-rate-increases-likely-ahead-in-2027-to-tackle-stubborn-inflation"
+   },
+   "seit": "2026-12-30",
+   "themen": [
+    "anleihen-usa",
+    "silber"
+   ]
+  },
+  {
+   "id": "n-dax-2026",
+   "datum": "2026-12-30",
+   "satz": "Der DAX beendet das Jahr 2026 rund 8,5 Prozent höher, als er es begonnen hat.",
+   "fuer": [
+    "a-bayer",
+    "a-bmw",
+    "a-dax",
+    "a-infineon",
+    "a-mercedes",
+    "a-rheinmetall",
+    "a-rwe",
+    "a-vonovia",
+    "a-vw"
+   ],
+   "quelle": {
+    "name": "onvista, 30. Dezember",
+    "url": "https://www.onvista.de/news/2026/12-30-dax-beendet-2026-mit-jahresplus-von-8-5-prozent-0-20-26598431"
+   },
+   "seit": "2026-12-30"
+  },
+  {
+   "id": "n-boerse-3012",
+   "datum": "2026-12-30",
+   "satz": "Der S&P 500 schloss am 30. Dezember 0,8 Prozent tiefer als am Vortag, das dritte Minus in Folge.",
+   "fuer": [
+    "a-acwi",
+    "a-allworld",
+    "a-cyber",
+    "a-meta",
+    "a-nasdaq",
+    "a-nike",
+    "a-nvidia",
+    "a-sp500",
+    "a-world"
+   ],
+   "quelle": {
+    "name": "finanzen.net mit dpa-AFX, 30. Dezember",
+    "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-new-york-schluss-schwacher-vorletzter-handelstag-2026-16138671"
+   },
+   "seit": "2026-12-30"
+  },
+  {
+   "id": "n-asml-hynix",
+   "datum": "2026-12-30",
+   "satz": "SK Hynix aus Südkorea kauft bei ASML Maschinen für 6,5 Milliarden Euro, um mehr Speicherchips zu bauen.",
+   "fuer": [
+    "a-asml",
+    "a-em",
+    "a-europa",
+    "a-eurostoxx",
+    "a-halbleiter",
+    "a-micron"
+   ],
+   "quelle": {
+    "name": "Startup Fortune zu SK Hynix und ASML, 30. Dezember (Englisch)",
+    "url": "https://startupfortune.com/sk-hynix-orders-7-billion-of-asml-chip-machines-for-delivery-into-2028/"
+   },
+   "seit": "2026-12-30"
+  },
+  {
    "id": "n-micron-china",
    "datum": "2026-12-29",
    "satz": "Micron verlor am 29. Dezember 4,5 Prozent, auch wegen Sorgen über einen Konkurrenten aus China.",
@@ -1648,17 +1763,6 @@
    "quelle": {
     "name": "9to5Mac (Englisch)",
     "url": "https://9to5mac.com/2026/11/02/apple-reports-q4-2026-earnings/"
-   }
-  },
-  {
-   "datum": "2026-10-30",
-   "satz": "AbbVie meldete 10,3 Prozent mehr Umsatz. Das Mittel Skyrizi wuchs stark, Humira sank um rund ein Drittel.",
-   "fuer": [
-    "a-abbvie"
-   ],
-   "quelle": {
-    "name": "AbbVie, Quartalszahlen (Englisch)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001551152/000155115226000033/abbv-20260930xexhibit991.htm"
    }
   }
  ]

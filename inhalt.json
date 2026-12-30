@@ -1,12 +1,461 @@
 {
- "stand": "2026-12-29",
- "standText": "29. Dezember 2026, spät am Abend",
- "neuAb": "2026-12-29",
+ "stand": "2026-12-30",
+ "standText": "30. Dezember 2026, spät am Abend",
+ "neuAb": "2026-12-30",
  "tageslage": "ruhig",
  "heute": {
-  "ueberschrift": "Technikfirmen geben nach"
+  "ueberschrift": "DAX beendet das Jahr im Plus"
  },
  "nachrichten": [
+  {
+   "id": "n-asml-hynix",
+   "datum": "2026-12-30",
+   "gewicht": 2,
+   "wichtig": [
+    "a-asml"
+   ],
+   "ueber": [
+    "a-asml"
+   ],
+   "titel": "Milliardenauftrag für ASML",
+   "kurz": "SK Hynix aus Südkorea kauft bei ASML Maschinen für 6,5 Milliarden Euro, um mehr Speicherchips zu bauen.",
+   "passiert": "Das geht aus einer Pflichtmitteilung vom 30. Dezember hervor. ASML soll die Maschinen von 2027 bis Ende 2028 liefern, bezahlt wird in Raten. Welche Modelle es sind, steht nicht darin. Ein Kenner der Branche schätzt 80 bis 100 Stück. Schon im März hatte SK Hynix bei ASML bestellt, damals sogar für noch mehr Geld.",
+   "bedeutet": "Für künstliche Intelligenz braucht man sehr viel Speicher, und der ist knapp. Deshalb bauen die Hersteller neue Fabriken. Wer Chips baut, braucht dafür Maschinen, die feine Muster auf Siliziumscheiben belichten. Darin ist ASML führend. Zugleich gilt: Bauen alle Hersteller gleichzeitig aus, kann es später zu viel Speicher geben.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-asml"
+     ],
+     "satz": "Ein großer Auftrag für zwei Jahre. Er könnte einen Teil ausgleichen, falls ASML wegen strengerer Regeln weniger nach China verkauft."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-europa",
+      "a-eurostoxx"
+     ],
+     "satz": "ASML gehört hier zu den großen Firmen, ist aber nur eine von vielen. Die meisten anderen haben mit dem Auftrag nichts zu tun."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-halbleiter"
+     ],
+     "satz": "Der Auftrag hilft vor allem ASML. Die meisten Firmen in diesem ETF betrifft er nicht direkt."
+    },
+    {
+     "lage": "gemischt",
+     "fuer": [
+      "a-em"
+     ],
+     "satz": "SK Hynix steckt hier drin. Die Firma kann später mehr Chips verkaufen, muss dafür aber erst einmal sehr viel Geld ausgeben."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-micron"
+     ],
+     "satz": "Micron ist ein Rivale von SK Hynix. Mehr Speicher auf dem Markt könnte die Preise drücken, noch gilt Speicher aber als knapp."
+    }
+   ],
+   "langfristig": {
+    "lage": "ja",
+    "satz": "Für ASML ist es Arbeit bis Ende 2028. Es zeigt auch, dass ein großer Hersteller noch länger mit viel Bedarf an Speicher rechnet."
+   },
+   "fuer": {
+    "a-asml": "ASML erwartet für 2026 einen Umsatz von 44 bis 45 Milliarden Euro. Der Auftrag entspricht also rund 15 Prozent davon, verteilt aber auf zwei Jahre. Schon im Oktober sagte ASML, dass 2027 und 2028 mehr bestellt wird, als die Firma liefern kann. Dagegen steht das neue US-Gesetz, das auch den Verkauf von Chipmaschinen nach China erschweren soll.",
+    "a-europa": "ASML aus den Niederlanden gehört zu den größten Firmen im STOXX Europe 600. Gute Nachrichten von dort helfen dem Index ein Stück, mehr nicht.",
+    "a-eurostoxx": "ASML gehört zu den größten Firmen im Euro Stoxx 50. Er enthält nur 50 Firmen, deshalb zählt eine große hier mehr als in breiten ETFs.",
+    "a-halbleiter": "Chipfirmen hängen eng zusammen: Baut ein Hersteller neue Fabriken, verdienen zuerst die Firmen, die die Maschinen liefern. Die Chips daraus kommen erst Monate oder Jahre später.",
+    "a-em": "SK Hynix gehört zu den großen Firmen aus Südkorea. Die Aktie schloss am 30. Dezember 2,85 Prozent tiefer als am Vortag. Laut der Firma sind für 2027 und 2028 schon mehr als die Hälfte ihrer Mengen fest vergeben.",
+    "a-micron": "Micron baut wie SK Hynix Speicher für künstliche Intelligenz. Dieser besondere Speicher ist bei Micron laut der Firma für 2027 schon ausverkauft. Kommen ab 2027 und 2028 neue Fabriken dazu, könnte sich das ändern."
+   },
+   "kette": [
+    {
+     "id": "start",
+     "titel": "SK Hynix will mehr Speicher bauen"
+    },
+    {
+     "id": "asml",
+     "nach": "start",
+     "weil": "Für neue Fabriken braucht man Maschinen, und viele davon kommen von ASML.",
+     "titel": "ASML bekommt einen großen Auftrag",
+     "mehr": "Es geht um sogenannte DUV-Maschinen. Sie belichten Chips mit ultraviolettem Licht. Die Bestellung vom März betraf eine neuere Technik namens EUV.",
+     "fuer": [
+      "a-asml"
+     ]
+    },
+    {
+     "id": "index",
+     "nach": "asml",
+     "weil": "ASML gehört zu den größten Firmen in Europa.",
+     "titel": "In ETFs kommt nur ein Teil davon an",
+     "fuer": [
+      "a-europa",
+      "a-eurostoxx",
+      "a-halbleiter"
+     ]
+    },
+    {
+     "id": "hynix",
+     "nach": "start",
+     "weil": "Die Maschinen kosten viel Geld, bevor sie etwas einbringen.",
+     "titel": "SK Hynix gibt erst einmal viel aus",
+     "fuer": [
+      "a-em"
+     ]
+    },
+    {
+     "id": "mehr",
+     "nach": "start",
+     "weil": "Mit neuen Maschinen kann SK Hynix später mehr Chips herstellen.",
+     "titel": "Später könnte es mehr Speicher geben",
+     "mehr": "SK Hynix rechnet selbst damit, dass Speicher bis 2030 knapp bleibt. Sicher ist das nicht."
+    },
+    {
+     "id": "micron",
+     "nach": "mehr",
+     "weil": "Gibt es mehr Speicher zu kaufen, können die Preise sinken.",
+     "titel": "Der Rivale Micron",
+     "fuer": [
+      "a-micron"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Startup Fortune zu SK Hynix und ASML, 30. Dezember (Englisch)",
+     "url": "https://startupfortune.com/sk-hynix-orders-7-billion-of-asml-chip-machines-for-delivery-into-2028/"
+    },
+    {
+     "name": "Yahoo Finance zu SK Hynix und ASML, 30. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/markets/stocks/article/sk-hynix-to-buy-7-billion-of-asml-lithography-machines-to-boost-ai-chip-output-152120310.html"
+    },
+    {
+     "name": "Fortune zum Chip-Gesetz, 30. Dezember (Englisch)",
+     "url": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect"
+    }
+   ],
+   "seit": "2026-12-30"
+  },
+  {
+   "id": "n-fed-protokoll",
+   "datum": "2026-12-30",
+   "gewicht": 2,
+   "titel": "US-Zinsen dürften weiter steigen",
+   "kurz": "Fast alle in der US-Notenbank halten weitere Zinserhöhungen für wahrscheinlich nötig.",
+   "passiert": "Das steht in der Zusammenfassung ihrer Sitzung vom Dezember, die am 30. Dezember veröffentlicht wurde. Damals hob die Notenbank ihren Zins einstimmig auf 4 bis 4,25 Prozent an. Einige Mitglieder sagten, auch ein größerer Schritt könne nötig werden, falls die Preise nicht überzeugend langsamer steigen. Neue Zinsen wurden am 30. Dezember nicht beschlossen.",
+   "bedeutet": "Die Preise in den USA liegen rund 3,8 Prozent höher als vor einem Jahr, das Ziel sind 2 Prozent. Höhere Zinsen sollen das bremsen. Ganz neu ist das nicht: Schon im Dezember zeigten die Schätzungen der Notenbank zwei bis drei weitere Schritte für 2027. Die Zinsen für zehnjährige US-Staatsanleihen bewegten sich nach der Veröffentlichung kaum. Die nächste Entscheidung fällt am 27. Januar.",
+   "wirkung": [
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-sp500",
+      "a-world",
+      "a-allworld",
+      "a-acwi"
+     ],
+     "satz": "Höhere Zinsen machen Kredite für US-Firmen teurer. Vieles davon war an der Börse aber schon erwartet."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-nasdaq",
+      "a-tech"
+     ],
+     "satz": "Viele Technikfirmen geben gerade sehr viel Geld für neue Anlagen aus. Höhere Zinsen machen das teurer."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-em"
+     ],
+     "satz": "Hohe Zinsen in den USA ziehen oft Geld aus Schwellenländern ab. Das kann dort auf die Kurse drücken."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-realty"
+     ],
+     "satz": "Realty Income kauft Gebäude auch mit geliehenem Geld. Höhere Zinsen machen das teurer."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "anleihen-usa"
+     ],
+     "satz": "Steigen die Zinsen weiter, fallen meist die Kurse von US-Anleihen, die es schon gibt. Neue bringen dafür mehr Zinsen."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-gold",
+      "silber"
+     ],
+     "satz": "Gold und Silber bringen keine Zinsen. Steigen die Zinsen in den USA, drückt das deshalb oft auf den Preis."
+    }
+   ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Entschieden ist noch nichts. Es hängt davon ab, wie schnell die Preise 2027 steigen. Bleiben die Zinsen lange hoch, spüren das viele Firmen."
+   },
+   "fuer": {
+    "a-sp500": "Höhere Zinsen treffen Firmen mit vielen Schulden am schnellsten. Der S&P 500 schloss am 30. Dezember 0,8 Prozent tiefer als am Vortag. Berichte nennen die Aussicht auf höhere Zinsen als einen von mehreren Gründen.",
+    "a-nasdaq": "Große Technikfirmen bauen für künstliche Intelligenz viele Rechenzentren. Das kostet viel Geld, und mit höheren Zinsen wird geliehenes Geld teurer. Dazu steckt in ihren Kursen viel Hoffnung auf spätere Gewinne. Der Nasdaq-100 schloss am 30. Dezember 0,7 Prozent tiefer als am Vortag.",
+    "a-tech": "Große Technikfirmen bauen für künstliche Intelligenz viele Rechenzentren. Das kostet viel Geld, und mit höheren Zinsen wird geliehenes Geld teurer. Dazu steckt in ihren Kursen viel Hoffnung auf spätere Gewinne.",
+    "a-world": "US-Firmen haben hier das größte Gewicht. Steigen die Zinsen in den USA weiter, werden Kredite für viele von ihnen teurer. Firmen aus anderen Ländern spüren das meist weniger direkt.",
+    "a-allworld": "US-Firmen haben hier das größte Gewicht. Steigen die Zinsen in den USA weiter, werden Kredite für viele von ihnen teurer. Firmen aus anderen Ländern spüren das meist weniger direkt.",
+    "a-acwi": "US-Firmen haben hier das größte Gewicht. Steigen die Zinsen in den USA weiter, werden Kredite für viele von ihnen teurer. Firmen aus anderen Ländern spüren das meist weniger direkt.",
+    "a-em": "Bringen Anlagen in den USA mehr Zinsen, legen viele ihr Geld lieber dort an. Der Dollar stand zuletzt so hoch wie seit 22 Monaten nicht. Schulden in Dollar werden für Firmen in Schwellenländern dadurch teurer.",
+    "a-realty": "Die Firma besitzt viele Gebäude und vermietet sie. Neue Gebäude bezahlt sie zum Teil mit Krediten. Außerdem vergleichen viele ihre Dividende mit den Zinsen sicherer Anleihen.",
+    "a-gold": "Wer Gold hält, bekommt keine Zinsen. Je mehr Zinsen es anderswo gibt, desto mehr verzichtet man darauf. Ein starker Dollar macht Gold außerdem für Käufer in anderen Ländern teurer."
+   },
+   "themen": {
+    "anleihen-usa": "Zehnjährige US-Staatsanleihen brachten am 30. Dezember rund 5,06 Prozent Zinsen im Jahr, fast so viel wie am Vortag. Steigt dieser Wert, fallen die Kurse älterer Anleihen.",
+    "silber": "Silber bringt keine Zinsen. Es wird aber auch in der Industrie gebraucht, deshalb zählt nicht nur der Zins."
+   },
+   "quellen": [
+    {
+     "name": "WACH, 30. Dezember (Englisch)",
+     "url": "https://wach.com/news/nation-world/fed-minutes-more-rate-increases-likely-ahead-in-2027-to-tackle-stubborn-inflation"
+    },
+    {
+     "name": "Yahoo Finance, Börsentag 30. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+     "name": "finanzen.net mit dpa-AFX, 30. Dezember",
+     "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-new-york-schluss-schwacher-vorletzter-handelstag-2026-16138671"
+    },
+    {
+     "name": "US-Notenbank, Kalender (Englisch)",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    }
+   ],
+   "seit": "2026-12-30"
+  },
+  {
+   "id": "n-dax-2026",
+   "datum": "2026-12-30",
+   "gewicht": 2,
+   "titel": "DAX schließt das Jahr im Plus",
+   "kurz": "Der DAX beendet das Jahr 2026 rund 8,5 Prozent höher, als er es begonnen hat.",
+   "passiert": "Am letzten Handelstag, dem 30. Dezember, stieg er noch einmal um 0,4 Prozent im Vergleich zum Vortag. Es war der achte Gewinntag in Folge. Noch am 16. Dezember stand er deutlich tiefer. In Frankfurt wird erst am 4. Januar wieder gehandelt.",
+   "bedeutet": "Hinter dem Plus stecken sehr verschiedene Firmen: Zwischen der stärksten und der schwächsten Aktie lagen rund 94 Prozentpunkte. Im Frühjahr belasteten der Krieg im Iran und teures Öl. Ein Marktbeobachter mahnt, dass zuletzt nur wenig gehandelt wurde. Ob der Schwung hält, zeige sich erst im Januar. Der DAX rechnet übrigens die Dividenden mit ein, viele andere Indizes tun das in ihrer bekannten Form nicht.",
+   "wirkung": [
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-dax",
+      "a-bayer",
+      "a-infineon",
+      "a-rwe",
+      "a-rheinmetall",
+      "a-mercedes",
+      "a-vw",
+      "a-bmw",
+      "a-vonovia"
+     ],
+     "satz": "Der Rückblick auf das Jahr ändert am Geschäft nichts. Wie es 2027 läuft, sagt er nicht."
+    }
+   ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Eine Jahresbilanz schaut zurück. An den Firmen selbst ändert sie nichts."
+   },
+   "fuer": {
+    "a-dax": "Ein Index mischt starke und schwache Firmen. 2026 glichen Gewinne bei Bayer, Deutsche Börse und Symrise die Verluste bei Rheinmetall und den Autofirmen mehr als aus. Die Gewinne der Firmen im DAX stiegen im dritten Quartal um 2 Prozent, ohne die Autofirmen um 14 Prozent.",
+    "a-bayer": "Bayer war 2026 mit einem Plus von rund 50 Prozent die stärkste Aktie im DAX. Als Grund nennt ein Bericht Fortschritte bei den Klagen in den USA um das Unkrautmittel Glyphosat.",
+    "a-infineon": "Infineon stieg 2026 um rund 30 Prozent. Einen eigenen Grund nennt der Bericht nicht.",
+    "a-rwe": "RWE stieg 2026 um rund 34 Prozent. Einen eigenen Grund nennt der Bericht nicht.",
+    "a-rheinmetall": "Rheinmetall fiel 2026 um rund 45 Prozent und war damit die schwächste Aktie im DAX. Dabei stieg der Gewinn aus dem Geschäft in den ersten neun Monaten um 68 Prozent. Im November musste die Firma aber ihre Umsatzprognose senken, weil sich Projekte verzögern.",
+    "a-mercedes": "Mercedes-Benz fiel 2026 um rund 34 Prozent. Auch BMW und Volkswagen verloren ähnlich viel. Das spricht dafür, dass es um die ganze Branche ging und nicht nur um eine Firma.",
+    "a-vw": "Volkswagen fiel 2026 um rund 33 Prozent. Auch BMW und Mercedes-Benz verloren ähnlich viel. Das spricht dafür, dass es um die ganze Branche ging und nicht nur um eine Firma.",
+    "a-bmw": "BMW fiel 2026 um rund 33 Prozent. Auch Volkswagen und Mercedes-Benz verloren ähnlich viel. Das spricht dafür, dass es um die ganze Branche ging und nicht nur um eine Firma.",
+    "a-vonovia": "Vonovia fiel 2026 um rund 27 Prozent. Einen eigenen Grund nennt der Bericht nicht."
+   },
+   "quellen": [
+    {
+     "name": "onvista, 30. Dezember",
+     "url": "https://www.onvista.de/news/2026/12-30-dax-beendet-2026-mit-jahresplus-von-8-5-prozent-0-20-26598431"
+    },
+    {
+     "name": "ms-aktuell, 30. Dezember",
+     "url": "https://ms-aktuell.de/welt/dax-2026-jahresbilanz-30-12-2026/"
+    }
+   ],
+   "seit": "2026-12-30"
+  },
+  {
+   "id": "n-oel-3012",
+   "datum": "2026-12-30",
+   "gewicht": 2,
+   "titel": "Öl kostet wieder weniger",
+   "kurz": "Öl der Sorte Brent fiel am 30. Dezember um 2,6 Prozent, weil die Lager in den USA voller wurden.",
+   "passiert": "Ein Fass, das sind 159 Liter, kostete am Ende rund 87 Dollar. In den USA lagen am 25. Dezember 5 Millionen Fass Rohöl mehr auf Lager als eine Woche davor. Fachleute hatten mit einem Rückgang gerechnet. Dass die Huthi-Miliz aus dem Jemen neue Angriffe auf Anlagen in Saudi-Arabien meldete, änderte daran nichts. Saudi-Arabien hatte das zunächst nicht bestätigt.",
+   "bedeutet": "Volle Lager heißen: Im Moment ist genug Öl da. Das drückt auf den Preis. Im ganzen Jahr 2026 ist Brent trotzdem rund 43 Prozent teurer geworden. Vor allem der Krieg im Iran hatte den Preis nach oben getrieben. Für 2027 rechnet eine Bank damit, dass weltweit mehr Öl angeboten als gebraucht wird. Neue Angriffe könnten den Preis aber jederzeit wieder nach oben treiben.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-lufthansa"
+     ],
+     "satz": "Kerosin wird aus Öl gemacht und ist für eine Fluglinie ein großer Teil der Kosten. Bleibt Öl billiger, spart die Firma."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-rohstoffe"
+     ],
+     "satz": "Energie ist ein Teil dieses Korbs. Fällt der Ölpreis, drückt das auf seinen Wert."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "oel"
+     ],
+     "satz": "Ein niedrigerer Ölpreis drückt hier meist direkt mit. Ein einzelner Tag ändert aber wenig."
+    }
+   ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Die Lager schwanken von Woche zu Woche. Erst wenn Öl länger billiger bleibt, spüren es die Firmen auf Dauer."
+   },
+   "fuer": {
+    "a-lufthansa": "2026 ist Öl deutlich teurer geworden, und Kerosin wird daraus gemacht. Ein einzelner billigerer Tag hilft der Firma kaum. Es zählt, ob der Preis über Monate niedriger bleibt.",
+    "a-rohstoffe": "Energie ist ein Teil dieses Korbs. Andere Rohstoffe können sich zur selben Zeit ganz anders bewegen."
+   },
+   "themen": {
+    "oel": "Der Ölpreis wirkt hier direkt. Nach dem starken Anstieg im Jahr 2026 liegt er auch nach diesem Tag noch deutlich höher als vor einem Jahr."
+   },
+   "quellen": [
+    {
+     "name": "GV Wire mit Reuters, 30. Dezember (Englisch)",
+     "url": "https://gvwire.com/2026/12/30/oil-down-3-as-us-inventories-rise-prices-still-up-sharply-for-year/"
+    },
+    {
+     "name": "onvista, 30. Dezember",
+     "url": "https://www.onvista.de/news/2026/12-30-dax-beendet-2026-mit-jahresplus-von-8-5-prozent-0-20-26598431"
+    }
+   ],
+   "seit": "2026-12-30"
+  },
+  {
+   "id": "n-spacex-ki",
+   "datum": "2026-12-30",
+   "gewicht": 2,
+   "ueber": [
+    "a-spacex"
+   ],
+   "titel": "Streit um die KI von SpaceX",
+   "kurz": "SpaceX soll seine KI Grok mit den Modellen des Rivalen Anthropic trainiert haben, der sperrte den Zugang.",
+   "passiert": "Das berichtete die New York Times am 30. Dezember und berief sich auf jetzige und frühere Mitarbeiter. Die Regeln von Anthropic verbieten es, eine andere KI mit den Antworten der eigenen zu trainieren. Elon Musk, der Chef von SpaceX, sagt, der Streit sei beigelegt. Die Aktie von SpaceX schloss 2,3 Prozent tiefer als am Vortag.",
+   "bedeutet": "SpaceX baut nicht nur Raketen, sondern auch den Chatbot Grok. Muss die Firma ohne fremde Hilfe trainieren, könnte das langsamer oder teurer werden. Zugleich sind beide Firmen eng verbunden: Anthropic mietet bei SpaceX sehr viel Rechenleistung.",
+   "wirkung": [
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-spacex"
+     ],
+     "satz": "Der Bericht wirft Fragen auf, wie stark die eigene KI ist. Laut Musk ist der Streit aber beigelegt, und Anthropic mietet dort viel Rechenleistung."
+    }
+   ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Es kommt darauf an, ob SpaceX bei KI allein aufholt und ob Anthropic weiter Rechenleistung mietet. Beides ist noch nicht klar."
+   },
+   "fuer": {
+    "a-spacex": "Das meiste Geld verdient die KI-Sparte von SpaceX bisher nicht mit Grok, sondern mit dem Vermieten von Rechenleistung, auch an Anthropic und Google. Anthropic könnte dafür laut eigenen Unterlagen bis 2029 bis zu 120,5 Milliarden Dollar zahlen. Deshalb zählt für SpaceX auch, dass diese Beziehung hält."
+   },
+   "quellen": [
+    {
+     "name": "Yahoo Finance mit Reuters, 30. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html"
+    },
+    {
+     "name": "finanzen.net mit dpa-AFX, 30. Dezember",
+     "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-new-york-schluss-schwacher-vorletzter-handelstag-2026-16138671"
+    },
+    {
+     "name": "Yahoo Finance, Börsentag 30. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+     "name": "FinancialJuice, 30. Dezember (Englisch)",
+     "url": "https://features.financialjuice.com/2026/12/30/stocks-fall-as-tech-weakens-and-fed-signals-more-rate-hikes-us-market-wrap/"
+    }
+   ],
+   "seit": "2026-12-30"
+  },
+  {
+   "id": "n-boerse-3012",
+   "datum": "2026-12-30",
+   "gewicht": 1,
+   "titel": "US-Börsen geben noch einmal nach",
+   "kurz": "Der S&P 500 schloss am 30. Dezember 0,8 Prozent tiefer als am Vortag, das dritte Minus in Folge.",
+   "passiert": "Der Nasdaq-100 mit vielen Technikfirmen verlor 0,7 Prozent. Berichte nennen drei Gründe: mögliche strengere Regeln für künstliche Intelligenz, das neue Chip-Gesetz und die Aussicht auf höhere Zinsen. Gefragt waren dagegen Firmen, die vor Angriffen auf Computer schützen.",
+   "bedeutet": "Kurz vor dem Jahreswechsel wird wenig gehandelt. Dann bewegen schon wenige Käufe und Verkäufe die Kurse. In New York ist auch am 31. Dezember noch Handel, am 1. Januar ist die Börse zu.",
+   "wirkung": [
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-sp500",
+      "a-nasdaq",
+      "a-world",
+      "a-allworld",
+      "a-acwi"
+     ],
+     "satz": "Das Minus lag unter einem Prozent, und es wurde wenig gehandelt. Über das Geschäft der Firmen sagt so ein Tag kaum etwas."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-nvidia",
+      "a-meta",
+      "a-nike"
+     ],
+     "satz": "Es geht um die Bewegung an einem einzelnen Tag mit wenig Handel. Am Geschäft der Firma hat sich dadurch nichts geändert."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-cyber"
+     ],
+     "satz": "Mehr Angriffe können zu mehr Ausgaben für Schutz führen. Ob daraus neue Aufträge werden, ist offen."
+    }
+   ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Das war ein einzelner Tag mit wenig Handel. Das Chip-Gesetz und die Zinsen können länger wirken, waren aber schon vorher bekannt."
+   },
+   "fuer": {
+    "a-sp500": "Unter den großen Technikfirmen gaben Nvidia mit 2,5 Prozent und Meta mit 2,3 Prozent am stärksten nach. Tesla stieg dagegen um 0,8 Prozent.",
+    "a-nasdaq": "Unter den großen Technikfirmen gaben Nvidia mit 2,5 Prozent und Meta mit 2,3 Prozent am stärksten nach. Tesla stieg dagegen um 0,8 Prozent.",
+    "a-world": "US-Firmen haben hier das größte Gewicht. Das Minus in New York zählt deshalb mehr als das kleine Plus in Frankfurt am selben Tag.",
+    "a-allworld": "US-Firmen haben hier das größte Gewicht. Das Minus in New York zählt deshalb mehr als das kleine Plus in Frankfurt am selben Tag.",
+    "a-acwi": "US-Firmen haben hier das größte Gewicht. Das Minus in New York zählt deshalb mehr als das kleine Plus in Frankfurt am selben Tag.",
+    "a-nvidia": "Nvidia verlor 2,5 Prozent im Vergleich zum Vortag. Auch andere Chipfirmen gaben nach. Das neue Gesetz, das starke KI-Chips von China fernhält, soll am 1. Januar in Kraft treten.",
+    "a-meta": "Meta verlor 2,3 Prozent im Vergleich zum Vortag. Der Chef der KI-Abteilung hatte sich abwertend über menschliche Intelligenz geäußert und sich dann entschuldigt. Ob das der Grund war, ist nicht klar.",
+    "a-nike": "Nike verlor 2,8 Prozent und war damit am 30. Dezember die schwächste Aktie im Dow Jones, einem Index mit 30 großen US-Firmen. Einen neuen Grund nennt der Bericht nicht.",
+    "a-cyber": "Einige Firmen, die vor Angriffen auf Computer schützen, stiegen um bis zu 4,8 Prozent, darunter CrowdStrike und Palo Alto Networks. Kurz davor hatte Google den Diebstahl von Programmcode gemeldet."
+   },
+   "quellen": [
+    {
+     "name": "finanzen.net mit dpa-AFX, 30. Dezember",
+     "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-new-york-schluss-schwacher-vorletzter-handelstag-2026-16138671"
+    },
+    {
+     "name": "Yahoo Finance, Börsentag 30. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+     "name": "FinancialJuice, 30. Dezember (Englisch)",
+     "url": "https://features.financialjuice.com/2026/12/30/stocks-fall-as-tech-weakens-and-fed-signals-more-rate-hikes-us-market-wrap/"
+    }
+   ],
+   "seit": "2026-12-30"
+  },
   {
    "id": "n-google-code",
    "datum": "2026-12-29",
@@ -238,60 +687,6 @@
     {
      "name": "ntg24, 29. Dezember",
      "url": "https://www.ntg24.de/Asien-Schluss-Chipwerte-erholen-sich-nach-dem-Ausverkauf-29122026-MF"
-    }
-   ],
-   "seit": "2026-12-29"
-  },
-  {
-   "id": "n-boerse-2912",
-   "datum": "2026-12-29",
-   "gewicht": 1,
-   "titel": "US-Technik schwächer, DAX hält sich",
-   "kurz": "Große Technikfirmen zogen die US-Börsen am 29. Dezember etwas nach unten, der DAX legte leicht zu.",
-   "passiert": "Der S&P 500 schloss 0,3 Prozent tiefer als am Vortag, der Nasdaq-100 verlor 0,6 Prozent. Der DAX stieg um 0,15 Prozent. Für ihn war es der siebte Gewinntag in Folge.",
-   "bedeutet": "In den USA nennen Berichte zwei Sorgen: das neue Chip-Gesetz, das wohl ab dem 1. Januar gilt, und mögliche strengere Regeln für KI-Firmen. Kurz vor dem Jahreswechsel wird aber wenig gehandelt, dann bewegen sich Kurse leichter als sonst.",
-   "wirkung": [
-    {
-     "lage": "klein",
-     "fuer": [
-      "a-dax",
-      "a-sp500",
-      "a-nasdaq",
-      "a-world",
-      "a-allworld",
-      "a-acwi"
-     ],
-     "satz": "Es ging um weniger als ein Prozent, und kurz vor dem Jahreswechsel wird wenig gehandelt. Das sagt kaum etwas aus."
-    }
-   ],
-   "langfristig": {
-    "lage": "nein",
-    "satz": "Das war ein einzelner Tag mit wenig Handel. An den meisten Firmen hat sich dadurch nichts geändert."
-   },
-   "fuer": {
-    "a-dax": "Vorn lagen Siemens Energy mit einem Plus von 1,8 Prozent, Volkswagen und Rheinmetall. Henkel verlor mit 1,1 Prozent am meisten. Der 30. Dezember ist in Frankfurt der letzte Handelstag des Jahres, bis etwa 14 Uhr.",
-    "a-sp500": "Etwas mehr als die Hälfte der Firmen im S&P 500 gab nach. Micron verlor 4,5 Prozent, Alphabet 1,6 Prozent und Nvidia 1,2 Prozent. In New York wird auch am 31. Dezember gehandelt.",
-    "a-nasdaq": "Hier haben Technikfirmen besonders viel Gewicht. Deshalb war das Minus größer als im S&P 500. Micron verlor 4,5 Prozent, Alphabet 1,6 Prozent und Nvidia 1,2 Prozent.",
-    "a-world": "US-Firmen haben hier das größte Gewicht. Deshalb zählt das kleine Minus dort mehr als das kleine Plus in Frankfurt.",
-    "a-allworld": "US-Firmen haben hier das größte Gewicht. Deshalb zählt das kleine Minus dort mehr als das kleine Plus in Frankfurt.",
-    "a-acwi": "US-Firmen haben hier das größte Gewicht. Deshalb zählt das kleine Minus dort mehr als das kleine Plus in Frankfurt."
-   },
-   "quellen": [
-    {
-     "name": "ARIVA mit dpa-AFX, 29. Dezember",
-     "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-ki-und-chip-sorgen-lasten-12253931"
-    },
-    {
-     "name": "CP24, 29. Dezember (Englisch)",
-     "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
-    },
-    {
-     "name": "finanzen.net mit dpa-AFX, 29. Dezember",
-     "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-jahresendrally-auf-sparflamme-16136916"
-    },
-    {
-     "name": "ms-aktuell, 29. Dezember",
-     "url": "https://ms-aktuell.de/welt/dax-aktuell-schluss-29-12-2026/"
     }
    ],
    "seit": "2026-12-29"
@@ -1736,55 +2131,6 @@
    }
   },
   {
-   "id": "n-oel",
-   "datum": "2026-12-23",
-   "gewicht": 2,
-   "titel": "Öl wird billiger",
-   "kurz": "Der Preis für Öl der Sorte Brent fiel am 23. Dezember um rund 3,5 Prozent.",
-   "passiert": "Am 23. Dezember fiel der Ölpreis deutlich. Kurz davor wurde bekannt, dass die USA keine neuen Angriffe auf den Iran planen. Damit sank die Sorge, dass Öl knapp wird.",
-   "bedeutet": "Öl steckt in Benzin, Heizöl und Kerosin. Fällt der Preis, sinken für viele Firmen die Kosten. Ölfirmen verdienen dann oft weniger.",
-   "wirkung": [
-    {
-     "lage": "gut",
-     "fuer": [
-      "a-lufthansa"
-     ],
-     "satz": "Kerosin gehört zu den großen Kosten einer Fluglinie. Bleibt Öl länger billiger, spart die Firma Geld."
-    },
-    {
-     "lage": "schlecht",
-     "fuer": [
-      "a-rohstoffe"
-     ],
-     "satz": "Energie ist ein Teil dieses Korbs. Fällt der Ölpreis, drückt das auf seinen Wert."
-    },
-    {
-     "lage": "schlecht",
-     "fuer": [
-      "oel"
-     ],
-     "satz": "Der Ölpreis wirkt hier direkt. Fällt er, drückt das meist mit. Ein einzelner Tag sagt aber wenig darüber, wie es weitergeht."
-    }
-   ],
-   "langfristig": {
-    "lage": "nein",
-    "satz": "Hier geht es um einen einzelnen Tag. Erst wenn Öl länger billiger bleibt, spüren es auch die Firmen auf Dauer."
-   },
-   "fuer": {
-    "a-rohstoffe": "Energie ist ein Teil dieses Korbs. Andere Rohstoffe können sich zur selben Zeit ganz anders bewegen.",
-    "a-lufthansa": "Kerosin gehört für Fluglinien zu den großen Kosten. Fällt der Ölpreis länger, wird Fliegen für die Firma billiger."
-   },
-   "themen": {
-    "oel": "Hier wirkt der Ölpreis direkt. Ein einzelner Tag sagt aber wenig darüber, wie es weitergeht."
-   },
-   "quellen": [
-    {
-     "name": "aktiencheck, 24. Dezember",
-     "url": "https://aktiencheck.de/artikel/oelpreis-brent-90-dollar-heiligabend-wochenbilanz-kriegspraemie-24-12-2026-10"
-    }
-   ]
-  },
-  {
    "id": "n-tesla",
    "datum": "2026-12-22",
    "gewicht": 2,
@@ -2034,203 +2380,9 @@
      "url": "https://jorgai.com/blog/nasdaq-100-changes-december-2026"
     }
    ]
-  },
-  {
-   "id": "n-novo",
-   "datum": "2026-12-17",
-   "gewicht": 2,
-   "ueber": [
-    "a-novo"
-   ],
-   "titel": "Neue Abnehmspritze in den USA",
-   "kurz": "Die USA haben ein neues Mittel zum Abnehmen von Novo Nordisk zugelassen.",
-   "passiert": "Am 17. Dezember ließ die US-Behörde für Medikamente Glemway zu. Das ist eine Spritze gegen starkes Übergewicht, die man einmal in der Woche nimmt. Verkauft werden soll sie in den USA ab Anfang Januar 2027.",
-   "bedeutet": "Novo Nordisk bekommt ein weiteres Mittel in einem Markt mit starker Konkurrenz. Wie viele Menschen es nutzen, zeigt sich erst später.",
-   "wirkung": [
-    {
-     "lage": "gut",
-     "fuer": [
-      "a-novo"
-     ],
-     "satz": "Novo Nordisk kann in den USA ein weiteres Mittel verkaufen. Die Konkurrenz ist aber stark, und wie viele es nehmen, zeigt sich später."
-    }
-   ],
-   "langfristig": {
-    "lage": "ja",
-    "satz": "Ein neues Mittel kann über Jahre Geld bringen. Wie viel, hängt davon ab, ob es sich gegen die starke Konkurrenz durchsetzt."
-   },
-   "fuer": {
-    "a-novo": "Mittel zum Abnehmen sind für Novo Nordisk sehr wichtig. Deshalb zählen Zulassungen und Studien hier besonders viel."
-   },
-   "quellen": [
-    {
-     "name": "Finviz (Englisch)",
-     "url": "https://finviz.com/news/435110/novo-nordisk-receives-fda-approval-for-glemway-obesity-treatment-ahead-of-january-2027-launch"
-    }
-   ]
-  },
-  {
-   "id": "n-nike",
-   "datum": "2026-12-17",
-   "gewicht": 2,
-   "ueber": [
-    "a-nike"
-   ],
-   "titel": "Nike verkauft weniger",
-   "kurz": "Nike hat im Herbst 11 Prozent weniger umgesetzt als ein Jahr davor.",
-   "passiert": "Nike zeigte am 17. Dezember seine Zahlen für September bis November. Der Umsatz sank um 11 Prozent. In China und den Nachbarmärkten waren es 29 Prozent weniger.",
-   "bedeutet": "Umsatz ist das Geld, das eine Firma mit ihren Verkäufen einnimmt. Nike baut gerade den Verkauf im Internet um, vor allem in China.",
-   "wirkung": [
-    {
-     "lage": "schlecht",
-     "fuer": [
-      "a-nike"
-     ],
-     "satz": "Nike nimmt weniger ein als ein Jahr davor. Besonders groß ist der Rückgang in China und den Nachbarmärkten."
-    },
-    {
-     "lage": "unklar",
-     "fuer": [
-      "a-adidas"
-     ],
-     "satz": "Beide Firmen verkaufen ähnliche Waren. Ob adidas dasselbe spürt, zeigen erst die eigenen Zahlen."
-    }
-   ],
-   "langfristig": {
-    "lage": "offen",
-    "satz": "Drei schwache Monate allein sagen noch wenig. Es kommt darauf an, ob der Umbau im Internet wirkt und China sich erholt."
-   },
-   "fuer": {
-    "a-nike": "Das ist die wichtigste Nachricht zu Nike in diesem Monat. Die nächsten Zahlen kommen im Frühjahr.",
-    "a-adidas": "adidas verkauft ähnliche Waren, ist aber eine eigene Firma. Die Zahlen von Nike sagen nichts Sicheres über adidas."
-   },
-   "quellen": [
-    {
-     "name": "SGI Europe (Englisch)",
-     "url": "https://www.sgieurope.com/financial-results/nike-q2-hill-marketplace-cleanup-is-the-starting-point/124808.article"
-    }
-   ]
-  },
-  {
-   "id": "n-rheinmetall",
-   "datum": "2026-12-17",
-   "gewicht": 2,
-   "ueber": [
-    "a-rheinmetall"
-   ],
-   "titel": "Großer Auftrag für Rheinmetall",
-   "kurz": "Die Bundeswehr bestellt Munition für mehr als eine Milliarde Euro.",
-   "passiert": "Am 17. Dezember rief die Bundeswehr Munition bei Rheinmetall ab. Der Auftrag ist über eine Milliarde Euro wert. Geliefert wird bis 2029.",
-   "bedeutet": "Rüstungsfirmen leben vor allem von Aufträgen der Staaten. Ein Auftrag bringt nicht sofort Geld, sondern über mehrere Jahre.",
-   "wirkung": [
-    {
-     "lage": "gut",
-     "fuer": [
-      "a-rheinmetall"
-     ],
-     "satz": "Der Auftrag bringt Arbeit bis 2029. Das Geld kommt aber nicht sofort, sondern über mehrere Jahre."
-    },
-    {
-     "lage": "klein",
-     "fuer": [
-      "a-hensoldt"
-     ],
-     "satz": "Der Auftrag geht an Rheinmetall. Hensoldt ist nicht direkt betroffen."
-    },
-    {
-     "lage": "unklar",
-     "fuer": [
-      "a-ruestung"
-     ],
-     "satz": "Rheinmetall steckt nur in manchen Rüstungs-ETFs. Ob deiner dabei ist, steht in seinem Datenblatt."
-    }
-   ],
-   "langfristig": {
-    "lage": "ja",
-    "satz": "Der Auftrag bringt Arbeit bis 2029, nicht nur für ein paar Wochen. Danach kommt es auf neue Aufträge an."
-   },
-   "fuer": {
-    "a-rheinmetall": "Die Bundeswehr ist ein wichtiger Kunde von Rheinmetall. Der Auftrag verteilt sich auf mehrere Jahre.",
-    "a-hensoldt": "Hensoldt verkauft auch an Armeen, bekommt diesen Auftrag aber nicht. Direkt betroffen ist die Firma nicht.",
-    "a-ruestung": "Rheinmetall steckt in manchen Rüstungs-ETFs, in anderen nicht. Welche Firmen deiner enthält, steht in seinem Datenblatt."
-   },
-   "quellen": [
-    {
-     "name": "aktiencheck, 23. Dezember",
-     "url": "https://aktiencheck.de/artikel/rheinmetall-aktienanalyse-dax-spitze-auftragsbestand-bewertung-23-12-2026"
-    }
-   ]
-  },
-  {
-   "id": "n-vw",
-   "datum": "2026-12-17",
-   "gewicht": 2,
-   "ueber": [
-    "a-vw"
-   ],
-   "titel": "Volkswagen will schneller sparen",
-   "kurz": "Volkswagen zieht Sparziele aus späteren Jahren auf 2027 vor.",
-   "passiert": "Der Vorstand schrieb den Beschäftigten einen Brief. Darin kündigt er für 2027 ein Sprintprogramm an. Es soll Kosten senken, zum Beispiel bei Material, Entwicklung, Vertrieb und Personal.",
-   "bedeutet": "Sparen kostet am Anfang oft selbst Geld. Volkswagen rechnet dafür noch 2026 mit rund 3,5 Milliarden Euro.",
-   "wirkung": [
-    {
-     "lage": "gemischt",
-     "fuer": [
-      "a-vw"
-     ],
-     "satz": "Sparen kann später helfen, kostet aber zuerst selbst Geld. Ob das Programm wirkt, zeigen erst die nächsten Jahre."
-    }
-   ],
-   "langfristig": {
-    "lage": "offen",
-    "satz": "Weniger Kosten können der Firma auf Dauer helfen. Ob das gelingt, zeigen erst die Zahlen der nächsten Jahre."
-   },
-   "fuer": {
-    "a-vw": "Das Programm betrifft die ganze Firma. Ob es wirkt, zeigen erst die Zahlen der nächsten Jahre."
-   },
-   "quellen": [
-    {
-     "name": "aktiencheck, Volkswagen",
-     "url": "https://aktiencheck.de/artikel/volkswagen-aktie-sparziele-bis-2030-schon-2027-zehn-hebel"
-    }
-   ]
   }
  ],
  "termine": [
-  {
-   "id": "t-protokoll",
-   "fuer": [
-    "a-sp500",
-    "a-nasdaq",
-    "a-world",
-    "a-allworld",
-    "a-acwi",
-    "a-tech",
-    "a-gold"
-   ],
-   "datum": "2026-12-30",
-   "uhrzeit": "20:00 Uhr",
-   "titel": "Bericht der US-Notenbank",
-   "zeile": "Worüber hat sie im Dezember gesprochen?",
-   "heute": "Heute Abend zeigt die US-Notenbank, worüber sie im Dezember gesprochen hat.",
-   "worum": "Die US-Notenbank hat am 9. Dezember ihren Zins auf 4 bis 4,25 Prozent erhöht. Jetzt veröffentlicht sie das Protokoll, also eine Zusammenfassung der Sitzung. Neue Zinsen werden an diesem Tag nicht beschlossen. Viele an der Börse suchen darin nach Hinweisen auf die Sitzung Ende Januar.",
-   "gut": "Es steht nichts Überraschendes darin. Dann bleibt es meist ruhig.",
-   "wenigerGut": "Viele in der Notenbank wollen die Zinsen schnell weiter erhöhen. Das könnte Aktien und Anleihen bremsen.",
-   "quellen": [
-    {
-     "name": "finanzen.at, Wochenvorschau",
-     "url": "https://www.finanzen.at/nachrichten/aktien/wochenvorschau-28-dezember-2026-bis-3-januar-2027-53-kw-1036851983"
-    },
-    {
-     "name": "Regards of Wall Street (Englisch)",
-     "url": "https://www.regardsofwallstreet.com/news/fomc-minutes-december-30-2026-what-time-january-hike"
-    }
-   ],
-   "themen": [
-    "anleihen-usa",
-    "g-welt"
-   ]
-  },
   {
    "id": "t-chips",
    "fuer": [
@@ -2286,6 +2438,35 @@
    ]
   },
   {
+   "id": "t-tesla-auto",
+   "datum": "2027-01-02",
+   "titel": "Tesla nennt seine Auslieferungen",
+   "zeile": "So viele Autos hat Tesla zuletzt übergeben.",
+   "heute": "In diesen Tagen werden die Auslieferungen von Tesla erwartet.",
+   "worum": "Tesla sagt vier Mal im Jahr, wie viele Autos es ausgeliefert hat. Die Zahl für Oktober bis Dezember wird Anfang Januar erwartet, eine Fachseite nennt den 2. Januar. Fachleute rechnen im Schnitt mit rund 482.000 Autos. Im Quartal davor waren es 486.532, im selben Quartal vor einem Jahr 418.227. Bestätigt hat Tesla den Tag nach unserer Kenntnis nicht.",
+   "gut": "Die Zahl liegt nah an dem, was die meisten erwarten. Dann reagiert der Kurs oft nur wenig.",
+   "wenigerGut": "Die Zahl liegt deutlich daneben. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
+   "fuer": [
+    "a-tesla"
+   ],
+   "quellen": [
+    {
+     "name": "Tesla Newswire, 30. Dezember (Englisch)",
+     "url": "https://teslanewswire.com/articles/tesla-q4-2026-delivery-consensus-481871-vehicles-16-8-gwh-storage-dec-30-2026"
+    },
+    {
+     "name": "aktiencheck, Tesla",
+     "url": "https://aktiencheck.de/artikel/tesla-aktienanalyse-assistenzsystem-deutschland-lieferungen-bewertung-23-12-2026"
+    },
+    {
+     "name": "24/7 Wall St. bei Yahoo Finance, 28. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-expects-479-600-121733943.html"
+    }
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Anfang Januar"
+  },
+  {
    "id": "t-steuer",
    "fuer": [
     "a-world",
@@ -2324,31 +2505,6 @@
     "g-thema",
     "g-zins"
    ]
-  },
-  {
-   "id": "t-tesla-auto",
-   "datum": "2027-01-05",
-   "titel": "Tesla nennt seine Auslieferungen",
-   "zeile": "So viele Autos hat Tesla zuletzt übergeben.",
-   "heute": "In diesen Tagen werden die Auslieferungen von Tesla erwartet.",
-   "worum": "Tesla sagt vier Mal im Jahr, wie viele Autos es ausgeliefert hat. Die Zahl für Oktober bis Dezember wird Anfang Januar erwartet. An der Börse rechnet man mit rund 480.000 Autos. Im Quartal davor waren es 486.532. Einen festen Tag hat Tesla nicht genannt.",
-   "gut": "Die Zahl liegt nah an dem, was die meisten erwarten. Dann reagiert der Kurs oft nur wenig.",
-   "wenigerGut": "Die Zahl liegt deutlich daneben. Dann kann der Kurs an einem Tag stark ausschlagen, in beide Richtungen.",
-   "fuer": [
-    "a-tesla"
-   ],
-   "quellen": [
-    {
-     "name": "aktiencheck, Tesla",
-     "url": "https://aktiencheck.de/artikel/tesla-aktienanalyse-assistenzsystem-deutschland-lieferungen-bewertung-23-12-2026"
-    },
-    {
-     "name": "24/7 Wall St. bei Yahoo Finance, 28. Dezember (Englisch)",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-expects-479-600-121733943.html"
-    }
-   ],
-   "unbestaetigt": true,
-   "ungefaehr": "Anfang Januar"
   },
   {
    "id": "t-euinflation",
@@ -3574,6 +3730,42 @@
    ]
   },
   {
+   "id": "t-protokoll-februar",
+   "fuer": [
+    "a-sp500",
+    "a-nasdaq",
+    "a-world",
+    "a-allworld",
+    "a-acwi",
+    "a-tech",
+    "a-gold"
+   ],
+   "datum": "2027-02-17",
+   "uhrzeit": "20:00 Uhr",
+   "titel": "Bericht der US-Notenbank",
+   "zeile": "Worüber hat sie im Januar gesprochen?",
+   "heute": "In diesen Tagen zeigt die US-Notenbank, worüber sie im Januar gesprochen hat.",
+   "worum": "Die US-Notenbank trifft sich am 26. und 27. Januar. Drei Wochen danach veröffentlicht sie das Protokoll, also eine Zusammenfassung der Sitzung. Neue Zinsen werden an diesem Tag nicht beschlossen. Im Protokoll vom Dezember hielten fast alle Mitglieder weitere Zinserhöhungen für wahrscheinlich nötig.",
+   "gut": "Es steht nichts Überraschendes darin. Dann bleibt es meist ruhig.",
+   "wenigerGut": "Viele in der Notenbank wollen die Zinsen schnell weiter erhöhen. Das könnte Aktien und Anleihen bremsen.",
+   "quellen": [
+    {
+     "name": "US-Notenbank, Kalender (Englisch)",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+     "name": "WACH, 30. Dezember (Englisch)",
+     "url": "https://wach.com/news/nation-world/fed-minutes-more-rate-increases-likely-ahead-in-2027-to-tackle-stubborn-inflation"
+    }
+   ],
+   "themen": [
+    "anleihen-usa",
+    "g-welt"
+   ],
+   "unbestaetigt": true,
+   "ungefaehr": "Mitte Februar"
+  },
+  {
    "id": "t-mercedes",
    "datum": "2027-02-18",
    "titel": "Mercedes-Benz zeigt seine Zahlen",
@@ -4632,6 +4824,11 @@
   }
  },
  "tagebuch": [
+  {
+   "datum": "2026-12-30",
+   "lage": "ruhig",
+   "satz": "Der DAX stieg leicht und beendet 2026 im Plus. In den USA ging es den dritten Handelstag in Folge etwas abwärts."
+  },
   {
    "datum": "2026-12-29",
    "lage": "ruhig",

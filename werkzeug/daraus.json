@@ -603,6 +603,85 @@
     "a-micron"
    ],
    "themen": []
+  },
+  {
+   "id": "n-asml-hynix",
+   "datum": "2026-12-30",
+   "gewicht": 2,
+   "wichtig": [
+    "a-asml"
+   ],
+   "ueber": [
+    "a-asml"
+   ],
+   "titel": "Milliardenauftrag für ASML",
+   "kurz": "SK Hynix aus Südkorea kauft bei ASML Maschinen für 6,5 Milliarden Euro, um mehr Speicherchips zu bauen.",
+   "bedeutet": "Für künstliche Intelligenz braucht man sehr viel Speicher, und der ist knapp. Deshalb bauen die Hersteller neue Fabriken. Wer Chips baut, braucht dafür Maschinen, die feine Muster auf Siliziumscheiben belichten. Darin ist ASML führend. Zugleich gilt: Bauen alle Hersteller gleichzeitig aus, kann es später zu viel Speicher geben.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-asml"
+     ],
+     "satz": "Ein großer Auftrag für zwei Jahre. Er könnte einen Teil ausgleichen, falls ASML wegen strengerer Regeln weniger nach China verkauft."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-europa",
+      "a-eurostoxx"
+     ],
+     "satz": "ASML gehört hier zu den großen Firmen, ist aber nur eine von vielen. Die meisten anderen haben mit dem Auftrag nichts zu tun."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-halbleiter"
+     ],
+     "satz": "Der Auftrag hilft vor allem ASML. Die meisten Firmen in diesem ETF betrifft er nicht direkt."
+    },
+    {
+     "lage": "gemischt",
+     "fuer": [
+      "a-em"
+     ],
+     "satz": "SK Hynix steckt hier drin. Die Firma kann später mehr Chips verkaufen, muss dafür aber erst einmal sehr viel Geld ausgeben."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-micron"
+     ],
+     "satz": "Micron ist ein Rivale von SK Hynix. Mehr Speicher auf dem Markt könnte die Preise drücken, noch gilt Speicher aber als knapp."
+    }
+   ],
+   "langfristig": {
+    "lage": "ja",
+    "satz": "Für ASML ist es Arbeit bis Ende 2028. Es zeigt auch, dass ein großer Hersteller noch länger mit viel Bedarf an Speicher rechnet."
+   },
+   "quellen": [
+    {
+     "name": "Startup Fortune zu SK Hynix und ASML, 30. Dezember (Englisch)",
+     "url": "https://startupfortune.com/sk-hynix-orders-7-billion-of-asml-chip-machines-for-delivery-into-2028/"
+    },
+    {
+     "name": "Yahoo Finance zu SK Hynix und ASML, 30. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/markets/stocks/article/sk-hynix-to-buy-7-billion-of-asml-lithography-machines-to-boost-ai-chip-output-152120310.html"
+    },
+    {
+     "name": "Fortune zum Chip-Gesetz, 30. Dezember (Englisch)",
+     "url": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect"
+    }
+   ],
+   "fuer": [
+    "a-asml",
+    "a-em",
+    "a-europa",
+    "a-eurostoxx",
+    "a-halbleiter",
+    "a-micron"
+   ],
+   "themen": []
   }
  ]
 }
