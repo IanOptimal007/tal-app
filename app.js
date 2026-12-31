@@ -121,7 +121,7 @@ function landschaft() {
   Leben.bild(b.ordner, name);
   SchneeHaus.bild(Wetter.dach ? `${b.dach}/dach-${name}.webp` : '');
   document.documentElement.style.setProperty('--himmel', h.farbe);
-  Leiste.neu(pfad, h.farbe);
+  Leiste.neu(h.farbe);
   if (!vorschau) Speicher.merke('himmel', { stunden: j.stunden, farben: Object.fromEntries(Object.keys(j.stunden).map(z => [z, b.himmel[`${z}-${lage}`].farbe])) });
   document.documentElement.style.setProperty('--quer', `url("${new URL(`${b.weit || b.ordner}/${name}.jpg`, document.baseURI)}")`);
   document.querySelectorAll('.band img').forEach(i => { i.src = pfad; });
@@ -138,47 +138,29 @@ function landschaft() {
   img.onerror = () => { neu.remove(); if (bild === pfad) bild = ''; };
   img.src = pfad;
 }
-/* Die Leiste hinter der Uhr hat immer die Farbe dessen, was direkt darunter steht: Himmel, Bild oder weiße Seite */
+/* Hinter der Uhr steht am Handy immer der Himmel der Tageszeit, auch beim Scrollen. Das iPhone nimmt die Farbe für seinen Streifen von
+   einem festen, deckenden Element am oberen Rand (.uhrband) und liest sie nur beim Laden neu oder wenn dort eins dazukommt oder verschwindet.
+   Darum wechselt die Farbe nie beim Scrollen. Wechselt die Tageszeit, wird es angestoßen, nach einer Pause lädt die Seite neu */
 const Leiste = {
-  oben: document.querySelector('meta[name=theme-color]').content, reihe: null, jetzt: '',
-  neu(pfad, farbe) {
-    this.oben = farbe; this.reihe = null; const i = new Image();
-    i.onload = () => {
-      try {
-        const c = document.createElement('canvas'), g = c.getContext('2d', { willReadFrequently: true }); c.width = 1; c.height = 145;
-        g.imageSmoothingQuality = 'high'; g.drawImage(i, 0, 0, 1, 145); const d = g.getImageData(0, 0, 1, 145).data;
-        if (!pfad.includes(bild) || breit()) return;
-        this.reihe = [...Array(145).keys()].map(y => [d[y * 4], d[y * 4 + 1], d[y * 4 + 2]]);
-      } catch {}
-      this.setze();
-    };
-    i.src = pfad; this.setze();
-  },
-  farbe() {
-    if (breit()) return this.oben;
-    const auf = offen && !Voll.an ? $('detail').scrollTop : scrollY;
-    if (!offen && tab === 'heute') return $('boden').getBoundingClientRect().top <= 6 ? '#ffffff' : this.zeile(Math.max(0, scrollY) * (still.matches ? 1 : .68) / Math.min(innerWidth, 480) * 100) || this.oben;
-    const b = innerWidth > 480 ? 480 : innerWidth, y = Math.max(0, auf), z = this.zeile((b * .23 + y - Math.min(y, 230) * (still.matches ? 0 : .3)) / b * 100), q = y / 230;
-    if (!z) return q > .5 ? '#ffffff' : this.oben;
-    const st = [[0, 0], [.32, 0], [.5, .2], [.71, .6], [.88, .93], [.98, 1], [9, 1]]; let w = 1;
-    for (let k = 1; k < st.length; k++) if (q <= st[k][0]) { const [a, u] = st[k - 1], [c, v] = st[k]; w = u + (v - u) * (q - a) / (c - a); break; }
-    return '#' + z.match(/\w\w/g).map(x => Math.round(parseInt(x, 16) * (1 - w) + 255 * w).toString(16).padStart(2, '0')).join('');
-  },
-  zeile(y) { const z = this.reihe?.[Math.max(0, Math.min(144, Math.round(y)))]; return z ? '#' + z.map(x => x.toString(16).padStart(2, '0')).join('') : ''; },
+  oben: '', start: '', jetzt: '', uhr: 0,
+  neu(farbe) { this.oben = farbe; this.start ||= farbe; this.setze(); },
   setze() {
-    if (Intro.an) return; const f = this.farbe(); if (f === this.jetzt) return; this.jetzt = f;
-    document.querySelector('meta[name=theme-color]').content = f; document.documentElement.style.backgroundColor = breit() ? '' : f; document.documentElement.style.setProperty('--leiste', f);
+    const f = this.oben; if (!f || f === this.jetzt) return; this.jetzt = f;
+    document.querySelector('meta[name=theme-color]').content = f; document.documentElement.style.backgroundColor = breit() ? '' : f;
     this.melde();
   },
-  /* iOS liest die Farbe nur neu, wenn oben ein festes Element dazukommt oder verschwindet. Eine geänderte Farbe allein merkt es nicht:
-     Nachts geöffnet blieb der Streifen am Mittag fast schwarz. Darum wird das Band bei jeder neuen Farbe ausgetauscht, höchstens alle 200 ms */
-  uhr: 0,
-  melde() { if (!this.uhr && !breit()) this.uhr = setTimeout(() => { this.uhr = 0; this.tausche(); }, 200); },
-  tausche() {
-    const alt = $('uhrband'), neu = alt.cloneNode(), f = this.jetzt || this.oben; neu.style.backgroundColor = f;
-    // Ganz oben und auf Weiß ist der Ton derselbe wie darunter: Dort zwei Bilder lang wirklich gemalt, das erkennt iOS am sichersten
-    neu.classList.toggle('voll-da', !Intro.an && !blatt && (scrollY <= 2 || f === '#ffffff'));
-    alt.replaceWith(neu); requestAnimationFrame(() => requestAnimationFrame(() => neu.classList.remove('voll-da')));
+  /* Ein zweites Band in derselben Farbe kommt kurz dazu und geht wieder. Zu sehen ist davon nichts */
+  melde() {
+    if (this.uhr || breit()) return;
+    this.uhr = setTimeout(() => {
+      this.uhr = 0; const b = document.createElement('div'); b.className = 'uhrband'; b.setAttribute('aria-hidden', 'true'); document.body.append(b);
+      requestAnimationFrame(() => requestAnimationFrame(() => b.remove()));
+    }, 200);
+  },
+  /* Beim Scrollen läuft der Himmel unter dem Band weich aus. Ganz oben nicht, dort steht das Bild frei */
+  decke() {
+    const s = offen && !Voll.an ? $('detail').scrollTop : scrollY;
+    document.documentElement.style.setProperty('--deckt', Math.max(0, Math.min(1, (s - 8) / 60)).toFixed(3));
   }
 };
 const band = () => `<div class="band" aria-hidden="true"><img alt="" src="${esc(bild)}"></div>`;
@@ -323,7 +305,7 @@ function oeffneBlatt(art) {
   b.getAnimations({ subtree: true }).forEach(a => a.cancel());
   b.innerHTML = `<div class="tafel">${neu || `<p class="art">Fakt des Tages</p><h2 id="bl-titel" tabindex="-1">${esc(f.titel)}</h2><p>${esc(f.text)}</p>
     <div class="mit"><h3>Kurz gesagt</h3><p>${esc(f.mitnehmen)}</p></div>${quelle(f.quelle)}`}${neu && !zuletztNeu.length ? '' : Extra.knopf}<button type="button" class="fertig" id="bl-zu">Schließen</button></div>`;
-  b.hidden = false; b.scrollTop = 0; hintergrund(true); $('nav').inert = true; Leiste.melde();
+  b.hidden = false; b.scrollTop = 0; hintergrund(true); $('nav').inert = true;
   $('bl-zu').onclick = schliessen;
   if (!still.matches) {
     b.animate({ opacity: [0, 1] }, { duration: 260 });
@@ -341,7 +323,7 @@ function oeffneBlatt(art) {
 function blattZu() {
   if (!blatt) return;
   const b = $('blatt'), von = blatt === 'fakt' ? 'faktkarte' : 'glocke'; blatt = false; Extra.stopp(); hintergrund(false); $('nav').inert = false;
-  const ende = () => { if (!blatt) { b.hidden = true; b.innerHTML = ''; Leiste.melde(); } };
+  const ende = () => { if (!blatt) { b.hidden = true; b.innerHTML = ''; } };
   if (still.matches) ende(); else b.animate({ opacity: [1, 0] }, { duration: 220, fill: 'forwards' }).onfinish = e => { ende(); e.target.cancel(); };
   $(von)?.focus({ preventScroll: true });
   Wetter.pruefe();
@@ -420,7 +402,7 @@ addEventListener('keydown', e => { if (Intro.an && ['Enter', ' ', 'Escape'].incl
 let wartet = false;
 const schiebe = (e, y) => { if (e) e.style.transform = y ? `translate3d(0,${y.toFixed(1)}px,0)` : ''; };
 function tiefe() {
-  wartet = false; Leiste.setze();
+  wartet = false; Leiste.decke();
   if (breit()) { Wetter.pruefe(); return; }
   const s = still.matches ? 0 : Math.max(0, scrollY);
   if (offen) schiebe($('detail').querySelector('.band img'), still.matches ? 0 : Math.max(0, Math.min(Voll.an ? scrollY : $('detail').scrollTop, 230)) * .3);
@@ -866,7 +848,16 @@ function auffrischen() {
   if (gezeichnet !== String(heute())) { gezeichnet = String(heute()); zeichne(); }
   Wetter.pruefe();
 }
-for (const [o, e] of [[document, 'visibilitychange'], [window, 'pageshow']]) o.addEventListener(e, () => { if (D && !document.hidden) { Leiste.setze(); Leiste.melde(); } });
+for (const [o, e] of [[document, 'visibilitychange'], [window, 'pageshow']]) o.addEventListener(e, () => { if (D && !document.hidden) Leiste.melde(); });
+addEventListener('orientationchange', () => setTimeout(() => Leiste.melde(), 400));
+// Andere Tageszeit als beim Laden: neu laden, das iPhone behält hinter der Uhr sonst die alte Farbe. Nie, während jemand liest, zuhört oder auswählt
+let verlassen = Date.now();
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) verlassen = Date.now();
+  if (document.hidden || !D || breit() || vorschau || Leiste.oben === Leiste.start || offen || blatt || Intro.an || !auswahl().length || document.querySelector('.vorlesen.an')) return;
+  if (Date.now() - verlassen < 144e5) try { sessionStorage.setItem('talapp-ohne-start', '1'); } catch {}
+  location.reload();
+});
 document.addEventListener('visibilitychange', () => { if (document.hidden) Besuch.weg(); auffrischen(); if (D) besucht(); holeNeues(); });
 still.addEventListener('change', () => { if (D) landschaft(); tiefe(); Wetter.pruefe(); });
 addEventListener('resize', () => { if (Winter.laeuft()) Winter.mass(); if (SchneeHaus.laeuft()) SchneeHaus.mass(); if (Leben.laeuft()) Leben.mass(); Arbeiter.mass(); Feuerwerk.mass(); if (Himmel.laeuft()) Himmel.mass(); });
@@ -929,7 +920,7 @@ Promise.all([...['inhalt', 'landschaften', 'fakten', 'tage', 'anlagen'].map(f =>
 
 /* Quer gehaltenes Handy: Bild bis ganz an den Rand, auch neben der Kamera */
 {
-  const q = matchMedia('(orientation:landscape) and (max-height:500px) and (pointer:coarse)'), v = document.querySelector('meta[name=viewport]');
-  const um = () => { v.content = 'width=device-width, initial-scale=1' + (q.matches ? ', viewport-fit=cover' : ''); if (q.matches) Extra.stopp(); };
+  const q = matchMedia('(orientation:landscape) and (max-height:500px) and (pointer:coarse)');
+  const um = () => { if (q.matches) Extra.stopp(); };
   q.addEventListener('change', um); um();
 }

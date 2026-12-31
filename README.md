@@ -169,7 +169,8 @@ Vor jedem Veröffentlichen: `python3 werkzeug/pruefen.py <alte inhalt.json>`
 
 - `app.js`, `app.css`: Seiten, Auswahl und Gestaltung. Ab 960 Pixel Breite gilt die Klasse `breit` (MacBook).
 - Startbildschirm: `#auftakt` in `index.html`, Ablauf in `Intro` (`app.js`), Bewegung in `app.css`. Er läuft bei jedem Öffnen der Startseite rund drei Sekunden, Antippen überspringt ihn. Nicht bei Links auf eine einzelne Seite und nicht bei „Bewegung reduzieren“.
-- Streifen hinter der Uhr am iPhone: gleiche Lösung wie in Mein Tal, dort zuerst ändern und dann hierher kopieren. `theme-color` und der Hintergrund von `html` haben schon vor dem ersten Bild die Himmelsfarbe der Tageszeit (Skript in `index.html`) und sind am Handy nie dunkel. `Leiste.melde` tauscht das unsichtbare `#uhrband` bei jeder neuen Farbe aus, damit iOS sie neu liest.
+- Hinter der Uhr am iPhone: gleiche Lösung wie in Mein Tal, dort zuerst ändern und dann hierher kopieren. Der Streifen zeigt immer den Himmel der Tageszeit, auch beim Scrollen und beim Start. iOS ab 26 nimmt die Farbe vom festen, deckenden `.uhrband` am oberen Rand und liest sie nur beim Laden neu, oder wenn dort eins dazukommt oder verschwindet. `.uhrband` nie entfernen, durchsichtig machen oder dunkel überdecken (`#auftakt` liegt darunter). Wechselt in einer Pause die Tageszeit, lädt die Seite neu.
+- Mit einem neu angelegten App-Symbol reicht die Seite selbst bis unter die Uhr (`black-translucent`, `--uhr` in `app.css`). Bei älteren Symbolen ist `--uhr` 0. Neue Elemente am oberen Rand immer um `--uhr` nach unten setzen. Stand davor: Zweig `sicherung-2026-12-31`.
 - `wahl.js`: Auswahl der Anlagen mit Suche, Gruppen und Kennungen
 - `tiefe.js`: Zahlen, Zusammenhänge und Konkurrenz aus `tiefe.json`
 - `besuch.js`: „Seit deinem letzten Besuch“

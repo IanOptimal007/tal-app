@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Tal-App</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <script>
 /* Farbe hinter der Uhr: von Anfang an der Himmel der jetzigen Tageszeit, sonst blitzt oben kurz Lila auf.
@@ -16,6 +16,8 @@
   document.documentElement.style.setProperty('--himmel', f);
 }
 </script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Tal-App">
 <meta name="application-name" content="Tal-App">
 <link rel="icon" type="image/png" href="icon-192.png">
@@ -23,16 +25,17 @@
 <link rel="manifest" href="manifest.json">
 <link rel="preload" href="schrift/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="schrift/inter.css">
-<link rel="stylesheet" href="app.css?v=2612296">
+<link rel="stylesheet" href="app.css?v=2612297">
 <script>
 /* Startbildschirm: sofort dunkel, damit vorher nichts aufblitzt. Den Rest macht Intro in app.js. */
-if (['', '#', '#heute', '#willkommen'].includes(location.hash) && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+let ohne = false; try { ohne = !!sessionStorage.getItem('talapp-ohne-start'); sessionStorage.removeItem('talapp-ohne-start'); } catch {}  // die App hat sich selbst neu geladen
+if (!ohne && ['', '#', '#heute', '#willkommen'].includes(location.hash) && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   document.documentElement.classList.add('start');
 }
 </script>
 </head>
 <body>
-<div id="uhrband" aria-hidden="true"></div>
+<div class="uhrband" aria-hidden="true"></div>
 <div id="auftakt" lang="en" aria-hidden="true">
   <p class="spruch"><b>Do less.</b><br><b>Invest</b> <b>smarter.</b></p>
   <p class="unter" lang="de">Deine Anlagen, jeden Morgen in&nbsp;einer Minute erklärt.</p>
@@ -98,17 +101,17 @@ if (['', '#', '#heute', '#willkommen'].includes(location.hash) && !matchMedia('(
   </nav>
   <div id="blatt" role="dialog" aria-modal="true" aria-labelledby="bl-titel" hidden></div>
 </div>
-<script src="winter.js?v=2612296"></script>
-<script src="leben.js?v=2612296"></script>
-<script src="arbeiter.js?v=2612296"></script>
-<script src="schneehaus.js?v=2612296"></script>
-<script src="feuerwerk.js?v=2612296"></script>
-<script src="himmel.js?v=2612296"></script>
-<script src="extra.js?v=2612296"></script>
-<script src="tiefe.js?v=2612296"></script>
-<script src="wahl.js?v=2612296"></script>
-<script src="post.js?v=2612296"></script>
-<script src="besuch.js?v=2612296"></script>
-<script src="app.js?v=2612296"></script>
+<script src="winter.js?v=2612297"></script>
+<script src="leben.js?v=2612297"></script>
+<script src="arbeiter.js?v=2612297"></script>
+<script src="schneehaus.js?v=2612297"></script>
+<script src="feuerwerk.js?v=2612297"></script>
+<script src="himmel.js?v=2612297"></script>
+<script src="extra.js?v=2612297"></script>
+<script src="tiefe.js?v=2612297"></script>
+<script src="wahl.js?v=2612297"></script>
+<script src="post.js?v=2612297"></script>
+<script src="besuch.js?v=2612297"></script>
+<script src="app.js?v=2612297"></script>
 </body>
 </html>
