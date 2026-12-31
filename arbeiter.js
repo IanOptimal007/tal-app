@@ -10,7 +10,7 @@ const Arbeiter = (() => {
   const R = Math.random, REIHE = ['frau', 'bau', 'hack', 'zug'], MASS = { frau: .56, bau: .80, hack: .94, zug: 1 };
   let o = {}, c, g, b, h, vor, an = false, letzte = 0, schluessel = '', leute = [], wolken = [], spaene = [], puff = null, schein = null, buehne = null, boden = null;
   const lade = s => new Promise(ok => { const i = new Image(); i.onload = () => i.decode().then(() => ok(i), () => ok(i)); i.onerror = () => ok(null); i.src = s; });
-  const zeit = () => o.stimmung.split('-')[0], links = () => o.breit ? -.86 : -.06, rechts = () => o.breit ? 1.8 : 1.06;
+  const zeit = () => o.stimmung.split('-')[0], links = () => o.breit ? -.86 : -.06 - (o.schub || 0), rechts = () => o.breit ? 1.8 : 1.06;
   function hole() {                                              // Bilder zur Tageszeit laden, erst dann tauschen
     const k = `${o.ordner}/${o.stimmung}/${o.breit}`; if (k === schluessel) return; schluessel = k; leute = []; wolken = []; spaene = []; boden = null; leer();
     lade(`${o.ordner}/leben/schatten-${o.stimmung}.webp`).then(i => { if (schluessel === k) { boden = i; if (!an) male(0); } });
@@ -94,7 +94,7 @@ const Arbeiter = (() => {
   }
   function lauf(t) { if (!an) return; requestAnimationFrame(lauf); if (t - letzte < 15) return; const dt = letzte ? Math.min(t - letzte, 100) : 0; letzte = t; male(dt); }
   function mass() {
-    const p = Math.min(devicePixelRatio || 1, o.breit ? 2 : 3), W = c.clientWidth; h = c.clientHeight / HOCH; b = o.breit ? W / 2.55 : W; vor = o.breit ? .8 : 0;
+    const p = Math.min(devicePixelRatio || 1, o.breit ? 2 : 3), W = c.clientWidth; h = c.clientHeight / HOCH; b = o.breit ? W / 2.55 : W; vor = o.breit ? .8 : o.schub || 0;
     const w = Math.round(W * p), z = Math.round(c.clientHeight * p); if (c.width !== w || c.height !== z) { c.width = w; c.height = z; }
     g = c.getContext('2d'); g.setTransform(p, 0, 0, p, vor * b * p, -OBEN * h * p); g.imageSmoothingQuality = 'high'; if (!an) male(0);
   }

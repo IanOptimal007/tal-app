@@ -185,6 +185,8 @@ Ab dem Tag in `ausbau.ab` (`landschaften.json`, Winter: 31. Dezember 2026, damit
 
 Bilder, Plan und `arbeiter.js` entstehen in mein-depot und werden hier nie von Hand geändert. `winter.py` ändert beim Kopieren nur die Leinwand: Sie ist hier ein Streifen statt des ganzen Bildes, damit große Fenster flüssig bleiben. Neue Fassung holen: `python3 werkzeug/winter.py /pfad/zu/mein-depot`, danach `?v=` in `index.html` erhöhen.
 
+Am Handy beginnt der Ausschnitt mit dem Dorf 0,09 Handybreiten weiter links, sonst wäre der Schuppen angeschnitten. Die Bilder dazu liegen in `bilder/winter/dorf/handy`, der Wert steht in `ausbau.handy.schub`. Leute, Rauch, Dach, Tippflächen, Feuerwerk und Startbildschirm rücken um denselben Wert mit (`schub` in den Skripten, `--schub` im CSS). Zurück zum alten Ausschnitt: `handy` in `landschaften.json` herausnehmen.
+
 ## Feuerwerk
 
 Läuft an Tagen mit `feuerwerk: true` (`tage.json`), abends und nachts, nur mit den Dorfbildern (`ausbau.feuer` in `landschaften.json`). Drei Leinwände in `index.html`: `feuer-fern` liegt hinter den Bergen, `feuer-nah` hinter Bäumen, Dorf und Haus, `feuer-licht` ist der Widerschein. `feuer/licht.jpg` enthält acht in 3D gerechnete Graubilder (oben Tal, unten Berge, je vier Lichter von links nach rechts). `feuerwerk.js` färbt sie passend zu Ort und Farbe jeder Explosion ein. Bilder und `feuerwerk.js` kommen über `werkzeug/winter.py` aus mein-depot und passen nur zu den Dorfbildern von dort.

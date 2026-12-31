@@ -18,7 +18,7 @@ const Winter = (() => {
     flocken.sort((p, q) => p.i - q.i);
     puffs = Array.from({ length: 11 }, (_, k) => ({ t: k / 11, s: R() * 6.28 }));
   }
-  function mass() { const p = Math.min(devicePixelRatio || 1, o.breit ? 1.5 : 2); b = c.clientWidth; h = c.clientHeight; u = o.breit ? b / 2.55 : b; vor = o.breit ? .8 * u : 0; if (c.width !== Math.round(b * p) || c.height !== Math.round(h * p)) { c.width = Math.round(b * p); c.height = Math.round(h * p); } x = c.getContext('2d'); x.setTransform(p, 0, 0, p, 0, 0); }
+  function mass() { const p = Math.min(devicePixelRatio || 1, o.breit ? 1.5 : 2); b = c.clientWidth; h = c.clientHeight; u = o.breit ? b / 2.55 : b; vor = (o.breit ? .8 : o.schub || 0) * u; if (c.width !== Math.round(b * p) || c.height !== Math.round(h * p)) { c.width = Math.round(b * p); c.height = Math.round(h * p); } x = c.getContext('2d'); x.setTransform(p, 0, 0, p, 0, 0); }
   function bild(t) {
     if (!an) return; requestAnimationFrame(bild);
     if (t - letzte < 15) return;

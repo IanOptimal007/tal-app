@@ -18,6 +18,9 @@ for wer, p in a['arbeiter'].items():
 dateien |= {x for x in (a.get('vorn'), neu.get('vorn')) if x}
 dateien |= {f'{o}/{n}' for o in (w['ordner'], w['weit']) for n in [*(f'{x}.jpg' for x in namen), w['dunkel']]}      # der bisherige Winter ohne Dorf
 if a.get('feuer'): dateien |= {f'{a["feuer"]}/{x}{n}' for x in ('', 'weit/') for n in ('licht.jpg', 'vorn.webp')}
+if a.get('handy'):      # eigener Ausschnitt am Handy, samt Feuerwerk
+    h = a['handy']['ordner']
+    dateien |= {f'{h}/{n}' for n in [*(f'{x}.jpg' for x in namen), v['dunkel'], v['himmelmaske']]} | ({f'{h}/feuer/{n}' for n in ('licht.jpg', 'vorn.webp')} if a.get('feuer') else set())
 if 'dach' in a: dateien |= {f'{a["dach"]}/dach-{n}.webp' for n in namen}
 # Hier zeichnen die Arbeiter nur auf dem Streifen, in dem sie sind (OBEN und HOCH, dieselben Werte in app.css bei #arbeiter). Das spart Arbeit bei großen Fenstern
 js = open(os.path.join(VON, 'arbeiter.js'), encoding='utf-8').read()

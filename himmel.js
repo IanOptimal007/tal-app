@@ -23,7 +23,7 @@ const Himmel = (() => {
   }
   function voegel(dt) {
     if (!['morgen', 'mittag', 'abend'].includes(o.zeit) || !o.klar) { schwarm = null; return; }
-    if (!schwarm) { if ((schwarmIn -= dt) > 0) return; const r = R() < .5 ? -1 : 1; schwarm = { r, x: r < 0 ? 1 + (o.breit ? .3 : .1) : -(o.breit ? vor : .1), y: .33 + R() * .05, v: .034 + R() * .012, t: Array.from({ length: 5 + R() * 4 | 0 }, (_, i) => ({ x: -(i + 1 >> 1) * .026 - R() * .008, y: (i + 1 >> 1) * (i % 2 ? .010 : -.007) + R() * .004, s: R() * 6, f: 5.5 + R() * 1.6 })) }; }
+    if (!schwarm) { if ((schwarmIn -= dt) > 0) return; const r = R() < .5 ? -1 : 1; schwarm = { r, x: r < 0 ? 1 + (o.breit ? .3 : .1) : -(o.breit ? vor : .1 + vor), y: .33 + R() * .05, v: .034 + R() * .012, t: Array.from({ length: 5 + R() * 4 | 0 }, (_, i) => ({ x: -(i + 1 >> 1) * .026 - R() * .008, y: (i + 1 >> 1) * (i % 2 ? .010 : -.007) + R() * .004, s: R() * 6, f: 5.5 + R() * 1.6 })) }; }
     schwarm.x += schwarm.r * schwarm.v * dt; schwarm.y -= dt * .0006; if (schwarm.x < -vor - .3 || schwarm.x > W / b - vor + .3) { schwarm = null; schwarmIn = 35 + R() * 50; return; }
     g.strokeStyle = o.zeit === 'mittag' ? 'rgba(38,52,74,.72)' : 'rgba(48,40,62,.7)'; g.lineCap = g.lineJoin = 'round'; const s = (o.breit ? 5.2 : 4) * Math.min(1.3, b / 390);
     g.lineWidth = Math.max(.9, s * .24);
@@ -65,7 +65,7 @@ const Himmel = (() => {
     const dt = letzte ? Math.min(t - letzte, 80) / 1000 : 0; letzte = t; T += dt; g.clearRect(-vor * b, 0, W, h);
     polarlicht(dt); voegel(dt); schlitten(dt);
   }
-  function mass() { const p = Math.min(devicePixelRatio || 1, o.breit ? 1.5 : 2); W = c.clientWidth; h = c.clientHeight; b = o.breit ? W / 2.55 : W; vor = o.breit ? .8 : 0; const w = Math.round(W * p), z = Math.round(h * p); if (c.width !== w || c.height !== z) { c.width = w; c.height = z; } g = c.getContext('2d'); g.setTransform(p, 0, 0, p, vor * b * p, 0); }
+  function mass() { const p = Math.min(devicePixelRatio || 1, o.breit ? 1.5 : 2); W = c.clientWidth; h = c.clientHeight; b = o.breit ? W / 2.55 : W; vor = o.breit ? .8 : o.schub || 0; const w = Math.round(W * p), z = Math.round(h * p); if (c.width !== w || c.height !== z) { c.width = w; c.height = z; } g = c.getContext('2d'); g.setTransform(p, 0, 0, p, vor * b * p, 0); }
   return {
     start(opt) { o = opt; c = opt.canvas; mass(); if (!an) { an = true; letzte = 0; requestAnimationFrame(lauf); } }, stop() { an = false; }, mass: () => c && mass(), laeuft: () => an,
     jetzt(w) { if (w === 'licht') { lichtAn = 60; licht = 1; } if (w === 'voegel') { schwarm = null; schwarmIn = 0; } if (w === 'schlitten') { fahrt = null; fahrtIn = 0; o.schlitten = true; } }

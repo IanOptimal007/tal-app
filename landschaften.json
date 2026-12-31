@@ -89,6 +89,10 @@
         "ab": "2026-12-31",
         "feuer": "bilder/winter/dorf/feuer",
         "ordner": "bilder/winter/dorf",
+        "handy": {
+          "ordner": "bilder/winter/dorf/handy",
+          "schub": 0.09
+        },
         "weit": "bilder/winter/dorf/weit",
         "dorf": [
           [-0.45, 0.475, 0.5],

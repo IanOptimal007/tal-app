@@ -228,7 +228,7 @@ const Feuerwerk = (() => {
   }
   function lagen() { const r = o.nah.getBoundingClientRect(), q = r.width / (o.nah.clientWidth || 1) || 1; return o.text().map(t => [(t.left - r.left) / q, (t.top - r.top) / q, t.width / q, t.height / q]); }
   function mass() {
-    if (!o) return; const W = o.nah.clientWidth, z = o.nah.clientHeight, p = Math.min(devicePixelRatio || 1, o.breit ? 1.5 : 2) * (guete > .7 ? 1 : .75); h = z; b = o.breit ? W / 2.55 : W; vor = o.breit ? .8 : 0; textIn = 0;
+    if (!o) return; const W = o.nah.clientWidth, z = o.nah.clientHeight, p = Math.min(devicePixelRatio || 1, o.breit ? 1.5 : 2) * (guete > .7 ? 1 : .75); h = z; b = o.breit ? W / 2.55 : W; vor = o.breit ? .8 : o.schub || 0; textIn = 0;
     gl = [o.fern, o.nah].map(c => { const w = Math.round(W * p), y = Math.round(z * p); if (c.width !== w || c.height !== y) { c.width = w; c.height = y; } const g = c.getContext('2d'); g.p = p; return g; });
   }
   const leer = () => { for (const c of [o.licht, o.fern, o.nah]) { const g = c.getContext('2d'); g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'source-over'; g.clearRect(0, 0, c.width, c.height); } };

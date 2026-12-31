@@ -121,6 +121,7 @@ html:not(.breit) #tief{inset:0 auto auto calc(var(--uhr)/-2.9);width:calc(100% +
 /* Das Haus lebt: Flächen sitzen in Anteilen auf dem Bild */
 .feuer,#dach,#haus,#nachtbild{position:absolute;inset:0;width:100%;height:100%}
 .feuer,#dach,#haus,#nachtbild{pointer-events:none}
+#dach,#haus{left:var(--schub,0%)}
 /* Feuerwerk: fern liegt hinter den Bergen, nah hinter Bäumen, Dorf und Haus. feuer-licht ist der Widerschein auf Schnee, Dorf und Bergen */
 #feuer-fern{-webkit-mask:var(--fern,none) 0 0/100% 100% no-repeat;mask:var(--fern,none) 0 0/100% 100% no-repeat}
 #feuer-nah{-webkit-mask:var(--nah,none) 0 0/100% 100% no-repeat;mask:var(--nah,none) 0 0/100% 100% no-repeat}
@@ -129,8 +130,8 @@ html:not(.breit) #tief{inset:0 auto auto calc(var(--uhr)/-2.9);width:calc(100% +
 #leben,#arbeiter{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 #arbeiter{top:53%;height:43%}
 #haus>button{position:absolute;display:block;pointer-events:auto;border-radius:12px;touch-action:manipulation}
-#blase{position:absolute;right:5%;max-width:min(74%,280px);padding:11px 16px;border-radius:20px;background:#fff;color:var(--ink);font-size:1rem;font-weight:500;line-height:1.35;box-shadow:0 6px 22px rgba(20,35,45,.22);opacity:0;visibility:hidden;transform:translateY(8px) scale(.96);transform-origin:80% 100%;transition:opacity .3s,transform .4s var(--weich),visibility .3s}
-#blase::after{content:"";position:absolute;right:42px;bottom:-6px;width:14px;height:14px;border-radius:3px;background:#fff;transform:rotate(45deg)}
+#blase{position:absolute;right:calc(5% + var(--schub,0%)*.67);max-width:min(74%,280px);padding:11px 16px;border-radius:20px;background:#fff;color:var(--ink);font-size:1rem;font-weight:500;line-height:1.35;box-shadow:0 6px 22px rgba(20,35,45,.22);opacity:0;visibility:hidden;transform:translateY(8px) scale(.96);transform-origin:80% 100%;transition:opacity .3s,transform .4s var(--weich),visibility .3s}
+#blase::after{content:"";position:absolute;right:calc(42px - var(--schub,0%)*.7);bottom:-6px;width:14px;height:14px;border-radius:3px;background:#fff;transform:rotate(45deg)}
 #blase.an{opacity:1;visibility:visible;transform:none}
 
 /* Glocke: Mitteilungen */

@@ -35,7 +35,7 @@ const Leben = (() => {
   }
   function komm() {
     if (tier) return; const r = R() < .5 ? -1 : 1;                // -1 laeuft nach links
-    tier = { r, x: r < 0 ? (o.breit ? 1.5 : 1.12) : (o.breit ? -.78 : -.12), y: .905 + R() * .012, t: 0, halt: .28 + R() * .4, steht: 0, war: false, weg: 0 };
+    tier = { r, x: r < 0 ? (o.breit ? 1.5 : 1.12) : (o.breit ? -.78 : -.12 - vor), y: .905 + R() * .012, t: 0, halt: .28 + R() * .4, steht: 0, war: false, weg: 0 };
   }
   function fuchs(dt) {
     if (!tier) { naechster -= dt; if (naechster <= 0) { komm(); naechster = 110 + R() * 130; } }
@@ -48,7 +48,7 @@ const Leben = (() => {
       const v = (tier.eilig ? 74 : 35) * s; tier.x += tier.r * v * dt / b; tier.weg += v * dt / s; i = Math.floor(tier.weg / 3.1) % 12;
       if (tier.weg - (tier.spur || 0) > 7) { tier.spur = tier.weg; tier.seite = !tier.seite; spuren.push({ x: tier.x + tier.r * .02, y: tier.y + (tier.seite ? .0012 : -.0012), a: 1 }); }
       if (!tier.war && (tier.r < 0 ? tier.x < tier.halt : tier.x > tier.halt)) { tier.war = true; tier.steht = 3.6; }
-      if (tier.x < (o.breit ? -.85 : -.16) || tier.x > (o.breit ? 1.6 : 1.16)) { tier = null; return; }
+      if (tier.x < (o.breit ? -.85 : -.16 - vor) || tier.x > (o.breit ? 1.6 : 1.16)) { tier = null; return; }
     }
     const X = tier.x * b, Y = tier.y * h, k = b / 390, m = Math.ceil(B * 1.2), n = Math.ceil(H * 1.25), pr = Math.min(devicePixelRatio || 1, 2);
     if (!buehne) buehne = document.createElement('canvas'); if (buehne.width !== m * pr) { buehne.width = m * pr; buehne.height = n * pr; }
@@ -74,7 +74,7 @@ const Leben = (() => {
     const k = post ? pic.brief || pic.kasten : pic.kasten; if (k) g.drawImage(k, KASTEN[0] * b, KASTEN[1] * h, KASTEN[2] * b, KASTEN[3] * h);
     schnuppe(dt); fuchs(dt);
   }
-  function mass() { const p = Math.min(devicePixelRatio || 1, o.breit ? 2 : 3); W = c.clientWidth; h = c.clientHeight; b = o.breit ? W / 2.55 : W; vor = o.breit ? .8 : 0; const w = Math.round(W * p), z = Math.round(h * p); if (c.width !== w || c.height !== z) { c.width = w; c.height = z; } g = c.getContext('2d'); g.setTransform(p, 0, 0, p, vor * b * p, 0); g.imageSmoothingQuality = 'high'; }
+  function mass() { const p = Math.min(devicePixelRatio || 1, o.breit ? 2 : 3); W = c.clientWidth; h = c.clientHeight; b = o.breit ? W / 2.55 : W; vor = o.breit ? .8 : o.schub || 0; const w = Math.round(W * p), z = Math.round(h * p); if (c.width !== w || c.height !== z) { c.width = w; c.height = z; } g = c.getContext('2d'); g.setTransform(p, 0, 0, p, vor * b * p, 0); g.imageSmoothingQuality = 'high'; }
   return {
     bild, mass: () => c && mass(), brief(ja) { post = !!ja; }, laeuft: () => an,
     fenster(x, y) { const i = FENSTER.findIndex(f => Math.abs(x - f.x) < f.b && Math.abs(y - f.y) < f.h); if (i < 0 || !streifen.length) return false; ziel[i] = ziel[i] ? 0 : 1; return true; },

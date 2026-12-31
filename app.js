@@ -103,19 +103,20 @@ let bild = '';                           // Pfad des aktuellen Bildes, auch für
 function landschaft() {
   const j = jahreszeit(), b = bilder(j);
   const zeit = zeitJetzt(), lage = lageJetzt(), fest = besonders();
-  const weit = breit() && b.weit, name = `${zeit}-${lage}`, pfad = `${weit || b.ordner}/${name}.jpg`, h = b.himmel[name];
+  const weit = breit() && b.weit, wo = weit || b.handy?.ordner || b.ordner, schub = weit ? 0 : b.handy?.schub || 0, name = `${zeit}-${lage}`, pfad = `${wo}/${name}.jpg`, h = b.himmel[name];
   $('gruss').textContent = fest?.gruss || GRUSS[zeit];
   ueberschrift();
-  Wetter.opt = { schnee: !!j.schnee, sturm: lage === 'bewegt', nacht: zeit === 'nacht', rauch: b.rauch, breit: !!weit, dorf: b.dorf };
-  Himmelszeit = { zeit, klar: lage !== 'bewegt', breit: !!weit, schlitten: !!fest?.schlitten && (zeit === 'abend' || zeit === 'nacht') };
-  $('luft').style.setProperty('--maske', b.himmelmaske ? `url("${new URL((weit || b.ordner) + '/' + b.himmelmaske, document.baseURI)}")` : 'none');
-  Wetter.feuer = !!(fest?.feuerwerk && b.feuer) && (zeit === 'abend' || zeit === 'nacht') ? `${b.feuer}${weit ? '/weit' : ''}` : '';
+  Wetter.opt = { schnee: !!j.schnee, sturm: lage === 'bewegt', nacht: zeit === 'nacht', rauch: b.rauch, breit: !!weit, schub, dorf: b.dorf };
+  Himmelszeit = { zeit, klar: lage !== 'bewegt', breit: !!weit, schub, schlitten: !!fest?.schlitten && (zeit === 'abend' || zeit === 'nacht') };
+  $('luft').style.setProperty('--maske', b.himmelmaske ? `url("${new URL(wo + '/' + b.himmelmaske, document.baseURI)}")` : 'none');
+  Wetter.feuer = !!(fest?.feuerwerk && b.feuer) && (zeit === 'abend' || zeit === 'nacht') ? weit ? `${b.feuer}/weit` : b.handy ? `${wo}/feuer` : b.feuer : '';
   document.documentElement.classList.toggle('feuerwerk', !!Wetter.feuer);
-  if (Wetter.feuer) for (const [n, f] of [['fern', `${weit || b.ordner}/${b.himmelmaske}`], ['nah', `${Wetter.feuer}/vorn.webp`]]) $('feuer-' + n).style.setProperty('--' + n, `url("${new URL(f, document.baseURI)}")`);
+  if (Wetter.feuer) for (const [n, f] of [['fern', `${wo}/${b.himmelmaske}`], ['nah', `${Wetter.feuer}/vorn.webp`]]) $('feuer-' + n).style.setProperty('--' + n, `url("${new URL(f, document.baseURI)}")`);
   if ($('schluss')) $('schluss').textContent = schluss();
   Wetter.dach = !!(j.schnee && b.dach);
+  document.documentElement.style.setProperty('--schub', schub * 100 + '%');   // Handybild zeigt etwas mehr von links, alles darauf rückt mit
   haus(b); leuchten();
-  Leute = b.arbeiter ? { ordner: b.ordner, stimmung: name, plan: b.arbeiter, breit: !!weit } : null;
+  Leute = b.arbeiter ? { ordner: b.ordner, stimmung: name, plan: b.arbeiter, breit: !!weit, schub } : null;
   if (bild === pfad) return;
   bild = pfad;
   Leben.bild(b.ordner, name);
@@ -170,7 +171,7 @@ const Wetter = {
   opt: null, uhr: 0, stand: '', feuer: '', dach: false,
   sichtbar() { if (breit()) return !!this.opt && !still.matches && !document.hidden; return this.opt && !still.matches && !document.hidden && tab === 'heute' && !offen && !blatt && scrollY < $('hero').offsetHeight - 34; },
   pruefe() {
-    if (this.feuer && this.sichtbar() && !Intro.an) Feuerwerk.start({ licht: $('feuer-licht'), fern: $('feuer-fern'), nah: $('feuer-nah'), ordner: this.feuer, breit: this.opt.breit,
+    if (this.feuer && this.sichtbar() && !Intro.an) Feuerwerk.start({ licht: $('feuer-licht'), fern: $('feuer-fern'), nah: $('feuer-nah'), ordner: this.feuer, breit: this.opt.breit, schub: this.opt.schub,
       bereich: feuerBereich, text: () => ['gruss', 'lage'].map(i => { const r = document.createRange(); r.selectNodeContents($(i)); return r.getBoundingClientRect(); }) });
     else Feuerwerk.stop();
     if (this.sichtbar() && !Intro.an) Himmel.start({ canvas: $('luft'), ...Himmelszeit }); else Himmel.stop();
@@ -186,7 +187,7 @@ const Wetter = {
 
 /* Sichtbarer Teil der Landschaft in Handybild-Breiten: Am MacBook verdeckt rechts die Karte einen Teil, dort soll keine Rakete verschwendet werden */
 function feuerBereich() {
-  if (!breit()) return [0, 1];
+  if (!breit()) { const s = Wetter.opt.schub; return [-s, 1 - s]; }
   const r = $('tief').getBoundingClientRect(), k = ['boden', 'v-termine', 'v-anlagen', 'v-wissen'].map(i => $(i).getBoundingClientRect()).find(q => q.width);
   return [Math.max(-.8, -r.left / r.width), Math.min(1.75, ((k ? k.left : innerWidth) - r.left) / r.width)];
 }
@@ -212,7 +213,7 @@ function leuchten() {
 function schneeStart() {
   if (!Wetter.dach) { schneeStop(true); stehbild(); return; }
   steht = '';
-  Leben.start({ canvas: $('leben'), nacht: Wetter.opt.nacht, klar: !Wetter.opt.sturm, stimmung: `${zeitJetzt()}-${lageJetzt()}`, breit: Wetter.opt.breit, vorn: bilder(jahreszeit()).vorn });
+  Leben.start({ canvas: $('leben'), nacht: Wetter.opt.nacht, klar: !Wetter.opt.sturm, stimmung: `${zeitJetzt()}-${lageJetzt()}`, breit: Wetter.opt.breit, schub: Wetter.opt.schub, vorn: bilder(jahreszeit()).vorn });
   SchneeHaus.start({ dach: $('dach'), kante: $('kante'), sturm: Wetter.opt.sturm, nacht: Wetter.opt.nacht, rand: 32, tiefe: 34, ruettel: v => { $('scene').style.transform = v ? `translateX(${v.toFixed(2)}px)` : ''; } });
 }
 function schneeStop(leer) {
@@ -228,15 +229,15 @@ function stehbild() {
   const i = new Image(); i.src = stand;
   stehUhr = 1;
   i.decode().catch(() => {}).then(() => {
-    Leben.start({ canvas: $('leben'), nacht: false, klar: false, stimmung: name, breit: Wetter.opt.breit });
+    Leben.start({ canvas: $('leben'), nacht: false, klar: false, stimmung: name, breit: Wetter.opt.breit, schub: Wetter.opt.schub });
     stehUhr = setTimeout(() => { stehUhr = 0; Leben.stop(); steht = stand; Wetter.pruefe(); }, 250);
   });
 }
 $('h-haus').onclick = e => {
   const r = $('tief').getBoundingClientRect(), t = $('tief').getBoundingClientRect();
   if (!e.detail) { SchneeHaus.klopf(.6, .6); return; } // Tastatur
-  if (Leben.fenster((e.clientX - r.left) / r.width, (e.clientY - t.top) / t.height)) return;
-  SchneeHaus.klopf((e.clientX - r.left) / r.width, Math.min(.66, (e.clientY - t.top) / t.height));
+  if (Leben.fenster((e.clientX - r.left) / r.width - Wetter.opt.schub, (e.clientY - t.top) / t.height)) return;
+  SchneeHaus.klopf((e.clientX - r.left) / r.width - Wetter.opt.schub, Math.min(.66, (e.clientY - t.top) / t.height));
 };
 /* Über die Kartenkante streichen. Nur zuhören, nie aufhalten: das Scrollen bleibt normal */
 let strich = null;
@@ -362,8 +363,8 @@ const Intro = {
     if (still.matches) { this.fertig(); return; }
     clearTimeout(this.uhr); if (!this.an) this.zeige(); Wetter.pruefe();
     const lauf = this.lauf = {}, w = ausgebaut(L.jahreszeiten.winter), n = $('nachtbild'), g = $('nachtboden');
-    const wo = breit() && w.weit || w.ordner, hell = `${wo}/nacht-ruhig.jpg`, aus = `${wo}/${w.dunkel}`, pano = wo !== w.ordner;
-    const px = pano ? v => (v + 80) / 2.55 : v => v, pb = pano ? v => v / 2.55 : v => v;
+    const pano = !!(breit() && w.weit), wo = pano ? w.weit : w.handy?.ordner || w.ordner, schub = (w.handy?.schub || 0) * 100, hell = `${wo}/nacht-ruhig.jpg`, aus = `${wo}/${w.dunkel}`;
+    const px = pano ? v => (v + 80) / 2.55 : v => v + schub, pb = pano ? v => v / 2.55 : v => v;
     n.innerHTML = g.innerHTML = '';
     const laden = s => new Promise((ok, nein) => { const i = new Image(); i.onload = () => i.decode().then(ok, ok); i.onerror = nein; i.src = s; });
     try { await Promise.race([Promise.all([hell, aus, bild].map(laden)), new Promise((_, nein) => setTimeout(nein, 6000))]); await this.gesprochen; } catch { if (this.lauf === lauf) this.ende(true); return; }
