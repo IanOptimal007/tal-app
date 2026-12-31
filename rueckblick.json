@@ -1,6 +1,80 @@
 {
  "ereignisse": [
   {
+   "id": "n-usa-2026",
+   "datum": "2026-12-31",
+   "satz": "Der S&P 500 beendet das Jahr 2026 rund 6 Prozent höher, verlor am letzten Handelstag aber 0,9 Prozent.",
+   "fuer": [
+    "a-acwi",
+    "a-allworld",
+    "a-nasdaq",
+    "a-nvidia",
+    "a-sp500",
+    "a-world"
+   ],
+   "quelle": {
+    "name": "ARIVA mit dpa-AFX, 31. Dezember",
+    "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-verluste-am-letzten-12255321"
+   },
+   "seit": "2026-12-31",
+   "themen": [
+    "anleihen-usa"
+   ]
+  },
+  {
+   "id": "n-silber-3112",
+   "datum": "2026-12-31",
+   "satz": "Silber kostete am 31. Dezember zeitweise rund 7 Prozent mehr als am Vortag, Gold knapp 2 Prozent mehr.",
+   "fuer": [
+    "a-gold",
+    "a-goldminen",
+    "a-silber"
+   ],
+   "quelle": {
+    "name": "USAGOLD, 31. Dezember (Englisch)",
+    "url": "https://www.usagold.com/daily-precious-metals-market-report-december-31-2026/"
+   },
+   "seit": "2026-12-31"
+  },
+  {
+   "id": "n-iran-oel",
+   "datum": "2026-12-31",
+   "satz": "Öl der Sorte Brent stieg am 31. Dezember um rund 7 Prozent, weil Trump laut Berichten neue Angriffe auf den Iran prüft.",
+   "fuer": [
+    "a-dax",
+    "a-lufthansa",
+    "a-rohstoffe"
+   ],
+   "quelle": {
+    "name": "Global Oil Shock, 31. Dezember (Englisch)",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
+   },
+   "seit": "2026-12-31",
+   "themen": [
+    "oel"
+   ]
+  },
+  {
+   "id": "n-bitcoin-2026",
+   "datum": "2026-12-31",
+   "satz": "Bitcoin kostete am Abend des 31. Dezember rund 44 Prozent weniger als ein Jahr davor.",
+   "fuer": [
+    "a-bitcoin",
+    "a-ethereum",
+    "a-solana",
+    "a-strategy",
+    "a-xrp"
+   ],
+   "quelle": {
+    "name": "aktiencheck, 31. Dezember",
+    "url": "https://aktiencheck.de/artikel/bitcoin-kurs-dezember-minus-15-prozent-jahreskerze-1-uhr-31-12-2026-20-uhr"
+   },
+   "seit": "2026-12-31",
+   "themen": [
+    "krypto"
+   ]
+  },
+  {
    "id": "n-spacex-ki",
    "datum": "2026-12-30",
    "satz": "SpaceX soll seine KI Grok mit den Modellen des Rivalen Anthropic trainiert haben, der sperrte den Zugang.",
@@ -12,6 +86,19 @@
     "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html"
    },
    "seit": "2026-12-30"
+  },
+  {
+   "id": "n-palantir-rekord",
+   "datum": "2026-12-30",
+   "satz": "Die Aktie von Palantir schloss am 30. Dezember auf einem Rekord, weil der größte Auftrag der Firma stark wächst.",
+   "fuer": [
+    "a-palantir"
+   ],
+   "quelle": {
+    "name": "Yahoo Finance, 31. Dezember (Englisch)",
+    "url": "https://finance.yahoo.com/technology/article/palantir-stock-hits-record-high-as-its-biggest-pentagon-contract-surges-133636052.html"
+   },
+   "seit": "2026-12-31"
   },
   {
    "id": "n-oel-3012",
@@ -29,6 +116,22 @@
    "themen": [
     "oel"
    ]
+  },
+  {
+   "id": "n-kupferzoll",
+   "datum": "2026-12-30",
+   "satz": "Die USA verlangen ab dem 1. Januar einen Zoll von 15 Prozent auf reines Kupfer aus dem Ausland, 2028 sollen es 30 Prozent sein.",
+   "fuer": [
+    "a-kupfer",
+    "a-riotinto",
+    "a-rohstoffe",
+    "a-tesla"
+   ],
+   "quelle": {
+    "name": "Yahoo Finance mit Reuters, 31. Dezember (Englisch)",
+    "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html"
+   },
+   "seit": "2026-12-31"
   },
   {
    "id": "n-fed-protokoll",

@@ -1,12 +1,454 @@
 {
- "stand": "2026-12-30",
- "standText": "30. Dezember 2026, spät am Abend",
- "neuAb": "2026-12-30",
+ "stand": "2026-12-31",
+ "standText": "31. Dezember 2026, spät am Abend",
+ "neuAb": "2026-12-31",
  "tageslage": "ruhig",
  "heute": {
-  "ueberschrift": "DAX beendet das Jahr im Plus"
+  "ueberschrift": "Öl wird deutlich teurer"
  },
  "nachrichten": [
+  {
+   "id": "n-iran-oel",
+   "datum": "2026-12-31",
+   "gewicht": 2,
+   "wichtig": [
+    "oel"
+   ],
+   "titel": "Sorge um den Iran macht Öl teurer",
+   "kurz": "Öl der Sorte Brent stieg am 31. Dezember um rund 7 Prozent, weil Trump laut Berichten neue Angriffe auf den Iran prüft.",
+   "passiert": "Ein Fass, das sind 159 Liter, kostete am Ende rund 90 Dollar. Am Vortag war der Preis noch gefallen, weil in den USA viel Öl auf Lager liegt. Dann berichtete die New York Times, dass Trump über größere Angriffe auf den Iran nachdenkt. Trump sagte am 31. Dezember, es sei nichts entschieden. Der Iran sagt, er sei auf einen Krieg vorbereitet. Er meldete auch neue Schäden an Öltankern in der Nähe der Straße von Hormus. Unabhängig bestätigt ist das nicht.",
+   "bedeutet": "Durch die Straße von Hormus fahren viele Schiffe mit Öl. Kämpfe dort könnten Öl knapper machen, und schon die Sorge davor treibt den Preis. Ein Fachmann sagt aber auch: Kurz vor dem Jahreswechsel wird wenig gehandelt, das hat den Sprung wohl verstärkt. Im ganzen Jahr 2026 ist Brent rund 48 Prozent teurer geworden. Dagegen steht, dass die Internationale Energieagentur für 2027 mehr Angebot als Bedarf erwartet. Und es laufen Gespräche, um den Streit zu beruhigen.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "oel"
+     ],
+     "satz": "Ein höherer Ölpreis hilft hier meist direkt. Beschlossen ist aber nichts, und die Sorge kann schnell wieder nachlassen."
+    },
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-rohstoffe"
+     ],
+     "satz": "Energie ist ein Teil dieses Korbs. Steigt der Ölpreis, stützt das seinen Wert."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-lufthansa"
+     ],
+     "satz": "Kerosin wird aus Öl gemacht und gehört für eine Fluglinie zu den großen Kosten. Bleibt Öl so teuer, wird Fliegen für die Firma teurer."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-dax"
+     ],
+     "satz": "Teures Öl macht für viele Firmen Energie und Transport teurer. Die Börse in Frankfurt war am 31. Dezember zu und konnte noch nicht reagieren."
+    }
+   ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Es hängt davon ab, ob es neue Angriffe gibt. Bisher ist nichts entschieden, und der Ölpreis schwankt seit Beginn des Krieges stark."
+   },
+   "fuer": {
+    "a-lufthansa": "In den USA fielen Aktien von Fluglinien am 31. Dezember deutlich, United Airlines zum Beispiel um 4,2 Prozent. Die Lufthansa wurde in Frankfurt an diesem Tag nicht gehandelt. Fluglinien sichern sich einen Teil ihres Kerosins oft im Voraus zu festen Preisen. Deshalb kommt ein höherer Preis meist erst nach und nach an.",
+    "a-rohstoffe": "Neben Öl stiegen an diesem Tag auch Kupfer, Gold und Silber. Kupfer hatte aber einen ganz anderen Grund, nämlich einen neuen Zoll in den USA.",
+    "a-dax": "In Frankfurt wird erst am 4. Januar wieder gehandelt. Bis dahin kann sich beim Iran noch viel ändern, in beide Richtungen."
+   },
+   "themen": {
+    "oel": "Hier wirkt der Ölpreis direkt. Am 30. Dezember fiel er um 2,6 Prozent, am Tag darauf stieg er um rund 7 Prozent. Solche Sprünge gab es seit Beginn des Krieges im Iran öfter."
+   },
+   "kette": [
+    {
+     "id": "start",
+     "titel": "Trump prüft neue Angriffe auf den Iran"
+    },
+    {
+     "id": "knapp",
+     "nach": "start",
+     "weil": "Am Iran führt die Straße von Hormus vorbei, ein wichtiger Weg für Öl.",
+     "titel": "Öl könnte knapper werden",
+     "mehr": "Schon jetzt kommt weniger Öl aus der Golfregion als vor dem Krieg. Laut der Internationalen Energieagentur waren es zuletzt rund 28 Prozent weniger."
+    },
+    {
+     "id": "preis",
+     "nach": "knapp",
+     "weil": "Aus Sorge davor zahlen Käufer schon jetzt mehr.",
+     "titel": "Der Ölpreis steigt",
+     "fuer": [
+      "oel",
+      "a-rohstoffe"
+     ]
+    },
+    {
+     "id": "kerosin",
+     "nach": "preis",
+     "weil": "Aus Öl wird Kerosin gemacht, der Treibstoff für Flugzeuge.",
+     "titel": "Fliegen wird teurer",
+     "fuer": [
+      "a-lufthansa"
+     ]
+    },
+    {
+     "id": "firmen",
+     "nach": "preis",
+     "weil": "Viele Fabriken und Transporte brauchen Energie.",
+     "titel": "Höhere Kosten für viele Firmen",
+     "mehr": "Bleibt Öl lange teuer, können auch die Preise im Laden schneller steigen. Dann könnten Notenbanken die Zinsen länger hoch halten.",
+     "fuer": [
+      "a-dax"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Global Oil Shock, 31. Dezember (Englisch)",
+     "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
+    },
+    {
+     "name": "ms-aktuell, 31. Dezember",
+     "url": "https://ms-aktuell.de/welt/oelpreis-silvester-iran-31-12-2026/"
+    },
+    {
+     "name": "ARIVA mit dpa-AFX, 31. Dezember",
+     "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-verluste-am-letzten-12255321"
+    },
+    {
+     "name": "GV Wire mit Reuters, 30. Dezember (Englisch)",
+     "url": "https://gvwire.com/2026/12/30/oil-down-3-as-us-inventories-rise-prices-still-up-sharply-for-year/"
+    }
+   ],
+   "seit": "2026-12-31"
+  },
+  {
+   "id": "n-kupferzoll",
+   "datum": "2026-12-30",
+   "gewicht": 2,
+   "wichtig": [
+    "a-kupfer",
+    "a-riotinto"
+   ],
+   "titel": "USA verlangen Zoll auf Kupfer",
+   "kurz": "Die USA verlangen ab dem 1. Januar einen Zoll von 15 Prozent auf reines Kupfer aus dem Ausland, 2028 sollen es 30 Prozent sein.",
+   "passiert": "Das hat Trump am 30. Dezember angeordnet. Ein Zoll ist eine Abgabe auf Waren, die ins Land kommen. Die USA wollen weniger vom Ausland abhängen und mehr Kupfer selbst herstellen. Kupfer, das noch im Gestein steckt, und Schrott sind laut einem Bericht vorerst ausgenommen. Viele hatten damit so kurz vor dem Jahresende nicht gerechnet. In London kostete Kupfer am 31. Dezember zeitweise rund 9 Prozent mehr als am Vortag, in den USA noch deutlich mehr. Danach gaben die Preise wieder etwas nach.",
+   "bedeutet": "Kupfer steckt in Stromkabeln, Autos und Elektrogeräten. Fast die Hälfte des reinen Kupfers, das die USA einführen, kommt aus Chile. Firmen, die Kupfer in den USA herstellen, haben jetzt einen Vorteil. Firmen, die es dort brauchen, zahlen wohl mehr. Allerdings liegt in den USA schon sehr viel Kupfer auf Lager, etwa so viel, wie das Land in einem Jahr verbraucht. Das kann die Wirkung bremsen. Länder wie Chile könnten außerdem um Ausnahmen bitten.",
+   "wirkung": [
+    {
+     "lage": "gemischt",
+     "fuer": [
+      "a-kupfer"
+     ],
+     "satz": "Der Preis stieg nach der Ankündigung stark. Ein Zoll kann aber auch dazu führen, dass die USA weniger Kupfer einkaufen."
+    },
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-riotinto"
+     ],
+     "satz": "Rio Tinto stellt Kupfer auch in den USA her. Auf dieses Kupfer fällt kein Zoll an, und der höhere Preis hilft."
+    },
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-rohstoffe"
+     ],
+     "satz": "Kupfer ist einer von vielen Rohstoffen. Ein höherer Preis hilft diesem Korb ein Stück."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-tesla"
+     ],
+     "satz": "Elektroautos brauchen viel Kupfer, und Tesla baut auch in den USA Autos. Wie viel der Zoll die Firma kostet, ist nicht bekannt."
+    }
+   ],
+   "langfristig": {
+    "lage": "ja",
+    "satz": "Der Zoll soll über Jahre gelten und 2028 noch steigen. Ausnahmen für einzelne Länder sind aber möglich."
+   },
+   "fuer": {
+    "a-kupfer": "Schon im Lauf des Jahres 2026 wurde sehr viel Kupfer in die USA gebracht, weil viele mit einem Zoll rechneten. Fällt dieser Grund weg, könnte dort erst einmal weniger gekauft werden. Weltweit könnte Kupfer dann anders verteilt werden als bisher.",
+    "a-riotinto": "In den USA gibt es nur zwei Werke, die Kupfer aus Gestein schmelzen. Eines gehört Rio Tinto, das andere dem Konkurrenten Freeport-McMoRan. Freeport stieg am 31. Dezember um 12,5 Prozent, Rio Tinto laut einem Bericht zeitweise um mehr als 3 Prozent. Rio Tinto verkauft neben Kupfer vor allem Eisenerz, dafür gilt dieser Zoll nicht.",
+    "a-rohstoffe": "In einem Korb mit vielen Rohstoffen kommt ein Sprung bei Kupfer nur zum Teil an. Öl, Gold und Silber stiegen am 31. Dezember ebenfalls.",
+    "a-tesla": "Reuters schreibt, dass der Zoll die Kosten für Hersteller von Autos und Elektrogeräten erhöhen könnte. Tesla selbst nennt der Bericht nicht. Alle Autofirmen mit Werken in den USA stehen vor derselben Frage."
+   },
+   "kette": [
+    {
+     "id": "start",
+     "titel": "Zoll auf reines Kupfer in den USA"
+    },
+    {
+     "id": "teurer",
+     "nach": "start",
+     "weil": "Auf Kupfer aus dem Ausland kommen 15 Prozent dazu.",
+     "titel": "Kupfer wird in den USA teurer",
+     "mehr": "Ein großer Teil kommt bisher aus Chile, Kanada, Kongo, Peru und Mexiko.",
+     "fuer": [
+      "a-kupfer",
+      "a-rohstoffe"
+     ]
+    },
+    {
+     "id": "hersteller",
+     "nach": "teurer",
+     "weil": "Wer Kupfer in den USA herstellt, zahlt darauf keinen Zoll.",
+     "titel": "Hersteller in den USA im Vorteil",
+     "fuer": [
+      "a-riotinto"
+     ]
+    },
+    {
+     "id": "kaeufer",
+     "nach": "teurer",
+     "weil": "Fabriken in den USA brauchen Kupfer für Kabel, Motoren und Geräte.",
+     "titel": "Fabriken könnten mehr bezahlen",
+     "fuer": [
+      "a-tesla"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Yahoo Finance mit Reuters, 31. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html"
+    },
+    {
+     "name": "NAI 500, 31. Dezember (Englisch)",
+     "url": "https://nai500.com/blog/2026/12/copper-tariff-shock-lifts-miners-as-traders-brace/"
+    },
+    {
+     "name": "Kiplinger, 31. Dezember (Englisch)",
+     "url": "https://www.kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today"
+    },
+    {
+     "name": "aktiencheck, S&P 500 am 31. Dezember",
+     "url": "https://aktiencheck.de/artikel/sp-500-analyse-am-nachmittag-31-12-2026"
+    }
+   ],
+   "seit": "2026-12-31"
+  },
+  {
+   "id": "n-palantir-rekord",
+   "datum": "2026-12-30",
+   "gewicht": 2,
+   "wichtig": [
+    "a-palantir"
+   ],
+   "ueber": [
+    "a-palantir"
+   ],
+   "titel": "Palantir so hoch wie nie",
+   "kurz": "Die Aktie von Palantir schloss am 30. Dezember auf einem Rekord, weil der größte Auftrag der Firma stark wächst.",
+   "passiert": "Es geht um Maven, ein Programm für das Militär der USA, das bei der Planung von Einsätzen hilft. Eine Bank hat ausgerechnet, dass dieser Auftrag derzeit rund 1,1 Milliarden Dollar im Jahr bringt. Das wären 158 Prozent mehr als vor einem Jahr. Die Aktie stieg am 30. Dezember um 2,1 Prozent und im ganzen Dezember bis dahin um 24 Prozent.",
+   "bedeutet": "Die Zahl ist eine Schätzung der Bank, keine Meldung von Palantir. Die Bank hält für 2027 sogar rund 2 Milliarden Dollar aus diesem Auftrag für möglich. Fest zugesagt ist davon weniger: Das Parlament der USA hat bis März bis zu 568 Millionen Dollar dafür freigegeben. Wie es danach weitergeht, muss noch entschieden werden. Bei Firmenkunden wird die Konkurrenz stärker, zum Beispiel durch Anthropic, OpenAI und Databricks.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-palantir"
+     ],
+     "satz": "Der größte Auftrag wächst laut der Schätzung einer Bank sehr schnell. Das Geld dafür ist aber erst bis März freigegeben."
+    }
+   ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Wird Maven dauerhaft beim Militär eingesetzt, wirkt das über Jahre. Dafür braucht es aber jedes Mal neues Geld vom Parlament."
+   },
+   "fuer": {
+    "a-palantir": "Auch Polen, Großbritannien und die NATO führen Maven ein. Im dritten Quartal nahm Palantir in den USA aber zum ersten Mal mehr von Firmen ein als vom Staat. Beide Seiten zählen also. Nach so einem starken Anstieg steckt viel Hoffnung im Kurs, Enttäuschungen können ihn dann stärker treffen."
+   },
+   "quellen": [
+    {
+     "name": "Yahoo Finance, 31. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/technology/article/palantir-stock-hits-record-high-as-its-biggest-pentagon-contract-surges-133636052.html"
+    },
+    {
+     "name": "The Inference, 31. Dezember (Englisch)",
+     "url": "https://theinference.org/article/palantir-closes-at-a-record-212-92-with-maven-funding-secured-only-through-march"
+    }
+   ],
+   "seit": "2026-12-31"
+  },
+  {
+   "id": "n-silber-3112",
+   "datum": "2026-12-31",
+   "gewicht": 2,
+   "wichtig": [
+    "a-silber"
+   ],
+   "titel": "Silber springt nach oben",
+   "kurz": "Silber kostete am 31. Dezember zeitweise rund 7 Prozent mehr als am Vortag, Gold knapp 2 Prozent mehr.",
+   "passiert": "Eine Feinunze, das sind rund 31 Gramm, kostete bei Silber etwa 44 Dollar und bei Gold etwa 3.600 Dollar. Einen klaren Auslöser nennt der Bericht nicht. Am Abend davor hatte die US-Notenbank noch gezeigt, dass sie die Zinsen wohl weiter anhebt. Das drückt sonst oft auf den Preis.",
+   "bedeutet": "Trotz des Sprungs liegen beide weit unter ihren Rekorden vom Januar. Gold verlor im Jahr 2026 rund 17 bis 18 Prozent, so viel wie seit 2013 nicht. Silber liegt rund 64 Prozent unter seinem Rekord vom 26. Januar. Silber schwankt meist viel stärker als Gold, nach oben und nach unten.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-silber"
+     ],
+     "satz": "Der Preis stieg an einem Tag stark. Er liegt aber noch weit unter dem Rekord vom Januar."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-gold"
+     ],
+     "satz": "Knapp 2 Prozent mehr gleichen nur einen kleinen Teil der Verluste aus dem Jahr 2026 aus."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-goldminen"
+     ],
+     "satz": "Goldminen verkaufen ihr Gold zum aktuellen Preis. Ein einzelner besserer Tag ändert an ihrem Gewinn wenig."
+    }
+   ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Es war ein einzelner Tag kurz vor dem Jahreswechsel. Auf Dauer zählt mehr, wie sich die Zinsen entwickeln."
+   },
+   "fuer": {
+    "a-silber": "Silber wird auch in der Industrie gebraucht. Deshalb hängt der Preis nicht nur an Zinsen, sondern auch daran, wie gut es Fabriken geht. Das macht ihn unruhiger als den Goldpreis.",
+    "a-gold": "Ende Januar kostete Gold noch rund 5.595 Dollar, so viel wie nie zuvor. Seitdem ist der Preis um etwa 36 Prozent gefallen. In Euro kann das anders aussehen, weil sich auch der Wechselkurs bewegt.",
+    "a-goldminen": "Die Kosten der Minen bleiben meist ähnlich, egal was Gold kostet. Deshalb spüren sie Änderungen beim Goldpreis oft stärker als das Gold selbst."
+   },
+   "quellen": [
+    {
+     "name": "USAGOLD, 31. Dezember (Englisch)",
+     "url": "https://www.usagold.com/daily-precious-metals-market-report-december-31-2026/"
+    }
+   ],
+   "seit": "2026-12-31"
+  },
+  {
+   "id": "n-usa-2026",
+   "datum": "2026-12-31",
+   "gewicht": 2,
+   "titel": "US-Börsen: Plus trotz schwachem Ende",
+   "kurz": "Der S&P 500 beendet das Jahr 2026 rund 6 Prozent höher, verlor am letzten Handelstag aber 0,9 Prozent.",
+   "passiert": "Am 31. Dezember belasteten der höhere Ölpreis und steigende Zinsen. Auslöser war die Sorge vor neuen Angriffen der USA auf den Iran. Der S&P 500 fiel damit den vierten Handelstag in Folge und auch den vierten Monat in Folge. So eine Reihe schwacher Monate gab es zuletzt 2011. Für das ganze Jahr bleibt trotzdem ein Plus. Es war aber das schwächste Jahr seit 2022.",
+   "bedeutet": "Höhere Zinsen machen Kredite teurer. Außerdem wirken sichere Anleihen im Vergleich zu Aktien dann attraktiver. Für 2027 nennen Marktteilnehmer drei Sorgen: den Nahen Osten, neue Zölle und weitere Zinserhöhungen. Dagegen steht, dass am letzten Tag wenig gehandelt wurde. Dann bewegen schon wenige Verkäufe die Kurse. In New York geht es am 4. Januar weiter.",
+   "wirkung": [
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-sp500",
+      "a-nasdaq",
+      "a-world",
+      "a-allworld",
+      "a-acwi"
+     ],
+     "satz": "Das Minus lag bei rund einem Prozent, und es wurde wenig gehandelt. Über das Geschäft der Firmen sagt so ein Tag kaum etwas."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-nvidia"
+     ],
+     "satz": "Der Rückblick auf den Kurs ändert am Geschäft nichts. Wie es 2027 läuft, sagt er nicht."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "anleihen-usa"
+     ],
+     "satz": "Die Zinsen für US-Staatsanleihen stiegen deutlich. Dann fallen meist die Kurse von Anleihen, die es schon gibt. Neue bringen dafür mehr Zinsen."
+    }
+   ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Eine Jahresbilanz schaut zurück. Die Zinsen und der Streit mit dem Iran können aber länger wirken."
+   },
+   "fuer": {
+    "a-sp500": "Am letzten Tag verloren vor allem Firmen rund ums Reisen, weil Treibstoff teurer wird. Gewinner waren Firmen, die Öl oder Kupfer verkaufen. So gleicht sich in einem Index ein Teil aus.",
+    "a-nasdaq": "Der Nasdaq-100 fiel am 31. Dezember um 1,1 Prozent und beendet das Jahr rund 8 Prozent höher. Dabei hat Nvidia, eine der größten Firmen darin, in diesem Jahr deutlich verloren.",
+    "a-world": "US-Firmen haben hier das größte Gewicht, deshalb zählt New York besonders. Die Börsen in Frankfurt und Tokio waren am 31. Dezember zu.",
+    "a-allworld": "US-Firmen haben hier das größte Gewicht, deshalb zählt New York besonders. Die Börsen in Frankfurt und Tokio waren am 31. Dezember zu.",
+    "a-acwi": "US-Firmen haben hier das größte Gewicht, deshalb zählt New York besonders. Die Börsen in Frankfurt und Tokio waren am 31. Dezember zu.",
+    "a-nvidia": "Nvidia beendet 2026 rund 28 Prozent tiefer und damit zum ersten Mal seit 2022 im Minus. Bis Oktober war die Aktie noch stark gestiegen. Am 31. Dezember verlor sie 1,3 Prozent. Belastet hat zuletzt auch das neue Chip-Gesetz der USA."
+   },
+   "themen": {
+    "anleihen-usa": "Zehnjährige US-Staatsanleihen brachten am 31. Dezember rund 5,2 Prozent Zinsen im Jahr. Am Tag davor waren es rund 5,06 Prozent, zu Jahresbeginn 4,15 Prozent. Steigt dieser Wert, fallen die Kurse älterer Anleihen."
+   },
+   "quellen": [
+    {
+     "name": "ARIVA mit dpa-AFX, 31. Dezember",
+     "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-verluste-am-letzten-12255321"
+    },
+    {
+     "name": "Kiplinger, 31. Dezember (Englisch)",
+     "url": "https://www.kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today"
+    },
+    {
+     "name": "Investing.com zu Nvidia, 31. Dezember (Englisch)",
+     "url": "https://www.investing.com/news/stock-market-news/nvidia-closes-2026-down-28-erases-13-trillion-in-value-5109100"
+    }
+   ],
+   "seit": "2026-12-31"
+  },
+  {
+   "id": "n-bitcoin-2026",
+   "datum": "2026-12-31",
+   "gewicht": 2,
+   "titel": "Bitcoin beendet ein schwaches Jahr",
+   "kurz": "Bitcoin kostete am Abend des 31. Dezember rund 44 Prozent weniger als ein Jahr davor.",
+   "passiert": "In der Nacht stieg der Preis kurz auf über 51.000 Dollar. Am Abend waren es wieder rund 49.000 Dollar. Ein Bericht erklärt den Anstieg mit Fortschritten bei einem geplanten Update, das Bitcoin besser vor sehr starken neuen Computern schützen soll. Danach drückten die Sorge um den Iran, teureres Öl und die Aussicht auf höhere Zinsen auf den Preis.",
+   "bedeutet": "Bitcoin wirft keine Zinsen und keine Gewinne ab. Steigen anderswo die Zinsen, fehlt ihm oft Rückenwind. Aus börsengehandelten Bitcoin-Fonds in den USA floss 2026 unter dem Strich viel Geld ab, rund 7,3 Milliarden Dollar. Am 30. Dezember kam dort aber wieder etwas Geld dazu. Im Dezember fiel Bitcoin zeitweise bis auf 40.800 Dollar und erholte sich dann ein Stück.",
+   "wirkung": [
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-bitcoin"
+     ],
+     "satz": "Im Jahr 2026 zogen viele Anleger Geld aus Bitcoin-Fonds ab, und höhere Zinsen belasten. Ein Rückblick sagt aber nicht, wie es weitergeht."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-strategy"
+     ],
+     "satz": "Die Firma besitzt sehr viele Bitcoin. Fällt deren Preis, sinkt auch der Wert dessen, was ihr gehört."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "krypto"
+     ],
+     "satz": "Die Bewegung am 31. Dezember war klein. Oft geht es hier aber in dieselbe Richtung wie bei Bitcoin."
+    }
+   ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Der Jahreswechsel selbst ändert nichts. Ob das Update kommt und wie sich die Zinsen entwickeln, ist noch offen."
+   },
+   "fuer": {
+    "a-bitcoin": "Solche starken Schwankungen sind bei Bitcoin nicht neu. Es gab schon mehrere Jahre mit großen Verlusten und mehrere mit großen Gewinnen. Daraus lässt sich keine Regel für 2027 ableiten.",
+    "a-ethereum": "Ether kostete am 31. Dezember rund 1.590 Dollar, kaum anders als am Vortag. Oft bewegt sich Ether in dieselbe Richtung wie Bitcoin.",
+    "a-solana": "Solana kostete am 31. Dezember rund 60 Dollar, gut 1 Prozent weniger als am Vortag.",
+    "a-xrp": "XRP kostete am 31. Dezember rund 0,74 Dollar, kaum anders als am Vortag. In den sieben Tagen davor verlor es gut 7 Prozent.",
+    "a-strategy": "Die Aktie fiel 2026 um rund 59 Prozent und damit stärker als Bitcoin selbst. Am 31. Dezember stieg sie um 2,6 Prozent. Meist schwankt sie in beide Richtungen mehr als Bitcoin."
+   },
+   "themen": {
+    "krypto": "Oft bewegen sich viele Kryptowährungen und Firmen aus diesem Bereich in dieselbe Richtung wie Bitcoin. Ein einzelner Tag sagt aber wenig aus."
+   },
+   "quellen": [
+    {
+     "name": "aktiencheck, 31. Dezember",
+     "url": "https://aktiencheck.de/artikel/bitcoin-kurs-dezember-minus-15-prozent-jahreskerze-1-uhr-31-12-2026-20-uhr"
+    },
+    {
+     "name": "The Motley Fool, 31. Dezember (Englisch)",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/"
+    },
+    {
+     "name": "ARIVA mit dpa-AFX, 31. Dezember",
+     "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-verluste-am-letzten-12255321"
+    }
+   ],
+   "seit": "2026-12-31"
+  },
   {
    "id": "n-asml-hynix",
    "datum": "2026-12-30",
@@ -288,60 +730,6 @@
    "seit": "2026-12-30"
   },
   {
-   "id": "n-oel-3012",
-   "datum": "2026-12-30",
-   "gewicht": 2,
-   "titel": "Öl kostet wieder weniger",
-   "kurz": "Öl der Sorte Brent fiel am 30. Dezember um 2,6 Prozent, weil die Lager in den USA voller wurden.",
-   "passiert": "Ein Fass, das sind 159 Liter, kostete am Ende rund 87 Dollar. In den USA lagen am 25. Dezember 5 Millionen Fass Rohöl mehr auf Lager als eine Woche davor. Fachleute hatten mit einem Rückgang gerechnet. Dass die Huthi-Miliz aus dem Jemen neue Angriffe auf Anlagen in Saudi-Arabien meldete, änderte daran nichts. Saudi-Arabien hatte das zunächst nicht bestätigt.",
-   "bedeutet": "Volle Lager heißen: Im Moment ist genug Öl da. Das drückt auf den Preis. Im ganzen Jahr 2026 ist Brent trotzdem rund 43 Prozent teurer geworden. Vor allem der Krieg im Iran hatte den Preis nach oben getrieben. Für 2027 rechnet eine Bank damit, dass weltweit mehr Öl angeboten als gebraucht wird. Neue Angriffe könnten den Preis aber jederzeit wieder nach oben treiben.",
-   "wirkung": [
-    {
-     "lage": "gut",
-     "fuer": [
-      "a-lufthansa"
-     ],
-     "satz": "Kerosin wird aus Öl gemacht und ist für eine Fluglinie ein großer Teil der Kosten. Bleibt Öl billiger, spart die Firma."
-    },
-    {
-     "lage": "schlecht",
-     "fuer": [
-      "a-rohstoffe"
-     ],
-     "satz": "Energie ist ein Teil dieses Korbs. Fällt der Ölpreis, drückt das auf seinen Wert."
-    },
-    {
-     "lage": "schlecht",
-     "fuer": [
-      "oel"
-     ],
-     "satz": "Ein niedrigerer Ölpreis drückt hier meist direkt mit. Ein einzelner Tag ändert aber wenig."
-    }
-   ],
-   "langfristig": {
-    "lage": "nein",
-    "satz": "Die Lager schwanken von Woche zu Woche. Erst wenn Öl länger billiger bleibt, spüren es die Firmen auf Dauer."
-   },
-   "fuer": {
-    "a-lufthansa": "2026 ist Öl deutlich teurer geworden, und Kerosin wird daraus gemacht. Ein einzelner billigerer Tag hilft der Firma kaum. Es zählt, ob der Preis über Monate niedriger bleibt.",
-    "a-rohstoffe": "Energie ist ein Teil dieses Korbs. Andere Rohstoffe können sich zur selben Zeit ganz anders bewegen."
-   },
-   "themen": {
-    "oel": "Der Ölpreis wirkt hier direkt. Nach dem starken Anstieg im Jahr 2026 liegt er auch nach diesem Tag noch deutlich höher als vor einem Jahr."
-   },
-   "quellen": [
-    {
-     "name": "GV Wire mit Reuters, 30. Dezember (Englisch)",
-     "url": "https://gvwire.com/2026/12/30/oil-down-3-as-us-inventories-rise-prices-still-up-sharply-for-year/"
-    },
-    {
-     "name": "onvista, 30. Dezember",
-     "url": "https://www.onvista.de/news/2026/12-30-dax-beendet-2026-mit-jahresplus-von-8-5-prozent-0-20-26598431"
-    }
-   ],
-   "seit": "2026-12-30"
-  },
-  {
    "id": "n-spacex-ki",
    "datum": "2026-12-30",
    "gewicht": 2,
@@ -373,74 +761,6 @@
      "name": "Yahoo Finance mit Reuters, 30. Dezember (Englisch)",
      "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html"
     },
-    {
-     "name": "finanzen.net mit dpa-AFX, 30. Dezember",
-     "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-new-york-schluss-schwacher-vorletzter-handelstag-2026-16138671"
-    },
-    {
-     "name": "Yahoo Finance, Börsentag 30. Dezember (Englisch)",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
-    },
-    {
-     "name": "FinancialJuice, 30. Dezember (Englisch)",
-     "url": "https://features.financialjuice.com/2026/12/30/stocks-fall-as-tech-weakens-and-fed-signals-more-rate-hikes-us-market-wrap/"
-    }
-   ],
-   "seit": "2026-12-30"
-  },
-  {
-   "id": "n-boerse-3012",
-   "datum": "2026-12-30",
-   "gewicht": 1,
-   "titel": "US-Börsen geben noch einmal nach",
-   "kurz": "Der S&P 500 schloss am 30. Dezember 0,8 Prozent tiefer als am Vortag, das dritte Minus in Folge.",
-   "passiert": "Der Nasdaq-100 mit vielen Technikfirmen verlor 0,7 Prozent. Berichte nennen drei Gründe: mögliche strengere Regeln für künstliche Intelligenz, das neue Chip-Gesetz und die Aussicht auf höhere Zinsen. Gefragt waren dagegen Firmen, die vor Angriffen auf Computer schützen.",
-   "bedeutet": "Kurz vor dem Jahreswechsel wird wenig gehandelt. Dann bewegen schon wenige Käufe und Verkäufe die Kurse. In New York ist auch am 31. Dezember noch Handel, am 1. Januar ist die Börse zu.",
-   "wirkung": [
-    {
-     "lage": "klein",
-     "fuer": [
-      "a-sp500",
-      "a-nasdaq",
-      "a-world",
-      "a-allworld",
-      "a-acwi"
-     ],
-     "satz": "Das Minus lag unter einem Prozent, und es wurde wenig gehandelt. Über das Geschäft der Firmen sagt so ein Tag kaum etwas."
-    },
-    {
-     "lage": "klein",
-     "fuer": [
-      "a-nvidia",
-      "a-meta",
-      "a-nike"
-     ],
-     "satz": "Es geht um die Bewegung an einem einzelnen Tag mit wenig Handel. Am Geschäft der Firma hat sich dadurch nichts geändert."
-    },
-    {
-     "lage": "unklar",
-     "fuer": [
-      "a-cyber"
-     ],
-     "satz": "Mehr Angriffe können zu mehr Ausgaben für Schutz führen. Ob daraus neue Aufträge werden, ist offen."
-    }
-   ],
-   "langfristig": {
-    "lage": "nein",
-    "satz": "Das war ein einzelner Tag mit wenig Handel. Das Chip-Gesetz und die Zinsen können länger wirken, waren aber schon vorher bekannt."
-   },
-   "fuer": {
-    "a-sp500": "Unter den großen Technikfirmen gaben Nvidia mit 2,5 Prozent und Meta mit 2,3 Prozent am stärksten nach. Tesla stieg dagegen um 0,8 Prozent.",
-    "a-nasdaq": "Unter den großen Technikfirmen gaben Nvidia mit 2,5 Prozent und Meta mit 2,3 Prozent am stärksten nach. Tesla stieg dagegen um 0,8 Prozent.",
-    "a-world": "US-Firmen haben hier das größte Gewicht. Das Minus in New York zählt deshalb mehr als das kleine Plus in Frankfurt am selben Tag.",
-    "a-allworld": "US-Firmen haben hier das größte Gewicht. Das Minus in New York zählt deshalb mehr als das kleine Plus in Frankfurt am selben Tag.",
-    "a-acwi": "US-Firmen haben hier das größte Gewicht. Das Minus in New York zählt deshalb mehr als das kleine Plus in Frankfurt am selben Tag.",
-    "a-nvidia": "Nvidia verlor 2,5 Prozent im Vergleich zum Vortag. Auch andere Chipfirmen gaben nach. Das neue Gesetz, das starke KI-Chips von China fernhält, soll am 1. Januar in Kraft treten.",
-    "a-meta": "Meta verlor 2,3 Prozent im Vergleich zum Vortag. Der Chef der KI-Abteilung hatte sich abwertend über menschliche Intelligenz geäußert und sich dann entschuldigt. Ob das der Grund war, ist nicht klar.",
-    "a-nike": "Nike verlor 2,8 Prozent und war damit am 30. Dezember die schwächste Aktie im Dow Jones, einem Index mit 30 großen US-Firmen. Einen neuen Grund nennt der Bericht nicht.",
-    "a-cyber": "Einige Firmen, die vor Angriffen auf Computer schützen, stiegen um bis zu 4,8 Prozent, darunter CrowdStrike und Palo Alto Networks. Kurz davor hatte Google den Diebstahl von Programmcode gemeldet."
-   },
-   "quellen": [
     {
      "name": "finanzen.net mit dpa-AFX, 30. Dezember",
      "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-new-york-schluss-schwacher-vorletzter-handelstag-2026-16138671"
@@ -1247,64 +1567,6 @@
    "seit": "2026-12-27"
   },
   {
-   "id": "n-hormus",
-   "datum": "2026-12-27",
-   "gewicht": 2,
-   "titel": "Unruhe auf wichtigem Weg für Öl",
-   "kurz": "Iran meldet brennende Öltanker in der Straße von Hormus, bestätigt ist das bisher nicht.",
-   "passiert": "Laut Iran sind dort am 27. Dezember mehrere Tanker auf Minen gefahren. Die Schiffe nannte Iran nicht. Die USA hatten frühere Meldungen dieser Art zurückgewiesen, und auch ein großer Verband der Reeder widerspricht: Schäden an Schiffen kämen eher von Drohnen oder Raketen. Am 28. Dezember kostete Öl der Sorte Brent am Ende 90,15 Dollar je Fass, 0,7 Prozent weniger als am Handelstag davor.",
-   "bedeutet": "Durch diese Meerenge am Persischen Golf fahren viele Schiffe mit Öl. Wird der Weg unsicherer, steigt oft der Ölpreis, weil Öl knapper werden könnte. Am ersten Handelstag nach der Meldung blieb ein Sprung aber aus.",
-   "wirkung": [
-    {
-     "lage": "klein",
-     "fuer": [
-      "oel"
-     ],
-     "satz": "Wird Öl knapper, steigt oft der Preis. Am 28. Dezember, dem ersten Handelstag nach der Meldung, fiel er aber leicht."
-    },
-    {
-     "lage": "klein",
-     "fuer": [
-      "a-lufthansa"
-     ],
-     "satz": "Teureres Öl macht Kerosin teurer. Am 28. Dezember, dem ersten Handelstag nach der Meldung, fiel der Ölpreis aber leicht."
-    },
-    {
-     "lage": "klein",
-     "fuer": [
-      "a-rohstoffe"
-     ],
-     "satz": "Energie ist ein Teil dieses Korbs. Am 28. Dezember, dem ersten Handelstag nach der Meldung, fiel der Ölpreis aber leicht."
-    }
-   ],
-   "langfristig": {
-    "lage": "offen",
-    "satz": "Der Schiffsverkehr dort ist schon seit Ende Februar stark gestört. Ob sich das durch diese Meldung ändert, weiß man noch nicht."
-   },
-   "fuer": {
-    "a-lufthansa": "Kerosin wird aus Öl gemacht und gehört für Fluglinien zu den großen Kosten. Steigt der Ölpreis länger, wird Fliegen für die Firma teurer.",
-    "a-rohstoffe": "Energie ist ein Teil dieses Korbs. Andere Rohstoffe können sich zur selben Zeit ganz anders bewegen."
-   },
-   "themen": {
-    "oel": "Hier wirkt der Ölpreis direkt. Am 1. Dezember stieg er nach einer ähnlichen Meldung an einem Tag um fast 5 Prozent, später fiel er wieder."
-   },
-   "quellen": [
-    {
-     "name": "The Eastern Herald, 27. Dezember (Englisch)",
-     "url": "https://easternherald.com/2026/12/27/irgc-two-tankers-mines-hormuz-ghanam-southern-route-warning/"
-    },
-    {
-     "name": "The Company Chronicle, 27. Dezember (Englisch)",
-     "url": "https://thecompanychronicle.com/story/weekend-brief-december-27-2026"
-    },
-    {
-     "name": "The Boston Report, 28. Dezember (Englisch)",
-     "url": "https://thebostonreport.com/2026/12/28/stocks-oil-bonds-december-28-2026-cuba-strike"
-    }
-   ],
-   "seit": "2026-12-27"
-  },
-  {
    "id": "n-chips",
    "datum": "2026-12-24",
    "gewicht": 3,
@@ -1313,7 +1575,7 @@
    ],
    "titel": "Neues Chip-Gesetz in den USA",
    "kurz": "Trump unterschreibt das Gesetz nicht, das starke KI-Chips von China fernhält, lässt es aber gelten.",
-   "passiert": "Das Parlament der USA hat strengere Regeln für den Verkauf von KI-Chips nach China beschlossen, ohne Gegenstimme. Am 24. Dezember wollte Präsident Trump das Gesetz noch unterschreiben. Am 27. Dezember sagte er: Er unterschreibt nicht, hält es aber auch nicht auf. Damit gilt es ohne seine Unterschrift, sobald die Frist abläuft, wohl am 1. Januar.",
+   "passiert": "Das Parlament der USA hat strengere Regeln für den Verkauf von KI-Chips nach China beschlossen, ohne Gegenstimme. Am 24. Dezember wollte Präsident Trump das Gesetz noch unterschreiben. Am 27. Dezember sagte er: Er unterschreibt nicht, hält es aber auch nicht auf. Damit gilt es ohne seine Unterschrift, sobald die Frist abläuft, wohl am 1. Januar. Einige Regeln gelten laut einem Fachbericht dann sofort: Für die stärksten Chips gibt es für Käufer in China keine Erlaubnis mehr, und Strafen werden höher. Andere Regeln folgen erst in den Monaten danach.",
    "bedeutet": "Firmen, die solche Chips oder Maschinen dafür bauen, könnten weniger nach China verkaufen. China hat Gegenmaßnahmen angekündigt.",
    "wirkung": [
     {
@@ -1393,7 +1655,7 @@
    ],
    "langfristig": {
     "lage": "ja",
-    "satz": "Ein Gesetz wirkt über Jahre, nicht nur ein paar Tage. Für Chipfirmen könnte China als Kunde kleiner werden. In Kraft ist es noch nicht, aber Trump hält es nicht auf."
+    "satz": "Ein Gesetz wirkt über Jahre, nicht nur ein paar Tage. Für Chipfirmen könnte China als Kunde kleiner werden. Die Frist endet wohl am 1. Januar."
    },
    "fuer": {
     "a-nvidia": "Nvidia ist direkt betroffen. Die stärksten Chips der Firma dürften dann nicht mehr an Firmen in China gehen. Für ältere Modelle bleibt eine Erlaubnis möglich. In der eigenen Prognose für das laufende Quartal hat Nvidia laut einem Bericht schon keine Verkäufe von Chips für Rechenzentren in China eingeplant.",
@@ -1407,9 +1669,9 @@
     "a-em": "Der Chiphersteller TSMC aus Taiwan ist hier die größte Firma. Taiwans Börse fiel am 23. Dezember um 3,6 Prozent und stieg am Tag darauf um 2,1 Prozent.",
     "a-europa": "ASML aus den Niederlanden baut Maschinen für die Chipherstellung und gehört zu den größten Firmen im STOXX Europe 600. ASML wird in Berichten als möglicher Betroffener genannt.",
     "a-dax": "Der DAX ist vor allem indirekt betroffen. Liefert China weniger seltene Erden, könnte das Fabriken in Deutschland treffen.",
-    "a-amazon": "Amazon vermietet Rechenleistung an andere Firmen. Das Gesetz soll auch verhindern, dass Firmen aus China starke Chips einfach über solche Anbieter mieten.",
-    "a-microsoft": "Microsoft vermietet Rechenleistung an andere Firmen. Das Gesetz soll auch verhindern, dass Firmen aus China starke Chips einfach über solche Anbieter mieten.",
-    "a-alphabet": "Google vermietet Rechenleistung an andere Firmen. Das Gesetz soll auch verhindern, dass Firmen aus China starke Chips einfach über solche Anbieter mieten."
+    "a-amazon": "Amazon vermietet Rechenleistung an andere Firmen. Das Gesetz soll auch verhindern, dass Firmen aus China starke Chips einfach über solche Anbieter mieten. Genauere Regeln dazu sollen innerhalb von 60 Tagen folgen.",
+    "a-microsoft": "Microsoft vermietet Rechenleistung an andere Firmen. Das Gesetz soll auch verhindern, dass Firmen aus China starke Chips einfach über solche Anbieter mieten. Genauere Regeln dazu sollen innerhalb von 60 Tagen folgen.",
+    "a-alphabet": "Google vermietet Rechenleistung an andere Firmen. Das Gesetz soll auch verhindern, dass Firmen aus China starke Chips einfach über solche Anbieter mieten. Genauere Regeln dazu sollen innerhalb von 60 Tagen folgen."
    },
    "quellen": [
     {
@@ -1463,6 +1725,10 @@
     {
      "name": "Invezz zu Nvidia, 29. Dezember (Englisch)",
      "url": "https://invezz.com/news/2026/12/29/nvidia-stock-faces-a-new-years-day-test-after-trumps-latest-china-decision/"
+    },
+    {
+     "name": "FinanceFeeds, was ab Januar gilt (Englisch)",
+     "url": "https://financefeeds.com/nvidia-stock-chip-export-law-what-changes-friday/"
     }
    ],
    "themen": {
@@ -1638,53 +1904,6 @@
     {
      "name": "24/7 Wall St., 22. Dezember (Englisch)",
      "url": "https://247wallst.com/investing/2026/12/23/nvidia-fell-4-6-and-amd-dropped-5-8-should-investors-buy-the-ai-chip-sell-off-heading-into-2027/"
-    }
-   ]
-  },
-  {
-   "id": "n-gold",
-   "datum": "2026-12-24",
-   "gewicht": 2,
-   "titel": "Gold vor schwachem Jahr",
-   "kurz": "Gold kostete an Heiligabend rund 16 Prozent weniger als zu Jahresbeginn.",
-   "passiert": "Eine Feinunze, das sind rund 31 Gramm, kostete am 24. Dezember etwa 3.645 Dollar. Ende Januar lag der Preis noch bei über 5.500 Dollar. So hoch war er nie zuvor.",
-   "bedeutet": "Gold bringt keine Zinsen. Steigen die Zinsen, wirken andere Anlagen im Vergleich attraktiver. Das drückt oft auf den Goldpreis.",
-   "wirkung": [
-    {
-     "lage": "schlecht",
-     "fuer": [
-      "a-gold"
-     ],
-     "satz": "Gold kostet in Dollar weniger als zu Jahresbeginn. Steigende Zinsen drücken oft zusätzlich, weil Gold selbst keine bringt."
-    },
-    {
-     "lage": "schlecht",
-     "fuer": [
-      "a-goldminen"
-     ],
-     "satz": "Goldminen verkaufen ihr Gold zum aktuellen Preis. Fällt er, bleibt ihnen oft weniger Gewinn."
-    }
-   ],
-   "langfristig": {
-    "lage": "offen",
-    "satz": "Ein schwaches Jahr sagt nicht, wie es weitergeht. Viel hängt davon ab, wie sich die Zinsen entwickeln."
-   },
-   "fuer": {
-    "a-gold": "In Euro kann die Entwicklung anders aussehen als in Dollar, weil sich auch der Wechselkurs bewegt.",
-    "a-goldminen": "Goldminen verkaufen ihr Gold zum aktuellen Preis. Ein niedrigerer Goldpreis drückt deshalb oft auf ihren Gewinn."
-   },
-   "quellen": [
-    {
-     "name": "aktiencheck, 24. Dezember",
-     "url": "https://aktiencheck.de/artikel/goldpreis-heiligabend-jahresbilanz-minus-16-prozent-fed-januar-24-12-2026-22-uhr"
-    },
-    {
-     "name": "World Gold Council (Englisch)",
-     "url": "https://www.gold.org/news-and-events/press-releases/central-bank-buying-and-etf-inflows-support-gold-demand-q3/"
-    },
-    {
-     "name": "aktiencheck, Zentralbanken",
-     "url": "https://aktiencheck.de/artikel/goldpreis-zentralbanken-675-tonnen-warum-faellt-gold-24-12-2026-10-uhr"
     }
    ]
   },
@@ -4825,6 +5044,11 @@
  },
  "tagebuch": [
   {
+   "datum": "2026-12-31",
+   "lage": "ruhig",
+   "satz": "In den USA ging es zum Jahresende etwas abwärts, Öl wurde deutlich teurer. In Frankfurt war die Börse zu."
+  },
+  {
    "datum": "2026-12-30",
    "lage": "ruhig",
    "satz": "Der DAX stieg leicht und beendet 2026 im Plus. In den USA ging es den dritten Handelstag in Folge etwas abwärts."
@@ -5326,14 +5550,20 @@
    "vom": "2026-12-28"
   },
   "a-kupfer": {
-   "zeile": "Am 22. Dezember fiel der Preis um 1,0 Prozent.",
-   "zuletzt": "Am 22. Dezember fiel Kupfer um 1,0 Prozent. Ein US-Gesetz zu Chip-Exporten weckte Zweifel am Boom der künstlichen Intelligenz. In Chile musste eine Mine zehn Tage pausieren.",
+   "zeile": "Die USA verlangen ab dem 1. Januar einen Zoll auf Kupfer.",
+   "zuletzt": "Am 30. Dezember ordnete Trump einen Zoll von 15 Prozent auf reines Kupfer an. 2028 sollen es 30 Prozent sein. Der Preis sprang am Tag darauf stark nach oben und gab dann etwas nach.",
    "quellen": [
     {
-     "name": "aktiencheck, 23. Dezember",
-     "url": "https://aktiencheck.de/artikel/kupferpreis-chip-streit-11910-dollar-los-bronces-chile-23-12-2026-18-uhr"
+     "name": "Yahoo Finance mit Reuters, 31. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html"
+    },
+    {
+     "name": "NAI 500, 31. Dezember (Englisch)",
+     "url": "https://nai500.com/blog/2026/12/copper-tariff-shock-lifts-miners-as-traders-brace/"
     }
-   ]
+   ],
+   "vielLos": true,
+   "vom": "2026-12-31"
   },
   "a-rohstoffe": {
    "zeile": "Keine eigenen Nachrichten.",
@@ -5346,24 +5576,27 @@
    ]
   },
   "a-silber": {
-   "zeile": "Weit unter dem Rekord vom Januar.",
-   "zuletzt": "Am 24. Dezember lag der Preis rund 65 Prozent unter seinem Rekord vom 26. Januar. Höhere US-Zinsen und ein starker Dollar belasten ihn.",
+   "zeile": "Am 31. Dezember stieg der Preis stark.",
+   "zuletzt": "Am 31. Dezember kostete Silber zeitweise rund 7 Prozent mehr als am Vortag. Es liegt aber noch rund 64 Prozent unter seinem Rekord vom 26. Januar.",
    "quellen": [
     {
-     "name": "aktiencheck, 24. Dezember",
-     "url": "https://aktiencheck.de/artikel/silberpreis-shanghai-aufschlag-comex-abfluss-24-12-2026"
+     "name": "USAGOLD, 31. Dezember (Englisch)",
+     "url": "https://www.usagold.com/daily-precious-metals-market-report-december-31-2026/"
     }
-   ]
+   ],
+   "vom": "2026-12-31"
   },
   "a-oel": {
-   "zeile": "Am 23. Dezember fiel der Ölpreis deutlich.",
-   "zuletzt": "Am 23. Dezember fiel Brent-Öl um rund 3,5 Prozent. Trump hatte laut Reuters keinen Plan für neue Angriffe auf den Iran. Angriffe auf Tanker sorgten zugleich für Unruhe.",
+   "zeile": "Am 31. Dezember stieg der Ölpreis stark.",
+   "zuletzt": "Am 31. Dezember stieg Brent-Öl um rund 7 Prozent auf etwa 90 Dollar je Fass. Laut Berichten prüft Trump neue Angriffe auf den Iran. Entschieden war an diesem Tag nichts.",
    "quellen": [
     {
-     "name": "aktiencheck, 24. Dezember",
-     "url": "https://aktiencheck.de/artikel/oelpreis-brent-90-dollar-heiligabend-wochenbilanz-kriegspraemie-24-12-2026-10"
+     "name": "Global Oil Shock, 31. Dezember (Englisch)",
+     "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
     }
-   ]
+   ],
+   "vielLos": true,
+   "vom": "2026-12-31"
   },
   "a-bitcoin": {
    "zeile": "Am 28. Dezember etwas tiefer.",
@@ -6281,22 +6514,19 @@
    ]
   },
   "a-palantir": {
-   "zeile": "Ende November kam ein großer Auftrag aus Polen.",
-   "zuletzt": "Am 2. November meldete Palantir 96 Prozent mehr Umsatz für das dritte Quartal. Am 27. November unterschrieb Polen einen Vertrag über fünf Jahre für Software fürs Militär.",
+   "zeile": "Die Aktie erreichte am 30. Dezember einen Rekord.",
+   "zuletzt": "Der größte Auftrag, ein Programm für das US-Militär, bringt laut der Schätzung einer Bank rund 1,1 Milliarden Dollar im Jahr. Am 2. November meldete Palantir 96 Prozent mehr Umsatz für das dritte Quartal.",
    "quellen": [
+    {
+     "name": "Yahoo Finance, 31. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/technology/article/palantir-stock-hits-record-high-as-its-biggest-pentagon-contract-surges-133636052.html"
+    },
     {
      "name": "Palantir, Quartalszahlen bei der SEC (Englisch)",
      "url": "https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000045/a2026q3ex991pressrelease.htm"
-    },
-    {
-     "name": "Notes from Poland (Englisch)",
-     "url": "https://notesfrompoland.com/2026/11/27/poland-signs-300m-deal-with-palantir-for-ai-powered-battlefield-software-platform/"
-    },
-    {
-     "name": "Jorgai, Nasdaq-100 (Englisch)",
-     "url": "https://jorgai.com/blog/nasdaq-100-changes-december-2026"
     }
-   ]
+   ],
+   "vom": "2026-12-31"
   },
   "a-paypal": {
    "zeile": "Anfang Dezember hat PayPal einen Umbau angekündigt.",

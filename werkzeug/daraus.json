@@ -304,7 +304,7 @@
    ],
    "langfristig": {
     "lage": "ja",
-    "satz": "Ein Gesetz wirkt über Jahre, nicht nur ein paar Tage. Für Chipfirmen könnte China als Kunde kleiner werden. In Kraft ist es noch nicht, aber Trump hält es nicht auf."
+    "satz": "Ein Gesetz wirkt über Jahre, nicht nur ein paar Tage. Für Chipfirmen könnte China als Kunde kleiner werden. Die Frist endet wohl am 1. Januar."
    },
    "quellen": [
     {
@@ -358,6 +358,10 @@
     {
      "name": "Invezz zu Nvidia, 29. Dezember (Englisch)",
      "url": "https://invezz.com/news/2026/12/29/nvidia-stock-faces-a-new-years-day-test-after-trumps-latest-china-decision/"
+    },
+    {
+     "name": "FinanceFeeds, was ab Januar gilt (Englisch)",
+     "url": "https://financefeeds.com/nvidia-stock-chip-export-law-what-changes-friday/"
     }
    ],
    "fuer": [
@@ -680,6 +684,239 @@
     "a-eurostoxx",
     "a-halbleiter",
     "a-micron"
+   ],
+   "themen": []
+  },
+  {
+   "id": "n-kupferzoll",
+   "datum": "2026-12-30",
+   "gewicht": 2,
+   "wichtig": [
+    "a-kupfer",
+    "a-riotinto"
+   ],
+   "titel": "USA verlangen Zoll auf Kupfer",
+   "kurz": "Die USA verlangen ab dem 1. Januar einen Zoll von 15 Prozent auf reines Kupfer aus dem Ausland, 2028 sollen es 30 Prozent sein.",
+   "bedeutet": "Kupfer steckt in Stromkabeln, Autos und Elektrogeräten. Fast die Hälfte des reinen Kupfers, das die USA einführen, kommt aus Chile. Firmen, die Kupfer in den USA herstellen, haben jetzt einen Vorteil. Firmen, die es dort brauchen, zahlen wohl mehr. Allerdings liegt in den USA schon sehr viel Kupfer auf Lager, etwa so viel, wie das Land in einem Jahr verbraucht. Das kann die Wirkung bremsen. Länder wie Chile könnten außerdem um Ausnahmen bitten.",
+   "wirkung": [
+    {
+     "lage": "gemischt",
+     "fuer": [
+      "a-kupfer"
+     ],
+     "satz": "Der Preis stieg nach der Ankündigung stark. Ein Zoll kann aber auch dazu führen, dass die USA weniger Kupfer einkaufen."
+    },
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-riotinto"
+     ],
+     "satz": "Rio Tinto stellt Kupfer auch in den USA her. Auf dieses Kupfer fällt kein Zoll an, und der höhere Preis hilft."
+    },
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-rohstoffe"
+     ],
+     "satz": "Kupfer ist einer von vielen Rohstoffen. Ein höherer Preis hilft diesem Korb ein Stück."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-tesla"
+     ],
+     "satz": "Elektroautos brauchen viel Kupfer, und Tesla baut auch in den USA Autos. Wie viel der Zoll die Firma kostet, ist nicht bekannt."
+    }
+   ],
+   "langfristig": {
+    "lage": "ja",
+    "satz": "Der Zoll soll über Jahre gelten und 2028 noch steigen. Ausnahmen für einzelne Länder sind aber möglich."
+   },
+   "quellen": [
+    {
+     "name": "Yahoo Finance mit Reuters, 31. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html"
+    },
+    {
+     "name": "NAI 500, 31. Dezember (Englisch)",
+     "url": "https://nai500.com/blog/2026/12/copper-tariff-shock-lifts-miners-as-traders-brace/"
+    },
+    {
+     "name": "Kiplinger, 31. Dezember (Englisch)",
+     "url": "https://www.kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today"
+    },
+    {
+     "name": "aktiencheck, S&P 500 am 31. Dezember",
+     "url": "https://aktiencheck.de/artikel/sp-500-analyse-am-nachmittag-31-12-2026"
+    }
+   ],
+   "fuer": [
+    "a-kupfer",
+    "a-riotinto",
+    "a-rohstoffe",
+    "a-tesla"
+   ],
+   "themen": []
+  },
+  {
+   "id": "n-palantir-rekord",
+   "datum": "2026-12-30",
+   "gewicht": 2,
+   "wichtig": [
+    "a-palantir"
+   ],
+   "ueber": [
+    "a-palantir"
+   ],
+   "titel": "Palantir so hoch wie nie",
+   "kurz": "Die Aktie von Palantir schloss am 30. Dezember auf einem Rekord, weil der größte Auftrag der Firma stark wächst.",
+   "bedeutet": "Die Zahl ist eine Schätzung der Bank, keine Meldung von Palantir. Die Bank hält für 2027 sogar rund 2 Milliarden Dollar aus diesem Auftrag für möglich. Fest zugesagt ist davon weniger: Das Parlament der USA hat bis März bis zu 568 Millionen Dollar dafür freigegeben. Wie es danach weitergeht, muss noch entschieden werden. Bei Firmenkunden wird die Konkurrenz stärker, zum Beispiel durch Anthropic, OpenAI und Databricks.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-palantir"
+     ],
+     "satz": "Der größte Auftrag wächst laut der Schätzung einer Bank sehr schnell. Das Geld dafür ist aber erst bis März freigegeben."
+    }
+   ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Wird Maven dauerhaft beim Militär eingesetzt, wirkt das über Jahre. Dafür braucht es aber jedes Mal neues Geld vom Parlament."
+   },
+   "quellen": [
+    {
+     "name": "Yahoo Finance, 31. Dezember (Englisch)",
+     "url": "https://finance.yahoo.com/technology/article/palantir-stock-hits-record-high-as-its-biggest-pentagon-contract-surges-133636052.html"
+    },
+    {
+     "name": "The Inference, 31. Dezember (Englisch)",
+     "url": "https://theinference.org/article/palantir-closes-at-a-record-212-92-with-maven-funding-secured-only-through-march"
+    }
+   ],
+   "fuer": [
+    "a-palantir"
+   ],
+   "themen": []
+  },
+  {
+   "id": "n-iran-oel",
+   "datum": "2026-12-31",
+   "gewicht": 2,
+   "wichtig": [
+    "oel"
+   ],
+   "titel": "Sorge um den Iran macht Öl teurer",
+   "kurz": "Öl der Sorte Brent stieg am 31. Dezember um rund 7 Prozent, weil Trump laut Berichten neue Angriffe auf den Iran prüft.",
+   "bedeutet": "Durch die Straße von Hormus fahren viele Schiffe mit Öl. Kämpfe dort könnten Öl knapper machen, und schon die Sorge davor treibt den Preis. Ein Fachmann sagt aber auch: Kurz vor dem Jahreswechsel wird wenig gehandelt, das hat den Sprung wohl verstärkt. Im ganzen Jahr 2026 ist Brent rund 48 Prozent teurer geworden. Dagegen steht, dass die Internationale Energieagentur für 2027 mehr Angebot als Bedarf erwartet. Und es laufen Gespräche, um den Streit zu beruhigen.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "oel"
+     ],
+     "satz": "Ein höherer Ölpreis hilft hier meist direkt. Beschlossen ist aber nichts, und die Sorge kann schnell wieder nachlassen."
+    },
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-rohstoffe"
+     ],
+     "satz": "Energie ist ein Teil dieses Korbs. Steigt der Ölpreis, stützt das seinen Wert."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-lufthansa"
+     ],
+     "satz": "Kerosin wird aus Öl gemacht und gehört für eine Fluglinie zu den großen Kosten. Bleibt Öl so teuer, wird Fliegen für die Firma teurer."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-dax"
+     ],
+     "satz": "Teures Öl macht für viele Firmen Energie und Transport teurer. Die Börse in Frankfurt war am 31. Dezember zu und konnte noch nicht reagieren."
+    }
+   ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Es hängt davon ab, ob es neue Angriffe gibt. Bisher ist nichts entschieden, und der Ölpreis schwankt seit Beginn des Krieges stark."
+   },
+   "quellen": [
+    {
+     "name": "Global Oil Shock, 31. Dezember (Englisch)",
+     "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
+    },
+    {
+     "name": "ms-aktuell, 31. Dezember",
+     "url": "https://ms-aktuell.de/welt/oelpreis-silvester-iran-31-12-2026/"
+    },
+    {
+     "name": "ARIVA mit dpa-AFX, 31. Dezember",
+     "url": "https://www.ariva.de/news/roundup-aktien-new-york-schluss-verluste-am-letzten-12255321"
+    },
+    {
+     "name": "GV Wire mit Reuters, 30. Dezember (Englisch)",
+     "url": "https://gvwire.com/2026/12/30/oil-down-3-as-us-inventories-rise-prices-still-up-sharply-for-year/"
+    }
+   ],
+   "fuer": [
+    "a-dax",
+    "a-lufthansa",
+    "a-rohstoffe"
+   ],
+   "themen": [
+    "oel"
+   ]
+  },
+  {
+   "id": "n-silber-3112",
+   "datum": "2026-12-31",
+   "gewicht": 2,
+   "wichtig": [
+    "a-silber"
+   ],
+   "titel": "Silber springt nach oben",
+   "kurz": "Silber kostete am 31. Dezember zeitweise rund 7 Prozent mehr als am Vortag, Gold knapp 2 Prozent mehr.",
+   "bedeutet": "Trotz des Sprungs liegen beide weit unter ihren Rekorden vom Januar. Gold verlor im Jahr 2026 rund 17 bis 18 Prozent, so viel wie seit 2013 nicht. Silber liegt rund 64 Prozent unter seinem Rekord vom 26. Januar. Silber schwankt meist viel stärker als Gold, nach oben und nach unten.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-silber"
+     ],
+     "satz": "Der Preis stieg an einem Tag stark. Er liegt aber noch weit unter dem Rekord vom Januar."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-gold"
+     ],
+     "satz": "Knapp 2 Prozent mehr gleichen nur einen kleinen Teil der Verluste aus dem Jahr 2026 aus."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-goldminen"
+     ],
+     "satz": "Goldminen verkaufen ihr Gold zum aktuellen Preis. Ein einzelner besserer Tag ändert an ihrem Gewinn wenig."
+    }
+   ],
+   "langfristig": {
+    "lage": "nein",
+    "satz": "Es war ein einzelner Tag kurz vor dem Jahreswechsel. Auf Dauer zählt mehr, wie sich die Zinsen entwickeln."
+   },
+   "quellen": [
+    {
+     "name": "USAGOLD, 31. Dezember (Englisch)",
+     "url": "https://www.usagold.com/daily-precious-metals-market-report-december-31-2026/"
+    }
+   ],
+   "fuer": [
+    "a-gold",
+    "a-goldminen",
+    "a-silber"
    ],
    "themen": []
   }
