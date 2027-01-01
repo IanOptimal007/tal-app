@@ -1,6 +1,80 @@
 {
  "ereignisse": [
   {
+   "id": "n-us-autos",
+   "datum": "2027-01-01",
+   "satz": "Autos aus China dürfen in den USA seit dem 1. Januar für 15 Jahre nicht mehr verkauft oder gebaut werden.",
+   "fuer": [
+    "a-byd",
+    "a-china",
+    "a-em",
+    "a-mercedes",
+    "a-tesla",
+    "a-vw"
+   ],
+   "quelle": {
+    "name": "Quartz, 31. Dezember (Englisch)",
+    "url": "https://qz.com/trump-signs-law-banning-chinese-cars-2042-123126"
+   },
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "n-korea-chips",
+   "datum": "2027-01-01",
+   "satz": "Südkorea hat im Dezember Chips für 74 Milliarden Dollar ins Ausland verkauft, mehr als drei Mal so viel wie ein Jahr davor.",
+   "fuer": [
+    "a-asml",
+    "a-em",
+    "a-halbleiter",
+    "a-micron",
+    "a-nvidia",
+    "a-xiaomi"
+   ],
+   "quelle": {
+    "name": "Korea Herald, 1. Januar (Englisch)",
+    "url": "https://www.koreaherald.com/article/10985947"
+   },
+   "seit": "2027-01-01",
+   "themen": [
+    "chips"
+   ]
+  },
+  {
+   "id": "n-iran-gespraeche",
+   "datum": "2027-01-01",
+   "satz": "Fünf Außenminister wollen in den nächsten Tagen in den Iran reisen, Trump schließt neue Angriffe aber nicht aus.",
+   "fuer": [
+    "a-dax",
+    "a-lufthansa",
+    "a-rohstoffe"
+   ],
+   "quelle": {
+    "name": "3News, 1. Januar (Englisch)",
+    "url": "https://3news.com/news/world/trump-iran-strikes-not-imminent-tehran-talks-ministers"
+   },
+   "seit": "2027-01-01",
+   "themen": [
+    "oel"
+   ]
+  },
+  {
+   "id": "n-byd-2026",
+   "datum": "2027-01-01",
+   "satz": "BYD hat 2026 rund 4,6 Millionen Autos verkauft, fast genauso viele wie im Jahr davor.",
+   "fuer": [
+    "a-byd",
+    "a-china",
+    "a-em",
+    "a-tesla",
+    "a-vw"
+   ],
+   "quelle": {
+    "name": "CnEVPost, 1. Januar (Englisch)",
+    "url": "https://cnevpost.com/2027/01/01/byd-sales-dec-2026/"
+   },
+   "seit": "2027-01-01"
+  },
+  {
    "id": "n-usa-2026",
    "datum": "2026-12-31",
    "satz": "Der S&P 500 beendet das Jahr 2026 rund 6 Prozent höher, verlor am letzten Handelstag aber 0,9 Prozent.",
@@ -459,7 +533,7 @@
   {
    "id": "n-chips",
    "datum": "2026-12-24",
-   "satz": "Trump unterschreibt das Gesetz nicht, das starke KI-Chips von China fernhält, lässt es aber gelten.",
+   "satz": "Das Gesetz, das starke KI-Chips von China fernhält, gilt laut Berichten seit dem 1. Januar, ohne Trumps Unterschrift.",
    "fuer": [
     "a-acwi",
     "a-allworld",
@@ -477,8 +551,8 @@
     "a-world"
    ],
    "quelle": {
-    "name": "ABC News, 27. Dezember (Englisch)",
-    "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+    "name": "Yahoo Finance mit Reuters, 1. Januar (Englisch)",
+    "url": "https://finance.yahoo.com/news/us-chip-curbs-china-set-143115081.html"
    },
    "themen": [
     "chips"

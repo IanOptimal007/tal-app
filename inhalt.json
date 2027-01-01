@@ -1,108 +1,349 @@
 {
- "stand": "2026-12-31",
- "standText": "31. Dezember 2026, spät am Abend",
- "neuAb": "2026-12-31",
+ "stand": "2027-01-01",
+ "standText": "1. Januar 2027, spät am Abend",
+ "neuAb": "2027-01-01",
  "tageslage": "ruhig",
  "heute": {
-  "ueberschrift": "Öl wird deutlich teurer"
+  "ueberschrift": "Börsen machen Neujahrspause"
  },
  "nachrichten": [
   {
-   "id": "n-iran-oel",
-   "datum": "2026-12-31",
+   "id": "n-byd-2026",
+   "datum": "2027-01-01",
    "gewicht": 2,
    "wichtig": [
-    "oel"
+    "a-byd"
    ],
-   "titel": "Sorge um den Iran macht Öl teurer",
-   "kurz": "Öl der Sorte Brent stieg am 31. Dezember um rund 7 Prozent, weil Trump laut Berichten neue Angriffe auf den Iran prüft.",
-   "passiert": "Ein Fass, das sind 159 Liter, kostete am Ende rund 90 Dollar. Am Vortag war der Preis noch gefallen, weil in den USA viel Öl auf Lager liegt. Dann berichtete die New York Times, dass Trump über größere Angriffe auf den Iran nachdenkt. Trump sagte am 31. Dezember, es sei nichts entschieden. Der Iran sagt, er sei auf einen Krieg vorbereitet. Er meldete auch neue Schäden an Öltankern in der Nähe der Straße von Hormus. Unabhängig bestätigt ist das nicht.",
-   "bedeutet": "Durch die Straße von Hormus fahren viele Schiffe mit Öl. Kämpfe dort könnten Öl knapper machen, und schon die Sorge davor treibt den Preis. Ein Fachmann sagt aber auch: Kurz vor dem Jahreswechsel wird wenig gehandelt, das hat den Sprung wohl verstärkt. Im ganzen Jahr 2026 ist Brent rund 48 Prozent teurer geworden. Dagegen steht, dass die Internationale Energieagentur für 2027 mehr Angebot als Bedarf erwartet. Und es laufen Gespräche, um den Streit zu beruhigen.",
+   "ueber": [
+    "a-byd"
+   ],
+   "titel": "BYD wächst kaum noch",
+   "kurz": "BYD hat 2026 rund 4,6 Millionen Autos verkauft, fast genauso viele wie im Jahr davor.",
+   "passiert": "Der größte Hersteller von Elektroautos aus China hat am 1. Januar seine Verkaufszahlen gemeldet. Im ganzen Jahr 2026 waren es 4.605.774 Fahrzeuge, nur 0,07 Prozent mehr als 2025. Laut Reuters ist das der schwächste Zuwachs seit sechs Jahren. Dahinter stecken zwei gegensätzliche Entwicklungen: Ins Ausland gingen rund 1,85 Millionen Autos, 76,5 Prozent mehr als im Jahr davor. In China selbst waren es nach Rechnung eines Fachportals rund 22 Prozent weniger. Der Dezember lief mit 483.860 Fahrzeugen 15 Prozent besser als der Dezember 2025, aber etwas schwächer als der November.",
+   "bedeutet": "BYD gleicht das schwache Geschäft zu Hause im Ausland aus. Das Ziel für das Ausland lag bei 1,3 Millionen Autos und wurde klar übertroffen. Auf der anderen Seite wächst die Firma insgesamt nicht mehr, und in China ist der Kampf um Käufer hart. Verkaufszahlen sagen auch noch nichts über den Gewinn. Wie viel BYD an den Autos verdient hat, steht erst im Jahresbericht.",
    "wirkung": [
     {
-     "lage": "gut",
+     "lage": "gemischt",
      "fuer": [
-      "oel"
+      "a-byd"
      ],
-     "satz": "Ein höherer Ölpreis hilft hier meist direkt. Beschlossen ist aber nichts, und die Sorge kann schnell wieder nachlassen."
+     "satz": "Im Ausland wächst BYD stark, in China verkauft die Firma deutlich weniger. Zusammen ergibt das fast Stillstand."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-vw"
+     ],
+     "satz": "BYD verkauft immer mehr Autos außerhalb Chinas und will 2027 auch in Ungarn bauen. Das bedeutet mehr Konkurrenz in Europa."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-tesla"
+     ],
+     "satz": "BYD wird im Ausland stärker, in China schwächer. Was das für Tesla heißt, zeigen erst die eigenen Zahlen von Tesla."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-em",
+      "a-china"
+     ],
+     "satz": "BYD ist hier nur eine von vielen Firmen. Die Zahlen betreffen zuerst BYD selbst."
+    }
+   ],
+   "langfristig": {
+    "lage": "ja",
+    "satz": "Für BYD eher ja: Das Wachstum kommt jetzt aus dem Ausland und nicht mehr aus China. Dieser Wandel läuft schon länger."
+   },
+   "fuer": {
+    "a-byd": "Rund vier von zehn Autos verkauft BYD inzwischen im Ausland. Im November wurden in der EU mehr BYD zugelassen als Autos von Kia. Im Jahr 2027 will BYD auch in Ungarn Autos bauen. Auch die Konkurrenz aus China hat große Pläne: Geely will 2027 insgesamt 3,5 Millionen Autos verkaufen.",
+    "a-tesla": "Tesla wird seine Zahlen für das letzte Quartal in diesen Tagen nennen. Für das ganze Jahr 2026 rechnen Fachleute im Schnitt mit rund 1,8 Millionen Autos. Ein direkter Vergleich passt nur halb: BYD zählt auch Autos mit, die zusätzlich einen Benzinmotor haben. Tesla verkauft nur reine Elektroautos.",
+    "a-vw": "In Europa trifft VW immer häufiger auf BYD. In China kämpfen beide mit demselben schwierigen Markt: Dort verkaufte VW im dritten Quartal 39 Prozent weniger Autos als ein Jahr davor.",
+    "a-em": "China ist eines der größten Länder in diesem ETF. Autofirmen sind aber nur ein Teil davon.",
+    "a-china": "Hier stecken viele Firmen aus China. Autofirmen sind nur ein Teil davon."
+   },
+   "themen": {},
+   "kette": [
+    {
+     "id": "start",
+     "titel": "BYD verkauft 2026 kaum mehr Autos"
+    },
+    {
+     "id": "china",
+     "nach": "start",
+     "weil": "In China ist der Kampf um Käufer hart.",
+     "titel": "Zu Hause verkauft BYD weniger",
+     "mehr": "Ein Fachportal kommt für 2026 auf rund 2,75 Millionen Fahrzeuge in China, nach rund 3,55 Millionen im Jahr davor."
+    },
+    {
+     "id": "ausland",
+     "nach": "china",
+     "weil": "Deshalb sucht BYD mehr Käufer in anderen Ländern.",
+     "titel": "Das Ausland gleicht es aus",
+     "fuer": [
+      "a-byd"
+     ]
+    },
+    {
+     "id": "europa",
+     "nach": "ausland",
+     "weil": "Ein Teil dieser Autos kommt nach Europa.",
+     "titel": "Mehr Konkurrenz für Marken in Europa",
+     "mehr": "Ende November verhandelte BYD laut Reuters auch über den Kauf einer Autofabrik in Frankreich.",
+     "fuer": [
+      "a-vw"
+     ]
+    }
+   ],
+   "quellen": [
+    {
+     "name": "CnEVPost, 1. Januar (Englisch)",
+     "url": "https://cnevpost.com/2027/01/01/byd-sales-dec-2026/"
+    },
+    {
+     "name": "EVXL, 1. Januar (Englisch)",
+     "url": "https://evxl.co/2027/01/01/byd-2026-sales-4-6-million-exports-hide-slide-at-home/"
+    },
+    {
+     "name": "EY-Vergleich der Autofirmen im 3. Quartal",
+     "url": "https://www.nacionale.com/de/articles/warum-fallen-deutsche-autobauer-zurueck-ey-analyse-q3-2026-vw-verlust-china"
+    }
+   ],
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "n-us-autos",
+   "datum": "2027-01-01",
+   "gewicht": 2,
+   "titel": "USA sperren Autos aus China aus",
+   "kurz": "Autos aus China dürfen in den USA seit dem 1. Januar für 15 Jahre nicht mehr verkauft oder gebaut werden.",
+   "passiert": "Präsident Trump hat das Gesetz Ende Dezember unterschrieben. Es gilt für Hersteller, die zu mehr als 25 Prozent Eigentümern aus China gehören, ab 2030 schon bei mehr als 20 Prozent. Als Grund nennen die USA die Sicherheit, etwa den Schutz der Daten von Fahrern. China nennt das Gesetz eine Abschottung des Marktes und behält sich eine Antwort vor. Dazu kommt ein zweiter Schritt: Am 31. Dezember erhöhte Trump den Zoll auf Autos und Autoteile aus Kanada von 25 auf 35 Prozent. Er soll in den nächsten Tagen gelten.",
+   "bedeutet": "Im Alltag ändert das Verbot zunächst wenig. Auf Elektroautos aus China lag in den USA schon vorher ein Zoll von 100 Prozent, deshalb gab es dort kaum welche. Neu ist, dass der Weg für viele Jahre versperrt bleibt, auch über Fabriken in den USA. Andere Marken bekommen dort also weniger Konkurrenz. Dafür könnten Hersteller aus China noch stärker in andere Länder drängen, zum Beispiel nach Europa. Der höhere Zoll für Kanada trifft laut Berichten vor allem Toyota und Honda.",
+   "wirkung": [
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-byd"
+     ],
+     "satz": "Der große Markt in den USA bleibt für Autos von BYD auf Jahre verschlossen. Verkauft hat die Firma dort bisher aber keine."
+    },
+    {
+     "lage": "gemischt",
+     "fuer": [
+      "a-mercedes"
+     ],
+     "satz": "Mercedes entgeht dem Verbot knapp und hat weniger neue Konkurrenz in den USA. Der Anteil der Eigentümer aus China liegt aber nah an der Grenze."
     },
     {
      "lage": "gut",
      "fuer": [
+      "a-vw"
+     ],
+     "satz": "In den USA bleibt neue Konkurrenz aus China weg. Dafür könnte sie in Europa stärker werden."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-tesla"
+     ],
+     "satz": "In den USA bleibt Konkurrenz aus China fern. Ob China darauf antwortet und wen das trifft, ist offen."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-em",
+      "a-china"
+     ],
+     "satz": "Autofirmen sind hier nur ein Teil, und sie verkauften in den USA schon bisher kaum Autos."
+    }
+   ],
+   "langfristig": {
+    "lage": "ja",
+    "satz": "Für Autofirmen eher ja: Das Gesetz gilt 15 Jahre und kann danach verlängert werden."
+   },
+   "fuer": {
+    "a-byd": "BYD verkauft in den USA keine Autos für Privatleute, baut dort aber Elektrobusse in Kalifornien. Für schwere Fahrzeuge greifen die meisten Regeln erst Ende 2032. Das Wachstum von BYD kam zuletzt aus anderen Ländern: Ins Ausland gingen 2026 rund 1,85 Millionen Autos.",
+    "a-mercedes": "Zwei große Eigentümer von Mercedes kommen aus China: BAIC und der Gründer von Geely. Zusammen gehören ihnen 19,67 Prozent. Ein früherer Entwurf hätte schon ab 15 Prozent gegolten und damit Mercedes getroffen. Die Grenze wurde angehoben. Ab 2030 liegt sie bei 20 Prozent, also nur knapp darüber.",
+    "a-vw": "VW gehört zu einem Verband von Autofirmen, der das Gesetz begrüßt hat. Regeln gibt es trotzdem auch für VW: Bestimmte Programme aus China dürfen in neuen Automodellen für die USA nicht mehr stecken, ab 2030 auch bestimmte Teile nicht mehr.",
+    "a-tesla": "In den USA muss Tesla nicht mit Marken wie BYD um Käufer kämpfen. In China und Europa ist das anders, dort verkaufen beide. Tesla baut auch in China Autos und könnte deshalb spüren, wenn der Streit größer wird.",
+    "a-em": "China ist eines der größten Länder in diesem ETF. Wichtiger als das Verbot selbst wäre eine Antwort Chinas, die den Handelsstreit wieder verschärft. Angekündigt ist bisher nichts Genaues.",
+    "a-china": "Wichtiger als das Verbot selbst wäre eine Antwort Chinas, die den Handelsstreit wieder verschärft. Angekündigt ist bisher nichts Genaues."
+   },
+   "themen": {},
+   "quellen": [
+    {
+     "name": "Quartz, 31. Dezember (Englisch)",
+     "url": "https://qz.com/trump-signs-law-banning-chinese-cars-2042-123126"
+    },
+    {
+     "name": "Yahoo Finance, Gewinner und Verlierer, 31. Dezember (Englisch)",
+     "url": "https://uk.finance.yahoo.com/news/winners-losers-trump-chinese-car-120158367.html"
+    },
+    {
+     "name": "Mannheim24 zu Mercedes und Chinas Reaktion",
+     "url": "https://www.mannheim24.de/politik-wirtschaft/trump-china-autobauer-verbot-usa-mercedes-handelsstreit-zr-94661549.html"
+    },
+    {
+     "name": "Irish Times zu Kanada, 1. Januar (Englisch)",
+     "url": "https://www.irishtimes.com/business/economy/2027/01/01/trump-raises-us-auto-tariffs-on-canada-in-trade-war-escalation/"
+    },
+    {
+     "name": "EVXL, 1. Januar (Englisch)",
+     "url": "https://evxl.co/2027/01/01/byd-2026-sales-4-6-million-exports-hide-slide-at-home/"
+    }
+   ],
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "n-korea-chips",
+   "datum": "2027-01-01",
+   "gewicht": 2,
+   "titel": "Südkorea verkauft so viele Chips wie nie",
+   "kurz": "Südkorea hat im Dezember Chips für 74 Milliarden Dollar ins Ausland verkauft, mehr als drei Mal so viel wie ein Jahr davor.",
+   "passiert": "Das meldete das Handelsministerium am 1. Januar. Chips machten damit mehr als die Hälfte aller Ausfuhren aus. Insgesamt verkaufte das Land im Dezember Waren für 141 Milliarden Dollar ins Ausland, gut doppelt so viel wie ein Jahr davor. Das war auch mehr, als Fachleute erwartet hatten. Im ganzen Jahr 2026 stiegen die Ausfuhren um 68 Prozent, so stark wie seit 1973 nicht mehr.",
+   "bedeutet": "Südkorea ist die Heimat von Samsung und SK Hynix, zwei der größten Hersteller von Speicherchips. Ihre Zahlen gelten als früher Hinweis, wie gut es der Chipbranche geht. Der Grund für den Anstieg sind vor allem neue Rechenzentren für künstliche Intelligenz. Es gibt aber auch eine Kehrseite: Weil Speicherchips so teuer sind, wurden weniger Bildschirme und Handys ins Ausland verkauft. Und das Ministerium warnt vor mehr Handelsschranken in den USA und der EU.",
+   "wirkung": [
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-micron"
+     ],
+     "satz": "Speicherchips sind weiter sehr gefragt, und davon lebt diese Firma. Die Zahlen stammen aber von Konkurrenten aus Südkorea."
+    },
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-nvidia",
+      "a-asml",
+      "a-halbleiter"
+     ],
+     "satz": "Die Zahlen zeigen, dass weiter viel Geld in Rechenzentren für künstliche Intelligenz fließt. Davon lebt ein großer Teil des Geschäfts."
+    },
+    {
+     "lage": "gut",
+     "fuer": [
+      "a-em"
+     ],
+     "satz": "Samsung gehört hier zu den großen Firmen und verdient viel mit Speicherchips."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-xiaomi"
+     ],
+     "satz": "Xiaomi muss Speicherchips für Handys einkaufen. Sind sie so gefragt und teuer, steigen die Kosten."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "chips"
+     ],
+     "satz": "Die Zahlen zeigen eine hohe Nachfrage nach Speicherchips. Ob diese Firma ebenso davon profitiert, sagen sie nicht."
+    }
+   ],
+   "langfristig": {
+    "lage": "offen",
+    "satz": "Der Aufschwung hält schon 19 Monate an. Die Preise für Speicherchips schwanken aber stark, und wie lange so viel gebaut wird, ist offen."
+   },
+   "fuer": {
+    "a-micron": "Micron aus den USA ist der große Konkurrent von Samsung und SK Hynix. Alle drei verkaufen Speicherchips und spüren deshalb meist dieselbe Nachfrage. Die Aktie von Micron fiel Ende Dezember trotzdem, auch wegen Sorgen über neue Konkurrenz aus China.",
+    "a-nvidia": "In den Rechnern mit Chips von Nvidia stecken auch viele Speicherchips, oft aus Südkorea. Verkauft Südkorea mehr davon, spricht das dafür, dass weiter viele solche Rechner gebaut werden.",
+    "a-asml": "SK Hynix hat bei ASML gerade Maschinen für 6,5 Milliarden Euro bestellt. Solche Aufträge hängen daran, dass die Hersteller mit viel Nachfrage rechnen.",
+    "a-halbleiter": "Hier stecken viele Chipfirmen, die an Rechenzentren für künstliche Intelligenz verdienen. Läuft dieses Geschäft gut, hilft das vielen davon. Lässt es nach, trifft es auch viele gleichzeitig.",
+    "a-em": "Samsung und der Chiphersteller TSMC gehören in diesem ETF zu den größten Firmen. Gute Zahlen aus der Chipbranche haben hier deshalb mehr Gewicht als in vielen anderen ETFs, schlechte aber auch.",
+    "a-xiaomi": "Im Sommerquartal verdiente Xiaomi 57 Prozent weniger als ein Jahr davor, auch weil Speicherchips viel teurer geworden waren. Die neuen Zahlen sprechen nicht dafür, dass sich das schon entspannt hat."
+   },
+   "themen": {
+    "chips": "Ein großer Teil des Anstiegs kommt von Speicherchips für Rechenzentren. Andere Arten von Chips, etwa für Autos, können sich ganz anders entwickeln."
+   },
+   "quellen": [
+    {
+     "name": "Korea Herald, 1. Januar (Englisch)",
+     "url": "https://www.koreaherald.com/article/10985947"
+    },
+    {
+     "name": "Yahoo Finance mit Reuters, 1. Januar (Englisch)",
+     "url": "https://finance.yahoo.com/economy/articles/south-korea-exports-post-best-010537434.html"
+    },
+    {
+     "name": "Invezz zu Micron, 29. Dezember (Englisch)",
+     "url": "https://invezz.com/uk/news/2026/12/29/why-micron-shares-are-down-on-tuesday/"
+    },
+    {
+     "name": "Startup Fortune zu SK Hynix und ASML, 30. Dezember (Englisch)",
+     "url": "https://startupfortune.com/sk-hynix-orders-7-billion-of-asml-chip-machines-for-delivery-into-2028/"
+    },
+    {
+     "name": "marketscreener zu Xiaomi",
+     "url": "https://de.marketscreener.com/kurs/aktie/XIAOMI-CORPORATION-45271958/termine/"
+    }
+   ],
+   "seit": "2027-01-01"
+  },
+  {
+   "id": "n-iran-gespraeche",
+   "datum": "2027-01-01",
+   "gewicht": 2,
+   "titel": "Iran: Gespräche geplant, Sorge bleibt",
+   "kurz": "Fünf Außenminister wollen in den nächsten Tagen in den Iran reisen, Trump schließt neue Angriffe aber nicht aus.",
+   "passiert": "Der Iran meldete am 1. Januar, dass die Außenminister von Saudi-Arabien, Katar, Ägypten, Pakistan und der Türkei kommen wollen. Laut einem Bericht ist das Treffen für Sonntag, den 3. Januar, geplant. Sie wollen, dass der Iran und die USA wieder miteinander reden. Trump sagte am Abend des 31. Dezember, es stehe nichts unmittelbar bevor. Ausgeschlossen hat er einen Angriff nicht. In der Nacht danach waren an der Straße von Hormus Explosionen zu hören. Die Ursache ist unklar, das Militär der USA sagt, es habe nicht angegriffen.",
+   "bedeutet": "Durch die Straße von Hormus fahren viele Schiffe mit Öl. Die Sorge vor neuen Kämpfen hat Öl der Sorte Brent am 31. Dezember um rund 7 Prozent auf etwa 90 Dollar je Fass verteuert, verglichen mit dem Vortag. Bringen die Gespräche etwas, könnte diese Sorge nachlassen. Scheitern sie, könnte sie wieder wachsen. Am 1. Januar waren die Börsen in Frankfurt und New York zu. Am 4. Januar wird wieder gehandelt.",
+   "wirkung": [
+    {
+     "lage": "unklar",
+     "fuer": [
+      "oel"
+     ],
+     "satz": "Die Sorge vor neuen Kämpfen hält den Ölpreis hoch, Gespräche könnten ihn senken. Was davon stärker wirkt, ist offen."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
       "a-rohstoffe"
      ],
-     "satz": "Energie ist ein Teil dieses Korbs. Steigt der Ölpreis, stützt das seinen Wert."
+     "satz": "Öl ist ein Teil dieses Korbs. Ob der Ölpreis nach den Gesprächen steigt oder fällt, ist offen."
     },
     {
      "lage": "schlecht",
      "fuer": [
       "a-lufthansa"
      ],
-     "satz": "Kerosin wird aus Öl gemacht und gehört für eine Fluglinie zu den großen Kosten. Bleibt Öl so teuer, wird Fliegen für die Firma teurer."
+     "satz": "Kerosin wird aus Öl gemacht und gehört für eine Fluglinie zu den großen Kosten. Solange die Sorge bleibt, bleibt Öl eher teuer."
     },
     {
      "lage": "unklar",
      "fuer": [
       "a-dax"
      ],
-     "satz": "Teures Öl macht für viele Firmen Energie und Transport teurer. Die Börse in Frankfurt war am 31. Dezember zu und konnte noch nicht reagieren."
+     "satz": "Teures Öl macht für viele Firmen Energie und Transport teurer. In Frankfurt wurde seit dem Anstieg noch nicht gehandelt."
     }
    ],
    "langfristig": {
     "lage": "offen",
-    "satz": "Es hängt davon ab, ob es neue Angriffe gibt. Bisher ist nichts entschieden, und der Ölpreis schwankt seit Beginn des Krieges stark."
+    "satz": "Es hängt davon ab, ob geredet oder gekämpft wird. Beides ist möglich, und der Ölpreis schwankt seit Beginn des Krieges stark."
    },
    "fuer": {
     "a-lufthansa": "In den USA fielen Aktien von Fluglinien am 31. Dezember deutlich, United Airlines zum Beispiel um 4,2 Prozent. Die Lufthansa wurde in Frankfurt an diesem Tag nicht gehandelt. Fluglinien sichern sich einen Teil ihres Kerosins oft im Voraus zu festen Preisen. Deshalb kommt ein höherer Preis meist erst nach und nach an.",
-    "a-rohstoffe": "Neben Öl stiegen an diesem Tag auch Kupfer, Gold und Silber. Kupfer hatte aber einen ganz anderen Grund, nämlich einen neuen Zoll in den USA.",
-    "a-dax": "In Frankfurt wird erst am 4. Januar wieder gehandelt. Bis dahin kann sich beim Iran noch viel ändern, in beide Richtungen."
+    "a-rohstoffe": "Neben Öl stiegen am 31. Dezember auch Kupfer, Gold und Silber. Kupfer hatte aber einen ganz anderen Grund, nämlich einen neuen Zoll in den USA.",
+    "a-dax": "In Frankfurt wird erst am 4. Januar wieder gehandelt. Dann zeigt sich zum ersten Mal, wie Anleger dort auf das teurere Öl und auf die Gespräche reagieren."
    },
    "themen": {
     "oel": "Hier wirkt der Ölpreis direkt. Am 30. Dezember fiel er um 2,6 Prozent, am Tag darauf stieg er um rund 7 Prozent. Solche Sprünge gab es seit Beginn des Krieges im Iran öfter."
    },
-   "kette": [
-    {
-     "id": "start",
-     "titel": "Trump prüft neue Angriffe auf den Iran"
-    },
-    {
-     "id": "knapp",
-     "nach": "start",
-     "weil": "Am Iran führt die Straße von Hormus vorbei, ein wichtiger Weg für Öl.",
-     "titel": "Öl könnte knapper werden",
-     "mehr": "Schon jetzt kommt weniger Öl aus der Golfregion als vor dem Krieg. Laut der Internationalen Energieagentur waren es zuletzt rund 28 Prozent weniger."
-    },
-    {
-     "id": "preis",
-     "nach": "knapp",
-     "weil": "Aus Sorge davor zahlen Käufer schon jetzt mehr.",
-     "titel": "Der Ölpreis steigt",
-     "fuer": [
-      "oel",
-      "a-rohstoffe"
-     ]
-    },
-    {
-     "id": "kerosin",
-     "nach": "preis",
-     "weil": "Aus Öl wird Kerosin gemacht, der Treibstoff für Flugzeuge.",
-     "titel": "Fliegen wird teurer",
-     "fuer": [
-      "a-lufthansa"
-     ]
-    },
-    {
-     "id": "firmen",
-     "nach": "preis",
-     "weil": "Viele Fabriken und Transporte brauchen Energie.",
-     "titel": "Höhere Kosten für viele Firmen",
-     "mehr": "Bleibt Öl lange teuer, können auch die Preise im Laden schneller steigen. Dann könnten Notenbanken die Zinsen länger hoch halten.",
-     "fuer": [
-      "a-dax"
-     ]
-    }
-   ],
    "quellen": [
+    {
+     "name": "3News, 1. Januar (Englisch)",
+     "url": "https://3news.com/news/world/trump-iran-strikes-not-imminent-tehran-talks-ministers"
+    },
+    {
+     "name": "Euronews, 1. Januar (Englisch)",
+     "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving"
+    },
+    {
+     "name": "Al Jazeera, 1. Januar (Englisch)",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters"
+    },
     {
      "name": "Global Oil Shock, 31. Dezember (Englisch)",
      "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
@@ -120,7 +361,7 @@
      "url": "https://gvwire.com/2026/12/30/oil-down-3-as-us-inventories-rise-prices-still-up-sharply-for-year/"
     }
    ],
-   "seit": "2026-12-31"
+   "seit": "2027-01-01"
   },
   {
    "id": "n-kupferzoll",
@@ -1574,9 +1815,9 @@
     "chips"
    ],
    "titel": "Neues Chip-Gesetz in den USA",
-   "kurz": "Trump unterschreibt das Gesetz nicht, das starke KI-Chips von China fernhält, lässt es aber gelten.",
-   "passiert": "Das Parlament der USA hat strengere Regeln für den Verkauf von KI-Chips nach China beschlossen, ohne Gegenstimme. Am 24. Dezember wollte Präsident Trump das Gesetz noch unterschreiben. Am 27. Dezember sagte er: Er unterschreibt nicht, hält es aber auch nicht auf. Damit gilt es ohne seine Unterschrift, sobald die Frist abläuft, wohl am 1. Januar. Einige Regeln gelten laut einem Fachbericht dann sofort: Für die stärksten Chips gibt es für Käufer in China keine Erlaubnis mehr, und Strafen werden höher. Andere Regeln folgen erst in den Monaten danach.",
-   "bedeutet": "Firmen, die solche Chips oder Maschinen dafür bauen, könnten weniger nach China verkaufen. China hat Gegenmaßnahmen angekündigt.",
+   "kurz": "Das Gesetz, das starke KI-Chips von China fernhält, gilt laut Berichten seit dem 1. Januar, ohne Trumps Unterschrift.",
+   "passiert": "Das Parlament der USA hat strengere Regeln für den Verkauf von KI-Chips nach China beschlossen, ohne Gegenstimme. Trump wollte erst unterschreiben, entschied sich am 27. Dezember aber dagegen. Er hielt das Gesetz auch nicht auf. Laut Berichten gilt es deshalb seit dem 1. Januar. Eine amtliche Bestätigung lag am Nachmittag noch nicht vor. Die stärksten Chips dürfen danach nicht mehr an Firmen aus China gehen, und Strafen werden höher. Andere Regeln folgen später: Für wichtige Maschinen zur Chipherstellung hat die Regierung 150 Tage Zeit.",
+   "bedeutet": "Firmen, die solche Chips oder Maschinen dafür bauen, könnten weniger nach China verkaufen. China sagt, das Gesetz schade den Beziehungen schwer, und hat Gegenmaßnahmen angekündigt. Welche das sind, war am 1. Januar noch offen. Laut Reuters denkt China über strengere Regeln für seltene Erden nach, bis hin zu einem Verbot der Ausfuhr. Die Börsen in den USA waren an diesem Tag zu, sie öffnen am 4. Januar wieder.",
    "wirkung": [
     {
      "lage": "schlecht",
@@ -1584,7 +1825,7 @@
       "a-nvidia",
       "a-amd"
      ],
-     "satz": "Die stärksten KI-Chips dürften dann nicht mehr an Firmen in China gehen. Damit könnte ein Teil der Verkäufe wegfallen."
+     "satz": "Die stärksten KI-Chips dürfen damit nicht mehr an Firmen in China gehen. Damit könnte ein Teil der Verkäufe wegfallen."
     },
     {
      "lage": "schlecht",
@@ -1655,10 +1896,10 @@
    ],
    "langfristig": {
     "lage": "ja",
-    "satz": "Ein Gesetz wirkt über Jahre, nicht nur ein paar Tage. Für Chipfirmen könnte China als Kunde kleiner werden. Die Frist endet wohl am 1. Januar."
+    "satz": "Ein Gesetz wirkt über Jahre, nicht nur ein paar Tage. Für Chipfirmen könnte China als Kunde kleiner werden."
    },
    "fuer": {
-    "a-nvidia": "Nvidia ist direkt betroffen. Die stärksten Chips der Firma dürften dann nicht mehr an Firmen in China gehen. Für ältere Modelle bleibt eine Erlaubnis möglich. In der eigenen Prognose für das laufende Quartal hat Nvidia laut einem Bericht schon keine Verkäufe von Chips für Rechenzentren in China eingeplant.",
+    "a-nvidia": "Nvidia ist direkt betroffen. Die stärksten Chips der Firma dürfen damit nicht mehr an Firmen in China gehen. Für ältere Modelle bleibt eine Erlaubnis möglich. In der eigenen Prognose für das laufende Quartal hat Nvidia laut einem Bericht schon keine Verkäufe von Chips für Rechenzentren in China eingeplant.",
     "a-amd": "AMD fiel am 22. Dezember um 5,8 Prozent und damit stärker als Nvidia. Das Gesetz gilt für beide. Dass auch der Rivale betroffen ist, half hier nicht.",
     "a-broadcom": "Broadcom fiel am 22. Dezember um 2,7 Prozent, weniger als Nvidia und AMD. Auch Broadcom verdient viel mit Chips für künstliche Intelligenz.",
     "a-world": "Nvidia ist im MSCI World eine der größten Firmen, aber nur eine von rund 1.250. Auch andere Chipfirmen stecken darin.",
@@ -1674,6 +1915,18 @@
     "a-alphabet": "Google vermietet Rechenleistung an andere Firmen. Das Gesetz soll auch verhindern, dass Firmen aus China starke Chips einfach über solche Anbieter mieten. Genauere Regeln dazu sollen innerhalb von 60 Tagen folgen."
    },
    "quellen": [
+    {
+     "name": "Yahoo Finance mit Reuters, 1. Januar (Englisch)",
+     "url": "https://finance.yahoo.com/news/us-chip-curbs-china-set-143115081.html"
+    },
+    {
+     "name": "The Company Chronicle, 1. Januar (Englisch)",
+     "url": "https://thecompanychronicle.com/story/us-chip-export-law-takes-effect-without-trump-signature-january-1-2027"
+    },
+    {
+     "name": "Nakachi Eckhardt & Jacobson, was im Gesetz steht (Englisch)",
+     "url": "https://www.tradelawcounsel.com/insights-news/2026/12/30/export-controls-modernization-act-to-become-law-without-presidential-signature"
+    },
     {
      "name": "ABC News, 27. Dezember (Englisch)",
      "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
@@ -1742,7 +1995,7 @@
     {
      "id": "verkauf",
      "nach": "start",
-     "weil": "Die stärksten KI-Chips dürften dann nicht mehr an Firmen in China gehen.",
+     "weil": "Die stärksten KI-Chips dürfen damit nicht mehr an Firmen in China gehen.",
      "titel": "Chipfirmen könnten weniger verkaufen",
      "mehr": "Wie viel weniger, ist offen. Trump sagt, dass viele Einzelheiten beim Präsidenten liegen. Für ältere Chips bleibt eine Erlaubnis möglich."
     },
@@ -2603,60 +2856,6 @@
  ],
  "termine": [
   {
-   "id": "t-chips",
-   "fuer": [
-    "a-nvidia",
-    "a-sp500",
-    "a-world",
-    "a-allworld",
-    "a-acwi",
-    "a-nasdaq",
-    "a-em",
-    "a-europa",
-    "a-dax",
-    "a-amazon",
-    "a-microsoft",
-    "a-alphabet"
-   ],
-   "datum": "2027-01-01",
-   "unbestaetigt": true,
-   "titel": "Frist für das Chip-Gesetz",
-   "zeile": "Danach gilt es auch ohne Trumps Unterschrift.",
-   "heute": "Heute endet wohl die Frist für das Chip-Gesetz.",
-   "worum": "Das Parlament der USA will starke KI-Chips von China fernhalten. Trump sagte am 27. Dezember, dass er das Gesetz nicht unterschreibt, es aber auch nicht aufhält. Läuft die Frist ab, gilt es ohne ihn. Mehrere Medien nennen den 1. Januar als letzten Tag, eines den 2. Januar. Am 1. Januar haben die Börsen geschlossen.",
-   "gut": "Die Regeln sind klar, und China antwortet nicht mit neuen Beschränkungen. Dann bleibt es an der Börse eher ruhig.",
-   "wenigerGut": "China antwortet mit Gegenmaßnahmen, zum Beispiel bei wichtigen Rohstoffen. Dann können Chip-Aktien wie Nvidia stark schwanken.",
-   "quellen": [
-    {
-     "name": "ABC News, 27. Dezember (Englisch)",
-     "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
-    },
-    {
-     "name": "Dr. Web, Frist bis zum 1. Januar",
-     "url": "https://www.drweb.de/trump-chip-gesetz-ohne-unterschrift/"
-    },
-    {
-     "name": "Stock Analysis (Englisch)",
-     "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
-    },
-    {
-     "name": "Washington Examiner (Englisch)",
-     "url": "https://www.washingtonexaminer.com/news/white-house/4843536/trump-export-control-bill-veto-constitutional-quirk/"
-    },
-    {
-     "name": "24/7 Wall St. (Englisch)",
-     "url": "https://247wallst.com/investing/2026/12/23/trump-says-the-china-chip-bill-could-send-chip-stocks-down-very-substantially/"
-    },
-    {
-     "name": "Handelsblatt",
-     "url": "https://www.handelsblatt.com/politik/international/handel-china-erwaegt-offenbar-exportverbot-fuer-seltene-erden/100279966.html"
-    }
-   ],
-   "themen": [
-    "chips"
-   ]
-  },
-  {
    "id": "t-tesla-auto",
    "datum": "2027-01-02",
    "titel": "Tesla nennt seine Auslieferungen",
@@ -2723,6 +2922,37 @@
     "g-dividende",
     "g-thema",
     "g-zins"
+   ]
+  },
+  {
+   "id": "t-deinflation",
+   "datum": "2027-01-05",
+   "uhrzeit": "14:00 Uhr",
+   "titel": "Neue Preise aus Deutschland",
+   "zeile": "Die Inflation im Dezember.",
+   "heute": "Heute kommen neue Inflationszahlen aus Deutschland.",
+   "worum": "Es kommt eine erste Schätzung, wie stark die Preise in Deutschland im Dezember gestiegen sind. Im November waren sie 2,6 Prozent höher als ein Jahr davor. Fachleute erwarten für Dezember etwa 2,9 Prozent.",
+   "quellen": [
+    {
+     "name": "aktiencheck, Datenwoche",
+     "url": "https://aktiencheck.de/artikel/datenwoche-zum-jahresstart-inflation-arbeitsmarkt-us-jobs-was-bewegt-den-dax"
+    },
+    {
+     "name": "finanzen.ch, Wochenvorschau",
+     "url": "https://www.finanzen.ch/nachrichten/aktien/wochenvorschau-4-bis-10-januar-2027-1-kw-1036851987"
+    }
+   ],
+   "gut": "Die Preise steigen langsamer als erwartet. Dann sinkt der Druck auf die EZB, die Notenbank für den Euro, die Zinsen zu erhöhen.",
+   "wenigerGut": "Die Preise steigen schneller als erwartet. Dann werden höhere Zinsen etwas wahrscheinlicher.",
+   "fuer": [
+    "a-dax",
+    "a-overnight",
+    "a-allianz",
+    "a-vonovia"
+   ],
+   "themen": [
+    "geldmarkt",
+    "anleihen"
    ]
   },
   {
@@ -4870,14 +5100,6 @@
  ],
  "geaendert": [
   {
-   "datum": "2026-12-27",
-   "ziel": "t-chips",
-   "titel": "Chip-Gesetz in den USA",
-   "vorher": "Trump will unterschreiben",
-   "jetzt": "Gilt bald ohne seine Unterschrift",
-   "warum": "Trump hat es sich am 27. Dezember anders überlegt. Er unterschreibt das Gesetz nicht, hält es aber auch nicht auf."
-  },
-  {
    "datum": "2026-12-23",
    "ziel": "t-china",
    "titel": "Handelsfrieden zwischen USA und China",
@@ -6746,14 +6968,19 @@
   },
   "a-byd": {
    "zeile": "In China läuft es schwächer, im Ausland deutlich besser.",
-   "zuletzt": "Von Januar bis November verkaufte BYD in China rund ein Viertel weniger Autos als ein Jahr davor. Ins Ausland gingen 85 Prozent mehr. Im November waren es insgesamt 500.170 Fahrzeuge.",
+   "zuletzt": "BYD verkaufte 2026 rund 4,6 Millionen Autos, fast genauso viele wie im Jahr davor. Ins Ausland gingen 76,5 Prozent mehr, in China lief es deutlich schwächer. Im Dezember waren es 483.860 Fahrzeuge.",
    "quellen": [
     {
-     "name": "EVXL, 27. Dezember (Englisch)",
-     "url": "https://evxl.co/2026/12/27/china-automaker-profits-fall-28-percent-record-exports/"
+     "name": "CnEVPost, 1. Januar (Englisch)",
+     "url": "https://cnevpost.com/2027/01/01/byd-sales-dec-2026/"
+    },
+    {
+     "name": "EVXL, 1. Januar (Englisch)",
+     "url": "https://evxl.co/2027/01/01/byd-2026-sales-4-6-million-exports-hide-slide-at-home/"
     }
    ],
-   "vom": "2026-12-27"
+   "vielLos": true,
+   "vom": "2027-01-01"
   },
   "a-droneshield": {
    "zeile": "Ende November neue Aufträge aus den USA.",

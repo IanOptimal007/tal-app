@@ -224,8 +224,8 @@
     "chips"
    ],
    "titel": "Neues Chip-Gesetz in den USA",
-   "kurz": "Trump unterschreibt das Gesetz nicht, das starke KI-Chips von China fernhält, lässt es aber gelten.",
-   "bedeutet": "Firmen, die solche Chips oder Maschinen dafür bauen, könnten weniger nach China verkaufen. China hat Gegenmaßnahmen angekündigt.",
+   "kurz": "Das Gesetz, das starke KI-Chips von China fernhält, gilt laut Berichten seit dem 1. Januar, ohne Trumps Unterschrift.",
+   "bedeutet": "Firmen, die solche Chips oder Maschinen dafür bauen, könnten weniger nach China verkaufen. China sagt, das Gesetz schade den Beziehungen schwer, und hat Gegenmaßnahmen angekündigt. Welche das sind, war am 1. Januar noch offen. Laut Reuters denkt China über strengere Regeln für seltene Erden nach, bis hin zu einem Verbot der Ausfuhr. Die Börsen in den USA waren an diesem Tag zu, sie öffnen am 4. Januar wieder.",
    "wirkung": [
     {
      "lage": "schlecht",
@@ -233,7 +233,7 @@
       "a-nvidia",
       "a-amd"
      ],
-     "satz": "Die stärksten KI-Chips dürften dann nicht mehr an Firmen in China gehen. Damit könnte ein Teil der Verkäufe wegfallen."
+     "satz": "Die stärksten KI-Chips dürfen damit nicht mehr an Firmen in China gehen. Damit könnte ein Teil der Verkäufe wegfallen."
     },
     {
      "lage": "schlecht",
@@ -304,9 +304,21 @@
    ],
    "langfristig": {
     "lage": "ja",
-    "satz": "Ein Gesetz wirkt über Jahre, nicht nur ein paar Tage. Für Chipfirmen könnte China als Kunde kleiner werden. Die Frist endet wohl am 1. Januar."
+    "satz": "Ein Gesetz wirkt über Jahre, nicht nur ein paar Tage. Für Chipfirmen könnte China als Kunde kleiner werden."
    },
    "quellen": [
+    {
+     "name": "Yahoo Finance mit Reuters, 1. Januar (Englisch)",
+     "url": "https://finance.yahoo.com/news/us-chip-curbs-china-set-143115081.html"
+    },
+    {
+     "name": "The Company Chronicle, 1. Januar (Englisch)",
+     "url": "https://thecompanychronicle.com/story/us-chip-export-law-takes-effect-without-trump-signature-january-1-2027"
+    },
+    {
+     "name": "Nakachi Eckhardt & Jacobson, was im Gesetz steht (Englisch)",
+     "url": "https://www.tradelawcounsel.com/insights-news/2026/12/30/export-controls-modernization-act-to-become-law-without-presidential-signature"
+    },
     {
      "name": "ABC News, 27. Dezember (Englisch)",
      "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
@@ -917,6 +929,77 @@
     "a-gold",
     "a-goldminen",
     "a-silber"
+   ],
+   "themen": []
+  },
+  {
+   "id": "n-byd-2026",
+   "datum": "2027-01-01",
+   "gewicht": 2,
+   "wichtig": [
+    "a-byd"
+   ],
+   "ueber": [
+    "a-byd"
+   ],
+   "titel": "BYD wächst kaum noch",
+   "kurz": "BYD hat 2026 rund 4,6 Millionen Autos verkauft, fast genauso viele wie im Jahr davor.",
+   "bedeutet": "BYD gleicht das schwache Geschäft zu Hause im Ausland aus. Das Ziel für das Ausland lag bei 1,3 Millionen Autos und wurde klar übertroffen. Auf der anderen Seite wächst die Firma insgesamt nicht mehr, und in China ist der Kampf um Käufer hart. Verkaufszahlen sagen auch noch nichts über den Gewinn. Wie viel BYD an den Autos verdient hat, steht erst im Jahresbericht.",
+   "wirkung": [
+    {
+     "lage": "gemischt",
+     "fuer": [
+      "a-byd"
+     ],
+     "satz": "Im Ausland wächst BYD stark, in China verkauft die Firma deutlich weniger. Zusammen ergibt das fast Stillstand."
+    },
+    {
+     "lage": "schlecht",
+     "fuer": [
+      "a-vw"
+     ],
+     "satz": "BYD verkauft immer mehr Autos außerhalb Chinas und will 2027 auch in Ungarn bauen. Das bedeutet mehr Konkurrenz in Europa."
+    },
+    {
+     "lage": "unklar",
+     "fuer": [
+      "a-tesla"
+     ],
+     "satz": "BYD wird im Ausland stärker, in China schwächer. Was das für Tesla heißt, zeigen erst die eigenen Zahlen von Tesla."
+    },
+    {
+     "lage": "klein",
+     "fuer": [
+      "a-em",
+      "a-china"
+     ],
+     "satz": "BYD ist hier nur eine von vielen Firmen. Die Zahlen betreffen zuerst BYD selbst."
+    }
+   ],
+   "langfristig": {
+    "lage": "ja",
+    "satz": "Für BYD eher ja: Das Wachstum kommt jetzt aus dem Ausland und nicht mehr aus China. Dieser Wandel läuft schon länger."
+   },
+   "quellen": [
+    {
+     "name": "CnEVPost, 1. Januar (Englisch)",
+     "url": "https://cnevpost.com/2027/01/01/byd-sales-dec-2026/"
+    },
+    {
+     "name": "EVXL, 1. Januar (Englisch)",
+     "url": "https://evxl.co/2027/01/01/byd-2026-sales-4-6-million-exports-hide-slide-at-home/"
+    },
+    {
+     "name": "EY-Vergleich der Autofirmen im 3. Quartal",
+     "url": "https://www.nacionale.com/de/articles/warum-fallen-deutsche-autobauer-zurueck-ey-analyse-q3-2026-vw-verlust-china"
+    }
+   ],
+   "fuer": [
+    "a-byd",
+    "a-china",
+    "a-em",
+    "a-tesla",
+    "a-vw"
    ],
    "themen": []
   }
