@@ -1,11 +1,11 @@
 :root{color-scheme:light;--petrol:#17323d;--ink:#1c1c1e;--grau:#5d5d63;--flaeche:#f4f4f6;--linie:#e4e4e8;--himmel:#4a4c84;--nacht:#050a18;--weich:cubic-bezier(.22,.8,.24,1)}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html{background:var(--himmel);overscroll-behavior:none;-webkit-text-size-adjust:100%}
-/* Hinter der Uhr. --uhr ist ihre Höhe, wenn die Seite bis darunter reicht (App-Symbol nach dem 31.12.2026 angelegt), sonst 0.
+/* Hinter der Uhr. --uhr ist ihre Höhe, wenn die Seite bis darunter reicht, sonst 0.
    Das Band ist immer da und deckend, mindestens 12 Pixel hoch, sonst nimmt iOS seine Farbe nicht (Leiste in app.js) */
 :root{--uhr:env(safe-area-inset-top,0px)}
-.uhrband{position:fixed;z-index:30;top:0;left:0;right:0;height:max(var(--uhr),12px);background-color:var(--himmel);pointer-events:none}
-.uhrband::after{content:"";position:absolute;top:100%;left:0;right:0;height:22px;background:linear-gradient(var(--himmel),transparent);opacity:var(--deckt,0)}
+.uhrband{position:fixed;z-index:30;top:0;left:0;right:0;height:max(var(--uhr),12px);background-color:var(--band,var(--himmel));pointer-events:none}
+.uhrband::after{content:"";position:absolute;top:100%;left:0;right:0;height:calc(10px + 14px*var(--deckt,0));background:linear-gradient(var(--band,var(--himmel)),transparent)}
 .breit .uhrband{display:none}
 body{background-color:inherit;margin:0;overscroll-behavior:none;color:var(--ink);font:400 1.125rem/1.5 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
 h1,h2,h3,p{margin:0}

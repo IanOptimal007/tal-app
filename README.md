@@ -169,8 +169,8 @@ Vor jedem Veröffentlichen: `python3 werkzeug/pruefen.py <alte inhalt.json>`
 
 - `app.js`, `app.css`: Seiten, Auswahl und Gestaltung. Ab 960 Pixel Breite gilt die Klasse `breit` (MacBook).
 - Startbildschirm: `#auftakt` in `index.html`, Ablauf in `Intro` (`app.js`), Bewegung in `app.css`. Er läuft bei jedem Öffnen der Startseite rund drei Sekunden, Antippen überspringt ihn. Nicht bei Links auf eine einzelne Seite und nicht bei „Bewegung reduzieren“.
-- Hinter der Uhr am iPhone: gleiche Lösung wie in Mein Tal, dort zuerst ändern und dann hierher kopieren. Der Streifen zeigt immer den Himmel der Tageszeit, auch beim Scrollen und beim Start. iOS ab 26 nimmt die Farbe vom festen, deckenden `.uhrband` am oberen Rand und liest sie nur beim Laden neu, oder wenn dort eins dazukommt oder verschwindet. `.uhrband` nie entfernen, durchsichtig machen oder dunkel überdecken (`#auftakt` liegt darunter). Wechselt in einer Pause die Tageszeit, lädt die Seite neu.
-- Mit einem neu angelegten App-Symbol reicht die Seite selbst bis unter die Uhr (`black-translucent`, `--uhr` in `app.css`). Bei älteren Symbolen ist `--uhr` 0. Neue Elemente am oberen Rand immer um `--uhr` nach unten setzen. Stand davor: Zweig `sicherung-2026-12-31`.
+- Hinter der Uhr am iPhone: Ganz oben hat der Streifen die Himmelsfarbe der Tageszeit, beim Scrollen wird er weich weiß wie der Inhalt darunter (`Leiste` in `app.js`). iOS ab 26 nimmt die Farbe vom festen, deckenden `.uhrband` am oberen Rand. `.uhrband` nie entfernen, durchsichtig machen oder überdecken (`#auftakt` liegt darunter). `Leiste.melde` stößt iOS bei jeder neuen Farbe an. Wechselt in einer Pause die Tageszeit, lädt die Seite neu. Mein Tal hat hier noch den früheren Stand mit fester Farbe.
+- Kein `black-translucent`: Die Uhr wäre dann immer weiß und auf Weiß nicht zu lesen. Neue Elemente am oberen Rand trotzdem um `--uhr` nach unten setzen.
 - `wahl.js`: Auswahl der Anlagen mit Suche, Gruppen und Kennungen
 - `tiefe.js`: Zahlen, Zusammenhänge und Konkurrenz aus `tiefe.json`
 - `besuch.js`: „Seit deinem letzten Besuch“

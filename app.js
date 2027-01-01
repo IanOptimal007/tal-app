@@ -139,15 +139,28 @@ function landschaft() {
   img.onerror = () => { neu.remove(); if (bild === pfad) bild = ''; };
   img.src = pfad;
 }
-/* Hinter der Uhr steht am Handy immer der Himmel der Tageszeit, auch beim Scrollen. Das iPhone nimmt die Farbe für seinen Streifen von
-   einem festen, deckenden Element am oberen Rand (.uhrband) und liest sie nur beim Laden neu oder wenn dort eins dazukommt oder verschwindet.
-   Darum wechselt die Farbe nie beim Scrollen. Wechselt die Tageszeit, wird es angestoßen, nach einer Pause lädt die Seite neu */
+/* Von Farbe a nach b, w von 0 bis 1 */
+const mische = (a, b, w) => '#' + [1, 3, 5].map(i => Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - w) + parseInt(b.slice(i, i + 2), 16) * w).toString(16).padStart(2, '0')).join('');
+/* Hinter der Uhr: ganz oben der Himmel der Tageszeit, beim Scrollen weich so weiß wie der Inhalt, der gerade darunter ankommt.
+   Das iPhone nimmt die Farbe für seinen Streifen von einem festen, deckenden Element am oberen Rand (.uhrband). Nicht jede Version merkt,
+   wenn sich nur die Farbe ändert, sicher aber, wenn dort eins dazukommt oder verschwindet. Darum ändert sich das Band selbst und melde() stößt es an */
 const Leiste = {
   oben: '', start: '', jetzt: '', uhr: 0,
   neu(farbe) { this.oben = farbe; this.start ||= farbe; this.setze(); },
+  /* Wie weiß ist es unter dem Band? Startseite: die Karte kommt an. Andere Seiten: so wie der Verlauf über dem Bergband (.band::after) */
+  weiss() {
+    if (Intro.an) return 0;
+    const uhr = document.querySelector('.uhrband').offsetHeight, s = Math.max(0, offen && !Voll.an ? $('detail').scrollTop : scrollY);
+    if (!offen && tab === 'heute') return Math.max(0, Math.min(1, (uhr + 100 - $('boden').getBoundingClientRect().top) / 95));
+    const q = s / 230, st = [[0, 0], [.32, 0], [.5, .2], [.71, .6], [.88, .93], [.98, 1]];
+    for (let k = 1; k < st.length; k++) if (q <= st[k][0]) { const [a, u] = st[k - 1], [c, v] = st[k]; return u + (v - u) * (q - a) / (c - a); }
+    return 1;
+  },
   setze() {
-    const f = this.oben; if (!f || f === this.jetzt) return; this.jetzt = f;
-    document.querySelector('meta[name=theme-color]').content = f; document.documentElement.style.backgroundColor = breit() ? '' : f;
+    if (!this.oben) return;
+    let f = this.oben; if (!breit()) { f = mische(f, '#ffffff', this.weiss()); if (blatt) f = mische(f, '#0c1822', .5); } // offenes Blatt: gleich abgedunkelt wie die Seite
+    if (f === this.jetzt) return; this.jetzt = f;
+    document.querySelector('meta[name=theme-color]').content = f; document.documentElement.style.backgroundColor = breit() ? '' : f; document.documentElement.style.setProperty('--band', f);
     this.melde();
   },
   /* Ein zweites Band in derselben Farbe kommt kurz dazu und geht wieder. Zu sehen ist davon nichts */
@@ -155,13 +168,13 @@ const Leiste = {
     if (this.uhr || breit()) return;
     this.uhr = setTimeout(() => {
       this.uhr = 0; const b = document.createElement('div'); b.className = 'uhrband'; b.setAttribute('aria-hidden', 'true'); document.body.append(b);
-      requestAnimationFrame(() => requestAnimationFrame(() => b.remove()));
+      setTimeout(() => b.remove(), 250);
     }, 200);
   },
-  /* Beim Scrollen läuft der Himmel unter dem Band weich aus. Ganz oben nicht, dort steht das Bild frei */
+  /* Beim Scrollen läuft das Band unten weich aus. Ganz oben nur ganz kurz, dort steht das Bild frei */
   decke() {
     const s = offen && !Voll.an ? $('detail').scrollTop : scrollY;
-    document.documentElement.style.setProperty('--deckt', Math.max(0, Math.min(1, (s - 8) / 60)).toFixed(3));
+    document.documentElement.style.setProperty('--deckt', Math.max(0, Math.min(1, (s - 8) / 60)).toFixed(3)); this.setze();
   }
 };
 const band = () => `<div class="band" aria-hidden="true"><img alt="" src="${esc(bild)}"></div>`;
@@ -306,7 +319,7 @@ function oeffneBlatt(art) {
   b.getAnimations({ subtree: true }).forEach(a => a.cancel());
   b.innerHTML = `<div class="tafel">${neu || `<p class="art">Fakt des Tages</p><h2 id="bl-titel" tabindex="-1">${esc(f.titel)}</h2><p>${esc(f.text)}</p>
     <div class="mit"><h3>Kurz gesagt</h3><p>${esc(f.mitnehmen)}</p></div>${quelle(f.quelle)}`}${neu && !zuletztNeu.length ? '' : Extra.knopf}<button type="button" class="fertig" id="bl-zu">Schließen</button></div>`;
-  b.hidden = false; b.scrollTop = 0; hintergrund(true); $('nav').inert = true;
+  b.hidden = false; b.scrollTop = 0; hintergrund(true); $('nav').inert = true; Leiste.setze();
   $('bl-zu').onclick = schliessen;
   if (!still.matches) {
     b.animate({ opacity: [0, 1] }, { duration: 260 });
@@ -324,7 +337,7 @@ function oeffneBlatt(art) {
 function blattZu() {
   if (!blatt) return;
   const b = $('blatt'), von = blatt === 'fakt' ? 'faktkarte' : 'glocke'; blatt = false; Extra.stopp(); hintergrund(false); $('nav').inert = false;
-  const ende = () => { if (!blatt) { b.hidden = true; b.innerHTML = ''; } };
+  const ende = () => { if (!blatt) { b.hidden = true; b.innerHTML = ''; Leiste.setze(); } };
   if (still.matches) ende(); else b.animate({ opacity: [1, 0] }, { duration: 220, fill: 'forwards' }).onfinish = e => { ende(); e.target.cancel(); };
   $(von)?.focus({ preventScroll: true });
   Wetter.pruefe();
